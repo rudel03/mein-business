@@ -18,6 +18,14 @@ Website: https://rudel-transporter.de – gebaut mit **Lovable**, Projekt „Rud
 - **Umsetzen:** Klick-Sperre durch Cookie-Banner beheben, Popup ruhiger, Projekt-Memory aktualisieren, Erinnerungsmail am Vortag, Anfahrt-Seite mit Fotos (Kunden finden Eingang/Wartepunkt nicht). Prompts A–E oben in `ANALYSE-2026-12-01.md`.
 - Offen: Fotos + Google-Maps-Link zum Wartepunkt vom Inhaber.
 
+## Umgesetzt in Lovable (01.12.2026, per MCP, noch NICHT veröffentlicht)
+- A: Prive-Cookie-Skript lädt erst nach der Hydration (Effect in `src/routes/__root.tsx`) + CSS `#cc--main, #cc_div {pointer-events:none}` (Ausnahmen #cm/#s-cnt/#cs). Regel in AGENTS.md. Commit 13c8a3c.
+- B: Popup frühestens nach 20 s, erst nach Cookie-Entscheidung, nie auf /buchen, /danke, /meine-buchung, /stornieren, /admin, einmal pro Besucher (localStorage), schließt vor dem Navigieren. Commit a335fb1.
+- C: Projekt-Memory aktualisiert (3 buchbare Fahrzeuge, 6 Schritte bleiben, keine Sofort-Reservierung, Popup-/Cookie-Regeln). Commit 0158250.
+- D: Erinnerungsmail am Vortag 18 Uhr (Europe/Berlin) für bestätigte Buchungen, stündlicher Job, Migrationen 0008/0009 (reminder_due_at, reminder_sent_at, reminder_status), Vorlage mit wiederverwendbarem Block „So findest du uns“ (bekommt später Fotos/Wartepunkt), Admin-Anzeige + Button „Erinnerung jetzt senden“, 17 Tests. **Alte, schon bestätigte Buchungen (Bestätigungszeit unbekannt) bekommen keine automatische Erinnerung** → bei Bedarf Admin-Button. Lovable hat nebenbei einen Speicherfehler beim Angebotsrechner behoben. Commit 412c99a.
+- Wirkt erst nach „Publish“ durch den Inhaber. Danach live nachtesten (Lovable-Vorschau ist passwortgeschützt, 401).
+- Lovable-Antworten sind sehr lang: `get_message` landet oft in einer Datei, mit jq/python auswerten.
+
 ## Fallstricke
 - **Klick-Sperre:** Nach der Cookie-Entscheidung bleibt `#cc--main`/`#cc_div` (Prive) teils als unsichtbare Vollbild-Ebene liegen und blockiert alle Klicks, besonders nach dem Popup-Button „Jetzt Transporter buchen“. Neu laden hilft. Stand 01.12. nicht behoben.
 - Testbrowser (Playwright/Chromium headless) zeigt Datumsfelder im US-Format, auch mit `locale: de-DE`. Kein echter Fehler, nicht wieder melden.
