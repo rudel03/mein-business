@@ -8,3 +8,7 @@ __pycache__/
 *.PLACEHOLDER
 *.bak*
 essensplaner/app/shots/
+# Render-Ausgaben nicht mehr committen (seit 01.12.2026, siehe CLAUDE.md); bereits vorhandene Videos bleiben erhalten
+**/_tmp/
+faceless-videos/ausgabe/*.mp4
+!faceless-videos/ausgabe/005-umzug-v2.mp4
