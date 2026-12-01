@@ -10,6 +10,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 | Essensplaner | `essensplaner/` | – | Auftrag steht in `essensplaner/AUFTRAG.md`, Recherche noch nicht begonnen |
 | KI-Influencerin (virtuelle Instagram/TikTok-Persona) | `ai-influencerin/` | – | Nische: High-Protein-Küche + Gym + Athleisure; Higgsfield Plus aktiv; nächster Schritt: Persona anlegen. Start: `ai-influencerin/START-PROMPT.md` |
 | Faceless-Videos (automatischer Kanal: YouTube Shorts, Reels, TikTok) | `faceless-videos/` | – | **Stil freigegeben** (Referenz `ausgabe/005-umzug-v2.mp4`, Regeln `FORMAT.md`, Skill `geschaeftsmodell-video`): Geschäftsmodelle, frech + für Dumme erklärt, absurder Plotwist, Stimme ElevenLabs Orion, Video per Code (Three.js). Nächster Schritt: 006–008 im neuen Stil; offen: Kanalname, Konten + Postiz |
+| Website-Agentur (Websites per Cold E-Mail an neue Firmen in UK/USA) | `website-agentur/` | – | Machbarkeitstest gemacht (UK: Hunderte neue Ltds/Woche ohne Domain); nächster Schritt: Nische wählen, E-Mail-Auffindbarkeit testen |
 
 ## Arbeitsweise
 - **Eine Sitzung pro Projekt** (der Kontext bleibt sauber). Andere Projektordner nur lesen, wenn sie relevant sind.
