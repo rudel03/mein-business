@@ -7,7 +7,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 |---|---|---|---|
 | Honigmama / BeeQueen (Koch-E-Books Schwangerschaft & erstes Jahr) | `honigmama/` | jctx4r-bu.myshopify.com | live; Entwurf mit Verbesserungen wartet aufs Veröffentlichen |
 | DURCHSCHICHT (E-Book für Schichtarbeit) | `durchschicht/` | mystore (`q2e8xh-pz.myshopify.com`) | Theme live, Produkt als Entwurf; offen: PDF anhängen, Impressum, bezahlter Plan |
-| Essensplaner | `essensplaner/` | – | Auftrag steht in `essensplaner/AUFTRAG.md`, Recherche noch nicht begonnen |
+| Essensplaner **Wochenbon** (Discounter-Wochenplan, eine Marke seit 04.11.2026) | `essensplaner/` | – (PWA, Paddle geplant) | App und Startseite neu, nichts live; Kassenbon-Test vor jeder Werbung; Schritte in `essensplaner/FUER_DICH.md` |
 | KI-Influencerin (virtuelle Instagram/TikTok-Persona) | `ai-influencerin/` | – | Nische: High-Protein-Küche + Gym + Athleisure; Higgsfield Plus aktiv; nächster Schritt: Persona anlegen. Start: `ai-influencerin/START-PROMPT.md` |
 | Faceless-Videos (automatischer Kanal: YouTube Shorts, Reels, TikTok) | `faceless-videos/` | – | **Stil freigegeben** (Referenz `ausgabe/005-umzug-v2.mp4`, Regeln `FORMAT.md`, Skill `geschaeftsmodell-video`): Geschäftsmodelle, frech + für Dumme erklärt, absurder Plotwist, Stimme ElevenLabs Orion, Video per Code (Three.js). Nächster Schritt: 006–008 im neuen Stil; offen: Kanalname, Konten + Postiz |
 | Website-Agentur (Websites per Cold E-Mail an neue Firmen in UK/USA) | `website-agentur/` | – | Machbarkeitstest gemacht (UK: Hunderte neue Ltds/Woche ohne Domain); nächster Schritt: Nische wählen, E-Mail-Auffindbarkeit testen |
