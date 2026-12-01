@@ -40,3 +40,10 @@ Geprüft gegen den Standard-Look: Dunkel mit einer Akzentfarbe ist schon vorhand
 - Animationen mit CSS und `motion` (Framer Motion) nur wo nötig. Kurze Dauer (150–400 ms), weiche Kurven.
 - Keine schwere Bibliothek für Lottie/3D. Transporter als SVG oder vorhandenes Freisteller-Bild.
 - Ladezeit darf nicht schlechter werden (Bilder lazy, Animationen nur auf transform/opacity).
+
+## Umsetzung (01.12.2026, Lovable-Entwurf `drft_01m8swvt9fe49ap3gf6zjbr9y9`, Thread `thr_hmou0gucv22p`)
+- Teil 1 Startseite: 11,8 Credits, Commit 54d780b. RoadLine-Komponente, Einfahrt des Transporters, Lichtschein, Sterne/Häkchen, 3-Schritte-Straße, kompakter Header, Handy-Kontaktleiste nach dem Banner, Hero-Bild als WebP (−35 %).
+- Teil 2 Buchung: 6,8 Credits, Commit a61098a. Straßen-Fortschritt mit Transporter, Schrittwechsel-Animation, Auswahl-Feedback, Preis-Zähler, Rabatt-Konfetti, Validierung nach Verlassen, Lade-Transporter im Button. 26 Tests.
+- Teil 3 Danke/Unterseiten/Fehlerseiten: 8,4 Credits, Commit 89a73f4. Danke-Seite mit Häkchen + Durchfahrt + 3-Punkte-Ablauf, Unterseiten vereinheitlicht, deutsche 404-/Fehlerseiten, Kontrast/Fokus. 35 Tests.
+- Lighthouse mobil (Lovable lokal, Performance/Barrierefreiheit): Start 58→61 / 87→95, Danke 61→60 / 90→95, Preise 64→71 / 90→100. Offene Beschriftungsprobleme liegen im externen Prive-Cookie-Fenster.
+- Redesign gesamt 27,0 Credits. Status: Entwurf fertig („ready“), wartet auf Prüfung und Übernahme durch den Inhaber. Foto „Persönliche Übergabe“ fehlt noch.

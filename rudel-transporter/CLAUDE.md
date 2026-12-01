@@ -24,6 +24,8 @@ Website: https://rudel-transporter.de – gebaut mit **Lovable**, Projekt „Rud
 - C: Projekt-Memory aktualisiert (3 buchbare Fahrzeuge, 6 Schritte bleiben, keine Sofort-Reservierung, Popup-/Cookie-Regeln). Commit 0158250.
 - D: Erinnerungsmail am Vortag 18 Uhr (Europe/Berlin) für bestätigte Buchungen, stündlicher Job, Migrationen 0008/0009 (reminder_due_at, reminder_sent_at, reminder_status), Vorlage mit wiederverwendbarem Block „So findest du uns“ (bekommt später Fotos/Wartepunkt), Admin-Anzeige + Button „Erinnerung jetzt senden“, 17 Tests. **Alte, schon bestätigte Buchungen (Bestätigungszeit unbekannt) bekommen keine automatische Erinnerung** → bei Bedarf Admin-Button. Lovable hat nebenbei einen Speicherfehler beim Angebotsrechner behoben. Commit 412c99a.
 - Wirkt erst nach „Publish“ durch den Inhaber. Danach live nachtesten (Lovable-Vorschau ist passwortgeschützt, 401).
+- 01.12. abends: Erinnerung auf 24 h vor Mietbeginn umgestellt (Job stündlich, Mail bis 59 Min später, Betreff „Bald geht's los“), Popup nach 4 s bzw. 1,5 s nach Cookie-Entscheidung (3,6 Credits, Commit 7fd9e5a, Hauptversion).
+- Redesign „Die Straße“ im Lovable-Entwurf `drft_01m8swvt9fe49ap3gf6zjbr9y9` fertig (27 Credits), Details in `DESIGN.md`. Übernahme durch Inhaber offen.
 - Lovable-Antworten sind sehr lang: `get_message` landet oft in einer Datei, mit jq/python auswerten.
 
 ## Fallstricke

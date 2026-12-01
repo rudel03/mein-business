@@ -13,7 +13,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 | Website-Agentur (Websites per Cold E-Mail an neue Firmen in UK/USA) | `website-agentur/` | – | Machbarkeitstest gemacht (UK: Hunderte neue Ltds/Woche ohne Domain); nächster Schritt: Nische wählen, E-Mail-Auffindbarkeit testen |
 | KI-Automatisierung („Termin-Autopilot“ für lokale Betriebe) | `ki-automatisierung/` | – | Recherche + Angebot + Beispiel-Demo (fiktiver Salon) fertig; offen: Nische, Tools, erster Pilotkunde |
 | Dubai-Verwaltung (Holiday-Home-Management) | `dubai-verwaltung/` | – | Recherche fertig, Partner-Leads gesammelt; offen: Lead-Pipeline einrichten, Partner anfragen |
-| Rudel Transporter (Transportervermietung Mülheim, Website mit Lovable) | `rudel-transporter/` | – (Lovable) | live; 01.12.: Cookie-Klick-Sperre, Popup, Memory, Erinnerungsmail in Lovable umgesetzt (wartet aufs Veröffentlichen); offen: Anfahrt-Seite (Fotos vom Inhaber) |
+| Rudel Transporter (Transportervermietung Mülheim, Website mit Lovable) | `rudel-transporter/` | – (Lovable) | live; 01.12.: Klick-Sperre, Popup, Erinnerungsmail (24 h) auf Hauptversion (wartet aufs Veröffentlichen); Redesign „Die Straße“ im Lovable-Entwurf fertig, Übernahme offen; offen: Anfahrt-Seite + Foto vom Inhaber |
 | Ferienvermietung Europa (Verwaltung nahe Ruhrgebiet) | `ferienvermietung-europa/` | – | Marktdaten von 492 Orten ausgewertet; Favoriten: belgische Ardennen, Eifel; offen: Regeln pro Ort, Steuerberater |
 
 ## Arbeitsweise
