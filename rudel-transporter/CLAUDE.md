@@ -12,9 +12,16 @@ Website: https://rudel-transporter.de – gebaut mit **Lovable**, Projekt „Rud
 - 276 Sitzungen trafen auf „ausgebucht“, Samstag zu 54 % ausgebucht.
 - Schutzpakete gewählt: Standard 74, Premium 13, Komfort 4.
 
+## Entscheidungen des Inhabers (01.12.2026)
+- **Bleibt so:** 6 Buchungsschritte (lieber wenig pro Schritt), unverbindliche Anfrage (sofort reservieren derzeit nicht möglich), „Beliebt“-Hinweise bei den Schutzpaketen (vor Ort wird auch gebucht), bestehende Alternativ-Anzeige bei „ausgebucht“, Telefon-/WhatsApp-Links (getestet, funktionieren).
+- **Kein „Was passt rein?“-Rechner** (Möbel zu unterschiedlich).
+- **Umsetzen:** Klick-Sperre durch Cookie-Banner beheben, Popup ruhiger, Projekt-Memory aktualisieren, Erinnerungsmail am Vortag, Anfahrt-Seite mit Fotos (Kunden finden Eingang/Wartepunkt nicht). Prompts A–E oben in `ANALYSE-2026-12-01.md`.
+- Offen: Fotos + Google-Maps-Link zum Wartepunkt vom Inhaber.
+
 ## Fallstricke
-- Telefon/WhatsApp im Code falsch als `+4901631979818` (richtig `+491631979818`) – Stand 01.12. noch nicht behoben.
-- `<html lang="en">` → Datumsfeld zeigt US-Format.
-- Lovable-Projekt-Memory veraltet (behauptet, Koffer nicht buchbar).
+- **Klick-Sperre:** Nach der Cookie-Entscheidung bleibt `#cc--main`/`#cc_div` (Prive) teils als unsichtbare Vollbild-Ebene liegen und blockiert alle Klicks, besonders nach dem Popup-Button „Jetzt Transporter buchen“. Neu laden hilft. Stand 01.12. nicht behoben.
+- Testbrowser (Playwright/Chromium headless) zeigt Datumsfelder im US-Format, auch mit `locale: de-DE`. Kein echter Fehler, nicht wieder melden.
+- Online-Daten (booking_inquiries) zeigen nur Online-Buchungen; vor Ort wird auch gebucht. Aussagen über „die meisten Kunden“ nicht allein aus der Datenbank widerlegen.
+- Lovable-Projekt-Memory veraltet (behauptet, Koffer nicht buchbar), Prompt C.
 - Testklicks mit Playwright: Cookie-Banner (app.prive.eu) blockiert Klicks auf dem Handy, im Test per `page.route` blockieren. Nie eine Anfrage absenden (landet beim Inhaber als echte Anfrage).
 - Datenbank nur lesen (`SELECT`), Tabellen: booking_funnel, booking_inquiries, demand_requests (fully_booked), vehicle_blocks.
