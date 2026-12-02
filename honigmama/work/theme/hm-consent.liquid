@@ -1,0 +1,29 @@
+{%- comment -%}
+  Zustimmung nach § 356 Abs. 5 BGB (digitale Inhalte), vor jedem Kauf-Button.
+  Einbinden IN jedes Kaufformular (product form, /cart/add mit return_to=/checkout):
+    {% render 'hm-consent', id: form_id %}
+  Im Warenkorb-Formular (/cart) mit scope: 'cart' → wird als Bestell-Attribut gespeichert.
+  Die Zustimmung landet in der Bestellung (Positions-Eigenschaft bzw. Notiz-Attribut) = Nachweis.
+  Pflicht: Bestellbestätigungs-Mail enthält die Bestätigung (Textbaustein in LAUNCH-CHECKLISTE_Band2.md).
+{%- endcomment -%}
+{%- assign cid = 'hm-consent-' | append: id | default: 'hm-consent' -%}
+{%- if scope == 'cart' -%}
+  {%- assign fname = 'attributes[Widerrufsverzicht]' -%}
+{%- else -%}
+  {%- assign fname = 'properties[Widerrufsverzicht]' -%}
+{%- endif -%}
+<label class="hm-consent" for="{{ cid }}">
+  <input type="checkbox" id="{{ cid }}" name="{{ fname }}" value="Zugestimmt: sofortige Bereitstellung, Widerrufsrecht erlischt" required>
+  <span>Ich stimme ausdrücklich zu, dass mit der Bereitstellung des E-Books vor Ablauf der Widerrufsfrist begonnen wird. Mir ist bekannt, dass ich dadurch mein Widerrufsrecht verliere.{% if pages['widerruf'] != blank %} <a href="{{ pages['widerruf'].url }}" target="_blank">Widerrufsbelehrung</a>{% endif %}</span>
+</label>
+<style>
+.hm-consent{display:flex;gap:10px;align-items:flex-start;margin:14px 0 12px;font-size:13px;line-height:1.4;color:inherit;text-align:left;cursor:pointer}
+.hm-consent input{flex:none;width:20px;height:20px;margin-top:1px;accent-color:#B4532F}
+.hm-consent a{text-decoration:underline}
+.hm-consent.hm-consent--err{outline:2px solid #B4532F;outline-offset:4px;border-radius:6px}
+</style>
+<script>
+(function(){var c=document.getElementById({{ cid | json }});if(!c||c.dataset.hm)return;c.dataset.hm=1;var f=c.form;if(!f)return;
+f.addEventListener('submit',function(e){if(!c.checked){e.preventDefault();var l=c.closest('.hm-consent');l.classList.add('hm-consent--err');l.scrollIntoView({block:'center',behavior:'smooth'});c.focus()}},true);
+c.addEventListener('change',function(){c.closest('.hm-consent').classList.remove('hm-consent--err')});})();
+</script>
