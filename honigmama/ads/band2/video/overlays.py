@@ -12,7 +12,7 @@ CSS = f"""@font-face{{font-family:FR;src:url({F}/fraunces-latin-700-normal.woff2
 .k{{font-size:28px;letter-spacing:.14em;color:#A97016;font-weight:700}}
 h1{{font-family:FR;font-weight:700;font-size:72px;line-height:1.05;margin-top:10px;letter-spacing:-.01em}}
 """
-O = [("o1", "KOCHTAG 1", "Rund 3 Stunden kochen."),
+O = [("o1", "KOCHTAG", "Rund 3 Stunden kochen."),
      ("o2", "DANACH", "Etwa 20 Portionen im Gefrierfach."),
      ("o3", "IN DEN ERSTEN WOCHEN", "Auftauen, aufwärmen, essen.")]
 os.makedirs(os.path.join(H, "html"), exist_ok=True)

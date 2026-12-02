@@ -17,3 +17,4 @@ g ugc_916.png hf_20261202_091305_65d58b95-2b3d-4d1d-908d-33ac9f47d887.png
 g reihe_45.png hf_20261028_131007_321bfa16-d63c-40a3-aeca-afd2bb631d27.png
 g ../video/c2_freezer.mp4 hf_20261202_091645_51ffe849-7598-4fd1-acc8-bb5eb4483de1.mp4
 g ../video/c3_abend.mp4 hf_20261202_091644_1a509d63-babb-4972-911d-2a3ae2c65e8c.mp4
+g ../video/c1_kochen.mp4 hf_20261202_092010_157fe8a2-63cf-4223-bbf6-b5b518e64ca3.mp4
