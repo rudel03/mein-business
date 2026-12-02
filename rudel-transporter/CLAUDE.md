@@ -35,3 +35,10 @@ Website: https://rudel-transporter.de – gebaut mit **Lovable**, Projekt „Rud
 - Lovable-Projekt-Memory veraltet (behauptet, Koffer nicht buchbar), Prompt C.
 - Testklicks mit Playwright: Cookie-Banner (app.prive.eu) blockiert Klicks auf dem Handy, im Test per `page.route` blockieren. Nie eine Anfrage absenden (landet beim Inhaber als echte Anfrage).
 - Datenbank nur lesen (`SELECT`), Tabellen: booking_funnel, booking_inquiries, demand_requests (fully_booked), vehicle_blocks.
+
+## Eigener Neuentwurf „Ladeplan“ (02.12.2026, von Claude selbst geschrieben, kein Lovable-Prompt)
+- Code: `rudel-transporter/neu/index.html` + `neu/img/` (Logo hell/dunkel, Fahrzeugfotos als WebP von der Live-Seite). Vorschau: https://claude.ai/artifact/KzGYLSLZ7FPDMApct6N7rd (privat).
+- Idee: technischer Ladeplan statt dunkel+orange. Startbereich mit maßstabsgetreuer Seitenansicht (aus den Herstellermaßen in `src/lib/booking.ts`), Umschalter M/L/XL, Zeichnung baut sich auf. Schrift Archivo in drei Breiten, Betongrau + Logo-Orange #F25100, Hell- und Dunkelmodus.
+- Seiten: Start, Fahrzeuge, Preise, Buchen (6 Schritte, echte Preislogik als JS-Port inkl. Werktag/Wochenende, 4-Std.-Paket, halber Tag bis 10 Uhr, km-Pakete, Mehrtage- und Weihnachtsrabatt, Schutz, Extras), Danke.
+- Prototyp: sendet nichts, prüft keine Verfügbarkeit. Für den echten Einsatz muss er in den Lovable-Code (React/TanStack, Supabase) übertragen werden. Lovable-Projekt ist NICHT mit GitHub verbunden → entweder Inhaber verbindet GitHub in Lovable (dann direkter Code-Push möglich) oder Code wird per send_message 1:1 übergeben.
+- Getestet (Playwright, Desktop 1440 + iPhone): kein Überlauf, keine JS-Fehler, Strecke bis Danke, Beispiel 1 Tag L + Komfort + 2 Packdecken + Code = 115,55 € (stimmt mit booking.ts).
