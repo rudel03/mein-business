@@ -1,691 +1,613 @@
 <title>Rudel Transporter</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Transporter mieten in Mülheim an der Ruhr – Entwurf der neuen Website von Rudel Transportervermietung.">
+<meta name="description" content="Transporter mieten in Mülheim an der Ruhr: drei Größen ab 69 € am Tag, persönliche Übergabe, bezahlt wird bei Abholung.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
 <style>
-/* Layout: "Ladeplan" – klare linke Kante auf einem Zentimeter-Raster; der Startbereich zeigt eine maßstabsgetreue Seitenansicht des gewählten Transporters. */
+/* Layout: Ort-Seite (lokaler Vermieter). Fotos tragen jede Bildschirmseite, flache Flächen, eine Linie links und rechts, ein dunkles Markenband zum Schluss. */
 :root{
-  --paper:#ECEEF0;        /* Betongrau, leicht kühl */
+  --ground:#F6F5F2;      /* Papierweiß, leicht warm */
+  --alt:#ECEAE5;         /* zweite Fläche */
   --surface:#FFFFFF;
-  --sunk:#E3E6E9;         /* Fotostudio-Grau, passt zu den Fahrzeugfotos */
-  --ink:#17202B;          /* Stahlblau-Schwarz aus dem Logo */
-  --muted:#56616D;
-  --line:#CDD3D9;
-  --grid:rgba(23,32,43,.06);
-  --signal:#F25100;       /* Logo-Orange */
-  --signal-strong:#D94800;
-  --signal-ink:#FFFFFF;
-  --signal-soft:#FFE7DA;
-  --van-yellow:#F2C200;
-  --ok:#1D7A4C;
-  --ok-soft:#DDF1E6;
-  --shadow:0 1px 2px rgba(23,32,43,.06),0 8px 24px rgba(23,32,43,.08);
-  --font:"Archivo",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --display-stretch:125%;
-  --data-stretch:75%;
-  --r-s:6px; --r-m:10px; --r-l:16px;
-  --ease:cubic-bezier(.22,1,.36,1);
+  --ink:#14181D;
+  --muted:#5A6068;
+  --line:#DAD7D0;
+  --accent:#F25100;      /* Logo-Orange, Text darauf in --ink (5:1) */
+  --accent-press:#D94800;
+  --brand:#17202B;       /* Logo-Anthrazit für das eine Markenband */
+  --brand-ink:#F6F5F2;
+  --ok:#1F7A4D;
+  --font:"Schibsted Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --ease-in-out:cubic-bezier(.77,0,.175,1);
+  --wrap:1240px;
   --logo-light:none; --logo-dark:block;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#0F141A; --surface:#182029; --sunk:#202A34; --ink:#ECEFF2; --muted:#9BA6B2; --line:#2B3541;
-  --grid:rgba(236,239,242,.05); --signal:#FF6421; --signal-strong:#FF7A3D; --signal-ink:#10161C; --signal-soft:#3A2015;
-  --van-yellow:#F2C200; --ok:#4CC38A; --ok-soft:#173327; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
-  --logo-light:block; --logo-dark:none; color-scheme:dark;
-}}
+  --ground:#111417; --alt:#191D21; --surface:#1D2226; --ink:#EEEDE9; --muted:#A3A9B0; --line:#2E343A;
+  --accent:#FF6A26; --accent-press:#FF7E42; --brand:#0B0E11; --brand-ink:#EEEDE9; --ok:#55C48D;
+  --logo-light:block; --logo-dark:none; color-scheme:dark }}
 :root[data-theme="dark"]{
-  --paper:#0F141A; --surface:#182029; --sunk:#202A34; --ink:#ECEFF2; --muted:#9BA6B2; --line:#2B3541;
-  --grid:rgba(236,239,242,.05); --signal:#FF6421; --signal-strong:#FF7A3D; --signal-ink:#10161C; --signal-soft:#3A2015;
-  --van-yellow:#F2C200; --ok:#4CC38A; --ok-soft:#173327; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
-  --logo-light:block; --logo-dark:none; color-scheme:dark;
-}
+  --ground:#111417; --alt:#191D21; --surface:#1D2226; --ink:#EEEDE9; --muted:#A3A9B0; --line:#2E343A;
+  --accent:#FF6A26; --accent-press:#FF7E42; --brand:#0B0E11; --brand-ink:#EEEDE9; --ok:#55C48D;
+  --logo-light:block; --logo-dark:none; color-scheme:dark }
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
-.wrap{max-width:1180px;margin:0 auto}
-h1,h2,h3{font-stretch:var(--display-stretch);line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h1{font-size:clamp(2.1rem,1.2rem + 3.6vw,3.9rem);font-weight:850}
-h2{font-size:clamp(1.6rem,1.1rem + 1.8vw,2.5rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:750}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ground)}
+::selection{background:var(--accent);color:#14181D}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(2.5rem,1.6rem + 3.4vw,4.6rem)}
+h2{font-size:clamp(2rem,1.4rem + 2vw,3.1rem)}
+h3{font-size:1.25rem;letter-spacing:-.01em;line-height:1.2}
 p{margin:0}
 a{color:inherit}
-.data{font-stretch:var(--data-stretch);font-variant-numeric:tabular-nums;font-weight:600}
 .muted{color:var(--muted)}
+.num{font-variant-numeric:normal}
 button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:4px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px;border-radius:3px}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.3rem;border-radius:var(--r-m);
-  border:1.5px solid transparent;font-weight:700;font-stretch:110%;text-decoration:none;cursor:pointer;
-  transition:transform .15s var(--ease),background-color .2s,box-shadow .2s,border-color .2s}
+/* Buttons und Links (Emil Kowalski: Druck-Feedback, eigene Kurven, Hover nur mit Maus) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.8rem 1.5rem;border-radius:999px;border:1.5px solid transparent;
+  font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:transform 160ms var(--ease-out),background-color 200ms ease,border-color 200ms ease}
 .btn:active{transform:scale(.97)}
-.btn-primary{background:var(--signal);color:var(--signal-ink)}
-.btn-primary:hover{background:var(--signal-strong);box-shadow:0 6px 18px color-mix(in srgb,var(--signal) 35%,transparent)}
-.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
-.btn-ghost:hover{border-color:var(--ink)}
-.btn-block{width:100%}
-.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
-
-/* Entwurfs-Hinweis */
-.draft{margin:8px auto 0;max-width:1180px;font-size:.82rem;color:var(--muted);display:flex;gap:.5rem;align-items:center}
-.draft b{color:var(--ink)}
-.draft .dot{width:8px;height:8px;border-radius:50%;background:var(--van-yellow);flex:none}
-
-/* Info-Leiste */
-.ticker{margin:10px auto 0;max-width:1180px;display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;font-size:.86rem;color:var(--muted)}
-.ticker span{display:inline-flex;align-items:center;gap:.4rem}
-.ticker svg{width:15px;height:15px;color:var(--signal)}
-.promo{color:var(--ink)}
-.promo code{font-family:inherit;font-stretch:var(--data-stretch);font-weight:700;background:var(--signal-soft);color:var(--signal-strong);padding:.05rem .4rem;border-radius:4px;letter-spacing:.04em}
-
-/* Header */
-header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;margin:10px auto 0;max-width:1180px}
-.bar{display:flex;align-items:center;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:.55rem .6rem .55rem 1rem;
-  transition:box-shadow .25s}
-.bar.scrolled{box-shadow:var(--shadow)}
-.logo{display:flex;align-items:center;text-decoration:none;flex:none}
-.logo img{height:34px;width:auto}
-.logo .l-light{display:var(--logo-light)} .logo .l-dark{display:var(--logo-dark)}
-nav.main{display:flex;gap:.2rem;margin-left:auto}
-nav.main button{background:none;border:0;padding:.5rem .7rem;border-radius:var(--r-s);cursor:pointer;font-weight:600;color:var(--muted)}
-nav.main button:hover,nav.main button[aria-current="page"]{color:var(--ink);background:var(--sunk)}
-.tel{display:flex;flex-direction:column;line-height:1.1;font-size:.78rem;color:var(--muted);text-decoration:none;padding:0 .4rem}
-.tel b{font-stretch:var(--data-stretch);font-size:1.02rem;color:var(--ink);font-variant-numeric:tabular-nums}
-.menu-btn{display:none;margin-left:auto;background:var(--sunk);border:0;border-radius:var(--r-s);padding:.55rem .8rem;font-weight:700;cursor:pointer}
-@media (max-width:900px){
-  nav.main,.tel{display:none}
-  .menu-btn{display:block}
-  header.site.open nav.main{display:flex;position:absolute;left:0;right:0;top:calc(100% + 6px);flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:.5rem;box-shadow:var(--shadow)}
-  header.site.open nav.main button{text-align:left;padding:.8rem}
+.btn-primary{background:var(--accent);color:#14181D}
+.btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn .arr{transition:transform 200ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){
+  .btn-primary:hover{background:var(--accent-press)}
+  .btn-line:hover{background:var(--ink);color:var(--ground)}
+  .btn:hover .arr{transform:translateX(3px)}
 }
-@media (max-width:420px){.bar .btn-primary{padding-inline:.9rem}}
+.btn[disabled]{opacity:.4;cursor:not-allowed;transform:none}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size 250ms var(--ease-out);padding-bottom:2px;font-weight:600}
+.link .arr{display:inline-block;transition:transform 200ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.link:hover{background-size:100% 1.5px}.link:hover .arr{transform:translateX(3px)}}
+
+/* Fotos: eckig, eine Bildsprache, Zoom im Rahmen */
+.ph{position:relative;overflow:hidden;background:var(--alt);margin:0}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){a:hover .ph img,.ph.zoom:hover img{transform:scale(1.03)}}
+
+/* Kopf */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--ground) 92%,transparent);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid transparent;transition:border-color 200ms ease}
+header.top.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:72px}
+.logo img{height:30px;width:auto;display:block}
+.logo .l-light{display:var(--logo-light)} .logo .l-dark{display:var(--logo-dark)}
+.nav nav{display:flex;gap:26px;margin-left:auto}
+.nav nav button{background:none;border:0;padding:6px 0;cursor:pointer;font-weight:500;color:var(--ink);background-image:linear-gradient(currentColor,currentColor);background-position:0 100%;background-size:0 1.5px;background-repeat:no-repeat;transition:background-size 250ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.nav nav button:hover{background-size:100% 1.5px}}
+.nav nav button[aria-current="page"]{background-size:100% 1.5px}
+.nav .phone{font-weight:600;text-decoration:none;font-variant-numeric:normal}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--ink);border-radius:999px;padding:.45rem 1rem;font-weight:600;cursor:pointer}
+@media (max-width:900px){
+  .nav nav,.nav .phone,.nav .btn{display:none}
+  .menu-btn{display:block}
+  header.top.open .nav nav{display:flex;position:fixed;inset:72px 0 0;flex-direction:column;gap:0;background:var(--ground);padding:12px max(20px,env(safe-area-inset-left,0px))}
+  header.top.open .nav nav button{font-size:1.6rem;font-weight:600;text-align:left;padding:18px 0;border-bottom:1px solid var(--line);background-image:none}
+}
 
 /* Ansichten */
-main{max-width:1180px;margin:0 auto}
-.view{display:none}
-.view.active{display:block;animation:viewIn .35s var(--ease)}
-@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-section{padding-block:clamp(48px,7vw,96px)}
-.sec-head{display:grid;gap:.8rem;max-width:62ch;margin-bottom:2rem}
-.sec-head p{color:var(--muted)}
+.view{display:none}.view.active{display:block}
+.screen{padding-block:clamp(64px,9vw,120px)}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.head-row p{max-width:44ch;color:var(--muted)}
 
 /* HERO */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(20px,3vw,40px);align-items:start;padding-top:clamp(24px,4vw,48px);padding-bottom:clamp(32px,5vw,64px)}
-@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
-.hero-copy{display:grid;gap:1.3rem}
-.hero-copy .lead{font-size:1.1rem;color:var(--muted);max-width:46ch}
-.hero h1 .place{display:block;font-stretch:var(--data-stretch);font-weight:600;font-size:.42em;letter-spacing:.02em;color:var(--signal-strong);margin-bottom:.35em}
-.hero h1 .l2{display:block}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:stretch;padding-top:clamp(16px,2vw,28px);padding-bottom:clamp(24px,3vw,40px);min-height:calc(100svh - 72px - 37px)}
+@media (max-width:900px){.hero{min-height:0}}
+.hero-text{display:flex;flex-direction:column;justify-content:center;gap:28px;padding-block:24px}
+.hero-sub{font-size:1.18rem;color:var(--muted);max-width:38ch}
+.hero-photo{min-height:clamp(420px,60vh,640px);border-radius:0}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.95rem}
+.hero-facts span{display:inline-flex;gap:8px;align-items:center}
+.hero-facts svg{width:17px;height:17px;color:var(--ok);flex:none}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero-photo{min-height:0;aspect-ratio:4/3;order:-1;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)))}}
 
-/* Buchungskarte */
-.book{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:1.1rem;display:grid;gap:.8rem;box-shadow:var(--shadow)}
-.book-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:.6rem}
-.field{display:grid;gap:.25rem;min-width:0}
-.field label{font-size:.78rem;font-weight:600;color:var(--muted);font-stretch:var(--data-stretch);letter-spacing:.02em}
-.field input,.field select,.field textarea{width:100%;min-height:48px;padding:.6rem .75rem;border:1.5px solid var(--line);border-radius:var(--r-s);background:var(--paper);
-  transition:border-color .2s,box-shadow .2s}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--signal);box-shadow:0 0 0 4px color-mix(in srgb,var(--signal) 18%,transparent)}
-.field.bad input{border-color:#C42B1C}
-.field .err{font-size:.8rem;color:#C42B1C;min-height:0}
-.book-meta{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;font-size:.88rem}
-.ok-line{display:inline-flex;align-items:center;gap:.4rem;color:var(--ok);font-weight:600}
-.ok-line svg{width:16px;height:16px}
+/* Termin-Formular im Hero */
+.when{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1.5px solid var(--ink);border-radius:18px;background:var(--surface);overflow:hidden;max-width:560px}
+.when .f{display:grid;gap:2px;padding:12px 18px;border-right:1px solid var(--line);min-width:0;transition:background-color 150ms ease}
+.when .f:nth-child(2){border-right:0}
+.when label{font-size:.78rem;font-weight:600;color:var(--muted)}
+.when input,.when select{border:0;background:transparent;padding:0;min-width:0;width:100%;font-weight:600;font-size:1.02rem;font-variant-numeric:normal;min-height:30px}
+.when select{color:var(--muted);font-weight:500}
+.when input:focus,.when select:focus{outline:none}
+.when .f:focus-within{background:var(--alt)}
+.when .go{grid-column:1/-1;margin:0 8px 8px;border-radius:12px}
+.when-meta{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;margin-top:10px;color:var(--muted);max-width:560px}
+.when-err{color:#C42B1C;font-size:.9rem;margin-top:8px}
+@media (max-width:420px){.when{grid-template-columns:minmax(0,1fr)}.when .f{border-right:0;border-bottom:1px solid var(--line)}.when .go{margin:8px}}
 
-/* Ladeplan (Zeichnung) */
-.plan{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden}
-.plan-grid{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:20px 20px}
-.plan-top{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;padding:1rem 1rem .4rem}
-.plan-title{font-stretch:var(--data-stretch);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem;color:var(--muted)}
-.seg{display:inline-flex;background:var(--sunk);padding:4px;border-radius:999px;gap:2px}
-.seg button{border:0;background:transparent;border-radius:999px;padding:.45rem 1rem;font-weight:800;font-stretch:var(--display-stretch);cursor:pointer;color:var(--muted);transition:background-color .2s,color .2s}
-.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.plan svg.van{display:block;width:100%;height:auto;padding:0 .6rem}
-.van .body{fill:var(--surface);stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
-.van .glass{fill:var(--sunk);stroke:var(--ink);stroke-width:2}
-.van .wheel{fill:var(--ink)} .van .hub{fill:var(--surface)}
-.van .cargo{fill:color-mix(in srgb,var(--signal) 12%,transparent);stroke:var(--signal);stroke-width:2.5;stroke-dasharray:8 6}
-.van .ground{stroke:var(--line);stroke-width:2}
-.van .dim{stroke:var(--muted);stroke-width:1.5;fill:none}
-.van .dim-s{stroke:var(--signal-strong);stroke-width:1.8;fill:none}
-.van text{font-family:var(--font);font-stretch:75%;font-weight:700;font-size:22px;fill:var(--muted)}
-.van text.s{fill:var(--signal-strong);font-size:24px}
-.van .lift{fill:none;stroke:var(--ink);stroke-width:3}
-.draw{stroke-dasharray:1;stroke-dashoffset:0}
-.drawing .draw{animation:draw 1.1s var(--ease) both}
-.drawing .fade{animation:fadeIn .6s .7s both}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-.plan-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
-.plan-facts div{padding:.8rem 1rem;border-right:1px solid var(--line);display:grid;gap:.1rem}
-.plan-facts div:last-child{border-right:0}
-.plan-facts small{font-size:.74rem;color:var(--muted);font-weight:600}
-.plan-facts b{font-stretch:var(--data-stretch);font-size:1.15rem;font-variant-numeric:tabular-nums}
-.plan-facts .price b{color:var(--signal-strong)}
-.plan-foot{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;padding:.8rem 1rem;border-top:1px solid var(--line);font-size:.92rem}
-@media (max-width:560px){.plan-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-facts div:nth-child(2){border-right:0}.plan-facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+/* Besuch / Übergabe */
+.type-moment{font-size:clamp(2.6rem,1.2rem + 5vw,6rem);font-weight:700;letter-spacing:-.035em;line-height:1.02;margin:28px 0 48px}
+.type-moment a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 3px no-repeat;transition:background-size 350ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.type-moment a:hover{background-size:100% 3px}}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.visit{background:var(--alt);padding:48px;display:grid;gap:28px;align-content:start}
+.visit .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.visit .addr{font-size:1.25rem;line-height:1.5}
+.rows{display:grid}
+.rows .r{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:1rem}
+.rows .r span:last-child{font-variant-numeric:normal;text-align:right}
+.split .ph{aspect-ratio:4/3}
+@media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.visit{padding:28px 24px}.visit .cols{grid-template-columns:minmax(0,1fr)}}
 
-/* Fahrzeugkarten */
-.fleet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-@media (max-width:900px){.fleet{grid-template-columns:minmax(0,1fr)}}
-.vcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s}
-.vcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.vphoto{background:#E5E6E8;aspect-ratio:16/10;overflow:hidden;position:relative;max-width:100%}
-.vphoto img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
-.vcard:hover .vphoto img{transform:translateX(-10px) scale(1.02)}
-.size-tag{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--paper);font-weight:850;font-stretch:var(--display-stretch);padding:.2rem .6rem;border-radius:var(--r-s);font-size:.95rem}
-.vbody{padding:1.1rem;display:grid;gap:.75rem;flex:1}
-.vbody .fits{color:var(--muted);font-size:.95rem}
-.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;border-block:1px solid var(--line);padding-block:.7rem}
-.specs div{display:grid;gap:.05rem}
-.specs small{font-size:.72rem;color:var(--muted);font-weight:600}
-.specs b{font-stretch:var(--data-stretch);font-variant-numeric:tabular-nums;font-size:1rem}
-.vprice{display:flex;align-items:flex-end;justify-content:space-between;gap:.6rem;margin-top:auto}
-.vprice .from{display:grid;line-height:1.1}
-.vprice .from small{font-size:.78rem;color:var(--muted)}
-.vprice .from b{font-size:1.7rem;font-stretch:var(--display-stretch);font-weight:850;color:var(--signal-strong)}
+/* Fahrzeuge (Ware: eine Bildsprache, Haarlinie, kein Schatten) */
+.goods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.good{display:grid;gap:18px;text-decoration:none;color:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:left;transition:transform 250ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.good:hover{transform:translateY(-2px)}}
+.good .ph{aspect-ratio:4/3;background:#E4E5E7}
+.good .meta{display:grid;gap:6px;border-top:1px solid var(--ink);padding-top:16px}
+.good .line1{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.good .price{font-size:1.25rem;font-weight:700;font-variant-numeric:normal;white-space:nowrap}
+.good .facts{color:var(--muted);font-size:1rem}
+@media (max-width:900px){.goods{grid-template-columns:minmax(0,1fr);gap:48px}}
 
-/* Ablauf */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:s;border:1px solid var(--line);border-radius:var(--r-l);background:var(--surface);overflow:hidden}
-.steps li{list-style:none;padding:1.4rem;border-right:1px dashed var(--line);display:grid;gap:.5rem;align-content:start}
-.steps li:last-child{border-right:0}
-.steps .n{font-stretch:var(--display-stretch);font-weight:900;font-size:2.4rem;line-height:1;color:var(--signal)}
-.steps ol{margin:0;padding:0;display:contents}
-@media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-right:0;border-bottom:1px dashed var(--line)}.steps li:last-child{border-bottom:0}}
+/* Im Einsatz (Trio: drei Größen, eine Motivfamilie) */
+.trio{display:grid;grid-template-columns:5fr 4fr 3fr;gap:24px;align-items:start}
+.trio .ph:nth-child(1){aspect-ratio:4/5}
+.trio .ph:nth-child(2){aspect-ratio:1/1}
+.trio .ph:nth-child(3){aspect-ratio:4/3}
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.uses div{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:900px){.trio{grid-template-columns:1fr 1fr}.trio .ph:nth-child(1){grid-column:1/-1;aspect-ratio:4/3}.uses{grid-template-columns:minmax(0,1fr)}}
 
-/* Immer dabei */
-.incl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem 2rem}
-.incl li{list-style:none;display:grid;grid-template-columns:28px minmax(0,1fr);gap:.6rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
-.incl ul{margin:0;padding:0;display:contents}
-.incl svg{width:22px;height:22px;color:var(--ok);margin-top:2px}
-.incl b{display:block}
-.incl span{color:var(--muted);font-size:.95rem}
-@media (max-width:760px){.incl{grid-template-columns:minmax(0,1fr)}}
+/* Preise (geregelte Zeilen) */
+.prices{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:start}
+.ptable{width:100%;border-collapse:collapse;font-variant-numeric:normal}
+.ptable th{font-size:.82rem;font-weight:600;color:var(--muted);text-align:right;padding:0 0 12px 12px;white-space:nowrap}
+.ptable th:first-child{text-align:left}
+.ptable td{padding:16px 0 16px 12px;border-bottom:1px solid var(--line);text-align:right;font-size:1.05rem}
+.ptable td:first-child{text-align:left;font-weight:600}
+.ptable td small{display:block;color:var(--muted);font-weight:400;font-size:.9rem}
+.ptable .we{color:var(--muted)}
+.incl{display:grid;margin-top:40px}
+.incl .r{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.incl svg{width:20px;height:20px;color:var(--ok);flex:none;margin-top:3px}
+.prices .ph{aspect-ratio:4/5}
+.table-wrap{overflow-x:auto}
+@media (max-width:900px){.prices{grid-template-columns:minmax(0,1fr)}.prices .ph{aspect-ratio:4/3}}
 
-/* Bewertungen */
-.reviews{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,1.2fr);gap:1rem;align-items:stretch}
-@media (max-width:900px){.reviews{grid-template-columns:minmax(0,1fr)}}
-.score{background:var(--ink);color:var(--paper);border-radius:var(--r-l);padding:1.4rem;display:grid;gap:.4rem;align-content:start}
-.score .big{font-size:4rem;font-stretch:var(--display-stretch);font-weight:900;line-height:1}
-.stars{display:flex;gap:3px;color:var(--van-yellow)}
-.stars svg{width:22px;height:22px}
-.score a{color:var(--paper)}
-.quote{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:1.4rem;display:grid;gap:.8rem;align-content:start}
-.quote blockquote{margin:0;font-size:1.08rem}
-.quote footer{font-size:.88rem;color:var(--muted)}
-.fineprint{font-size:.8rem;color:var(--muted);margin-top:.8rem}
+/* Fragen (geregelte Zeilen, kein Akkordeon) */
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.qa div{padding:22px 0;border-top:1px solid var(--line);display:grid;gap:6px}
+.qa h3{font-size:1.1rem}
+.qa p{color:var(--muted);max-width:60ch}
+@media (max-width:900px){.qa{grid-template-columns:minmax(0,1fr)}}
 
-/* Standort */
-.place-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
-@media (max-width:860px){.place-grid{grid-template-columns:minmax(0,1fr)}}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:1.4rem;display:grid;gap:.9rem;align-content:start}
-.addr{font-size:1.25rem;font-weight:700;font-stretch:110%;line-height:1.3}
-.photo-slot{border:2px dashed var(--line);border-radius:var(--r-l);min-height:220px;display:grid;place-items:center;text-align:center;padding:1.5rem;color:var(--muted);font-size:.92rem}
+/* Bewertung */
+.quote{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:48px;align-items:end;margin-top:72px;padding-top:40px;border-top:1px solid var(--ink)}
+.quote blockquote{margin:0;font-size:clamp(1.4rem,1rem + 1.2vw,2rem);line-height:1.3;letter-spacing:-.015em;font-weight:500}
+.quote .who{color:var(--muted);margin-top:16px;font-size:1rem}
+.quote .score{display:grid;gap:4px;justify-items:start}
+.quote .score b{font-size:3.2rem;line-height:1;letter-spacing:-.03em}
+.stars{display:flex;gap:3px;color:#E8A400}
+.stars svg{width:20px;height:20px}
+@media (max-width:900px){.quote{grid-template-columns:minmax(0,1fr)}}
 
-/* FAQ */
-.faq{display:grid;gap:.5rem;max-width:820px}
-.faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden}
-.faq summary{cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";width:12px;height:12px;border-right:2.5px solid var(--muted);border-bottom:2.5px solid var(--muted);transform:rotate(45deg) translateY(-3px);transition:transform .25s var(--ease);flex:none}
-.faq details[open] summary::after{transform:rotate(225deg) translateY(-3px)}
-.faq details[open]{border-color:var(--ink)}
-.faq .a{padding:0 1.1rem 1.1rem;color:var(--muted);max-width:68ch}
+/* Markenband zum Schluss */
+.band{background:var(--brand);color:var(--brand-ink)}
+.band .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:clamp(64px,8vw,112px)}
+.band p{color:color-mix(in srgb,var(--brand-ink) 72%,transparent);font-size:1.15rem;max-width:40ch}
+.band .ph{aspect-ratio:1/1}
+.band .btn-primary{margin-top:28px}
+@media (max-width:900px){.band .inner{grid-template-columns:minmax(0,1fr)}}
 
-/* Schlussaufruf */
-.cta{background:var(--ink);color:var(--paper);border-radius:var(--r-l);padding:clamp(1.4rem,4vw,3rem);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.5rem;align-items:center}
-.cta p{color:color-mix(in srgb,var(--paper) 75%,transparent)}
-.cta .acts{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
-.cta .btn-ghost{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 40%,transparent)}
-@media (max-width:760px){.cta{grid-template-columns:minmax(0,1fr)}.cta .acts{justify-content:flex-start}}
+footer.foot{padding-block:56px calc(56px + env(safe-area-inset-bottom,0px))}
+footer.foot .cols{display:grid;grid-template-columns:minmax(0,5fr) repeat(2,minmax(0,3fr));gap:32px;font-size:1rem}
+footer.foot .legal{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.88rem;color:var(--muted)}
+footer.foot button{background:none;border:0;padding:0;cursor:pointer;color:inherit}
+footer.foot ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+@media (max-width:760px){footer.foot .cols{grid-template-columns:minmax(0,1fr)}}
 
-/* Preise */
-.ptable-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-l);background:var(--surface)}
-table.prices{width:100%;border-collapse:collapse;min-width:640px;font-variant-numeric:tabular-nums}
-.prices th,.prices td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
-.prices thead th{font-size:.78rem;color:var(--muted);font-stretch:var(--data-stretch);letter-spacing:.04em;text-transform:uppercase}
-.prices tbody tr:hover{background:var(--paper)}
-.prices td.num{font-stretch:var(--data-stretch);font-weight:700;font-size:1.05rem}
-.prices .we{background:color-mix(in srgb,var(--signal) 6%,transparent)}
-.prices tbody tr:last-child td{border-bottom:0}
-.note-list{display:grid;gap:.4rem;margin-top:1.2rem;color:var(--muted);font-size:.95rem;padding-left:1.1rem}
+/* Handy-Leiste */
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;gap:10px;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:color-mix(in srgb,var(--ground) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);
+  transform:translateY(110%);transition:transform 300ms var(--ease-out)}
+.actionbar .btn{flex:1;min-height:48px}
+.actionbar.show{transform:none}
+@media (max-width:900px){.actionbar{display:flex}}
 
-/* BUCHUNG */
-.booking{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:1.2rem;align-items:start;padding-top:2rem;padding-bottom:6rem}
-@media (max-width:980px){.booking{grid-template-columns:minmax(0,1fr)}}
-.progress{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-bottom:1.2rem}
-.progress button{border:0;background:none;padding:0;text-align:left;cursor:pointer;display:grid;gap:.35rem;color:var(--muted);font-size:.78rem;font-weight:600;font-stretch:var(--data-stretch)}
-.progress button[disabled]{cursor:default}
-.progress .track{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
-.progress .track i{display:block;height:100%;width:0;background:var(--signal);transition:width .45s var(--ease)}
-.progress .done .track i,.progress .cur .track i{width:100%}
-.progress .cur{color:var(--ink)}
-@media (max-width:560px){.progress .lbl{display:none}.progress .cur .lbl{display:block;white-space:nowrap}}
-.step-head{display:grid;gap:.4rem;margin-bottom:1.2rem}
-.step-head .k{font-size:.82rem;font-weight:700;color:var(--signal-strong);font-stretch:var(--data-stretch)}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:clamp(1rem,3vw,1.6rem)}
+/* Entwurf-Hinweis */
+.draft{font-size:.78rem;line-height:1.4;color:var(--muted);padding-block:8px;border-bottom:1px solid var(--line)}
+
+/* ===== BUCHUNG ===== */
+.booking{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start;padding-block:40px 120px}
+@media (max-width:980px){.booking{grid-template-columns:minmax(0,1fr);gap:32px}}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:40px}
+.steps button{background:none;border:0;padding:0;text-align:left;display:grid;gap:8px;cursor:pointer;font-size:.85rem;font-weight:500;color:var(--muted)}
+.steps button[disabled]{cursor:default}
+.steps i{display:block;height:3px;background:var(--line);position:relative;overflow:hidden}
+.steps i::after{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform 400ms var(--ease-out)}
+.steps .done i::after,.steps .cur i::after{transform:scaleX(1)}
+.steps .cur{color:var(--ink);font-weight:600}
+@media (max-width:620px){.steps .lbl{display:none}.steps .cur .lbl{display:block;white-space:nowrap}}
 .step{display:none}
-.step.on{display:block;animation:stepIn .3s var(--ease)}
+.step.on{display:block;animation:stepIn 260ms var(--ease-out)}
 .step.on.back{animation-name:stepBack}
-@keyframes stepIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
-@keyframes stepBack{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
-@media (max-width:560px){.grid2{grid-template-columns:minmax(0,1fr)}}
-.choices{display:grid;gap:.7rem}
-.choice{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center;padding:1rem;border:1.5px solid var(--line);border-radius:var(--r-m);background:var(--surface);cursor:pointer;text-align:left;width:100%;
-  transition:border-color .2s,box-shadow .2s,transform .2s var(--ease)}
-.choice:hover{border-color:var(--muted)}
-.choice[aria-checked="true"]{border-color:var(--signal);box-shadow:0 0 0 3px color-mix(in srgb,var(--signal) 16%,transparent);animation:snap .3s var(--ease)}
-@keyframes snap{50%{transform:scale(1.01)}}
-.choice .radio{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
-.choice[aria-checked="true"] .radio{border-color:var(--signal)}
-.choice[aria-checked="true"] .radio::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--signal)}
-.choice .t{display:grid;gap:.15rem;min-width:0}
-.choice .t b{font-stretch:110%}
-.choice .t small{color:var(--muted);font-size:.88rem}
-.choice .p{text-align:right;font-stretch:var(--data-stretch);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.choice .p small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
-.badge{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:.1rem .45rem;border-radius:4px;background:var(--signal-soft);color:var(--signal-strong);margin-left:.4rem;vertical-align:2px}
-.vchoice{grid-template-columns:120px minmax(0,1fr) auto}
-.vchoice img{width:120px;height:78px;object-fit:cover;border-radius:var(--r-s);background:#E5E6E8}
-@media (max-width:560px){.vchoice{grid-template-columns:84px minmax(0,1fr)}.vchoice img{width:84px;height:60px}.vchoice .p{grid-column:2;text-align:left}.choice:not(.vchoice){grid-template-columns:auto minmax(0,1fr)}.choice:not(.vchoice) .p{grid-column:2;text-align:left}}
-.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
-.qty button{border:0;background:none;width:38px;height:38px;cursor:pointer;font-size:1.2rem;font-weight:700}
-.qty button:hover{background:var(--sunk)}
-.qty output{min-width:2ch;text-align:center;font-weight:800;font-variant-numeric:tabular-nums;display:inline-block}
-.qty output.tick{animation:tick .25s var(--ease)}
-@keyframes tick{from{transform:translateY(-6px);opacity:.3}to{transform:none;opacity:1}}
-.extra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line)}
-.extra:last-child{border-bottom:0}
-.extra small{color:var(--muted);display:block;font-size:.88rem}
-.toggle{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:.45rem 1rem;font-weight:700;cursor:pointer;min-height:40px}
-.toggle[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.callout{display:flex;gap:.6rem;align-items:flex-start;background:var(--sunk);border-radius:var(--r-m);padding:.8rem 1rem;font-size:.92rem;color:var(--muted)}
-.callout b{color:var(--ink)}
-.callout.warn{background:var(--signal-soft);color:var(--ink)}
-.step-nav{display:flex;justify-content:space-between;gap:.8rem;margin-top:1.4rem;flex-wrap:wrap}
-.step-nav .btn-primary{min-width:220px}
-@media (max-width:560px){.step-nav .btn{flex:1}.step-nav .btn-primary{min-width:0}}
-
-.summary{position:sticky;top:calc(env(safe-area-inset-top,0px) + 90px);display:grid;gap:.8rem}
-.sum-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:1.2rem;display:grid;gap:.7rem}
-.sum-row{display:flex;justify-content:space-between;gap:.8rem;font-size:.92rem}
-.sum-row span:first-child{color:var(--muted)}
-.sum-row b,.sum-row span:last-child{font-variant-numeric:tabular-nums;text-align:right}
-.sum-row.disc span:last-child{color:var(--ok);font-weight:700}
-.sum-total{display:flex;justify-content:space-between;align-items:baseline;border-top:1.5px solid var(--ink);padding-top:.7rem}
-.sum-total b{font-size:1.9rem;font-stretch:var(--display-stretch);font-weight:850;font-variant-numeric:tabular-nums}
-.sum-total b.flash{animation:flash .6s var(--ease)}
-@keyframes flash{0%{background:var(--signal-soft)}100%{background:transparent}}
-.sum-note{font-size:.8rem;color:var(--muted)}
-.trust{display:grid;gap:.45rem;font-size:.88rem}
-.trust span{display:flex;gap:.5rem;align-items:center}
-.trust svg{width:16px;height:16px;color:var(--ok);flex:none}
-.mobile-total{display:none}
+@keyframes stepIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+@keyframes stepBack{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+.step h2{margin-bottom:10px}
+.step .lead{color:var(--muted);margin-bottom:32px;max-width:60ch}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:620px){.g2{grid-template-columns:minmax(0,1fr)}}
+.fld{display:grid;gap:6px;min-width:0}
+.fld label{font-size:.88rem;font-weight:600}
+.fld input,.fld select,.fld textarea{width:100%;min-height:52px;padding:.7rem .9rem;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);transition:border-color 150ms ease}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--ink)}
+.fld.bad input{border-color:#C42B1C}
+.fld .err{font-size:.85rem;color:#C42B1C}
+.note{margin-top:20px;padding:16px 18px;background:var(--alt);border-radius:12px;font-size:.98rem;color:var(--muted)}
+.note b{color:var(--ink)}
+.note.warn{background:#FBE3D6;color:#5A2410}
+.opts{display:grid;gap:12px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;padding:18px 20px;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;cursor:pointer;
+  transition:border-color 150ms ease,transform 160ms var(--ease-out)}
+.opt:active{transform:scale(.99)}
+@media (hover:hover) and (pointer:fine){.opt:hover{border-color:var(--muted)}}
+.opt[aria-checked="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opt[disabled]{opacity:.45;cursor:not-allowed}
+.opt .dot{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center}
+.opt[aria-checked="true"] .dot{border-color:var(--ink)}
+.opt[aria-checked="true"] .dot::after{content:"";width:11px;height:11px;border-radius:50%;background:var(--accent)}
+.opt .t{display:grid;gap:3px;min-width:0}
+.opt .t b{font-weight:600}
+.opt .t small{color:var(--muted);font-size:.92rem}
+.opt .p{text-align:right;font-weight:700;font-variant-numeric:normal;white-space:nowrap}
+.opt .p small{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+.tag{display:inline-block;margin-left:8px;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--alt);color:var(--ink);vertical-align:2px}
+.vopt{grid-template-columns:140px minmax(0,1fr) auto}
+.vopt img{width:140px;height:92px;object-fit:cover;background:#E4E5E7;display:block}
+@media (max-width:620px){.vopt{grid-template-columns:96px minmax(0,1fr)}.vopt img{width:96px;height:66px}.vopt .p,.opt:not(.vopt) .p{grid-column:2;text-align:left}.opt:not(.vopt){grid-template-columns:auto minmax(0,1fr)}}
+.extra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.extra small{display:block;color:var(--muted);font-size:.92rem}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px}
+.qty button{width:42px;height:42px;border:0;background:none;cursor:pointer;font-size:1.2rem;font-weight:600;border-radius:999px;transition:transform 160ms var(--ease-out)}
+.qty button:active{transform:scale(.9)}
+.qty output{min-width:2ch;text-align:center;font-weight:700;font-variant-numeric:normal}
+.tog{min-height:42px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);font-weight:600;cursor:pointer;transition:transform 160ms var(--ease-out),background-color 150ms ease}
+.tog:active{transform:scale(.97)}
+.tog[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+.nav-row{display:flex;justify-content:space-between;gap:12px;margin-top:40px}
+.nav-row .btn-primary{min-width:240px}
+@media (max-width:620px){.nav-row .btn{flex:1;min-width:0}}
+.sum{position:sticky;top:calc(env(safe-area-inset-top,0px) + 96px);display:grid;gap:20px}
+.sum-box{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:10px}
+.sum-box .ph{aspect-ratio:16/10;margin:-24px -24px 8px;border-radius:16px 16px 0 0;background:#E4E5E7}
+.sr{display:flex;justify-content:space-between;gap:12px;font-size:.95rem}
+.sr span:first-child{color:var(--muted)}
+.sr span:last-child{font-variant-numeric:normal;text-align:right}
+.sr.disc span:last-child{color:var(--ok);font-weight:600}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1.5px solid var(--ink);padding-top:14px;margin-top:6px}
+.total b{font-size:2rem;letter-spacing:-.02em;font-variant-numeric:normal}
+.tiny{font-size:.84rem;color:var(--muted)}
+.trust{display:grid;gap:8px;font-size:.92rem}
+.trust span{display:flex;gap:10px;align-items:flex-start}
+.trust svg{width:18px;height:18px;color:var(--ok);flex:none;margin-top:2px}
+.mbar{display:none}
 @media (max-width:980px){
-  .summary{position:static}
-  .mobile-total{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--line);
-    padding:.7rem max(16px,env(safe-area-inset-right,0px)) calc(.7rem + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
-    justify-content:space-between;align-items:center;gap:1rem;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
-  .mobile-total small{display:block;color:var(--muted);font-size:.75rem}
-  .mobile-total b{font-size:1.35rem;font-stretch:var(--display-stretch);font-weight:850;font-variant-numeric:tabular-nums}
+  .sum{position:static}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:46;align-items:center;justify-content:space-between;gap:14px;background:var(--surface);border-top:1px solid var(--line);
+    padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+  .mbar small{display:block;color:var(--muted);font-size:.78rem}
+  .mbar b{font-size:1.35rem;font-variant-numeric:normal}
 }
-.promo-ok{color:var(--ok);font-weight:700;font-size:.88rem}
-.confetti{position:relative}
-.confetti i{position:absolute;width:7px;height:7px;border-radius:2px;pointer-events:none;animation:pop .7s var(--ease) forwards}
-@keyframes pop{from{transform:translate(0,0) scale(1);opacity:1}to{transform:translate(var(--x),var(--y)) scale(.4);opacity:0}}
-.btn .mini-van{display:none}
-.btn.loading .mini-van{display:inline-block;animation:drive 1s linear infinite}
-.btn.loading .lbl{opacity:.8}
-@keyframes drive{0%{transform:translateX(-6px)}50%{transform:translateX(6px)}100%{transform:translateX(-6px)}}
+.btn.loading .lbl::after{content:"";display:inline-block;width:14px;height:14px;margin-left:10px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .6s linear infinite;vertical-align:-2px}
+@keyframes spin{to{transform:rotate(360deg)}}
 
 /* Danke */
-.thanks{display:grid;gap:1.4rem;justify-items:start;max-width:760px;padding-top:3rem;padding-bottom:5rem}
-.check-big{width:88px;height:88px}
-.check-big circle{fill:var(--signal)}
-.check-big path{fill:none;stroke:var(--signal-ink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .6s .2s var(--ease) forwards}
-.road{position:relative;width:100%;height:70px;overflow:hidden;border-bottom:3px solid var(--ink)}
-.road::after{content:"";position:absolute;left:0;right:0;bottom:12px;border-top:3px dashed var(--line)}
-.road img{position:absolute;bottom:2px;height:64px;width:auto;animation:through 2.6s .8s var(--ease) both}
-@keyframes through{from{transform:translateX(-140px)}to{transform:translateX(calc(760px + 40px))}}
-.timeline{display:grid;gap:0;width:100%}
-.timeline li{list-style:none;display:grid;grid-template-columns:34px minmax(0,1fr);gap:.8rem;padding-bottom:1.1rem;position:relative}
-.timeline li::before{content:"";position:absolute;left:16px;top:30px;bottom:0;border-left:2px dashed var(--line)}
-.timeline li:last-child::before{display:none}
-.timeline .dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;background:var(--surface)}
-.timeline .done .dot{background:var(--ok);border-color:var(--ok);color:#fff}
-.timeline ol{margin:0;padding:0;display:contents}
+.thanks{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px;align-items:center;padding-block:clamp(48px,7vw,96px)}
+.check{width:72px;height:72px}
+.check circle{fill:var(--accent)}
+.check path{fill:none;stroke:#14181D;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 500ms 150ms var(--ease-out) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.next{display:grid;margin-top:32px}
+.next .r{display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.next .n{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.next .done .n{background:var(--ok);border-color:var(--ok);color:#fff}
+.thanks .ph{aspect-ratio:1/1}
+@media (max-width:900px){.thanks{grid-template-columns:minmax(0,1fr)}}
 
-/* Footer */
-footer.site{max-width:1180px;margin:0 auto;padding-block:3rem calc(3rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:1.5rem;font-size:.92rem}
-footer.site .muted a{color:var(--muted)}
-footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
-footer.site button{background:none;border:0;padding:0;cursor:pointer;color:var(--muted);text-align:left}
-footer.site button:hover,footer.site a:hover{color:var(--ink)}
-@media (max-width:760px){footer.site{grid-template-columns:minmax(0,1fr)}}
-
-.copy{border:0;background:var(--sunk);border-radius:var(--r-s);padding:.2rem .5rem;font-size:.78rem;font-weight:700;cursor:pointer}
-
+/* Eintritt (einmal beim Laden) */
+.enter .hero-photo img{animation:reveal 900ms var(--ease-in-out) both}
+.enter .hero-text > *{animation:up 500ms var(--ease-out) both}
+.enter .hero-text > *:nth-child(2){animation-delay:60ms}
+.enter .hero-text > *:nth-child(3){animation-delay:110ms}
+.enter .hero-text > *:nth-child(4){animation-delay:150ms}
+@keyframes reveal{from{clip-path:inset(0 0 0 100%);transform:scale(1.06)}to{clip-path:inset(0 0 0 0);transform:scale(1)}}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .check-big path{stroke-dashoffset:0}
-  .road img{transform:translateX(40%)}
+  *,*::before,*::after{animation-duration:1ms!important;animation-delay:0ms!important;transition-duration:1ms!important;scroll-behavior:auto!important}
+  .check path{stroke-dashoffset:0}
 }
 </style>
 
-<div class="draft" role="note"><span class="dot" aria-hidden="true"></span><span><b>Entwurf der neuen Website.</b> Buchungsanfragen werden hier nicht gesendet und die Verfügbarkeit wird nicht geprüft.</span></div>
+<div class="draft"><div class="wrap">Entwurf der neuen Website. Anfragen werden hier nicht gesendet, die Verfügbarkeit wird nicht geprüft. Fotos: KI-Szenen nach den echten Fahrzeugen.</div></div>
 
-<div class="ticker" aria-label="Kurzinfos">
-  <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>5,0 bei Google · 21 Bewertungen</span>
-  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bis Mietbeginn kostenlos stornierbar</span>
-  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bezahlt wird bei Abholung</span>
-  <span class="promo" id="promoTicker">Bis 31.12.: 5 % auf die Tagesmiete mit <code>WEIHNACHTEN5</code></span>
-</div>
-
-<header class="site" id="hdr">
-  <div class="bar" id="bar">
-    <a class="logo" href="#start" aria-label="Rudel Transporter – Startseite">
-      <img class="l-dark" src="img/logo-wide-dark.png" alt="Rudel Transporter" width="104" height="34">
-      <img class="l-light" src="img/logo-wide-light.png" alt="" width="104" height="34">
-    </a>
-    <nav class="main" id="nav" aria-label="Hauptmenü">
-      <button data-go="start">Start</button>
+<header class="top" id="hdr">
+  <div class="wrap nav">
+    <a class="logo" href="#start" aria-label="Rudel Transporter, zur Startseite"><img class="l-dark" src="img/logo-wide-dark.png" alt="Rudel Transporter" width="92" height="30"><img class="l-light" src="img/logo-wide-light.png" alt="" width="92" height="30"></a>
+    <nav id="menu" aria-label="Hauptmenü">
       <button data-go="fahrzeuge">Fahrzeuge</button>
       <button data-go="preise">Preise</button>
-      <button data-scroll="standort">Standort</button>
-      <button data-scroll="faq">Fragen</button>
+      <button data-scroll="besuch">Abholung</button>
+      <button data-scroll="fragen">Fragen</button>
     </nav>
-    <a class="tel" href="tel:+491631979818"><span>Anrufen oder WhatsApp</span><b>0163 1979818</b></a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menü</button>
-    <button class="btn btn-primary" data-go="buchen">Buchen</button>
+    <a class="phone" href="tel:+491631979818">0163 1979818</a>
+    <button class="btn btn-primary" data-go="buchen" style="min-height:44px;padding:.55rem 1.2rem">Transporter anfragen</button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menü</button>
   </div>
 </header>
 
 <main>
-
-<!-- ================= START ================= -->
+<!-- ============ START ============ -->
 <div class="view" id="v-start">
-  <section class="hero">
-    <div class="hero-copy">
-      <h1><span class="place">Mülheim an der Ruhr · Freiherr-vom-Stein-Straße 131</span><span>Transporter mieten.</span><span class="l2">Persönlich übergeben.</span></h1>
-      <p class="lead">Drei Größen mit Führerschein Klasse B, ab 69 € am Tag. Vollkasko ist dabei, eine Kreditkarte brauchst du nicht, und bezahlt wird erst bei Abholung.</p>
-
-      <form class="book" id="quickBook" novalidate>
-        <div class="book-row">
-          <div class="field"><label for="q-pd">Abholung</label><input type="date" id="q-pd" required></div>
-          <div class="field"><label for="q-pt">Uhrzeit</label><select id="q-pt"></select></div>
-        </div>
-        <div class="book-row">
-          <div class="field"><label for="q-rd">Rückgabe</label><input type="date" id="q-rd" required></div>
-          <div class="field"><label for="q-rt">Uhrzeit</label><select id="q-rt"></select></div>
-        </div>
-        <div class="field bad" id="q-err" hidden><span class="err">Die Rückgabe muss nach der Abholung liegen.</span></div>
-        <button class="btn btn-primary btn-block" type="submit">Preise für diesen Zeitraum ansehen</button>
-        <div class="book-meta">
-          <span class="ok-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kostenlos stornierbar bis Mietbeginn</span>
-          <span class="muted data" id="q-dur">1 Miettag</span>
-        </div>
-      </form>
-    </div>
-
-    <figure class="plan plan-grid" id="plan" style="margin:0">
-      <div class="plan-top">
-        <span class="plan-title" id="planTitle">Seitenansicht, Maßstab 1:50</span>
-        <div class="seg" role="group" aria-label="Größe wählen">
-          <button aria-pressed="true" data-size="transit_l2">M</button>
-          <button aria-pressed="false" data-size="kompakt">L</button>
-          <button aria-pressed="false" data-size="koffer">XL</button>
-        </div>
+  <section class="wrap hero" id="hero">
+    <div class="hero-text">
+      <h1>Transporter mieten in Mülheim</h1>
+      <p class="hero-sub">Drei Größen ab 69 € am Tag, mit dem normalen Führerschein. Wir übergeben dir den Schlüssel persönlich, bezahlt wird bei Abholung.</p>
+      <div>
+        <form class="when" id="quick" novalidate>
+          <div class="f"><label for="q-pd">Abholung</label><input type="date" id="q-pd"><select id="q-pt" aria-label="Abholzeit"></select></div>
+          <div class="f"><label for="q-rd">Rückgabe</label><input type="date" id="q-rd"><select id="q-rt" aria-label="Rückgabezeit"></select></div>
+          <button class="btn btn-primary go" type="submit">Preis ansehen <span class="arr" aria-hidden="true">→</span></button>
+        </form>
+        <p class="when-err" id="q-err" hidden>Die Rückgabe muss nach der Abholung liegen.</p>
+        <div class="when-meta"><span id="q-dur" class="num">1 Miettag</span><span>Kostenlos stornierbar bis Mietbeginn</span></div>
       </div>
-      <svg class="van drawing" id="vanSvg" viewBox="-30 -70 760 490" role="img" aria-labelledby="vanDesc"><title id="vanDesc">Seitenansicht</title></svg>
-      <div class="plan-facts">
-        <div><small>Laderaum (L × B × H)</small><b id="f-dims">3,08 × 1,78 × 1,89 m</b></div>
-        <div><small>Volumen</small><b id="f-vol">ca. 10 m³</b></div>
-        <div><small>Passt für</small><b id="f-fits" style="font-size:.95rem;line-height:1.25">1-Zimmer-Umzug</b></div>
-        <div class="price"><small>Mo–Do ab</small><b id="f-price">69 € / Tag</b></div>
+      <div class="hero-facts">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Vollkasko inklusive</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keine Kreditkarte</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>5,0 bei Google, 21 Bewertungen</span>
       </div>
-      <div class="plan-foot">
-        <span id="f-model" class="muted">Transporter M · Ford Transit L2 · 2 Sitze</span>
-        <button class="btn btn-ghost" id="planBook">Diese Größe buchen</button>
-      </div>
-    </figure>
-  </section>
-
-  <section id="fleet">
-    <div class="sec-head"><h2>Drei Größen. Ein Führerschein.</h2><p>Alle drei fährst du mit dem normalen PKW-Führerschein (Klasse B). Die Maße sind Innenmaße des Laderaums.</p></div>
-    <div class="fleet" id="fleetCards"></div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>So läuft die Miete</h2></div>
-    <div class="steps"><ol>
-      <li><span class="n">1</span><h3>Zeitraum wählen und anfragen</h3><p class="muted">Größe, Kilometer und Schutz online zusammenstellen. Ohne Konto, ohne Zahlung.</p></li>
-      <li><span class="n">2</span><h3>Bestätigung bekommen</h3><p class="muted">Wir prüfen den Termin und melden uns per E-Mail. 24 Stunden vor Mietbeginn erinnern wir dich noch einmal.</p></li>
-      <li><span class="n">3</span><h3>Abholen und losfahren</h3><p class="muted">Persönliche Übergabe in Mülheim, vollgetankt. Du zahlst Miete und 200 € Kaution vor Ort, bar oder mit EC-Karte.</p></li>
-    </ol></div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>Bei jeder Miete dabei</h2></div>
-    <div class="incl"><ul>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Vollkasko</b><span>Selbstbeteiligung 1.500 €, mit Schutzpaket bis 150 € reduzierbar.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>150 km pro Miettag</b><span>Mehr Kilometer als Paket dazubuchen, ab 0,20 € pro km.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Keine Kreditkarte nötig</b><span>Bezahlung und Kaution erst bei der Übergabe.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Kostenlos stornierbar</b><span>Bis zum Mietbeginn, ohne Gebühr.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>4-Stunden-Paket</b><span>Für den schnellen Möbelkauf: ab 49 € inklusive 50 km.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Volltank zu Volltank</b><span>Du bekommst ihn voll und gibst ihn voll zurück.</span></div></li>
-    </ul></div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>Was Kunden sagen</h2></div>
-    <div class="reviews">
-      <div class="score">
-        <span class="big">5,0</span>
-        <span class="stars" aria-label="5 von 5 Sternen" id="stars"></span>
-        <span>aus 21 Google-Bewertungen</span>
-        <a href="https://www.google.com/search?kgmid=/g/11z48g2n57&q=Rudel+Transportervermietung#lrd=0x0:0x0,3" target="_blank" rel="noopener">Alle Bewertungen bei Google</a>
-      </div>
-      <figure class="quote" style="margin:0"><blockquote>Es war alles super! Hat alles ganz unkompliziert und schnell geklappt, sehr freundlich und der gemietete Transporter für einen Umzug war top 👍🏻 Komme gerne bei Bedarf wieder darauf zurück und empfehle Rudel Transportvermietung auf jeden Fall weiter!</blockquote><footer>Kevin Savic · Google · 2. Oktober 2026</footer></figure>
-      <figure class="quote" style="margin:0"><blockquote>Super nett und unkompliziert. Top Preis/ Leistung! Gerne wieder!</blockquote><footer>KiWi1604 · Google · 29. September 2026</footer></figure>
     </div>
-    <p class="fineprint">Ausgewählte Google-Rezensionen, unverändert übernommen. Stand: 28. Oktober 2026.</p>
+    <figure class="ph hero-photo"><img src="img/foto-hero.webp" alt="Gelber Transporter mit offenen Hecktüren und Umzugskartons in einer Straße mit Backsteinhäusern" width="2048" height="1146" fetchpriority="high"></figure>
   </section>
 
-  <section id="standort">
-    <div class="sec-head"><h2>Abholung in Mülheim</h2><p>Du holst den Transporter direkt bei uns ab. Kein Schalter, keine Warteschlange: Wir übergeben dir den Schlüssel persönlich.</p></div>
-    <div class="place-grid">
-      <div class="card">
-        <span class="addr">Freiherr-vom-Stein-Straße 131<br>45473 Mülheim an der Ruhr</span>
-        <p class="muted">Gut erreichbar aus Essen, Duisburg, Oberhausen und Düsseldorf. Ruf kurz an oder schreib per WhatsApp, wenn du da bist.</p>
-        <p><span class="data">0163 1979818</span> <button class="copy" data-copy="0163 1979818">Kopieren</button></p>
-        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
-          <a class="btn btn-primary" href="https://maps.google.com/maps?cid=4875021393830154999" target="_blank" rel="noopener">Route in Google Maps</a>
-          <a class="btn btn-ghost" href="https://wa.me/491631979818" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </div>
-      <div class="photo-slot">Platz für ein echtes Foto der Übergabe: du mit Schlüssel vor einem der Transporter, und Fotos vom Weg zum Wartepunkt.</div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="sec-head"><h2>Häufige Fragen</h2></div>
-    <div class="faq">
-      <details><summary>Welchen Führerschein brauche ich?</summary><p class="a">Für alle drei Transporter reicht der PKW-Führerschein Klasse B. Das Mindestalter ist 23 Jahre.</p></details>
-      <details><summary>Ist meine Anfrage gleich verbindlich gebucht?</summary><p class="a">Nein. Du schickst eine unverbindliche Anfrage. Wir prüfen den Termin und schicken dir die verbindliche Bestätigung per E-Mail.</p></details>
-      <details><summary>Kann ich kostenlos stornieren?</summary><p class="a">Ja, bis zum Mietbeginn ohne Gebühr. Den Link zum Absagen findest du in deiner Bestätigungsmail.</p></details>
-      <details><summary>Was muss ich zur Abholung mitbringen?</summary><p class="a">Führerschein Klasse B, Personalausweis oder Reisepass und 200 € Kaution, bar oder per EC-Karte.</p></details>
-      <details><summary>Ist eine Versicherung im Preis enthalten?</summary><p class="a">Ja, jede Miete ist vollkaskoversichert mit 1.500 € Selbstbeteiligung. Mit dem Komfort-Schutz sinkt sie auf 650 €, mit dem Premium-Schutz auf 150 €.</p></details>
-      <details><summary>Wie werden die Miettage berechnet?</summary><p class="a">Jeder angefangene Kalendertag zählt als Miettag. Gibst du am Folgetag bis 10 Uhr zurück, zählt dieser Tag nur halb. Bis 4 Stunden am selben Tag gilt das günstigere 4-Stunden-Paket.</p></details>
-    </div>
-  </section>
-
-  <section>
-    <div class="cta">
-      <div style="display:grid;gap:.6rem"><h2>Bereit für den Umzug?</h2><p>Termin wählen, Preis sehen, unverbindlich anfragen. Oder ruf an: 0163 1979818.</p></div>
-      <div class="acts"><button class="btn btn-primary" data-go="buchen">Jetzt Transporter anfragen</button><a class="btn btn-ghost" href="tel:+491631979818">Anrufen</a></div>
-    </div>
-  </section>
-</div>
-
-<!-- ================= FAHRZEUGE ================= -->
-<div class="view" id="v-fahrzeuge">
-  <section>
-    <div class="sec-head"><h2>Unsere Transporter</h2><p>Innenmaße des Laderaums, Sitzplätze und Preise auf einen Blick. Alle mit PKW-Führerschein.</p></div>
-    <div class="fleet" id="fleetCards2"></div>
-  </section>
-</div>
-
-<!-- ================= PREISE ================= -->
-<div class="view" id="v-preise">
-  <section>
-    <div class="sec-head"><h2>Preise</h2><p>Alle Preise inklusive 19 % MwSt. Werktags heißt Montag bis Donnerstag, Wochenende Freitag bis Sonntag.</p></div>
-    <div class="ptable-wrap"><table class="prices">
-      <thead><tr><th>Fahrzeug</th><th>Tag · Mo–Do</th><th class="we">Tag · Fr–So</th><th>4 Std. · Mo–Do</th><th class="we">4 Std. · Fr–So</th><th>Mehr-km</th></tr></thead>
-      <tbody id="priceRows"></tbody>
-    </table></div>
-    <ul class="note-list">
-      <li>Im Tagespreis sind 150 km pro Miettag enthalten, im 4-Stunden-Paket 50 km.</li>
-      <li>Kilometerpakete für die ganze Miete: +150 km, +300 km oder +500 km (Transit 43,50 € / 75 € / 100 €, Koffer 55,50 € / 102 € / 150 €).</li>
-      <li>Ab 2 Miettagen 5 %, ab 3 Tagen 8 %, ab 7 Tagen 10 % Rabatt auf die Tagesmiete.</li>
-      <li>Kaution 200 € pro Fahrzeug, Selbstbeteiligung 1.500 € (mit Schutzpaket 650 € oder 150 €).</li>
-    </ul>
-    <div style="margin-top:2rem"><button class="btn btn-primary" data-go="buchen">Preis für meinen Termin berechnen</button></div>
-  </section>
-</div>
-
-<!-- ================= BUCHEN ================= -->
-<div class="view" id="v-buchen">
-  <div class="booking">
-    <div>
-      <div class="progress" id="progress" aria-label="Fortschritt"></div>
-      <div class="panel">
-        <!-- 1 Termin -->
-        <div class="step" data-step="1">
-          <div class="step-head"><span class="k">Schritt 1 von 6</span><h2>Wann brauchst du den Transporter?</h2></div>
-          <div class="grid2">
-            <div class="field"><label for="b-pd">Abholdatum</label><input type="date" id="b-pd"></div>
-            <div class="field"><label for="b-pt">Abholzeit</label><select id="b-pt"></select></div>
-            <div class="field"><label for="b-rd">Rückgabedatum</label><input type="date" id="b-rd"></div>
-            <div class="field"><label for="b-rt">Rückgabezeit</label><select id="b-rt"></select></div>
+  <section class="screen" id="besuch" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <h2>Abholung bei uns</h2>
+      <p class="type-moment"><a href="https://maps.google.com/maps?cid=4875021393830154999" target="_blank" rel="noopener">Freiherr-vom-Stein-Straße 131, Mülheim</a></p>
+      <div class="split">
+        <div class="visit">
+          <div class="cols">
+            <div style="display:grid;gap:12px">
+              <p class="addr">Freiherr-vom-Stein-Straße 131<br>45473 Mülheim an der Ruhr</p>
+              <p><a class="link num" href="tel:+491631979818">0163 1979818</a> · <a class="link" href="https://wa.me/491631979818" target="_blank" rel="noopener">WhatsApp</a></p>
+            </div>
+            <div class="rows">
+              <div class="r"><span>Übergabe</span><span>persönlich, vollgetankt</span></div>
+              <div class="r"><span>Mitbringen</span><span>Führerschein B, Ausweis</span></div>
+              <div class="r"><span>Kaution</span><span>200 €, bar oder EC</span></div>
+              <div class="r"><span>Mindestalter</span><span>23 Jahre</span></div>
+            </div>
           </div>
-          <div class="callout" style="margin-top:1rem" id="durInfo"></div>
+          <div><a class="btn btn-line" href="https://maps.google.com/maps?cid=4875021393830154999" target="_blank" rel="noopener">Route planen <span class="arr" aria-hidden="true">→</span></a></div>
         </div>
-        <!-- 2 Fahrzeug -->
-        <div class="step" data-step="2">
-          <div class="step-head"><span class="k">Schritt 2 von 6</span><h2>Welche Größe passt?</h2><p class="muted" id="vehHint"></p></div>
-          <div class="choices" id="vehChoices" role="radiogroup" aria-label="Fahrzeug"></div>
-        </div>
-        <!-- 3 Kilometer -->
-        <div class="step" data-step="3">
-          <div class="step-head"><span class="k">Schritt 3 von 6</span><h2>Wie weit fährst du?</h2><p class="muted" id="kmHint"></p></div>
-          <div class="choices" id="kmChoices" role="radiogroup" aria-label="Kilometerpaket"></div>
-          <div class="field" style="margin-top:1rem;max-width:280px"><label for="b-est">Geplante Kilometer insgesamt (optional)</label><input type="number" min="0" step="10" id="b-est" inputmode="numeric" placeholder="z. B. 120"></div>
-          <div class="callout" style="margin-top:.8rem" id="kmEst" hidden></div>
-        </div>
-        <!-- 4 Schutz -->
-        <div class="step" data-step="4">
-          <div class="step-head"><span class="k">Schritt 4 von 6</span><h2>Wie viel Risiko willst du tragen?</h2><p class="muted">Vollkasko ist immer dabei. Ein Schutzpaket senkt deine Selbstbeteiligung im Schadenfall.</p></div>
-          <div class="choices" id="insChoices" role="radiogroup" aria-label="Schutzpaket"></div>
-        </div>
-        <!-- 5 Extras -->
-        <div class="step" data-step="5">
-          <div class="step-head"><span class="k">Schritt 5 von 6 · optional</span><h2>Noch etwas dazu?</h2><p class="muted">Nur was du wirklich brauchst. Extras kannst du auch nach der Anfrage noch ergänzen.</p></div>
-          <div id="extraList"></div>
-        </div>
-        <!-- 6 Anfrage -->
-        <div class="step" data-step="6">
-          <div class="step-head"><span class="k">Schritt 6 von 6</span><h2>Deine Anfrage</h2><p class="muted">Unverbindlich. Wir bestätigen den Termin per E-Mail, bezahlt wird bei Abholung.</p></div>
-          <form id="reqForm" novalidate>
-            <div class="grid2">
-              <div class="field"><label for="f-fn">Vorname</label><input id="f-fn" autocomplete="given-name" required></div>
-              <div class="field"><label for="f-ln">Nachname</label><input id="f-ln" autocomplete="family-name" required></div>
-              <div class="field"><label for="f-em">E-Mail</label><input id="f-em" type="email" autocomplete="email" required><span class="err" hidden>Bitte gib eine gültige E-Mail-Adresse ein.</span></div>
-              <div class="field"><label for="f-ph">Telefon</label><input id="f-ph" type="tel" autocomplete="tel" required><span class="err" hidden>Wir brauchen eine Nummer für Rückfragen.</span></div>
-            </div>
-            <div class="field" style="margin-top:.8rem"><label for="f-note">Notiz (optional)</label><textarea id="f-note" rows="2"></textarea></div>
-            <div class="field confetti" style="margin-top:.8rem;max-width:340px" id="promoWrap"><label for="f-promo">Rabattcode</label><input id="f-promo" autocomplete="off" placeholder="z. B. WEIHNACHTEN5"><span id="promoMsg" class="muted" style="font-size:.85rem"></span></div>
-            <div class="trust" style="margin-top:1.2rem">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bis Mietbeginn kostenlos stornierbar</span>
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keine Kreditkarte: Bezahlung und 200 € Kaution bei Abholung</span>
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Persönliche Übergabe in Mülheim</span>
-            </div>
-            <p class="sum-note" style="margin-top:1rem">Mit dem Absenden akzeptierst du die Datenschutzerklärung und die Mietbedingungen.</p>
-          </form>
-        </div>
-
-        <div class="step-nav">
-          <button class="btn btn-ghost" id="backBtn">Zurück</button>
-          <button class="btn btn-primary" id="nextBtn"><span class="lbl">Weiter</span><svg class="mini-van" width="26" height="16" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 3h14v9H1zM15 6h5l4 3v3h-9z" fill="currentColor"/><circle cx="6" cy="13" r="2.4" fill="currentColor"/><circle cx="19" cy="13" r="2.4" fill="currentColor"/></svg></button>
-        </div>
+        <figure class="ph zoom"><img src="img/foto-schluessel.webp" alt="Übergabe eines Fahrzeugschlüssels vor der offenen Fahrertür" loading="lazy" width="1024" height="1024"></figure>
       </div>
     </div>
+  </section>
 
-    <aside class="summary" aria-label="Zusammenfassung">
-      <div class="sum-card" id="sumCard"></div>
-      <div class="sum-card trust">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Unverbindliche Anfrage, keine Online-Zahlung</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Vollkasko inklusive</span>
-        <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>5,0 aus 21 Google-Bewertungen</span>
+  <section class="screen" id="flotte">
+    <div class="wrap">
+      <div class="head-row"><h2>Drei Größen, ein Führerschein</h2><p>Alle drei fährst du mit Klasse B. <a class="link" href="#preise" data-go="preise">Alle Preise <span class="arr">→</span></a></p></div>
+      <div class="goods" id="goods"></div>
+    </div>
+  </section>
+
+  <section class="screen" style="background:var(--alt)">
+    <div class="wrap">
+      <div class="head-row"><h2>Vom WG-Zimmer bis zur Waschmaschine</h2><p>Kartons, Sofa, Bettgestell oder Geräte: Für jede Ladung gibt es die passende Größe und das Zubehör dazu.</p></div>
+      <div class="trio">
+        <figure class="ph zoom"><img src="img/foto-laderaum.webp" alt="Gesicherte Ladung mit Kartons, Bettgestell und Packdecken im Laderaum" loading="lazy" width="960" height="1200"></figure>
+        <figure class="ph zoom"><img src="img/foto-zubehoer.webp" alt="Packdecken, Spanngurte und Sackkarre im Laderaum" loading="lazy" width="1024" height="1024"></figure>
+        <figure class="ph zoom"><img src="img/foto-hebebuehne.webp" alt="Koffer-Lkw mit Hebebühne hebt eine Waschmaschine an" loading="lazy" width="1168" height="880"></figure>
+      </div>
+      <div class="uses">
+        <div><h3>Hebebühne bis 750 kg</h3><p class="muted">Am Transporter XL hebt die Ladebordwand Kühlschrank und Waschmaschine für dich.</p></div>
+        <div><h3>Packdecken und Gurte</h3><p class="muted">Packdecke 3 €, Spanngurt 2 € pro Stück, Sackkarre 12 € pro Miete.</p></div>
+        <div><h3>4-Stunden-Paket</h3><p class="muted">Für den schnellen Möbelkauf: ab 49 € inklusive 50 km.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="preise-teaser">
+    <div class="wrap prices">
+      <div>
+        <h2>Preise ohne Kleingedrucktes</h2>
+        <div class="table-wrap" style="margin-top:40px"><table class="ptable" id="ptable1"></table></div>
+        <div class="incl">
+          <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>150 km pro Miettag inklusive, mehr als Paket ab 0,20 € pro km</span></div>
+          <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Vollkasko mit 1.500 € Selbstbeteiligung, mit Schutzpaket bis 150 €</span></div>
+          <div class="r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ab 2 Miettagen 5 %, ab 3 Tagen 8 %, ab 7 Tagen 10 % günstiger</span></div>
+        </div>
+      </div>
+      <figure class="ph zoom"><img src="img/foto-sofa.webp" alt="Zwei Personen tragen ein Sofa zum weißen Transporter" loading="lazy" width="1168" height="880"></figure>
+    </div>
+  </section>
+
+  <section class="screen" id="fragen" style="padding-top:0">
+    <div class="wrap">
+      <div class="head-row"><h2>Was du vorher wissen willst</h2></div>
+      <div class="qa">
+        <div><h3>Ist meine Anfrage gleich gebucht?</h3><p>Nein, sie ist unverbindlich. Wir prüfen den Termin und schicken dir die Bestätigung per E-Mail.</p></div>
+        <div><h3>Kann ich kostenlos absagen?</h3><p>Ja, bis zum Mietbeginn ohne Gebühr. Den Link dafür findest du in deiner Bestätigung.</p></div>
+        <div><h3>Wie zählen die Miettage?</h3><p>Jeder angefangene Kalendertag ist ein Miettag. Gibst du am Folgetag bis 10 Uhr zurück, zählt er nur halb.</p></div>
+        <div><h3>Was passiert bei einem Schaden?</h3><p>Vollkasko ist immer dabei. Du zahlst höchstens die Selbstbeteiligung: 1.500 €, mit Komfort-Schutz 650 €, mit Premium-Schutz 150 €.</p></div>
+      </div>
+      <div class="quote">
+        <div><blockquote>„Hat alles ganz unkompliziert und schnell geklappt, sehr freundlich und der gemietete Transporter für einen Umzug war top.“</blockquote><p class="who">Kevin Savic auf Google, 2. Oktober 2026</p></div>
+        <div class="score"><b>5,0</b><span class="stars" id="stars" aria-label="5 von 5 Sternen"></span><a class="link" href="https://www.google.com/search?kgmid=/g/11z48g2n57&q=Rudel+Transportervermietung#lrd=0x0:0x0,3" target="_blank" rel="noopener">21 Bewertungen auf Google <span class="arr">→</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap inner">
+      <div>
+        <h2>Wann ziehst du um?</h2>
+        <p style="margin-top:16px">Termin wählen, Preis sehen und unverbindlich anfragen. Oder ruf an: 0163 1979818.</p>
+        <button class="btn btn-primary" data-go="buchen">Transporter anfragen <span class="arr" aria-hidden="true">→</span></button>
+      </div>
+      <figure class="ph"><img src="img/foto-ruhrbruecke.webp" alt="Gelber Transporter auf einer Brücke über die Ruhr am Abend" loading="lazy" width="1200" height="672" style="aspect-ratio:1/1"></figure>
+    </div>
+  </section>
+</div>
+
+<!-- ============ FAHRZEUGE ============ -->
+<div class="view" id="v-fahrzeuge">
+  <section class="screen"><div class="wrap">
+    <div class="head-row"><h1 style="font-size:clamp(2.4rem,1.6rem + 2.6vw,3.8rem)">Unsere Transporter</h1><p>Innenmaße des Laderaums, Sitzplätze und Preise. Alle mit PKW-Führerschein.</p></div>
+    <div class="goods" id="goods2"></div>
+    <div class="split" style="margin-top:96px">
+      <figure class="ph zoom"><img src="img/foto-hof.webp" alt="Drei Transporter stehen abholbereit auf einem gepflasterten Hof" loading="lazy" width="1168" height="880"></figure>
+      <div class="visit"><h2 style="font-size:2rem">Welche Größe brauche ich?</h2>
+        <div class="rows">
+          <div class="r"><span>1-Zimmer, WG, Möbelkauf</span><span>M</span></div>
+          <div class="r"><span>2 bis 3 Zimmer, große Möbel</span><span>L</span></div>
+          <div class="r"><span>Großer Umzug, schwere Geräte</span><span>XL</span></div>
+        </div>
+        <p class="muted">Unsicher? Ruf kurz an, wir helfen dir bei der Wahl: <span class="num">0163 1979818</span>.</p></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ PREISE ============ -->
+<div class="view" id="v-preise">
+  <section class="screen"><div class="wrap">
+    <div class="head-row"><h1 style="font-size:clamp(2.4rem,1.6rem + 2.6vw,3.8rem)">Preise</h1><p>Alle Preise inklusive 19 % MwSt. Werktags heißt Montag bis Donnerstag, Wochenende Freitag bis Sonntag.</p></div>
+    <div class="table-wrap"><table class="ptable" id="ptable2"></table></div>
+    <div class="qa" style="margin-top:56px">
+      <div><h3>Kilometer</h3><p>150 km pro Miettag inklusive, im 4-Stunden-Paket 50 km. Pakete für die ganze Miete: +150, +300 oder +500 km (Transit 43,50 €, 75 €, 100 €; Koffer 55,50 €, 102 €, 150 €).</p></div>
+      <div><h3>Mehrtage-Rabatt</h3><p>Ab 2 Miettagen 5 %, ab 3 Tagen 8 %, ab 7 Tagen 10 % auf die Tagesmiete.</p></div>
+      <div><h3>Schutz</h3><p>Vollkasko mit 1.500 € Selbstbeteiligung inklusive. Komfort-Schutz 25 € pro Tag (650 €), Premium-Schutz 39 € pro Tag (150 €).</p></div>
+      <div><h3>Kaution</h3><p>200 € pro Fahrzeug, bei der Übergabe bar oder per EC-Karte.</p></div>
+    </div>
+    <div style="margin-top:56px"><button class="btn btn-primary" data-go="buchen">Preis für meinen Termin <span class="arr" aria-hidden="true">→</span></button></div>
+  </div></section>
+</div>
+
+<!-- ============ BUCHEN ============ -->
+<div class="view" id="v-buchen">
+  <div class="wrap booking">
+    <div>
+      <div class="steps" id="steps" aria-label="Fortschritt"></div>
+      <div class="step" data-step="1">
+        <h2>Wann brauchst du den Transporter?</h2><p class="lead">Wähle Abholung und Rückgabe. Der Preis passt sich sofort an.</p>
+        <div class="g2">
+          <div class="fld"><label for="b-pd">Abholdatum</label><input type="date" id="b-pd"></div>
+          <div class="fld"><label for="b-pt">Abholzeit</label><select id="b-pt"></select></div>
+          <div class="fld"><label for="b-rd">Rückgabedatum</label><input type="date" id="b-rd"></div>
+          <div class="fld"><label for="b-rt">Rückgabezeit</label><select id="b-rt"></select></div>
+        </div>
+        <div class="note" id="durInfo"></div>
+      </div>
+      <div class="step" data-step="2">
+        <h2>Welche Größe passt?</h2><p class="lead" id="vehHint"></p>
+        <div class="opts" id="vehOpts" role="radiogroup" aria-label="Fahrzeug"></div>
+      </div>
+      <div class="step" data-step="3">
+        <h2>Wie weit fährst du?</h2><p class="lead" id="kmHint"></p>
+        <div class="opts" id="kmOpts" role="radiogroup" aria-label="Kilometerpaket"></div>
+        <div class="fld" style="margin-top:24px;max-width:300px"><label for="b-est">Geplante Kilometer (optional)</label><input type="number" id="b-est" min="0" step="10" inputmode="numeric" placeholder="z. B. 120"></div>
+        <div class="note" id="kmEst" hidden></div>
+      </div>
+      <div class="step" data-step="4">
+        <h2>Wie viel Risiko willst du tragen?</h2><p class="lead">Vollkasko ist immer dabei. Ein Schutzpaket senkt deine Selbstbeteiligung.</p>
+        <div class="opts" id="insOpts" role="radiogroup" aria-label="Schutzpaket"></div>
+      </div>
+      <div class="step" data-step="5">
+        <h2>Noch etwas dazu?</h2><p class="lead">Nur was du brauchst. Extras kannst du später noch ergänzen.</p>
+        <div id="extraList"></div>
+      </div>
+      <div class="step" data-step="6">
+        <h2>Deine Anfrage</h2><p class="lead">Unverbindlich. Wir bestätigen den Termin per E-Mail, bezahlt wird bei Abholung.</p>
+        <form id="req" novalidate>
+          <div class="g2">
+            <div class="fld"><label for="f-fn">Vorname</label><input id="f-fn" autocomplete="given-name" required></div>
+            <div class="fld"><label for="f-ln">Nachname</label><input id="f-ln" autocomplete="family-name" required></div>
+            <div class="fld"><label for="f-em">E-Mail</label><input id="f-em" type="email" autocomplete="email" required><span class="err" hidden>Bitte prüfe die E-Mail-Adresse.</span></div>
+            <div class="fld"><label for="f-ph">Telefon</label><input id="f-ph" type="tel" autocomplete="tel" required><span class="err" hidden>Wir brauchen eine Nummer für Rückfragen.</span></div>
+          </div>
+          <div class="fld" style="margin-top:16px"><label for="f-note">Notiz (optional)</label><textarea id="f-note" rows="2"></textarea></div>
+          <div class="fld" style="margin-top:16px;max-width:320px"><label for="f-promo">Rabattcode</label><input id="f-promo" autocomplete="off" placeholder="z. B. WEIHNACHTEN5"><span id="promoMsg" class="tiny"></span></div>
+          <p class="tiny" style="margin-top:20px">Mit dem Absenden akzeptierst du die Datenschutzerklärung und die Mietbedingungen.</p>
+        </form>
+      </div>
+      <div class="nav-row">
+        <button class="btn btn-line" id="back">Zurück</button>
+        <button class="btn btn-primary" id="next"><span class="lbl">Weiter</span></button>
+      </div>
+    </div>
+    <aside class="sum" aria-label="Zusammenfassung">
+      <div class="sum-box" id="sumBox"></div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Unverbindlich, keine Online-Zahlung</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kostenlos stornierbar bis Mietbeginn</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Persönliche Übergabe in Mülheim</span>
       </div>
     </aside>
   </div>
-  <div class="mobile-total" id="mobileTotal"><div><small id="mtLabel">Gesamtpreis</small><b id="mtVal">–</b></div><button class="btn btn-primary" id="mtNext">Weiter</button></div>
+  <div class="mbar"><div><small id="mbLabel">Gesamtpreis</small><b id="mbVal">–</b></div><button class="btn btn-primary" id="mbNext">Weiter</button></div>
 </div>
 
-<!-- ================= DANKE ================= -->
+<!-- ============ DANKE ============ -->
 <div class="view" id="v-danke">
-  <div class="thanks">
-    <svg class="check-big" viewBox="0 0 88 88" aria-hidden="true"><circle cx="44" cy="44" r="44"/><path d="M26 45l12 12 24-26" pathLength="1"/></svg>
-    <h1 style="font-size:clamp(2rem,1.4rem + 2.4vw,3rem)">Gute Fahrt, <span id="thxName">bis bald</span>!</h1>
-    <p class="muted" style="font-size:1.1rem;max-width:56ch">Deine Anfrage ist da. Im Entwurf wird sie nicht gesendet, auf der echten Seite bekommst du jetzt eine Eingangsbestätigung per E-Mail.</p>
-    <div class="road" aria-hidden="true"><img src="img/hero-van.webp" alt=""></div>
-    <div class="timeline"><ol>
-      <li class="done"><span class="dot">✓</span><div><b>Anfrage ist da</b><p class="muted" id="thxSum"></p></div></li>
-      <li><span class="dot">2</span><div><b>Wir melden uns</b><p class="muted">Wir prüfen den Termin und schicken dir die verbindliche Bestätigung per E-Mail.</p></div></li>
-      <li><span class="dot">3</span><div><b>Abholung</b><p class="muted">24 Stunden vorher kommt eine Erinnerung mit Anfahrt. Bring Führerschein, Ausweis und 200 € Kaution mit.</p></div></li>
-    </ol></div>
-    <div style="display:flex;gap:.6rem;flex-wrap:wrap"><button class="btn btn-primary" data-go="start">Zur Startseite</button><a class="btn btn-ghost" href="https://wa.me/491631979818" target="_blank" rel="noopener">Fragen per WhatsApp</a></div>
-  </div>
+  <section class="wrap thanks">
+    <div>
+      <svg class="check" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36"/><path d="M21 37l10 10 20-22" pathLength="1"/></svg>
+      <h1 style="margin-top:28px;font-size:clamp(2.2rem,1.6rem + 2.4vw,3.6rem)">Danke, <span id="thxName">bis bald</span>.</h1>
+      <p class="hero-sub" style="margin-top:16px">Deine Anfrage ist da. Im Entwurf wird nichts gesendet; auf der echten Seite bekommst du jetzt eine Eingangsbestätigung per E-Mail.</p>
+      <div class="next">
+        <div class="r done"><span class="n">✓</span><div><b>Anfrage ist da</b><p class="muted" id="thxSum"></p></div></div>
+        <div class="r"><span class="n">2</span><div><b>Wir melden uns</b><p class="muted">Wir prüfen den Termin und bestätigen per E-Mail.</p></div></div>
+        <div class="r"><span class="n">3</span><div><b>Abholung in Mülheim</b><p class="muted">24 Stunden vorher kommt eine Erinnerung mit Anfahrt.</p></div></div>
+      </div>
+      <div style="margin-top:32px;display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-line" data-go="start">Zur Startseite</button></div>
+    </div>
+    <figure class="ph"><img src="img/foto-hof.webp" alt="Transporter stehen abholbereit auf dem Hof" loading="lazy" width="1168" height="880"></figure>
+  </section>
 </div>
-
 </main>
 
-<footer class="site">
-  <div style="display:grid;gap:.7rem">
-    <a class="logo" href="#start" aria-label="Startseite"><img class="l-dark" src="img/logo-wide-dark.png" alt="Rudel Transporter" width="104" height="34"><img class="l-light" src="img/logo-wide-light.png" alt="" width="104" height="34"></a>
-    <p class="muted">Transportervermietung in Mülheim an der Ruhr. Saubere Fahrzeuge, faire Preise, persönliche Übergabe.</p>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div style="display:grid;gap:14px;align-content:start">
+        <a class="logo" href="#start" aria-label="Startseite"><img class="l-dark" src="img/logo-wide-dark.png" alt="Rudel Transporter" width="92" height="30"><img class="l-light" src="img/logo-wide-light.png" alt="" width="92" height="30"></a>
+        <p><a class="link" href="https://maps.google.com/maps?cid=4875021393830154999" target="_blank" rel="noopener">Freiherr-vom-Stein-Straße 131, 45473 Mülheim an der Ruhr</a></p>
+      </div>
+      <div><b>Seiten</b><ul><li><button data-go="fahrzeuge" class="link">Fahrzeuge</button></li><li><button data-go="preise" class="link">Preise</button></li><li><button data-go="buchen" class="link">Anfragen</button></li></ul></div>
+      <div><b>Kontakt</b><ul class="muted"><li class="num">0163 1979818</li><li>rudel.transporter@gmail.com</li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Rudel Transportervermietung</span><a href="https://rudel-transporter.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="https://rudel-transporter.de/mietbedingungen" target="_blank" rel="noopener">Mietbedingungen</a><a href="https://rudel-transporter.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a></div>
   </div>
-  <div><b>Seiten</b><ul style="margin-top:.6rem"><li><button data-go="fahrzeuge">Fahrzeuge</button></li><li><button data-go="preise">Preise</button></li><li><button data-go="buchen">Buchen</button></li></ul></div>
-  <div><b>Kontakt</b><ul class="muted" style="margin-top:.6rem"><li>Freiherr-vom-Stein-Straße 131, 45473 Mülheim an der Ruhr</li><li class="data">0163 1979818</li><li>rudel.transporter@gmail.com</li><li><a href="https://rudel-transporter.de/impressum" target="_blank" rel="noopener">Impressum</a> · <a href="https://rudel-transporter.de/mietbedingungen" target="_blank" rel="noopener">Mietbedingungen</a> · <a href="https://rudel-transporter.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a></li></ul></div>
 </footer>
+
+<nav class="actionbar" id="abar" aria-label="Schnellaktionen"><a class="btn btn-line" href="tel:+491631979818">Anrufen</a><button class="btn btn-primary" data-go="buchen">Anfragen</button></nav>
 
 <script>
 document.documentElement.lang = "de";
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $ = (s, r=document) => r.querySelector(s), $$ = (s, r=document) => [...r.querySelectorAll(s)];
 
-/* ---------- Daten (aus src/lib/booking.ts übernommen) ---------- */
+/* Daten aus src/lib/booking.ts */
 const VEHICLES = [
-  { id:"transit_l2", size:"M", name:"Transporter M", model:"Ford Transit L2", img:"img/van-m.webp", seats:2, payload:"ca. 1.000 kg",
-    fits:"1-Zimmer- oder WG-Umzug, Möbelkauf", vol:10, load:[308,178,189],
-    ext:{L:553,WB:330,RO:123,H:255,floor:56}, day:[69,89], four:[49,69], xkm:0.35, addon:{add150:.29,add300:.25,add500:.20}, extra:"Handlich und wendig" },
-  { id:"kompakt", size:"L", name:"Transporter L", model:"Ford Transit L3", img:"img/van-l.webp", seats:3, payload:"bis 1.000 kg",
-    fits:"2–3-Zimmer-Umzug, große Möbel", vol:11.5, load:[353,178,189],
-    ext:{L:598,WB:375,RO:123,H:253,floor:57}, day:[89,109], four:[59,79], xkm:0.35, addon:{add150:.29,add300:.25,add500:.20}, extra:"Rückfahrkamera" },
-  { id:"koffer", size:"XL", name:"Transporter XL", model:"VW Crafter Koffer mit Hebebühne", img:"img/van-xl.webp", seats:3, payload:"Hebebühne bis 750 kg",
-    fits:"Großer Umzug, schwere Lasten", vol:19.4, load:[430,210,215],
-    ext:{L:644,WB:364,RO:185,H:328,floor:100,box:true}, day:[129,149], four:[89,109], xkm:0.39, addon:{add150:.37,add300:.34,add500:.30}, extra:"Elektrische Hebebühne" },
+  { id:"transit_l2", size:"M", name:"Transporter M", model:"Ford Transit L2", img:"img/van-m.webp", seats:2, fits:"1-Zimmer-Umzug, WG, Möbelkauf", vol:10, load:[308,178,189], day:[69,89], four:[49,69], xkm:.35, addon:{add150:.29,add300:.25,add500:.20}, extra:"Gelb, handlich" },
+  { id:"kompakt", size:"L", name:"Transporter L", model:"Ford Transit L3", img:"img/van-l.webp", seats:3, fits:"2 bis 3 Zimmer, große Möbel", vol:11.5, load:[353,178,189], day:[89,109], four:[59,79], xkm:.35, addon:{add150:.29,add300:.25,add500:.20}, extra:"Rückfahrkamera" },
+  { id:"koffer", size:"XL", name:"Transporter XL", model:"VW Crafter Koffer", img:"img/van-xl.webp", seats:3, fits:"Großer Umzug, schwere Geräte", vol:19.4, load:[430,210,215], day:[129,149], four:[89,109], xkm:.39, addon:{add150:.37,add300:.34,add500:.30}, extra:"Hebebühne bis 750 kg" },
 ];
 const INS = [
-  { id:"standard", name:"Standard Schutz", sb:1500, day:0, text:"Vollkasko und Haftpflicht." },
-  { id:"komfort", name:"Komfort Schutz", sb:650, day:25, badge:"Beliebt", text:"Zusätzlich Innenraumschäden." },
-  { id:"premium", name:"Premium Schutz", sb:150, day:39, badge:"Beste Wahl", text:"Zusätzlich Glas, Spiegel, Reifen und Felgen." },
+  { id:"standard", name:"Standard Schutz", sb:1500, day:0, text:"Vollkasko und Haftpflicht" },
+  { id:"komfort", name:"Komfort Schutz", sb:650, day:25, badge:"Beliebt", text:"Zusätzlich Innenraumschäden" },
+  { id:"premium", name:"Premium Schutz", sb:150, day:39, badge:"Beste Wahl", text:"Zusätzlich Glas, Spiegel, Reifen, Felgen" },
 ];
 const EXTRAS = [
   { id:"second_driver", name:"Zusatzfahrer", desc:"Eine zweite Person darf fahren.", price:20, unit:"per_day", hourly:20 },
@@ -696,347 +618,197 @@ const EXTRAS = [
 ];
 const PROMO = { code:"WEIHNACHTEN5", rate:.05, until:"2026-12-31" };
 
-/* ---------- Hilfen ---------- */
-const $ = (s, r=document) => r.querySelector(s);
-const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 const eur = n => new Intl.NumberFormat("de-DE",{style:"currency",currency:"EUR",maximumFractionDigits:2}).format(n);
+const eurS = n => Number.isInteger(n) ? new Intl.NumberFormat("de-DE",{maximumFractionDigits:0}).format(n)+" €" : eur(n);
 const eur0 = n => new Intl.NumberFormat("de-DE",{maximumFractionDigits:0}).format(n) + " €";
 const m = cm => (cm/100).toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2});
 const r2 = n => Math.round(n*100)/100;
 const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const deDate = s => { const [y,mo,d] = s.split("-"); return `${d}.${mo}.${y}`; };
 const getV = id => VEHICLES.find(v => v.id === id);
-const berlinToday = () => new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const today = () => new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 
-/* ---------- Preislogik (Port von buildSummary) ---------- */
+/* Preislogik (Port von buildSummary) */
 function duration(s){
   const a = new Date(`${s.pd}T${s.pt}:00`), b = new Date(`${s.rd}T${s.rt}:00`);
   if (isNaN(a) || isNaN(b) || b <= a) return { valid:false };
-  const ms = b - a;
   const sod = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
-  const effEnd = new Date(b.getTime()-1);
-  const diff = Math.round((sod(effEnd) - sod(a)) / 864e5);
+  const diff = Math.round((sod(new Date(b-1)) - sod(a)) / 864e5);
   let days, half=false;
-  if (diff <= 0) days = 1;
-  else { half = b.getHours() < 10 || (b.getHours()===10 && b.getMinutes()===0); days = diff + (half ? .5 : 1); }
-  const hours = Math.max(1, Math.ceil((ms-1)/36e5));
+  if (diff <= 0) days = 1; else { half = b.getHours() < 10 || (b.getHours()===10 && b.getMinutes()===0); days = diff + (half ? .5 : 1); }
+  const hours = Math.max(1, Math.ceil((b-a-1)/36e5));
   return { valid:true, start:a, end:b, days, half, hours, short: days===1 && hours<=4 };
 }
 const isWE = d => [0,5,6].includes(d.getDay());
 function price(s){
   const d = duration(s), v = getV(s.veh);
   if (!d.valid || !v) return { d, v, total:0 };
-  let rent=0, we=0, wd=0, kmPkg=0, incl, type = d.short ? "hourly" : "daily";
-  if (type === "hourly"){ rent = isWE(d.start) ? v.four[1] : v.four[0]; incl = 50; }
+  let rent=0, kmPkg=0, incl; const type = d.short ? "hourly" : "daily";
+  if (type==="hourly"){ rent = isWE(d.start) ? v.four[1] : v.four[0]; incl = 50; }
   else {
-    const sod = new Date(d.start.getFullYear(), d.start.getMonth(), d.start.getDate());
-    for (let i=0;i<Math.ceil(d.days);i++){ const c = new Date(sod.getFullYear(), sod.getMonth(), sod.getDate()+i); const w = Math.min(1, d.days-i); isWE(c) ? we+=w : wd+=w; }
-    rent = wd*v.day[0] + we*v.day[1];
-    const add = s.km === "base" ? 0 : ({add150:150,add300:300,add500:500})[s.km];
-    kmPkg = s.km === "base" ? 0 : r2(add * v.addon[s.km]);
-    incl = Math.round(150*Math.max(1,d.days)) + add;
+    const s0 = new Date(d.start.getFullYear(), d.start.getMonth(), d.start.getDate());
+    for (let i=0;i<Math.ceil(d.days);i++){ const c = new Date(s0.getFullYear(), s0.getMonth(), s0.getDate()+i); rent += Math.min(1,d.days-i) * (isWE(c) ? v.day[1] : v.day[0]); }
+    const add = s.km==="base" ? 0 : ({add150:150,add300:300,add500:500})[s.km];
+    kmPkg = add ? r2(add*v.addon[s.km]) : 0; incl = Math.round(150*Math.max(1,d.days)) + add;
   }
-  const est = Math.max(0, Math.round(+s.est || 0));
-  const extraKm = Math.max(0, est - incl), extraKmCost = r2(extraKm * v.xkm);
+  const est = Math.max(0, Math.round(+s.est||0)), extraKm = Math.max(0, est-incl), extraKmCost = r2(extraKm*v.xkm);
   const charged = type==="daily" ? d.days : 0;
-  const mdRate = type==="daily" ? (charged>=7?.10:charged>=3?.08:charged>=2?.05:0) : 0;
-  const mdAmount = r2(rent*mdRate);
-  const promoOk = s.promo.trim().toUpperCase().replace(/\s+/g,"") === PROMO.code && berlinToday() <= PROMO.until;
+  const mdRate = type==="daily" ? (charged>=7?.10:charged>=3?.08:charged>=2?.05:0) : 0, mdAmount = r2(rent*mdRate);
+  const promoOk = s.promo.trim().toUpperCase().replace(/\s+/g,"")===PROMO.code && today()<=PROMO.until;
   const promoAmount = promoOk ? r2((rent-mdAmount)*PROMO.rate) : 0;
   const net = r2(rent + kmPkg + extraKmCost - mdAmount - promoAmount);
-  const ins = INS.find(i => i.id === s.ins);
-  const insCost = type==="hourly" ? ins.day : ins.day*Math.max(1,charged);
-  const billed = Math.max(1, charged || (type==="hourly"?0:1));
-  const exLines = [];
-  for (const e of EXTRAS){
-    const q = s.extras[e.id] || 0; if (q<1) continue;
-    let c = e.unit==="per_day" ? (type==="hourly" ? e.hourly : e.price*billed) : e.unit==="per_rental" ? e.price : e.price*q;
-    exLines.push({ name: e.unit==="per_piece" ? `${q} × ${e.name}` : e.name, cost:c });
-  }
+  const ins = INS.find(i => i.id===s.ins), insCost = type==="hourly" ? ins.day : ins.day*Math.max(1,charged);
+  const billed = Math.max(1, charged || (type==="hourly"?0:1)), exLines=[];
+  for (const e of EXTRAS){ const q = s.extras[e.id]||0; if (q<1) continue;
+    const c = e.unit==="per_day" ? (type==="hourly" ? e.hourly : e.price*billed) : e.unit==="per_rental" ? e.price : e.price*q;
+    exLines.push({ name: e.unit==="per_piece" ? `${q} × ${e.name}` : e.name, cost:c }); }
   const exTotal = exLines.reduce((a,l)=>a+l.cost,0);
-  return { d, v, type, rent, wd, we, kmPkg, incl, est, extraKm, extraKmCost, mdRate, mdAmount, promoOk, promoAmount, net, ins, insCost, exLines, exTotal,
-    total: r2(net + insCost + exTotal) };
+  return { d, v, type, rent, kmPkg, incl, extraKm, extraKmCost, mdRate, mdAmount, promoOk, promoAmount, net, ins, insCost, exLines, total: r2(net+insCost+exTotal) };
 }
+const durText = d => !d.valid ? "–" : d.short ? `4-Stunden-Paket (${d.hours} Std.)` : `${d.days.toLocaleString("de-DE")} Miettag${d.days===1?"":"e"}`;
 
-/* ---------- Zustand ---------- */
-const tmr = new Date(); tmr.setDate(tmr.getDate()+1);
-const S = { pd:iso(tmr), pt:"09:00", rd:iso(tmr), rt:"18:00", veh:null, km:"base", est:"", ins:"standard",
-  extras:{ second_driver:0, blanket:0, strap:0, sackkarre:0, abroad:0 }, promo:"", step:1, maxStep:1 };
+/* Zustand */
+const tm = new Date(); tm.setDate(tm.getDate()+1);
+const S = { pd:iso(tm), pt:"09:00", rd:iso(tm), rt:"18:00", veh:null, km:"base", est:"", ins:"standard", extras:{second_driver:0,blanket:0,strap:0,sackkarre:0,abroad:0}, promo:"", step:1, max:1 };
+const TIMES=[]; for(let h=6;h<=22;h++) for(const mm of ["00","30"]) if(!(h===22&&mm==="30")) TIMES.push(`${String(h).padStart(2,"0")}:${mm}`);
+const fillT = (el,v) => { el.innerHTML = TIMES.map(t=>`<option value="${t}">${t} Uhr</option>`).join(""); el.value = v; };
 
-/* ---------- Uhrzeiten ---------- */
-const TIMES = []; for (let h=6; h<=22; h++){ for (const mm of ["00","30"]){ if (h===22 && mm==="30") continue; TIMES.push(`${String(h).padStart(2,"0")}:${mm}`); } }
-function fillTimes(sel, val){ sel.innerHTML = TIMES.map(t=>`<option value="${t}">${t} Uhr</option>`).join(""); sel.value = val; }
-
-/* ---------- Routing ---------- */
+/* Routing */
 const VIEWS = ["start","fahrzeuge","preise","buchen","danke"];
+let first = true;
 function show(name){
   if (!VIEWS.includes(name)) name = "start";
-  $$(".view").forEach(v => v.classList.toggle("active", v.id === "v-"+name));
-  $$("nav.main button[data-go]").forEach(b => { if (b.dataset.go===name) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
+  $$(".view").forEach(v => v.classList.toggle("active", v.id==="v-"+name));
+  $$(".nav nav button[data-go]").forEach(b => b.dataset.go===name ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
   $("#hdr").classList.remove("open"); $("#menuBtn").setAttribute("aria-expanded","false");
-  if (name === "buchen") renderBooking();
-  if (name === "start") drawVan(planSize, true);
+  document.body.classList.toggle("enter", first && name==="start" && !RM); first = false;
+  if (name==="buchen") renderBooking();
+  $("#abar").classList.remove("show");
   window.scrollTo({ top:0, behavior:"auto" });
 }
-function go(name){ if (location.hash.slice(1) === name) show(name); else location.hash = name; }
+const go = n => { if (location.hash.slice(1)===n) show(n); else location.hash = n; };
 addEventListener("hashchange", () => show(location.hash.slice(1)));
 document.addEventListener("click", e => {
   const g = e.target.closest("[data-go]"); if (g){ e.preventDefault(); go(g.dataset.go); return; }
-  const sc = e.target.closest("[data-scroll]"); if (sc){ e.preventDefault(); const id = sc.dataset.scroll;
-    const doScroll = () => document.getElementById(id)?.scrollIntoView({ behavior: RM ? "auto" : "smooth" });
-    if (!$("#v-start").classList.contains("active")){ go("start"); setTimeout(doScroll, 60); } else doScroll();
-    $("#hdr").classList.remove("open"); return; }
-  const cp = e.target.closest("[data-copy]"); if (cp){ const t = cp.dataset.copy;
-    navigator.clipboard?.writeText(t).then(()=>{ cp.textContent="Kopiert"; setTimeout(()=>cp.textContent="Kopieren",1600); }).catch(()=>{ const r=document.createRange(); r.selectNodeContents(cp.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); }); }
+  const sc = e.target.closest("[data-scroll]"); if (sc){ e.preventDefault(); const t = () => document.getElementById(sc.dataset.scroll)?.scrollIntoView({behavior:RM?"auto":"smooth"});
+    if (!$("#v-start").classList.contains("active")){ go("start"); setTimeout(t,60); } else t(); $("#hdr").classList.remove("open"); return; }
+  const pk = e.target.closest("[data-pick]"); if (pk){ S.veh = pk.dataset.pick; S.max = Math.max(S.max,3); S.step = 2; go("buchen"); }
 });
-$("#menuBtn").addEventListener("click", () => { const o = $("#hdr").classList.toggle("open"); $("#menuBtn").setAttribute("aria-expanded", String(o)); });
-addEventListener("scroll", () => $("#bar").classList.toggle("scrolled", scrollY > 30), { passive:true });
+$("#menuBtn").addEventListener("click", () => { const o = $("#hdr").classList.toggle("open"); $("#menuBtn").setAttribute("aria-expanded",String(o)); });
+addEventListener("scroll", () => {
+  $("#hdr").classList.toggle("scrolled", scrollY>8);
+  const onStart = $("#v-start").classList.contains("active");
+  $("#abar").classList.toggle("show", onStart && scrollY > (($("#hero")?.offsetHeight)||600) - 80);
+}, { passive:true });
 
-/* ---------- Seitenansicht (maßstabsgetreu aus Herstellermaßen) ---------- */
-let planSize = "transit_l2";
-function vanPath(e){
-  const L=e.L, H=e.H, G=330; // Boden bei y=330, x=0 = Front
-  const y = h => G - h;
-  if (e.box){
-    const cabL=215, cabH=245;
-    return {
-      body:`M8 ${y(45)} Q0 ${y(45)} 2 ${y(70)} L10 ${y(110)} Q20 ${y(125)} 55 ${y(135)} L110 ${y(cabH-25)} Q118 ${y(cabH)} 140 ${y(cabH)} L${cabL} ${y(cabH)} L${cabL} ${y(45)} Z`,
-      box:`M${cabL+8} ${y(H)} L${L} ${y(H)} L${L} ${y(e.floor-8)} L${cabL+8} ${y(e.floor-8)} Z`,
-      glass:`M66 ${y(140)} L112 ${y(cabH-30)} Q118 ${y(cabH-12)} 135 ${y(cabH-12)} L190 ${y(cabH-12)} L190 ${y(140)} Z`,
-      lift:`M${L} ${y(e.floor)} L${L+28} ${y(e.floor)} L${L+28} ${y(e.floor-10)}`,
-    };
-  }
-  return {
-    body:`M8 ${y(42)} Q0 ${y(42)} 2 ${y(68)} L8 ${y(105)} Q14 ${y(118)} 40 ${y(124)} L95 ${y(134)} L165 ${y(H-12)} Q172 ${y(H)} 192 ${y(H)} L${L-14} ${y(H)} Q${L} ${y(H)} ${L} ${y(H-14)} L${L} ${y(40)} Q${L} ${y(32)} ${L-10} ${y(32)} L8 ${y(32)} Z`,
-    glass:`M104 ${y(138)} L160 ${y(H-30)} Q164 ${y(H-22)} 176 ${y(H-22)} L205 ${y(H-22)} L205 ${y(138)} Z`,
-  };
-}
-function drawVan(id, animate){
-  const v = getV(id), e = v.ext, G=330, svg = $("#vanSvg");
-  const FO = e.L - e.WB - e.RO, R = 36, p = vanPath(e);
-  const cargoL = v.load[0], cargoH = v.load[2];
-  const cx2 = e.box ? e.L : e.L - 12, cx1 = cx2 - cargoL;
-  const cy1 = G - (e.box ? e.H - 8 : e.floor + cargoH), cy2 = e.box ? G - e.floor : G - e.floor;
-  const wheel = x => `<circle class="wheel fade" cx="${x}" cy="${G-R}" r="${R}"/><circle class="hub fade" cx="${x}" cy="${G-R}" r="${R*.42}"/>`;
-  svg.innerHTML = `<title id="vanDesc">Seitenansicht ${v.name}, ${v.model}: Außenlänge ${m(e.L)} m, Laderaum ${m(cargoL)} m lang und ${m(cargoH)} m hoch</title>
-    <line class="ground" x1="-30" y1="${G}" x2="730" y2="${G}"/>
-    ${p.box ? `<path class="body draw" pathLength="1" d="${p.box}"/>` : ""}
-    <path class="body draw" pathLength="1" d="${p.body}"/>
-    <path class="glass fade" d="${p.glass}"/>
-    ${p.lift ? `<path class="lift draw" pathLength="1" d="${p.lift}"/>` : ""}
-    <rect class="cargo fade" x="${cx1}" y="${cy1}" width="${cargoL}" height="${cy2-cy1}" rx="4"/>
-    ${wheel(FO)}${wheel(FO+e.WB)}
-    <g class="fade">
-      <path class="dim-s" d="M${cx1} ${cy1-14} V${cy1-38} M${cx2} ${cy1-14} V${cy1-38} M${cx1} ${cy1-28} H${cx2}"/>
-      <text class="s" x="${(cx1+cx2)/2}" y="${cy1-40}" text-anchor="middle">Ladelänge ${m(cargoL)} m</text>
-      <path class="dim" d="M0 ${G+18} V${G+42} M${e.L} ${G+18} V${G+42} M0 ${G+32} H${e.L}"/>
-      <text x="${e.L/2}" y="${G+62}" text-anchor="middle">Außenlänge ${m(e.L)} m</text>
-      <path class="dim-s" d="M${cx2-30} ${cy1} H${cx2-50} M${cx2-30} ${cy2} H${cx2-50} M${cx2-40} ${cy1} V${cy2}"/>
-      <text class="s" x="${cx2-56}" y="${(cy1+cy2)/2+8}" text-anchor="end">${m(cargoH)} m</text>
-    </g>`;
-  if (animate && !RM){ svg.classList.remove("drawing"); void svg.offsetWidth; svg.classList.add("drawing"); }
-  $("#f-dims").textContent = `${m(v.load[0])} × ${m(v.load[1])} × ${m(v.load[2])} m`;
-  $("#f-vol").textContent = `ca. ${v.vol.toLocaleString("de-DE")} m³`;
-  $("#f-fits").textContent = v.fits;
-  $("#f-price").textContent = `${v.day[0]} € / Tag`;
-  $("#f-model").textContent = `${v.name} · ${v.model} · ${v.seats} Sitze · ${v.extra}`;
-  $("#planTitle").textContent = `Seitenansicht ${v.size}, maßstabsgetreu`;
-  $$(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.size===id)));
-}
-$$(".seg button").forEach(b => b.addEventListener("click", () => { planSize = b.dataset.size; drawVan(planSize, true); }));
-$("#planBook").addEventListener("click", () => { S.veh = planSize; S.step = Math.max(S.step,1); go("buchen"); });
+/* Fahrzeuge */
+const goodsHTML = () => VEHICLES.map(v => `<button class="good" data-pick="${v.id}" aria-label="${v.name} auswählen">
+  <figure class="ph"><img src="${v.img}" alt="${v.name}, ${v.model}" loading="lazy" width="1100" height="619"></figure>
+  <div class="meta"><div class="line1"><h3>${v.name}</h3><span class="price">ab ${v.day[0]} €</span></div>
+  <p class="facts">${v.model} · ${v.seats} Sitze · ${v.extra}</p>
+  <p class="facts num">Laderaum ${m(v.load[0])} × ${m(v.load[1])} × ${m(v.load[2])} m · ca. ${v.vol.toLocaleString("de-DE")} m³</p>
+  <p class="facts">Passt für: ${v.fits}</p>
+  <span class="link" style="justify-self:start;margin-top:6px">Auswählen <span class="arr">→</span></span></div></button>`).join("");
+$("#goods").innerHTML = goodsHTML(); $("#goods2").innerHTML = goodsHTML();
 
-/* ---------- Fahrzeugkarten ---------- */
-function fleetHTML(){
-  return VEHICLES.map(v => `<article class="vcard">
-    <div class="vphoto"><img src="${v.img}" alt="${v.name}, ${v.model}" loading="lazy" width="1100" height="619"><span class="size-tag">${v.size}</span></div>
-    <div class="vbody">
-      <div><h3>${v.name}</h3><p class="muted" style="font-size:.92rem">${v.model} · ${v.seats} Sitze · ${v.extra}</p></div>
-      <p class="fits">Passt für: ${v.fits}</p>
-      <div class="specs"><div><small>Länge</small><b>${m(v.load[0])} m</b></div><div><small>Höhe</small><b>${m(v.load[2])} m</b></div><div><small>Volumen</small><b>${v.vol.toLocaleString("de-DE")} m³</b></div></div>
-      <div class="vprice"><span class="from"><small>Mo–Do ab</small><b>${v.day[0]} €</b><small>pro Tag · 4 Std. ab ${v.four[0]} €</small></span>
-      <button class="btn btn-ghost" data-pick="${v.id}">Auswählen</button></div>
-    </div></article>`).join("");
-}
-$("#fleetCards").innerHTML = fleetHTML(); $("#fleetCards2").innerHTML = fleetHTML();
-document.addEventListener("click", e => { const b = e.target.closest("[data-pick]"); if (b){ S.veh = b.dataset.pick; S.step = 1; go("buchen"); } });
-
-/* ---------- Preistabelle ---------- */
-$("#priceRows").innerHTML = VEHICLES.map(v => `<tr><td><b>${v.name}</b><br><span class="muted" style="font-size:.85rem">${v.model}</span></td>
-  <td class="num">${eur(v.day[0])}</td><td class="num we">${eur(v.day[1])}</td><td class="num">${eur(v.four[0])}</td><td class="num we">${eur(v.four[1])}</td><td class="num">${v.xkm.toLocaleString("de-DE",{minimumFractionDigits:2})} €/km</td></tr>`).join("");
-
-/* ---------- Sterne ---------- */
+/* Preistabellen */
+const ptHTML = full => `<thead><tr><th>Fahrzeug</th><th>Tag Mo–Do</th><th>Tag Fr–So</th>${full?"<th>4 Std. Mo–Do</th><th>4 Std. Fr–So</th><th>Mehr-km</th>":"<th>4 Std. ab</th>"}</tr></thead><tbody>` +
+  VEHICLES.map(v => `<tr><td>${v.name}<small>${v.model}</small></td><td>${eurS(v.day[0])}</td><td class="we">${eurS(v.day[1])}</td>${full?`<td>${eurS(v.four[0])}</td><td class="we">${eurS(v.four[1])}</td><td>${v.xkm.toLocaleString("de-DE",{minimumFractionDigits:2})} €/km</td>`:`<td>${eurS(v.four[0])}</td>`}</tr>`).join("") + "</tbody>";
+$("#ptable1").innerHTML = ptHTML(false); $("#ptable2").innerHTML = ptHTML(true);
 $("#stars").innerHTML = Array(5).fill('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>').join("");
-if (berlinToday() > PROMO.until) $("#promoTicker").hidden = true;
 
-/* ---------- Schnellbuchung ---------- */
-fillTimes($("#q-pt"), S.pt); fillTimes($("#q-rt"), S.rt);
-$("#q-pd").value = S.pd; $("#q-rd").value = S.rd; $("#q-pd").min = $("#q-rd").min = berlinToday();
-function readQuick(){ S.pd=$("#q-pd").value; S.pt=$("#q-pt").value; S.rd=$("#q-rd").value; S.rt=$("#q-rt").value; }
-function durText(d){ if (!d.valid) return "–"; if (d.short) return `4-Stunden-Paket (${d.hours} Std.)`; const n = d.days.toLocaleString("de-DE"); return `${n} Miettag${d.days===1?"":"e"}`; }
+/* Hero-Formular */
+fillT($("#q-pt"),S.pt); fillT($("#q-rt"),S.rt); $("#q-pd").value=S.pd; $("#q-rd").value=S.rd; $("#q-pd").min=$("#q-rd").min=today();
+const readQ = () => { S.pd=$("#q-pd").value; S.pt=$("#q-pt").value; S.rd=$("#q-rd").value; S.rt=$("#q-rt").value; };
 ["#q-pd","#q-pt","#q-rd","#q-rt"].forEach(sel => $(sel).addEventListener("change", () => {
-  if (sel === "#q-pd" && $("#q-rd").value < $("#q-pd").value) $("#q-rd").value = $("#q-pd").value;
-  readQuick(); const d = duration(S); $("#q-dur").textContent = durText(d); $("#q-err").hidden = d.valid; }));
-$("#quickBook").addEventListener("submit", e => { e.preventDefault(); readQuick(); if (!duration(S).valid){ $("#q-err").hidden = false; return; } S.step = 2; S.maxStep = Math.max(S.maxStep,2); go("buchen"); });
+  if (sel==="#q-pd" && $("#q-rd").value < $("#q-pd").value) $("#q-rd").value = $("#q-pd").value;
+  readQ(); const d = duration(S); $("#q-dur").textContent = durText(d); $("#q-err").hidden = d.valid; }));
+$("#quick").addEventListener("submit", e => { e.preventDefault(); readQ(); if (!duration(S).valid){ $("#q-err").hidden=false; return; } S.step=2; S.max=Math.max(S.max,2); go("buchen"); });
 
-/* ---------- Buchungsstrecke ---------- */
-const STEP_NAMES = ["Termin","Fahrzeug","Kilometer","Schutz","Extras","Anfrage"];
-fillTimes($("#b-pt"), S.pt); fillTimes($("#b-rt"), S.rt);
-$("#b-pd").min = $("#b-rd").min = berlinToday();
-let lastTotal = null, dir = 1;
-
-function canLeave(step){
-  if (step === 1) return duration(S).valid;
-  if (step === 2) return !!S.veh;
-  return true;
-}
-function renderProgress(){
-  $("#progress").innerHTML = STEP_NAMES.map((n,i) => { const k=i+1, cls = k<S.step?"done":k===S.step?"cur":"";
-    return `<button class="${cls}" ${k<=S.maxStep?"":"disabled"} data-step-go="${k}" aria-current="${k===S.step?"step":"false"}"><span class="track"><i></i></span><span class="lbl">${k}. ${n}</span></button>`; }).join("");
-}
-$("#progress").addEventListener("click", e => { const b = e.target.closest("[data-step-go]"); if (!b || b.disabled) return; const k = +b.dataset.stepGo; dir = k < S.step ? -1 : 1; S.step = k; renderBooking(); });
-
-function choice(attrs, inner, checked){ return `<button type="button" class="choice ${attrs.cls||""}" role="radio" aria-checked="${checked}" ${attrs.data}>${inner}</button>`; }
-
-function renderStep(){
-  const P = price(S), d = P.d;
+/* Buchung */
+const NAMES = ["Termin","Fahrzeug","Kilometer","Schutz","Extras","Anfrage"];
+fillT($("#b-pt"),S.pt); fillT($("#b-rt"),S.rt); $("#b-pd").min=$("#b-rd").min=today();
+let dir = 1, lastTotal = null;
+const can = k => k===1 ? duration(S).valid : k===2 ? !!S.veh : true;
+const opt = (data, inner, on, extra="") => `<button type="button" class="opt ${extra}" role="radio" aria-checked="${on}" ${data}>${inner}</button>`;
+function renderBooking(){
+  const P = price(S), d = P.d, v = getV(S.veh) || VEHICLES[0];
+  $("#steps").innerHTML = NAMES.map((n,i) => { const k=i+1, c = k<S.step?"done":k===S.step?"cur":"";
+    return `<button class="${c}" data-st="${k}" ${k<=S.max?"":"disabled"} aria-current="${k===S.step?"step":"false"}"><i></i><span class="lbl">${n}</span></button>`; }).join("");
   $("#b-pd").value=S.pd; $("#b-pt").value=S.pt; $("#b-rd").value=S.rd; $("#b-rt").value=S.rt;
-  $("#durInfo").innerHTML = d.valid
-    ? `<span><b>${durText(d)}</b> · ${deDate(S.pd)}, ${S.pt} Uhr bis ${deDate(S.rd)}, ${S.rt} Uhr.${d.half?" Rückgabe bis 10 Uhr: der letzte Tag zählt nur halb.":""}${d.short?" Bis 4 Stunden am selben Tag gilt das günstigere 4-Stunden-Paket mit 50 km.":""}</span>`
-    : `<span><b>Bitte prüfe die Zeiten.</b> Die Rückgabe muss nach der Abholung liegen.</span>`;
-  $("#durInfo").classList.toggle("warn", !d.valid);
-
-  // Fahrzeuge mit Preis für den Zeitraum
-  $("#vehHint").textContent = d.valid ? `Preise für deinen Zeitraum: ${durText(d)}, inklusive ${d.short?"50 km":`${Math.round(150*d.days)} km`}.` : "";
-  $("#vehChoices").innerHTML = VEHICLES.map(v => {
-    const pp = price({...S, veh:v.id, km:"base", ins:"standard", extras:{}, est:"", promo:""});
-    return choice({cls:"vchoice", data:`data-veh="${v.id}"`},
-      `<img src="${v.img}" alt="" loading="lazy"><span class="t"><b>${v.name} · ${v.model}</b><small>Laderaum ${m(v.load[0])} × ${m(v.load[1])} × ${m(v.load[2])} m · ${v.seats} Sitze · ${v.extra}</small><small>Passt für: ${v.fits}</small></span>
-       <span class="p">${d.valid?eur(pp.net):"–"}<small>${pp.mdRate?`inkl. ${Math.round(pp.mdRate*100)} % Mehrtage-Rabatt`:"Mietpreis"}</small></span>`, S.veh===v.id);
-  }).join("");
-
-  // Kilometer
-  const v = getV(S.veh) || VEHICLES[0];
+  $("#durInfo").className = "note" + (d.valid ? "" : " warn");
+  $("#durInfo").innerHTML = d.valid ? `<b>${durText(d)}</b> · ${deDate(S.pd)}, ${S.pt} Uhr bis ${deDate(S.rd)}, ${S.rt} Uhr.${d.half?" Rückgabe bis 10 Uhr: der letzte Tag zählt halb.":""}${d.short?" Bis 4 Stunden gilt das günstigere 4-Stunden-Paket mit 50 km.":""}` : "<b>Bitte prüfe die Zeiten.</b> Die Rückgabe muss nach der Abholung liegen.";
+  $("#vehHint").textContent = d.valid ? `Preise für ${durText(d)}, inklusive ${d.short?"50 km":Math.round(150*d.days)+" km"}.` : "";
+  $("#vehOpts").innerHTML = VEHICLES.map(x => { const pp = price({...S, veh:x.id, km:"base", ins:"standard", extras:{}, est:"", promo:""});
+    return opt(`data-veh="${x.id}"`, `<img src="${x.img}" alt=""><span class="t"><b>${x.name} · ${x.model}</b><small class="num">Laderaum ${m(x.load[0])} × ${m(x.load[1])} × ${m(x.load[2])} m · ${x.seats} Sitze</small><small>${x.extra} · passt für ${x.fits}</small></span><span class="p">${d.valid?eur(pp.net):"–"}<small>${pp.mdRate?`inkl. ${Math.round(pp.mdRate*100)} % Mehrtage-Rabatt`:"Mietpreis"}</small></span>`, S.veh===x.id, "vopt"); }).join("");
   const days = d.valid && !d.short ? d.days : 1;
-  $("#kmHint").textContent = d.short ? "Im 4-Stunden-Paket sind 50 km enthalten. Zusatzpakete gelten nur für Tagesmieten." : `Für ${durText(d)} sind ${Math.round(150*days)} km enthalten. Zusatzpakete gelten für die ganze Miete.`;
-  const kms = [["base",0],["add150",150],["add300",300],["add500",500]];
-  $("#kmChoices").innerHTML = kms.map(([id,add]) => {
-    const cost = add ? r2(add*v.addon[id]) : 0, dis = d.short && add>0;
-    return choice({data:`data-km="${id}" ${dis?"disabled":""}`},
-      `<span class="radio" aria-hidden="true"></span><span class="t"><b>${add?`+${add} km`:"Inklusive"}</b><small>${d.short?(add?"Nicht beim 4-Stunden-Paket":"50 km im 4-Stunden-Paket"):`${Math.round(150*days)+add} km insgesamt`}</small></span>
-       <span class="p">${add?`+ ${eur(cost)}`:"0 €"}<small>${add?`${eur(r2(add*v.addon[id]/add))}/km`:"im Preis"}</small></span>`, S.km===id);
-  }).join("");
+  $("#kmHint").textContent = d.short ? "Im 4-Stunden-Paket sind 50 km enthalten. Zusatzpakete gibt es nur bei Tagesmiete." : `Für ${durText(d)} sind ${Math.round(150*days)} km enthalten. Pakete gelten für die ganze Miete.`;
+  $("#kmOpts").innerHTML = [["base",0],["add150",150],["add300",300],["add500",500]].map(([id,add]) => { const cost = add ? r2(add*v.addon[id]) : 0, dis = d.short && add>0;
+    return opt(`data-km="${id}" ${dis?"disabled":""}`, `<span class="dot" aria-hidden="true"></span><span class="t"><b>${add?`+${add} km`:"Inklusive"}</b><small>${d.short?(add?"nicht im 4-Stunden-Paket":"50 km im 4-Stunden-Paket"):`${Math.round(150*days)+add} km insgesamt`}</small></span><span class="p">${add?`+ ${eur(cost)}`:"0 €"}<small>${add?`${v.addon[id].toLocaleString("de-DE",{minimumFractionDigits:2})} €/km`:"im Preis"}</small></span>`, S.km===id); }).join("");
   $("#b-est").value = S.est;
-  if (+S.est > 0 && P.v){ $("#kmEst").hidden=false; $("#kmEst").innerHTML = P.extraKm>0 ? `<span>Bei ${S.est} km fährst du <b>${P.extraKm} km</b> über das Paket. Das kostet ${eur(P.extraKmCost)} (${P.v.xkm.toLocaleString("de-DE",{minimumFractionDigits:2})} €/km). Ein größeres Paket ist oft günstiger.</span>` : `<span>Mit ${S.est} km bleibst du im Paket. Keine Mehrkosten.</span>`; }
-  else $("#kmEst").hidden = true;
-
-  // Schutz
-  const insDays = d.valid ? (d.short ? null : d.days) : 1;
-  $("#insChoices").innerHTML = INS.map(i => choice({data:`data-ins="${i.id}"`},
-    `<span class="radio" aria-hidden="true"></span><span class="t"><b>${i.name}${i.badge?`<span class="badge">${i.badge}</span>`:""}</b><small>Selbstbeteiligung ${eur0(i.sb)} · ${i.text}</small></span>
-     <span class="p">${i.day? `+ ${eur(insDays===null? i.day : i.day*Math.max(1,insDays))}`:"inklusive"}<small>${i.day?(insDays===null?"pauschal":`${i.day} € / Tag`):"Vollkasko"}</small></span>`, S.ins===i.id)).join("");
-
-  // Extras
-  $("#extraList").innerHTML = EXTRAS.map(e => {
-    const unit = e.unit==="per_day" ? `${e.price} € / Tag` : e.unit==="per_rental" ? `${e.price} € einmalig` : `${e.price} € / Stück`;
-    const ctl = e.unit==="per_piece"
-      ? `<span class="qty"><button type="button" data-ex="${e.id}" data-d="-1" aria-label="${e.name} weniger">−</button><output id="q-${e.id}" aria-live="polite">${S.extras[e.id]}</output><button type="button" data-ex="${e.id}" data-d="1" aria-label="${e.name} mehr">+</button></span>`
-      : `<button type="button" class="toggle" data-ext="${e.id}" aria-pressed="${S.extras[e.id]>0}">${S.extras[e.id]>0?"Hinzugefügt":"Hinzufügen"}</button>`;
-    return `<div class="extra"><div><b>${e.name}</b> <span class="muted data">${unit}</span><small>${e.desc}</small></div>${ctl}</div>`;
-  }).join("");
-
-  $$(".step").forEach(s => { const on = +s.dataset.step === S.step; s.classList.toggle("on", on); s.classList.toggle("back", on && dir<0); });
-  $("#backBtn").style.visibility = S.step===1 ? "hidden" : "visible";
-  const nextLbl = S.step===6 ? "Unverbindlich anfragen" : `Weiter zu ${STEP_NAMES[S.step]}`;
-  $("#nextBtn .lbl").textContent = nextLbl;
-  $("#nextBtn").disabled = !canLeave(S.step);
-  $("#mtNext").textContent = S.step===6 ? "Anfragen" : "Weiter";
-  $("#mtNext").disabled = !canLeave(S.step);
+  if (+S.est>0 && P.v){ $("#kmEst").hidden=false; $("#kmEst").innerHTML = P.extraKm>0 ? `Bei ${S.est} km fährst du <b>${P.extraKm} km</b> über das Paket. Das kostet ${eur(P.extraKmCost)}. Ein größeres Paket ist oft günstiger.` : `Mit ${S.est} km bleibst du im Paket.`; } else $("#kmEst").hidden = true;
+  const insD = d.valid ? (d.short ? null : d.days) : 1;
+  $("#insOpts").innerHTML = INS.map(i => opt(`data-ins="${i.id}"`, `<span class="dot" aria-hidden="true"></span><span class="t"><b>${i.name}${i.badge?`<span class="tag">${i.badge}</span>`:""}</b><small>Selbstbeteiligung ${eur0(i.sb)} · ${i.text}</small></span><span class="p">${i.day?`+ ${eur(insD===null?i.day:i.day*Math.max(1,insD))}`:"inklusive"}<small>${i.day?(insD===null?"pauschal":`${i.day} € pro Tag`):"Vollkasko"}</small></span>`, S.ins===i.id)).join("");
+  $("#extraList").innerHTML = EXTRAS.map(e => { const unit = e.unit==="per_day" ? `${e.price} € pro Tag` : e.unit==="per_rental" ? `${e.price} € einmalig` : `${e.price} € pro Stück`;
+    const ctl = e.unit==="per_piece" ? `<span class="qty"><button type="button" data-ex="${e.id}" data-d="-1" aria-label="${e.name} weniger">−</button><output aria-live="polite">${S.extras[e.id]}</output><button type="button" data-ex="${e.id}" data-d="1" aria-label="${e.name} mehr">+</button></span>` : `<button type="button" class="tog" data-ext="${e.id}" aria-pressed="${S.extras[e.id]>0}">${S.extras[e.id]>0?"Dabei":"Hinzufügen"}</button>`;
+    return `<div class="extra"><div><b>${e.name}</b> <span class="muted num">· ${unit}</span><small>${e.desc}</small></div>${ctl}</div>`; }).join("");
+  $$(".step").forEach(s => { const on = +s.dataset.step===S.step; s.classList.toggle("on",on); s.classList.toggle("back", on && dir<0); });
+  $("#back").style.visibility = S.step===1 ? "hidden" : "visible";
+  $("#next .lbl").textContent = S.step===6 ? "Unverbindlich anfragen" : `Weiter zu ${NAMES[S.step]}`;
+  $("#next").disabled = $("#mbNext").disabled = !can(S.step);
+  $("#mbNext").textContent = S.step===6 ? "Anfragen" : "Weiter";
+  renderSum();
 }
-
-function renderSummary(){
-  const P = price(S), d = P.d;
-  const rows = [];
-  rows.push(`<div class="sum-row"><span>Abholung</span><span>${deDate(S.pd)}, ${S.pt}</span></div>`);
-  rows.push(`<div class="sum-row"><span>Rückgabe</span><span>${deDate(S.rd)}, ${S.rt}</span></div>`);
-  rows.push(`<div class="sum-row"><span>Dauer</span><span>${durText(d)}</span></div>`);
+function renderSum(){
+  const P = price(S), d = P.d, rows = [];
+  rows.push(`<div class="sr"><span>Abholung</span><span>${deDate(S.pd)}, ${S.pt}</span></div><div class="sr"><span>Rückgabe</span><span>${deDate(S.rd)}, ${S.rt}</span></div><div class="sr"><span>Dauer</span><span>${durText(d)}</span></div>`);
   if (P.v){
-    rows.push(`<div class="sum-row"><span>${P.v.name}</span><span>${eur(P.rent)}</span></div>`);
-    if (P.kmPkg) rows.push(`<div class="sum-row"><span>Kilometerpaket</span><span>${eur(P.kmPkg)}</span></div>`);
-    if (P.extraKmCost) rows.push(`<div class="sum-row"><span>${P.extraKm} Mehr-km (geschätzt)</span><span>${eur(P.extraKmCost)}</span></div>`);
-    if (P.mdAmount) rows.push(`<div class="sum-row disc"><span>Mehrtage-Rabatt ${Math.round(P.mdRate*100)} %</span><span>− ${eur(P.mdAmount)}</span></div>`);
-    if (P.promoAmount) rows.push(`<div class="sum-row disc"><span>Weihnachtsrabatt 5 %</span><span>− ${eur(P.promoAmount)}</span></div>`);
-    rows.push(`<div class="sum-row"><span>${P.ins.name}</span><span>${P.insCost?eur(P.insCost):"inklusive"}</span></div>`);
-    P.exLines.forEach(l => rows.push(`<div class="sum-row"><span>${l.name}</span><span>${eur(l.cost)}</span></div>`));
-  } else rows.push(`<div class="sum-row"><span>Fahrzeug</span><span>noch nicht gewählt</span></div>`);
-  const totalTxt = P.v && d.valid ? eur(P.total) : "–";
-  $("#sumCard").innerHTML = `<h3>Deine Miete</h3>${rows.join("")}
-    <div class="sum-total"><span>Gesamt</span><b id="sumTotal">${totalTxt}</b></div>
-    <p class="sum-note">Inkl. 19 % MwSt. Kaution 200 € bei Übergabe. Selbstbeteiligung ${P.ins?eur0(P.ins.sb):"1.500 €"}.</p>`;
-  $("#mtVal").textContent = totalTxt; $("#mtLabel").textContent = P.v ? `Gesamt · ${P.v.size}` : "Gesamtpreis";
-  if (lastTotal !== null && P.total !== lastTotal && P.v){ animateNumber($("#sumTotal"), lastTotal, P.total); animateNumber($("#mtVal"), lastTotal, P.total); }
+    rows.push(`<div class="sr"><span>${P.v.name}</span><span>${eur(P.rent)}</span></div>`);
+    if (P.kmPkg) rows.push(`<div class="sr"><span>Kilometerpaket</span><span>${eur(P.kmPkg)}</span></div>`);
+    if (P.extraKmCost) rows.push(`<div class="sr"><span>${P.extraKm} Mehr-km (geschätzt)</span><span>${eur(P.extraKmCost)}</span></div>`);
+    if (P.mdAmount) rows.push(`<div class="sr disc"><span>Mehrtage-Rabatt ${Math.round(P.mdRate*100)} %</span><span>− ${eur(P.mdAmount)}</span></div>`);
+    if (P.promoAmount) rows.push(`<div class="sr disc"><span>Weihnachtsrabatt 5 %</span><span>− ${eur(P.promoAmount)}</span></div>`);
+    rows.push(`<div class="sr"><span>${P.ins.name}</span><span>${P.insCost?eur(P.insCost):"inklusive"}</span></div>`);
+    P.exLines.forEach(l => rows.push(`<div class="sr"><span>${l.name}</span><span>${eur(l.cost)}</span></div>`));
+  } else rows.push(`<div class="sr"><span>Fahrzeug</span><span>noch offen</span></div>`);
+  const t = P.v && d.valid ? eur(P.total) : "–";
+  $("#sumBox").innerHTML = `${P.v?`<figure class="ph"><img src="${P.v.img}" alt=""></figure>`:""}<h3>Deine Miete</h3>${rows.join("")}<div class="total"><span>Gesamt</span><b id="tot">${t}</b></div><p class="tiny">Inkl. 19 % MwSt. Kaution 200 € bei Übergabe. Selbstbeteiligung ${P.ins?eur0(P.ins.sb):"1.500 €"}.</p>`;
+  $("#mbVal").textContent = t; $("#mbLabel").textContent = P.v ? `Gesamt · ${P.v.size}` : "Gesamtpreis";
+  if (lastTotal!==null && P.v && d.valid && P.total!==lastTotal){ count($("#tot"), lastTotal, P.total); count($("#mbVal"), lastTotal, P.total); }
   lastTotal = P.v && d.valid ? P.total : null;
 }
-function animateNumber(el, from, to){
-  if (RM || !el) return;
-  el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash");
-  const t0 = performance.now(), dur = 350;
-  const f = t => { const k = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-k,3); el.textContent = eur(from + (to-from)*e); if (k<1) requestAnimationFrame(f); else el.textContent = eur(to); };
-  requestAnimationFrame(f);
-}
-function renderBooking(){ renderProgress(); renderStep(); renderSummary(); }
-
-// Eingaben
-[["#b-pd","pd"],["#b-pt","pt"],["#b-rd","rd"],["#b-rt","rt"]].forEach(([sel,k]) => $(sel).addEventListener("change", () => {
-  S[k] = $(sel).value; if (k==="pd" && S.rd < S.pd){ S.rd = S.pd; } renderBooking(); }));
-$("#b-est").addEventListener("input", () => { S.est = $("#b-est").value; const pos = $("#b-est").selectionStart; renderStep(); renderSummary(); $("#b-est").focus(); try{$("#b-est").setSelectionRange(pos,pos);}catch(_){} });
+function count(el, a, b){ if (RM||!el) return; const t0=performance.now(); const f=t=>{ const k=Math.min(1,(t-t0)/300), e=1-Math.pow(1-k,3); el.textContent=eur(a+(b-a)*e); if(k<1) requestAnimationFrame(f); else el.textContent=eur(b); }; requestAnimationFrame(f); }
+[["#b-pd","pd"],["#b-pt","pt"],["#b-rd","rd"],["#b-rt","rt"]].forEach(([s,k]) => $(s).addEventListener("change", () => { S[k]=$(s).value; if (k==="pd" && S.rd<S.pd) S.rd=S.pd; renderBooking(); }));
+$("#b-est").addEventListener("input", () => { S.est=$("#b-est").value; const P=price(S);
+  if (+S.est>0 && P.v){ $("#kmEst").hidden=false; $("#kmEst").innerHTML = P.extraKm>0 ? `Bei ${S.est} km fährst du <b>${P.extraKm} km</b> über das Paket. Das kostet ${eur(P.extraKmCost)}. Ein größeres Paket ist oft günstiger.` : `Mit ${S.est} km bleibst du im Paket.`; } else $("#kmEst").hidden=true; renderSum(); });
 $("#v-buchen").addEventListener("click", e => {
-  const vb = e.target.closest("[data-veh]"); if (vb){ S.veh = vb.dataset.veh; S.maxStep = Math.max(S.maxStep,3); renderBooking(); return; }
-  const kb = e.target.closest("[data-km]"); if (kb && !kb.disabled){ S.km = kb.dataset.km; renderBooking(); return; }
-  const ib = e.target.closest("[data-ins]"); if (ib){ S.ins = ib.dataset.ins; renderBooking(); return; }
-  const qb = e.target.closest("[data-ex]"); if (qb){ const id=qb.dataset.ex; S.extras[id] = Math.max(0, Math.min(20, S.extras[id] + (+qb.dataset.d))); renderStep(); renderSummary(); const o=$("#q-"+id); if(o&&!RM){o.classList.remove("tick");void o.offsetWidth;o.classList.add("tick");} return; }
-  const tb = e.target.closest("[data-ext]"); if (tb){ const id=tb.dataset.ext; S.extras[id] = S.extras[id] ? 0 : 1; renderBooking(); }
+  const st = e.target.closest("[data-st]"); if (st && !st.disabled){ const k=+st.dataset.st; dir = k<S.step?-1:1; S.step=k; renderBooking(); return; }
+  const vb = e.target.closest("[data-veh]"); if (vb){ S.veh=vb.dataset.veh; S.max=Math.max(S.max,3); renderBooking(); return; }
+  const kb = e.target.closest("[data-km]"); if (kb && !kb.disabled){ S.km=kb.dataset.km; renderBooking(); return; }
+  const ib = e.target.closest("[data-ins]"); if (ib){ S.ins=ib.dataset.ins; renderBooking(); return; }
+  const qb = e.target.closest("[data-ex]"); if (qb){ const id=qb.dataset.ex; S.extras[id]=Math.max(0,Math.min(20,S.extras[id]+(+qb.dataset.d))); renderBooking(); return; }
+  const tb = e.target.closest("[data-ext]"); if (tb){ const id=tb.dataset.ext; S.extras[id]=S.extras[id]?0:1; renderBooking(); }
 });
-function step(delta){
-  if (delta>0 && !canLeave(S.step)) return;
-  if (delta>0 && S.step===6) return submit();
-  dir = delta; S.step = Math.min(6, Math.max(1, S.step+delta)); S.maxStep = Math.max(S.maxStep, S.step);
-  renderBooking();
-  $(".panel").scrollIntoView({ behavior: RM ? "auto" : "smooth", block:"start" });
+function step(dl){
+  if (dl>0 && !can(S.step)) return;
+  if (dl>0 && S.step===6) return submit();
+  dir = dl; S.step = Math.min(6,Math.max(1,S.step+dl)); S.max = Math.max(S.max,S.step); renderBooking();
+  window.scrollTo({ top:0, behavior: RM?"auto":"smooth" });
 }
-$("#nextBtn").addEventListener("click", () => step(1));
-$("#mtNext").addEventListener("click", () => step(1));
-$("#backBtn").addEventListener("click", () => step(-1));
-
-// Rabattcode mit Konfetti
-$("#f-promo").addEventListener("input", () => {
-  const before = price(S).promoOk; S.promo = $("#f-promo").value; const P = price(S);
-  $("#promoMsg").innerHTML = P.promoOk ? `<span class="promo-ok">Code gilt: du sparst ${eur(P.promoAmount)}.</span>` : (S.promo.trim() ? "Dieser Code ist nicht gültig." : "");
-  if (P.promoOk && !before && !RM){ const w=$("#promoWrap"); for(let i=0;i<8;i++){ const c=document.createElement("i"); c.style.left="60%"; c.style.top="60%"; c.style.background = i%2?"var(--signal)":"var(--van-yellow)"; const a=(i/8)*Math.PI*2; c.style.setProperty("--x",`${Math.cos(a)*48}px`); c.style.setProperty("--y",`${Math.sin(a)*34}px`); w.appendChild(c); setTimeout(()=>c.remove(),800); } }
-  renderSummary();
-});
-
-// Formular: Prüfen nach Verlassen des Feldes
-const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
-function validate(el){
-  const f = el.closest(".field"); let ok = el.value.trim().length > 0;
-  if (el.type === "email") ok = emailOk(el.value);
-  if (el.type === "tel") ok = el.value.replace(/\D/g,"").length >= 6;
-  f.classList.toggle("bad", !ok); const er = f.querySelector(".err"); if (er) er.hidden = ok; return ok;
-}
-$$("#reqForm [required]").forEach(el => el.addEventListener("blur", () => validate(el)));
+$("#next").addEventListener("click", () => step(1)); $("#mbNext").addEventListener("click", () => step(1)); $("#back").addEventListener("click", () => step(-1));
+$("#f-promo").addEventListener("input", () => { S.promo=$("#f-promo").value; const P=price(S);
+  $("#promoMsg").innerHTML = P.promoOk ? `<span style="color:var(--ok);font-weight:600">Code gilt: du sparst ${eur(P.promoAmount)}.</span>` : (S.promo.trim() ? "Dieser Code ist nicht gültig." : ""); renderSum(); });
+const okMail = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
+function val(el){ const f=el.closest(".fld"); let ok=el.value.trim().length>0; if (el.type==="email") ok=okMail(el.value); if (el.type==="tel") ok=el.value.replace(/\D/g,"").length>=6;
+  f.classList.toggle("bad",!ok); const er=f.querySelector(".err"); if (er) er.hidden=ok; return ok; }
+$$("#req [required]").forEach(el => el.addEventListener("blur", () => val(el)));
 function submit(){
-  const fields = $$("#reqForm [required]"); const ok = fields.map(validate).every(Boolean);
-  if (!ok){ fields.find(f => f.closest(".field").classList.contains("bad"))?.focus(); return; }
-  const btn = $("#nextBtn"); btn.classList.add("loading"); btn.disabled = true; $(".lbl",btn).textContent = "Wird gesendet";
-  setTimeout(() => {
-    btn.classList.remove("loading"); const P = price(S);
+  const fs = $$("#req [required]"); if (!fs.map(val).every(Boolean)){ fs.find(f=>f.closest(".fld").classList.contains("bad"))?.focus(); return; }
+  const b=$("#next"); b.classList.add("loading"); b.disabled=true; $(".lbl",b).textContent="Wird gesendet";
+  setTimeout(() => { b.classList.remove("loading"); const P=price(S);
     $("#thxName").textContent = $("#f-fn").value.trim() || "bis bald";
     $("#thxSum").textContent = `${P.v.name} · ${deDate(S.pd)}, ${S.pt} Uhr bis ${deDate(S.rd)}, ${S.rt} Uhr · ${eur(P.total)}`;
-    go("danke");
-  }, RM ? 0 : 900);
+    go("danke"); }, RM?0:800);
 }
-
-/* ---------- Start ---------- */
 show(location.hash.slice(1) || "start");
 </script>

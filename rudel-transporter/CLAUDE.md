@@ -42,3 +42,11 @@ Website: https://rudel-transporter.de – gebaut mit **Lovable**, Projekt „Rud
 - Seiten: Start, Fahrzeuge, Preise, Buchen (6 Schritte, echte Preislogik als JS-Port inkl. Werktag/Wochenende, 4-Std.-Paket, halber Tag bis 10 Uhr, km-Pakete, Mehrtage- und Weihnachtsrabatt, Schutz, Extras), Danke.
 - Prototyp: sendet nichts, prüft keine Verfügbarkeit. Für den echten Einsatz muss er in den Lovable-Code (React/TanStack, Supabase) übertragen werden. Lovable-Projekt ist NICHT mit GitHub verbunden → entweder Inhaber verbindet GitHub in Lovable (dann direkter Code-Push möglich) oder Code wird per send_message 1:1 übergeben.
 - Getestet (Playwright, Desktop 1440 + iPhone): kein Überlauf, keine JS-Fehler, Strecke bis Danke, Beispiel 1 Tag L + Komfort + 2 Packdecken + Code = 115,55 € (stimmt mit booking.ts).
+
+## Neuentwurf v2 (02.12.2026) nach Kritik „katastrophal“
+- Ursache v1: keine echten Bilder (selbst gezeichnete Linien), kein Vorbild, nur eine Screenshot-Runde, zu viel Text.
+- Inhaber schickte TikTok: Skills Emil Kowalski, Impeccable, Taste + Figma-MCP + Playwright. Geprüft mit SkillSpector → `sicherheit/BERICHT-2026-12-02-design-skills.md`. Übernommen nur `emil-design-eng` (APPROVE). Impeccable und Taste CAUTION (Binär-Download, Stop-Hook), nur ihre Regeln von Hand angewandt.
+- Fotos mit Higgsfield (gpt_image_2_5, echte Fahrzeugfotos als `image_references`): 8 Szenen + Hero auf 2K hochskaliert, gesamt ca. 4 Credits. Liegen als WebP in `neu/img/foto-*.webp`. Auf der Seite als „KI-Szenen nach den echten Fahrzeugen“ gekennzeichnet (Entwurfsleiste); vor Livegang durch echte Fotos ersetzen oder Kennzeichnung klären.
+- Gestaltung: Ort-Seite nach Taste-Regeln (Fotos tragen jede Bildschirmseite, flache Flächen, keine Eyebrows/Kartenraster, ein dunkles Markenband, Hover-Ebene, ein Eintritt), Schrift Schibsted Grotesk, Orange #F25100 mit dunkler Schrift (5:1).
+- Fallstrick: Schibsted Grotesk mit `tabular-nums` setzt Leerraum um Komma/Doppelpunkt → nicht verwenden.
+- Gleicher Vorschau-Link wie v1 (Version 2). Entscheidung Inhaber offen.
