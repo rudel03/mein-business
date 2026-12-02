@@ -50,3 +50,6 @@ Website: https://rudel-transporter.de – gebaut mit **Lovable**, Projekt „Rud
 - Gestaltung: Ort-Seite nach Taste-Regeln (Fotos tragen jede Bildschirmseite, flache Flächen, keine Eyebrows/Kartenraster, ein dunkles Markenband, Hover-Ebene, ein Eintritt), Schrift Schibsted Grotesk, Orange #F25100 mit dunkler Schrift (5:1).
 - Fallstrick: Schibsted Grotesk mit `tabular-nums` setzt Leerraum um Komma/Doppelpunkt → nicht verwenden.
 - Gleicher Vorschau-Link wie v1 (Version 2). Entscheidung Inhaber offen.
+
+## 02.12.2026: Lovable-Entwurf „Die Straße“ verworfen
+- Inhaber fand beide Neuentwürfe „grauenvoll“. Lovable-Entwurf `drft_01m8swvt9fe49ap3gf6zjbr9y9` auf Wunsch verworfen (rejected). Hauptversion (Klick-Sperre-Fix, Popup 4 s, Erinnerung 24 h) bleibt, unveröffentlicht. Eigener Entwurf `neu/` und Vorschau-Artifact bleiben vorerst (Inhaber wollte sie nicht löschen).
