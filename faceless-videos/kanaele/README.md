@@ -12,6 +12,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wie-gemacht | Wie wird das gemacht? | Max (Caspian verschluckt Wörter) | Profil, Probevideo offen |
 | tier-fakten | Krasse Tier-Fakten | Zoe oder Skye (Test ok) | Profil, Probevideo offen |
 | psychotricks | So wirst du ausgetrickst | Sterling oder Gideon (beide 100 %) | Profil, Probevideo offen |
+| wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.
