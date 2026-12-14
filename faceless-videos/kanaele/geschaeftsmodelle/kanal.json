@@ -1,0 +1,61 @@
+{
+ "id": "geschaeftsmodelle",
+ "name": "Geschäftsmodelle, auf die keiner kommt (Arbeitstitel)",
+ "status": "aktiv – Stil freigegeben",
+ "nische": "Unterschätzte Geschäftsmodelle, für Dumme erklärt, mit Rechnung zum Mitrechnen und absurdem Plotwist",
+ "zielgruppe": "16–30, DE, Interesse an Geld/Selbstständigkeit",
+ "ton": "frech, Jugendsprache + Kraftausdrücke als Füllwörter (verfickt, scheiß, geil, Bruder; Digga max. 1×), nie gegen echte Personen/Firmen",
+ "aufbau": [
+  "Hook: überraschende Zahl/Behauptung + Neugier-Lücke",
+  "Name + 'klingt nach X, ist aber Y'",
+  "Pass auf – das Problem",
+  "Lösung/Ablauf",
+  "Preis",
+  "Rechnung Umsatz",
+  "Kosten ehrlich",
+  "Das Krasseste / fettester Trick",
+  "Pro-Tipp",
+  "Plotwist 1",
+  "Plotwist 2 + trockene Pointe"
+ ],
+ "laenge_s": [
+  60,
+  70
+ ],
+ "look": {
+  "engine": "3D-Low-Poly (world.js)",
+  "himmel": "day/sunset",
+  "farben": "bunt, warm",
+  "etiketten": true
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "Orion",
+  "voice_id": "ed69c516-92d2-4b30-a967-617737a342e5",
+  "tempo": 1.15,
+  "tight": true,
+  "gesperrt": true
+ },
+ "skill": "geschaeftsmodell-video",
+ "regeln": "../../FORMAT.md",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "windsor.ai",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

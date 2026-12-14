@@ -1,0 +1,57 @@
+{
+ "id": "absurde-gesetze",
+ "name": "Das ist wirklich verboten (Arbeitstitel)",
+ "status": "Profil angelegt – Probevideo offen",
+ "nische": "Echte, absurde Gesetze/Urteile in Deutschland: was verboten ist, warum, was es kostet",
+ "zielgruppe": "18–40, DE, Neugier/Kommentar-Diskussion",
+ "ton": "trocken-sarkastisch, wie ein genervter Anwalt, wenig Kraftausdrücke ('Bruder' ok), Paragraph wird genannt, KEINE Rechtsberatung",
+ "aufbau": [
+  "Hook: 'In Deutschland kannst du X € Strafe zahlen, wenn du …'",
+  "Situation zeigen (Alltag)",
+  "Der Paragraph (als Etikett, Gesetz + §)",
+  "Warum gibt's das? (echter Grund)",
+  "Was kostet es wirklich (Bußgeldkatalog/Urteil)",
+  "Krassester echter Fall",
+  "Plotwist/Pointe"
+ ],
+ "laenge_s": [
+  45,
+  60
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "day",
+  "farben": "Behörden-Grau + rote Etiketten, Stempel-Animationen",
+  "etiketten": true,
+  "extra": "§-Etikett, Richterhammer, Bußgeldbescheid-Zettel"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Marcus/Julian)",
+  "voice_id": null,
+  "tempo": 1.1,
+  "tight": true
+ },
+ "quellen_pflicht": "Gesetzestext (gesetze-im-internet.de), Bußgeldkatalog, Urteil mit Aktenzeichen",
+ "recht": "Keine Rechtsberatung, Stand-Datum nennen, keine echten Privatpersonen zeigen",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "windsor.ai",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

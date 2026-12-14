@@ -1,0 +1,55 @@
+{
+ "id": "wie-gemacht",
+ "name": "Wie wird das gemacht? (Arbeitstitel)",
+ "status": "Profil angelegt – Probevideo offen",
+ "nische": "Herstellung von Alltagsdingen Schritt für Schritt als 3D-Fabrik (Gummibärchen, Klopapier, Kronkorken, Bleistift …)",
+ "zielgruppe": "breit 12–50, DE (später EN-Version leicht möglich)",
+ "ton": "staunend, locker, ein Gag pro Schritt, kaum Kraftausdrücke",
+ "aufbau": [
+  "Hook: 'Pro Tag macht eine Fabrik X Stück von …'",
+  "Rohstoff",
+  "Schritt 1–5 als Förderband-Fahrt",
+  "überraschendes Detail",
+  "Zahl zum Schluss",
+  "Pointe"
+ ],
+ "laenge_s": [
+  45,
+  60
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "indoor/Fabrikhalle",
+  "farben": "saubere Industrie-Farben, Förderband, Maschinen",
+  "etiketten": true,
+  "extra": "durchgehende Kamerafahrt entlang der Produktionslinie"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Caspian/Max)",
+  "voice_id": null,
+  "tempo": 1.1,
+  "tight": true
+ },
+ "quellen_pflicht": "Herstellerangaben, Fachartikel, 'Sendung mit der Maus'-artige Quellen nur als Hinweis",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "windsor.ai",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

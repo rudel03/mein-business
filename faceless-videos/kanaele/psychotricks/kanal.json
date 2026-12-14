@@ -1,0 +1,56 @@
+{
+ "id": "psychotricks",
+ "name": "So wirst du ausgetrickst (Arbeitstitel)",
+ "status": "Profil angelegt – Probevideo offen",
+ "nische": "Psychologie-Tricks im Alltag: Supermarkt, Apps, Casino, Werbung, Preise – und wie man sich wehrt",
+ "zielgruppe": "18–40, DE, hohe Speicherrate",
+ "ton": "ruhig, leicht verschwörerisch, 'ich verrat dir was', wenig Kraftausdrücke",
+ "aufbau": [
+  "Hook: 'Dein Supermarkt will, dass du …'",
+  "Situation zeigen",
+  "Der Trick + Name des Effekts (Etikett)",
+  "Studie/Zahl",
+  "Wie du dich wehrst (Mehrwert)",
+  "Pointe"
+ ],
+ "laenge_s": [
+  45,
+  60
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "indoor/night",
+  "farben": "dunkler, Spotlights, Neon-Akzente",
+  "etiketten": true,
+  "extra": "Röntgen-/Aufdeck-Effekt, Puppenfäden"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Julian/Sterling – ruhig, tief)",
+  "voice_id": null,
+  "tempo": 1.08,
+  "tight": true
+ },
+ "quellen_pflicht": "Studie oder Fachbuch pro Effekt, keine Pseudo-Psychologie",
+ "recht": "Keine echten Händler/Marken nennen oder zeigen (UWG/Markenrecht)",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "windsor.ai",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

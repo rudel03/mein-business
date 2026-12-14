@@ -9,6 +9,12 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Kurzfassung: unterschätztes Geschäftsmodell · Umgangssprache + Kraftausdrücke („verfickt“, „scheiß“, „geil“, „Digga“, „Bruder“) in fast jeder Zeile · für Dumme erklärt mit Rechnung zum Mitrechnen (Menge × Zeit × Preis, Lohn dagegen, was bleibt) · „warum macht das nicht jeder?“-Detail + „fettester Trick“ · Pro-Tipp · richtig absurder Plotwist mit trockener Pointe · 12–14 Zeilen, 70–80 s.
 - Technik: eigene Three.js-Low-Poly-Engine (0 Credits) + Stimme ElevenLabs **„Orion“** über Higgsfield (`ed69c516-92d2-4b30-a967-617737a342e5`, `voice: {tempo: 1.15, tight: true}`, ≈ 6 Credits/Video) + 1-Wort-Untertitel + Etiketten für jede Zahl.
 
+## 🏭 Fabrik für mehrere Kanäle (seit 14.12.2026)
+- Struktur + Ablauf + Posting-Befunde: **`kanaele/README.md`**. Je Kanal `kanaele/<id>/kanal.json` + `themen.md`.
+- Inhaber-Entscheidungen 14.12.: Kanäle geschaeftsmodelle (aktiv), absurde-gesetze, wie-gemacht, tier-fakten, psychotricks, rap-woertlich · **Freigabe vor jedem Post** (erste 2–3 Wochen) · Posten über **Windsor.ai** (TikTok dort aber nur von verifizierten Domains → vorerst manuell).
+- Stimmtests 14.12. (Akzent-Check, match/Sicherheit): Marcus 0.97/0.95, Julian 0.95/0.94, Max 0.97/0.93, Caspian 0.89 (verschluckt „Zuckersirup“), Zoe 0.90/0.95, Skye 0.90/0.94, Sterling 1.00/0.97, Gideon 1.00/0.97, Andre 1.00/0.94, Knox 0.90 („Broder“). Datei für den Inhaber: `kanaele/_stimmtests/stimmproben-alle-kanaele.mp3`.
+- Higgsfield-Credits 14.12.: 159,6 (≈ 26 Videos à 6 Credits).
+
 ## 🆕 Feedback 27.11.2026 (gilt ab Video 014)
 - **Kein Text oben/unten im Bild:** keine Serien-Zeile (`series`) und keine Quellen-Zeile (`source`) mehr in video.json. Quellen gehören in `skript.md` / Post-Beschreibung.
 - **Untertitel im unteren Drittel** (Style `Word`, Alignment 2, `caption_margin` 540 px vom unteren Rand, Größe 110) statt Bildmitte.
