@@ -15,6 +15,17 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Stimmtests 14.12. (Akzent-Check, match/Sicherheit): Marcus 0.97/0.95, Julian 0.95/0.94, Max 0.97/0.93, Caspian 0.89 (verschluckt „Zuckersirup“), Zoe 0.90/0.95, Skye 0.90/0.94, Sterling 1.00/0.97, Gideon 1.00/0.97, Andre 1.00/0.94, Knox 0.90 („Broder“). Datei für den Inhaber: `kanaele/_stimmtests/stimmproben-alle-kanaele.mp3`.
 - Higgsfield-Credits 14.12.: 159,6 (≈ 26 Videos à 6 Credits).
 
+## 🔬 Tiefenrecherche 15.12.2026 – Entscheidungen
+- Bericht: `reports/Kurzvideo Copywriting und Branche.md`, Notizen `research_notes/…`. Regelwerk übernommen in `COPYWRITING.md` §9–12.
+- **YouTube ab 01.02.2027 (offiziell bestätigt, blog.youtube):** Shorts-Werbegeld nur bei ≥ 10 Mio. qualifizierten Shorts-Aufrufen in 90 Tagen **pro Kanal**; Neuaufnahme ins Partnerprogramm 8.000 Std. oder 20 Mio. Shorts-Aufrufe. → Auf YouTube wenige gebündelte Kanäle statt viele kleine; Shorts-Werbegeld bis dahin mit 0 planen. Einnahmen eher über Marken-Deals, Affiliate, eigene Produkte.
+- **TikTok Creator Rewards:** nur Videos > 1 Minute, ab 10.000 Follower. → Kanäle, die TikTok-Geld wollen: 61–75 s.
+- **EU AI Act Art. 50 seit 02.08.2026:** KI-Schalter der Plattform immer setzen; bei Wahre Storys sichtbarer Hinweis in den ersten Sekunden. Stilisiertes 3D = in der Regel kein Deepfake.
+- **Loop vs. Pointe:** Geschäftsmodelle + Wahre Storys enden auf Pointe; Wie gemacht, Rätsel, Tier-Fakten im Loop.
+- Belegt: Neugier = umgekehrtes U (mittleres Vorwissen), Teilantwort öffnet nächste Frage, Überraschung, Du-Bezug, Geschichten, hohe Erregung → Teilen. Mythen: 8-Sekunden-Goldfisch, Zeigarnik als Gedächtniseffekt, „Dopamin pro Swipe“, „85 % ohne Ton“.
+- Offen (Anwalt/Folgerecherche): Persönlichkeitsrechte bei wahren Fällen, JMStV, Musikrechte/GEMA, Impressum je Kanal.
+- Neuer Kanal **motivation** (15.12.): Profil `kanaele/motivation/`.
+- Referenzvideos: Skill `referenz-video` (Ablauf), `pipeline/analyse_struktur.py` (Info/Frage-Kette Satz für Satz, offene Schleifen, Re-Hooks) → `wissen/hook-bibliothek.md`, `wissen/referenz-log.md`, `kanaele/<id>/lernen.md`.
+
 ## ✍️ Copywriting = wichtigster Hebel (Inhaber, 15.12.2026)
 - Regelwerk **`COPYWRITING.md`** (Hook = Bild + Satz + Etikett, Hook-Formeln je Kanal, 12 Retention-Werkzeuge, Aufbau je Länge, Verbote, Hook-Wertung, Lernen aus Zahlen). Gilt für ALLE Kanäle.
 - Prüfung vor jeder Vertonung: `python3 -I pipeline/skript_check.py <video.json|skript.txt>` → Regel-Ampel + **3 Gemini-Testzuschauer** (16-jähriger Schüler, 24-jährige Studentin, 34-jähriger skeptischer Handwerker), Hook-Note Ø, Abbruchstelle, bessere Hooks. Testzuschauer kennen unsere Pflicht-Elemente + Rechtsregeln. Ziel Ø ≥ 7/10.

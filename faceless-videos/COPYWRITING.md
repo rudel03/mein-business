@@ -2,6 +2,7 @@
 
 Ziel: **In der ersten Sekunde abholen, bis zur letzten halten, am Ende nochmal schauen lassen.**
 Gilt für jeden Kanal. Kanal-eigener Ton steht in `kanaele/<id>/kanal.json`. Ablauf und Prüfung unten.
+**Tiefenrecherche (15.12.2026):** `reports/Kurzvideo Copywriting und Branche.md` (+ Notizen in `research_notes/`). Belegstärke in Abschnitt 9–11: (B) belegt, (P) Praxis/unbelegt, (A) eigene Ableitung.
 Quellen: Skills `ad-creative/references/hook-system.md`, `social/references/short-form-video.md`, `copywriting/references/ai-tells.md`, `marketing-psychology`; YouTube Studio „Angesehen vs. weggewischt“; eigene Analyse der Referenz „Stau aus dem Nichts“.
 Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht belegt** → wir verlassen uns auf eigene Messwerte (YouTube Studio / Windsor).
 
@@ -87,3 +88,105 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - Je Video in `kanaele/<id>/lernen.md` festhalten: Hook-Formel, Hook-Satz, **„Angesehen vs. weggewischt“**, **durchschnittlich angesehen (%)**, Abbruchstelle laut Zuschauerbindungs-Kurve, Kommentare/Shares.
 - Auslesen über YouTube Studio bzw. Windsor (YouTube-Connector: Zuschauerbindung, Shorts vs. normal).
 - Alle 10 Videos: welche Hook-Formeln gewinnen → häufiger nutzen; Stellen mit Abbrüchen → Muster in Abschnitt 5 aufnehmen.
+
+---
+
+## 9. Skript-Checkliste (vor jeder Vertonung, zusätzlich zu `skript_check.py`)
+
+**Hook (Sekunde 0–3)**
+- [ ] Bild zeigt etwas Unerwartetes, *bevor* ein Wort fällt; Text 3–5 Wörter; Stimme 1–2 Sätze; alle drei ergänzen sich, keiner wiederholt den anderen. (P)
+- [ ] Thema ist alltagsnah (mittleres Vorwissen), die Frage ist konkret und einlösbar, nicht „Du wirst nicht glauben …“. (B: umgekehrtes U)
+- [ ] Das konkreteste Wort (Zahl, Ort, Gegenstand) steht im ersten Satz. (P)
+- [ ] Der Hook ist wahr und wird im Video eingelöst. Test: Würde ein skeptischer Zuschauer nach dem Ende „stimmt“ sagen? (B: Clickbait schadet der Quelle)
+- [ ] Keine Begrüßung, kein „Heute geht es um“, kein Ende-Teaser. (P + Inhaber)
+
+**Kette (Mittelteil)**
+- [ ] Zwischen jedem Beat steht „aber“ oder „deshalb“, nie „und dann“. Laut vorlesen: Klingt es wie eine Aufzählung, umbauen. (P, gut dokumentiert)
+- [ ] Jeder Satz liefert genau eine Information (Zahl, Aha oder Lacher) und lässt eine Frage offen. (A aus B: Teilantwort steigert Neugier)
+- [ ] Höchstens eine Zahl pro Satz, Zahlen nach Fallhöhe steigern. (A)
+- [ ] Alle 8–15 s ein Re-Hook-Satz („Das war aber nicht das Problem.“, „Merk dir die Zahl.“), gleichzeitig mit Bild- oder Tonbruch. (P, Startwert, an Kurven nachjustieren)
+- [ ] Mindestens eine Überraschung, die der Erwartung widerspricht (Vorhersagefehler). (B)
+- [ ] Die Hauptfrage aus dem Hook wird als letzte geschlossen, alle Nebenfragen vorher. (P)
+- [ ] Was hängen bleiben soll (Rechnung, Pro-Tipp), steht *vor* der Auflösung, nicht danach. (B: Gruber 2014)
+- [ ] Kein Satz beschreibt, was das Bild schon zeigt. Lösch-Test: Bricht die Geschichte ohne den Satz nicht, bleibt er gestrichen. (A)
+
+**Ende**
+- [ ] Der Payoff kommt im letzten Viertel und ist stärker als die Mitte. (A aus B)
+- [ ] Kein Abo-Aufruf, kein „Danke fürs Zuschauen“, keine ausklingende Musik vor dem letzten Wort; CTA in Caption oder angepinntem Kommentar. (P + Inhaber)
+- [ ] Pointe *oder* Loop, je nach Kanal (siehe Abschnitt 10). Nie beides halb.
+- [ ] Kein „Teil 2 folgt“, außer Teil 2 ist schon produziert. (B: Ovsiankina, Vertrauen)
+
+**Sprechtext für die KI-Stimme**
+- [ ] Ein Gedanke pro Satz, etwa 5–12 Wörter; lieber zwei Sätze als ein Komma. (A + Projekterfahrung)
+- [ ] Zahlen, Einheiten und Symbole ausgeschrieben („zweiundvierzig Euro“, keine „€“, „%“, „ca.“, „z. B.“, „bzw.“, „/“). Untertitel dürfen Ziffern zeigen. (B: ElevenLabs)
+- [ ] Das betonte Wort steht am Satzende („Für einen Tag.“); Großbuchstaben nur testweise. (B: ElevenLabs + A)
+- [ ] Rückfragen mit echtem Fragezeichen („Und das Krasseste?“). (B: ElevenLabs)
+- [ ] Fremdwörter, Marken, Abkürzungen und Problemwörter („Bruder“, „Hüpfburg“) nicht ans Zeilenende; Akzent-Check nach der Vertonung. (Projekterfahrung)
+- [ ] Keine Break-Tags, Stimm-Rezept nicht ändern. Pausen nur über den Text steuern. (B: v3/v4 + Inhaber-Regel)
+
+**Recht und Ehrlichkeit**
+- [ ] Jede Zahl und jeder Fakt hat eine Quelle in `skript.md`. (B: Flüssigkeit macht auch Falsches glaubhaft)
+- [ ] Keine Einkommensversprechen, keine Heil- oder Gesundheitsversprechen, keine erfundenen „90 % wissen das nicht“. (UWG/HWG)
+- [ ] Nichts Realistisches über echte Personen, Firmen oder Ereignisse; falls doch: KI-Hinweis ab Sekunde 1 plus Plattform-Label. (Art. 50 KI-VO)
+- [ ] Keine Logos oder Markenprodukte, kein Spott über reale Opfer oder Gruppen. (§ 185 StGB, gutartige Verletzung)
+
+## 10. Kanal-Checklisten
+
+**Geschäftsmodelle (Jugendsprache, 16–30)**
+- [ ] Paradox-Hook mit starkem Bild, als Frage formuliert („Warum …?“). Bestes bisheriges Ergebnis.
+- [ ] Umgangssprache wie Gaming- und Comedy-Creator; Jugendwörter höchstens einmal und ironisch; „Digga“ maximal einmal.
+- [ ] Rechnung mit Humor verpackt: Finanzen interessiert Jugendliche wenig (9–17 %), Comedy viele (~50 %).
+- [ ] Ehrliche Kosten bleiben drin, nur schneller und witziger.
+- [ ] Ende: trockene Pointe, kein Loop. Plotwist im Nachhinein plausibel.
+- [ ] Keine Persona als „Finanzexperte“, keine Anlagetipps (YouTube-Regel).
+- [ ] Share-Auslöser: absurde Zahl oder „das ist dein Job“-Moment.
+
+**Wie gemacht (Fabrik/Herstellung, breit)**
+- [ ] Hook: Endprodukt oder unmöglicher Moment zuerst, dann „aber so fängt es an“.
+- [ ] Jeder Produktionsschritt mit genau einer belegten Zahl; ein „das wusstest du nicht“-Schritt (Ausschuss, Geheimtrick) als Re-Hook.
+- [ ] Nüchtern, ohne Kraftausdrücke und ohne Jugendsprache (auch 40+).
+- [ ] Ende: Loop zurück ins Anfangsbild (der letzte Satz führt in den ersten).
+- [ ] Keine echten Markenfabriken realistisch nachbauen (Logo, Deepfake-Risiko).
+
+**Wahre Storys (Thriller, 16–40)**
+- [ ] Nur wahre, belegte Fälle mit Quellenliste; Nachstellungen sichtbar als solche („nachgestellt“).
+- [ ] Hook mitten im Geschehen mit Ort, Uhrzeit und einer Figur (Transportation).
+- [ ] Struktur: Entdeckung, „drei Tage vorher“, Plan (deshalb), Komplikation (aber), zweite Komplikation (aber), Wendung, trockene Schlusszeile.
+- [ ] A/B-Test: Ausgang im Hook verraten („gefasst wegen eines Kassenbons“) gegen Zurückhalten.
+- [ ] Kein Humor über Opfer, keine drastischen Gewaltbilder, Opfernamen nur nach Rechtsprüfung.
+- [ ] Ende: Pointe oder offene Frage aus dem Fall, kein Loop.
+
+**Rätsel (familienfreundlich, 12–45)**
+- [ ] Hook: Herausforderung mit Zeitlimit („Du hast drei Sekunden“), keine unbelegte „nur 1 von 10“-Zahl.
+- [ ] Denkpause mit sichtbarem Countdown; der Kommentar-Auslöser liegt genau hier („Welche hattest du?“).
+- [ ] Die häufige falsche Antwort zuerst auflösen, dann die richtige und das Warum (mittlere Sicherheit = höchste Neugier).
+- [ ] Ohne Kraftausdrücke.
+- [ ] Ende: Loop eignet sich gut (Rätselbild wieder zeigen, Rewatch zum Nachprüfen).
+
+**Psychotricks (18–40)**
+- [ ] Hook als Selbsttest, den der Zuschauer sofort mitmacht (Stroop, optische Täuschung).
+- [ ] Auflösung „Du hast gerade …“, dann Name des Effekts plus Studie mit Quelle in der Beschreibung.
+- [ ] Nur belastbare Effekte; ausdrücklich **nicht** Zeigarnik als Fakt, nicht „8-Sekunden-Goldfisch“, nicht „Dopamin-Sucht pro Swipe“. Strittiges als strittig sagen (Verlustaversion „im Schnitt etwa doppelt“).
+- [ ] Keine Heil- oder Therapieversprechen, keine Manipulationsanleitungen gegen andere.
+- [ ] Ein Video *über* einen Mythos (Goldfisch, Zeigarnik) ist ein starkes, wahres Thema.
+- [ ] Ende: Alltagsanwendung als Pointe; Save-Auslöser durch Nutzwert.
+
+**Tier-Fakten (familienfreundlich, 10–40)**
+- [ ] Hook: Fakt mit eingebautem „aber“; der stärkste Fakt wird angeteasert, der zweitstärkste kommt zuerst, der stärkste zuletzt.
+- [ ] Fakten per „aber“ verketten statt „Fakt Nummer 3“.
+- [ ] Präzise statt reißerisch (Turritopsis ist „biologisch potenziell unsterblich“, nicht „unsterblich“).
+- [ ] Kindgerecht, ohne Kraftausdrücke, aber nicht kindisch; Staunen als Share-Treiber.
+- [ ] Ende: Loop oder letzter Staunen-Fakt.
+
+## 11. Messen statt glauben
+- [ ] Pro Video in `kanaele/<id>/lernen.md`: YT Viewed vs. swiped plus Engaged views, IG Skip Rate plus Sends pro Reichweite, TikTok-Kurve bei 3 s plus „komplett gesehen“, Anteil Nicht-Follower und Suche.
+- [ ] Vergleich nur mit dem eigenen Kanal-Median und nur bei ähnlicher Länge.
+- [ ] Testzuschauer-Noten (Gemini) sind ein Filter, kein Urteil; echte Kurven entscheiden.
+- [ ] Hook-Varianten ab 1.000 Followern über Trial Reels testen; ein schwaches Short nie löschen und neu hochladen.
+
+## 12. Motivation (eigene Ableitung, Recherche ausstehend)
+- [ ] Hook = konkrete Szene/Gefühl, kein Kalenderspruch („Es ist 5:40 Uhr. Alle schlafen. Du nicht.“).
+- [ ] Eine kleine, wahre Geschichte oder ein belegter Fakt als Rückgrat (keine erfundenen Studien, keine Zitate falsch zuordnen – Zitate mit Quelle prüfen).
+- [ ] Aber/deshalb-Kette auch hier: Rückschlag → aber → kleine Handlung → deshalb → Ergebnis.
+- [ ] Keine Heil-/Therapieversprechen, kein „Depression heilen“, keine Erfolgsgarantien (UWG/HWG).
+- [ ] Ende: ein Satz, den man teilen will („Schick das jemandem, der gerade aufgeben will.“) – Share-Auslöser.
