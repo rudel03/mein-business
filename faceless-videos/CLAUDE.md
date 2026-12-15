@@ -52,6 +52,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 ## 🎬 Referenzvideos analysieren (seit 15.12.2026)
 - `pipeline/referenz.sh <video> <kanal-id>` → Ton/Text + Bewegung über jedes Bild (optischer Fluss, BPM, Übergänge) + **Gemini schaut das Video** → `kanaele/<kanal>/referenzen/<nr>/`. Uploads des Inhabers liegen unter `~/.claude/uploads/<sitzung>/`.
 - Gemini: Schlüssel für generativelanguage.googleapis.com im Netzwerk-Proxy der Default-Umgebung (OpenAI-kompatibler Zugang mit Bearer; der native Zugang lehnt Bearer ab). `gemini-pro-latest` → 429 im Gratis-Kontingent, Flash funktioniert.
+- Referenz `_allgemein/01` (15.12., „Tag 1 von 30“, Skript-Regeln): übernommen → `COPYWRITING.md` §16 (Hook ≤ 10 Wörter, keine Zeile > 7 s ohne neue Info, **Kommentar-Frage in Beschreibung + angepinntem Kommentar bei jedem Post**). Details `kanaele/_allgemein/referenzen/01/ZUSAMMENFASSUNG.md`.
 - Erkenntnis Stau-Vorlage: harte Schnitte statt Wischer, Pop/Whoosh-Soundeffekte auf jeder Einblendung, LoFi-Musik als Rhythmus, elastisches Pop-In, Loop am Ende.
 
 ## 🆕 Feedback 15.12.2026 zu 015 Fotobox (gilt ab sofort)

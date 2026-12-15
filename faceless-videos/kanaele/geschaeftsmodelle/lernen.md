@@ -14,3 +14,4 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - ⚠️ vermeiden: Statische Erklärungen ohne animierte Demonstration von Ursache-Wirkung-Ketten (die Tacho-Labels und Farbwechsel machten die Physik erst verständlich).
 - ⚠️ vermeiden: Reine Frustration ohne Handlungsfähigkeit zurücklassen (die Lösungs-Sektion ab 0:50 gibt dem Zuschauer die Kontrolle zurück).
 - ⚠️ vermeiden: Zu langes Verweilen auf einer einzigen Kameraeinstellung (hier: ständiger Wechsel zwischen Makro-Highway, Auto-Perspektive, Stadion, Kreisbahn und Sofa).
+

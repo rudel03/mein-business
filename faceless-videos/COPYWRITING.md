@@ -210,3 +210,12 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - **Satz 2 ist kein Vorstellungssatz** („X, Bruder. Klingt langweilig …“ gestrichen), sondern ein zweiter Hook mit offener Schleife.
 - **Wortwechsel zwischen Videos (Inhaber 15.12.):** nicht jedes Video mit „Digga“ starten, nicht immer „Bruder“/„Pro-Tipp“/„Jetzt rechnen wir mal“/„Und das Krasseste“. Synonym-Pool: Rechnung („Kurz Taschenrechner raus“, „Mathe, aber in geil“, „Rechnen wir's durch“, „Und jetzt Mathe“) · Kosten („Haken an der Sache“, „Die Schattenseite“, „Klingt nach Gelddruckmaschine? Abwarten“) · Kontrast („Jetzt wird's frech“, „Jetzt kommt der Teil, der dich aufregt“) · Extras („Zuschlags-Hölle“, „Extra-Liste“, „Upgrades“) · Trick („Sein eigentlicher Goldesel“) · Tipp („Damit du nicht abgezockt wirst“, „Spar-Hack“, „Kleiner Steuer-Hack“, „Wenn du schlau bist“) · Plotwist („Und dann eskaliert's“, „Bis eines Tages“, „Und irgendwann übertreibt er's“) · Anrede (Alter, Junge, Kollege, mein Freund).
 - Kraftausdruck in praktisch JEDEM Satz („verfickt“, „scheiß“, „sau-“, „geil“).
+
+## 16. Aus Referenz `_allgemein/01` („Tag 1 von 30“, 15.12.2026)
+- **Erster Satz ≤ 10 Wörter** (Hook in den ersten 2 s). Längere Hooks in zwei Sätze teilen.
+- **Keine Zeile > 7 s ohne neue Info** (Zahl, Wendung, Bild). Längere Zeilen teilen oder mit Etikett/Bildwechsel brechen.
+- **Bildwechsel ≈ jede Sekunde**, auch ohne Schnitt (Etikett poppt, Zoom, Objekt erscheint) – bestätigt durch 2 Referenzen (Stau + diese).
+- **Kommentar-Frage gehört in Beschreibung + angepinnten Kommentar**, nicht ins Video (Pointe bleibt letztes Wort). Offene Erlebnis-Frage statt Ja/Nein: „Hast du dich schon mal ausgesperrt? Was hast du gezahlt?“
+- **„Speichern“-Grund** nur bei echtem Nutzwert, in der Beschreibung („Speicher dir das für den Notfall“).
+- Skript-Entwurf: unsichere Aussagen mit `[PRÜFEN]` markieren, erst mit Quelle vertonen.
+- Hypothese (nicht bestätigt): Serien-Zählung „Teil X von Y“ gesprochen im Hook als Folge-Auslöser für mehrteilige Kanäle.
