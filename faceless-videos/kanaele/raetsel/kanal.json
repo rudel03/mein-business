@@ -1,0 +1,65 @@
+{
+ "id": "raetsel",
+ "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
+ "status": "Profil angelegt – Probevideo offen",
+ "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
+ "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
+ "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
+ "aufbau": [
+  "Hook: Rätsel sofort zeigen + Herausforderung ('Die meisten liegen hier falsch')",
+  "Rätsel klar erklärt (Bild + Text)",
+  "Countdown 5–10 s mit Tick-Sound (Zuschauer pausieren/kommentieren)",
+  "Aufforderung: 'Schreib deine Antwort in die Kommentare'",
+  "Auflösung mit Animation (warum, Schritt für Schritt)",
+  "Bonus-Frage oder 'Teil 2' als Loop"
+ ],
+ "laenge_s": [
+  25,
+  45
+ ],
+ "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
+ "formate": [
+  "Detektiv-Fall (Wer war's? – passt zum Thriller-Look)",
+  "Logikrätsel (Brücke, Lügner/Wahrsager, Fluss überqueren)",
+  "Bilderrätsel (finde den Fehler, 3D-Szene)",
+  "Denkfalle (Schläger und Ball, Seerosen)",
+  "Muster/Reihen",
+  "Licht/Schalter-, Waage-, Hut-Rätsel"
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "indoor/Spielshow-Studio oder Detektivbüro",
+  "farben": "kräftig, Spielshow-Licht, Countdown-Ring groß in der Mitte",
+  "etiketten": true,
+  "extra": "Countdown-Ring, Tick-Sound, rot/grün für falsch/richtig, Lupen-Zoom auf Hinweise"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test offen – lebhaft, z. B. Max oder Zoe)",
+  "voice_id": null,
+  "tempo": 1.12,
+  "tight": true
+ },
+ "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
+ "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "17:30"
+ ],
+ "videos_pro_woche": 4,
+ "ki_label": true,
+ "untertitel": "unteres Drittel; Rätseltext zusätzlich groß in der Bildmitte",
+ "text_oben_unten": false,
+ "akzent_check": true
+}
