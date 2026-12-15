@@ -1,0 +1,110 @@
+{
+  "scene": "schluesseldienst2",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "einsatz"
+      ],
+      "audio": "audio/01.mp3",
+      "text": "Digga, dieser Typ macht dir in zwei Minuten die Tür auf. Und macht damit verfickt viel Kohle."
+    },
+    {
+      "shot": "name",
+      "audio": "audio/02.mp3",
+      "text": "Schlüsseldienst, Bruder. Klingt scheiß langweilig, ist aber safe geil."
+    },
+    {
+      "shot": [
+        "silvester",
+        "schluessel"
+      ],
+      "audio": "audio/03.mp3",
+      "text": "Pass auf, ganz easy: Silvester, drei Uhr nachts, du kommst von der Party. Und dein scheiß Schlüssel liegt drinnen auf dem Tisch."
+    },
+    {
+      "shot": [
+        "anruf",
+        "preis"
+      ],
+      "audio": "audio/04.mp3",
+      "text": "Also rufst du den Typen an. Tagsüber sind laut Verbraucherzentrale so 100 Euro okay. Nachts bis 180. Für ne verfickte Tür, die nur zugefallen ist."
+    },
+    {
+      "shot": [
+        "nacht",
+        "stunden"
+      ],
+      "audio": "audio/05.mp3",
+      "text": "Jetzt rechnen wir mal. Sagen wir, acht Einsätze in der Silvesternacht, je 180 Euro. Macht 1.440 Euro. In einer verfickten Nacht."
+    },
+    {
+      "shot": [
+        "kosten",
+        "chef"
+      ],
+      "audio": "audio/06.mp3",
+      "text": "Aber ehrlich: Auto, Sprit, Werkzeug, teure Werbung für den Notdienst, und die Jungs wollen Nachtzuschlag. Der Rest gehört dem Chef."
+    },
+    {
+      "shot": [
+        "karte",
+        "minute"
+      ],
+      "audio": "audio/07.mp3",
+      "text": "Und das Krasseste: Ist die Tür nur zugezogen und nicht abgeschlossen, ist der Scheiß oft in ner Minute offen. Ohne Bohren."
+    },
+    {
+      "shot": "extras",
+      "audio": "audio/08.mp3",
+      "text": "Dann die Extras: Nachtzuschlag, extra. Wochenende, extra. Feiertag, extra. Alles scheiß extra."
+    },
+    {
+      "shot": "zylinder",
+      "audio": "audio/09.mp3",
+      "text": "Und der fetteste Trick: Muss er doch bohren, verkauft er dir direkt nen neuen Zylinder. Und baut ihn auch noch geil teuer ein."
+    },
+    {
+      "shot": "tipp",
+      "audio": "audio/10.mp3",
+      "text": "Pro-Tipp: Mach am Telefon nen Festpreis aus. Mit Anfahrt und Zuschlag. Und gib dem Nachbarn nen scheiß Ersatzschlüssel."
+    },
+    {
+      "shot": "tresor",
+      "audio": "audio/11.mp3",
+      "text": "Und jetzt das Beste: Er baut dir ein neues Schloss ein, das so verfickt sicher ist, dass nur noch er es aufkriegt."
+    },
+    {
+      "shot": "jedenabend",
+      "audio": "audio/12.mp3",
+      "text": "Jetzt steht er jeden Abend vor deiner Tür und fragt: Soll ich aufmachen? 180 Euro. Ist ja Nacht, Alter."
+    }
+  ],
+  "highlight": [
+    "verfickt",
+    "verfickte",
+    "verfickten",
+    "scheiß",
+    "Scheiß",
+    "geil",
+    "safe",
+    "Digga",
+    "Bruder",
+    "Alter",
+    "Kohle",
+    "extra",
+    "Euro",
+    "100",
+    "180",
+    "1.440",
+    "Silvester",
+    "Nachtzuschlag",
+    "Festpreis"
+  ],
+  "out": "../../ausgabe/017-schluesseldienst.mp4"
+}

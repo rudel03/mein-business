@@ -1,0 +1,110 @@
+{
+  "scene": "gluehwein",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "ansturm"
+      ],
+      "audio": "audio/01.mp3",
+      "text": "Digga, dieser Typ verkauft nur heißen Wein in ner Holzhütte. Und macht damit verfickt viel Kohle."
+    },
+    {
+      "shot": "name",
+      "audio": "audio/02.mp3",
+      "text": "Glühweinstand, Bruder. Klingt scheiß langweilig, ist aber safe geil."
+    },
+    {
+      "shot": [
+        "kalt",
+        "alle"
+      ],
+      "audio": "audio/03.mp3",
+      "text": "Pass auf, ganz easy: Es ist Dezember, scheiß kalt, du bist mit deinen Leuten auf dem Weihnachtsmarkt. Und alle wollen erstmal nen Glühwein."
+    },
+    {
+      "shot": [
+        "tasse",
+        "zimt"
+      ],
+      "audio": "audio/04.mp3",
+      "text": "Eine Tasse kostet dieses Jahr im Schnitt 4,60 Euro. Plus drei Euro Pfand. Für nen verfickten Becher warmen Wein mit Zimt."
+    },
+    {
+      "shot": [
+        "abend",
+        "wochen"
+      ],
+      "audio": "audio/05.mp3",
+      "text": "Jetzt rechnen wir mal. Sagen wir, zweihundert Tassen an einem Abend, je 4,60 Euro. Macht 920 Euro. An einem verfickten Abend. Und das wochenlang."
+    },
+    {
+      "shot": [
+        "einkauf",
+        "chef"
+      ],
+      "audio": "audio/06.mp3",
+      "text": "Aber ehrlich: Der Wein kostet, die scheiß Hütte kostet Standmiete, Strom kostet, und die Jungs am Topf kriegen mindestens 13,90 die Stunde. Der Rest gehört dem Chef."
+    },
+    {
+      "shot": [
+        "fuellen",
+        "topf"
+      ],
+      "audio": "audio/07.mp3",
+      "text": "Und das Krasseste: Gefüllt ist so ne Tasse in fünf Sekunden. Und keiner fragt, was im verfickten Topf eigentlich drin ist."
+    },
+    {
+      "shot": "extras",
+      "audio": "audio/08.mp3",
+      "text": "Dann die Extras: Schuss Rum, extra. Sahne drauf, extra. Kinderpunsch für die Kleinen, extra. Alles scheiß extra."
+    },
+    {
+      "shot": "pfand",
+      "audio": "audio/09.mp3",
+      "text": "Und der fetteste Trick: Jede Tasse, die einer mit nach Hause nimmt, ist mit drei Euro Pfand schon geil bezahlt."
+    },
+    {
+      "shot": "schrank",
+      "audio": "audio/10.mp3",
+      "text": "Pro-Tipp: Bring die Tasse zurück und hol dir deine drei Euro. Sonst stehen bei dir bald zwanzig scheiß Tassen im Schrank."
+    },
+    {
+      "shot": "einfrieren",
+      "audio": "audio/11.mp3",
+      "text": "Und jetzt das Beste: Den Glühwein, der im Januar übrig ist, kippt er nicht weg. Er friert den ganzen verfickten Topf ein."
+    },
+    {
+      "shot": "sommer",
+      "audio": "audio/12.mp3",
+      "text": "Und im Sommer verkauft er dir den gleichen scheiß Glühwein als Eis-Slush. Sechs Euro. Plus drei Euro Pfand, Alter."
+    }
+  ],
+  "highlight": [
+    "verfickt",
+    "verfickte",
+    "verfickten",
+    "scheiß",
+    "Scheiß",
+    "geil",
+    "safe",
+    "Digga",
+    "Bruder",
+    "Alter",
+    "Kohle",
+    "extra",
+    "Euro",
+    "4,60",
+    "920",
+    "13,90",
+    "Pfand",
+    "Slush",
+    "Glühwein"
+  ],
+  "out": "../../ausgabe/018-gluehwein.mp4"
+}
