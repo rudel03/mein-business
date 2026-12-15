@@ -12,6 +12,12 @@ Heruntergeladen am 15.12.2026 direkt von incompetech.com (offizielle Quelle). Be
 | monkeys-spinning-monkeys.mp3 | Monkeys Spinning Monkeys | 018 Glühwein |
 | fluffing-a-duck.mp3 | Fluffing a Duck | 019 Winterdienst |
 | investigations.mp3 | Investigations | 020 Schornsteinfeger |
+| hidden-agenda.mp3 | Hidden Agenda | 017 v3 |
+| quirky-dog.mp3 | Quirky Dog | 018 v3 |
+| carefree.mp3 | Carefree | 019 v3 |
+| hep-cats.mp3 | Hep Cats | 020 v3 |
+
+v3-Titel (15.12. spät, Inhaber: „die hörprobe ist gut“; Ersatz für den Wunsch-Sound „The Funny Bassoon“): mp3s nicht im Repository (.gitignore), neu laden: `curl -o <datei> "https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel mit %20>.mp3"`.
 
 Hinweis: Bekannte Trend-Songs (TikTok-Charts, Phonk-Hits) sind geschützt → nicht fest ins Video (Inhaber-Entscheidung 15.12.2026: nur freie Kult-Beats).
 Soundeffekte (Whoosh, Pop, Kasse, Boom, Atmo): Epidemic Sound über Higgsfield, Lizenz pro Video (je Video neu herunterladen, Dateien nicht committen; IDs in `video.json` → `sound_ids`).
