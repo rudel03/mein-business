@@ -12,3 +12,6 @@ essensplaner/app/shots/
 **/_tmp/
 faceless-videos/ausgabe/*.mp4
 !faceless-videos/ausgabe/005-umzug-v2.mp4
+# Referenzvideos (fremde Videos nur zur Analyse, nicht ins Repository); Analysen + Kontaktbögen bleiben
+faceless-videos/kanaele/*/referenzen/**/*.mp4
+faceless-videos/kanaele/*/referenzen/**/*.mov

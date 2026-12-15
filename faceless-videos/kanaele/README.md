@@ -34,3 +34,13 @@ Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige
 
 ## Recht (alle Kanäle)
 KI-Label · keine Logos/Marken · jede Zahl mit Quelle in `skript.md` (nicht im Bild) · keine echten Privatpersonen · Gesetze-Kanal: keine Rechtsberatung, Stand-Datum · Tier-Kanal: familienfreundlich, ohne Kraftausdrücke · Rap-Kanal: siehe `rap-woertlich/kanal.json` → `recht`.
+
+## 🎬 Stil aus Referenzvideos (seit 15.12.2026)
+Jeder Kanal hat `stil.md` (abgeleiteter Stil) und `referenzen/` (Analysen der Vorlagen).
+1. Inhaber schickt ein Referenzvideo als **Datei** in den Chat (mp4/mov) und schreibt dazu: **für welchen Kanal** + **was ihm daran gefällt**.
+2. Claude findet die Datei unter `~/.claude/uploads/<sitzung>/` und startet:
+   `python3 -I pipeline/analyse_referenz.py <video> kanaele/<kanal>/referenzen/<nr>/`
+   → `analyse.md` (Länge, Schnitte/min, Ø Einstellung, Wörter/min, Pausen, Hook, Lautheit, Transkript) + Kontaktbögen `hook_*.jpg`, `schnitte_*.jpg`, `raster_*.jpg`.
+3. Claude sieht sich die Kontaktbögen an, trägt den Stil in `stil.md` ein und baut ihn nach (Szenen, Kamera, Untertitel, Tempo, Ton).
+4. Probevideo → Inhaber gibt Feedback → `stil.md` wird fest.
+Regel: Stil übernehmen, **nie** Inhalt, Texte, Figuren, Logos, Musik oder Stimme der Vorlage. Fremde Videos werden nicht ins Repository übernommen (.gitignore).
