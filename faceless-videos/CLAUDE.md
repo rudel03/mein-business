@@ -37,6 +37,13 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Gemini: Schlüssel für generativelanguage.googleapis.com im Netzwerk-Proxy der Default-Umgebung (OpenAI-kompatibler Zugang mit Bearer; der native Zugang lehnt Bearer ab). `gemini-pro-latest` → 429 im Gratis-Kontingent, Flash funktioniert.
 - Erkenntnis Stau-Vorlage: harte Schnitte statt Wischer, Pop/Whoosh-Soundeffekte auf jeder Einblendung, LoFi-Musik als Rhythmus, elastisches Pop-In, Loop am Ende.
 
+## 🆕 Feedback 15.12.2026 zu 015 Fotobox (gilt ab sofort)
+- ❌ 015 Fotobox „nicht gut“: **Inhalt verwirrend**, Logik unglaubwürdig (warum macht Jürgen 80 Fotos? wer will Werbung auf Fotos?). Animation, Sprecher, Tempo, Schnitt = **sehr gut**, beibehalten.
+- **Kraftausdrücke wieder in fast JEDEM Satz** („verfickt“, „scheiß“ als Adjektiv vor fast allem), wie früher.
+- **Länge Pflicht: 60–75 s** (≈ 240 Wörter bei 12 Beats; Faustregel: fertige Länge ≈ 0,76 × Summe der Roh-Sprachdateien).
+- **Geschäft muss in einem Satz klar sein** und jeder Schritt logisch/realistisch; Absurdes nur im Plotwist. Keine konstruierten Running Gags, die erst erklärt werden müssen.
+- Postiz-Entwürfe 015 gelöscht. Instagram in Postiz ist laut Inhaber nicht mehr „Alexander Rudel“ (vor dem Posten Liste neu abrufen).
+
 ## 🆕 Feedback 27.11.2026 (gilt ab Video 014)
 - **Kein Text oben/unten im Bild:** keine Serien-Zeile (`series`) und keine Quellen-Zeile (`source`) mehr in video.json. Quellen gehören in `skript.md` / Post-Beschreibung.
 - **Untertitel im unteren Drittel** (Style `Word`, Alignment 2, `caption_margin` 540 px vom unteren Rand, Größe 110) statt Bildmitte.
@@ -44,7 +51,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - **Akzent-Check Pflicht:** nach dem Download `python3 -I pipeline/check_voice.py skripte/<nr>/video.json` → markierte Zeilen neu sprechen (gleiche Stimme/Einstellungen), mehrere Takes per Whisper vergleichen (`takes/`). Gefunden: „Bruder“ kam als englisches „Brooder“, „Hüpfburg“ als „Hübsburg“ → solche Wörter am Zeilenende/neben Bindestrich-Wörtern meiden.
 
 ## Stand (26.11.2026)
-- ✅ **015 Fotobox (Probevideo Business Bruder, 15.12.2026):** Running Gag Onkel Jürgen, Plotwist: Jürgen wird viral, will 50 %, der Typ arbeitet für ihn. 13 Einstellungen (`engine/scenes/fotobox.js`, neue Bausteine `face` (Mimik), cowboyHat, beer, fotobox, photoPrint, bride, fridge, roundTable, weddingHall). 46,8 s (kürzer als 60–70-s-Regel → bei Bedarf 2–3 Zeilen ergänzen). Akzent-Check ohne Befund. **Postiz: Entwürfe** für YouTube + TikTok (16.12., 17:00 Uhr), KI-Label gesetzt; Instagram-Verbindung „Alexander Rudel“ nicht benutzt. Wartet auf Freigabe.
+- ❌ **015 Fotobox (Probevideo, vom Inhaber abgelehnt, siehe Feedback 15.12.) Business Bruder, 15.12.2026):** Running Gag Onkel Jürgen, Plotwist: Jürgen wird viral, will 50 %, der Typ arbeitet für ihn. 13 Einstellungen (`engine/scenes/fotobox.js`, neue Bausteine `face` (Mimik), cowboyHat, beer, fotobox, photoPrint, bride, fridge, roundTable, weddingHall). 46,8 s (kürzer als 60–70-s-Regel → bei Bedarf 2–3 Zeilen ergänzen). Akzent-Check ohne Befund. **Postiz: Entwürfe** für YouTube + TikTok (16.12., 17:00 Uhr), KI-Label gesetzt; Instagram-Verbindung „Alexander Rudel“ nicht benutzt. Wartet auf Freigabe.
 - ✅ **Motivation: 6 Referenzen ausgewertet** (`kanaele/motivation/stil.md`): schwarz-weiße Strichmännchen, 1 Akzentfarbe, eine durchlaufende Animation ohne Schnitte, Kinetic Typography, 155–178 Wörter/min, These → Einwand abräumen → Kontrast → Beispiel → Antithese.
 - Nische: **Geschäftsmodelle, auf die keiner kommt**. Themen: `skripte/themen.md`.
 - ✅ 005-umzug-v2 = freigegeben (Referenz).
