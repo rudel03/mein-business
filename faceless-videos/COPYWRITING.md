@@ -203,3 +203,10 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - Das vom Inhaber als „perfekt“ freigegebene Umzug-Skript (005 v2) bekommt von den Gemini-Testzuschauern **3/10**. Die Noten sind also systematisch hart → **nur relativ nutzen** (Variante A vs. B, alt vs. neu) und für die konkrete Kritik pro Satz. Ziel: besser als die Vorversion, nicht „≥ 7“.
 - Testzuschauer wollen immer „max. 30 s“ → ignorieren, Länge folgt Kanalvorgabe (Business Bruder 60–70 s; TikTok-Vergütung nur > 1 min).
 - Gemini Gratis-Kontingent: ca. 20 Anfragen/Tag pro Modell → Ausweichkette pro, flash, 3-flash-preview, flash-lite (automatisch).
+
+## 15. Hook-Regeln nach Recherche 15.12.2026 (Details `wissen/hook-recherche-2026-12-15.md`)
+- (B) Die ersten 2–2,5 s tragen die halbe Wirkung (TikTok) → Kernaussage + Kernbild sofort, Etikett ab Bild 1.
+- (P) Kallaway-Hook: Kontext → „aber“ → Gegenwendung. (P) Ergebnis zuerst, Erklärung danach.
+- **Satz 2 ist kein Vorstellungssatz** („X, Bruder. Klingt langweilig …“ gestrichen), sondern ein zweiter Hook mit offener Schleife.
+- **Wortwechsel zwischen Videos (Inhaber 15.12.):** nicht jedes Video mit „Digga“ starten, nicht immer „Bruder“/„Pro-Tipp“/„Jetzt rechnen wir mal“/„Und das Krasseste“. Synonym-Pool: Rechnung („Kurz Taschenrechner raus“, „Mathe, aber in geil“, „Rechnen wir's durch“, „Und jetzt Mathe“) · Kosten („Haken an der Sache“, „Die Schattenseite“, „Klingt nach Gelddruckmaschine? Abwarten“) · Kontrast („Jetzt wird's frech“, „Jetzt kommt der Teil, der dich aufregt“) · Extras („Zuschlags-Hölle“, „Extra-Liste“, „Upgrades“) · Trick („Sein eigentlicher Goldesel“) · Tipp („Damit du nicht abgezockt wirst“, „Spar-Hack“, „Kleiner Steuer-Hack“, „Wenn du schlau bist“) · Plotwist („Und dann eskaliert's“, „Bis eines Tages“, „Und irgendwann übertreibt er's“) · Anrede (Alter, Junge, Kollege, mein Freund).
+- Kraftausdruck in praktisch JEDEM Satz („verfickt“, „scheiß“, „sau-“, „geil“).

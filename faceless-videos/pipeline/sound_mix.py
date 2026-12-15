@@ -77,9 +77,12 @@ def build(cfg, P, tmp, total, cut_times, words, narr, beat_starts=()):
             if 1 <= bi <= len(beat_starts):
                 place(sfx, bm, beat_starts[bi - 1] - 0.05, 1.0)
     if cfg.get("whoosh"):
-        wh = clip("whoosh")
+        wh = clip("whoosh")  # auf den lautesten Moment zuschneiden (≈ 0,35 s davor, 0,45 s danach), Spitze genau auf den Schnitt
+        env = np.convolve(np.abs(wh).max(axis=1), np.ones(480) / 480, mode="same"); pk = int(np.argmax(env))
+        a, b = max(0, pk - int(0.35 * SR)), min(len(wh), pk + int(0.45 * SR)); wh = wh[a:b].copy()
+        f = min(len(wh) // 3, int(0.12 * SR)); wh[:f] *= np.linspace(0, 1, f)[:, None]; wh[-f:] *= np.linspace(1, 0, f)[:, None]
         for t in cut_times[1:]:
-            place(sfx, wh, t - 0.12, 1.0)
+            place(sfx, wh, t - (pk - a) / SR, 1.0)
     if cfg.get("pop"):
         p, last = clip("pop"), -9
         for t, w, hl in words:

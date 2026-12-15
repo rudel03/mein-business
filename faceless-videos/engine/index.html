@@ -10,6 +10,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { setupWorld } from './world.js';
+import { animatePeople } from './detail.js';
 
 // Abschluss-Look: Vignette + leichte Farbwärme + feines Korn (wirkt hochwertiger, weniger "Computer")
 const GradeShader = {
@@ -72,6 +73,7 @@ window.frame = (t) => {
     scene = new THREE.Scene(); ctx = {};
     setupWorld(scene, R, { sky: (mod.sky || {})[s.name] || 'sunset' });
     mod.shots[s.name].setup(scene, ctx);
+    animatePeople(scene); // Blinzeln + Atmen für alle Figuren
     if (renderPass) renderPass.scene = scene;
     cur = i;
   }

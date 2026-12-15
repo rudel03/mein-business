@@ -129,7 +129,11 @@ export function person({ shirt = C.hoodie, pants = C.pants, skin = C.skin, cap =
   const torso = at(box(0.62, 0.72, 0.36, shirt), 0, 0.38, 0); hip.add(torso);
   const head = new THREE.Group(); head.position.y = 0.98; hip.add(head);
   const skull = new THREE.Mesh(new THREE.SphereGeometry(0.27, 18, 14), new THREE.MeshLambertMaterial({ color: skin })); skull.castShadow = true; skull.position.y = 0.12; head.add(skull);
-  for (const x of [-0.09, 0.09]) head.add(at(box(0.05, 0.08, 0.02, 0x111111), x, 0.16, 0.255));
+  const eyes = []; // Augen mit Weiß, Pupille, Glanzpunkt (blinzeln über detail.animatePeople)
+  for (const x of [-0.09, 0.09]) { const e = new THREE.Group(); e.position.set(x, 0.155, 0.245); const wh = new THREE.Mesh(new THREE.SphereGeometry(0.052, 12, 8), M(0xffffff)); wh.scale.z = 0.55; e.add(wh);
+    const pu = new THREE.Mesh(new THREE.SphereGeometry(0.03, 10, 6), M(0x1a1410)); pu.position.z = 0.022; pu.scale.z = 0.6; e.add(pu); const hl = new THREE.Mesh(new THREE.SphereGeometry(0.009, 6, 4), new THREE.MeshBasicMaterial({ color: 0xffffff })); hl.position.set(0.01, 0.012, 0.042); e.add(hl); head.add(e); eyes.push(e); }
+  const nose = new THREE.Mesh(new THREE.SphereGeometry(0.045, 8, 6), new THREE.MeshLambertMaterial({ color: skin })); nose.scale.set(0.8, 1, 0.9); nose.position.set(0, 0.085, 0.265); head.add(nose);
+  for (const x of [-0.27, 0.27]) { const ear = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshLambertMaterial({ color: skin })); ear.scale.set(0.5, 1, 0.8); ear.position.set(x, 0.12, 0); head.add(ear); }
   const mouth = at(box(0.11, 0.025, 0.02, 0x7a3b2a), 0, 0.03, 0.25); head.add(mouth);
   if (hat === 'cap') {
     head.add(at(cyl(0.28, 0.29, 0.16, cap, 10), 0, 0.3, 0));
@@ -141,6 +145,9 @@ export function person({ shirt = C.hoodie, pants = C.pants, skin = C.skin, cap =
   } else {
     head.add(at(ball(0.28, hair, 1), 0, 0.2, -0.04));
   }
+  hip.add(at(cyl(0.1, 0.11, 0.16, skin, 10), 0, 0.8, 0)); // Hals
+  torso.add(at(box(0.4, 0.06, 0.38, shirt), 0, 0.35, 0)); // Kragen
+  torso.add(at(box(0.64, 0.08, 0.38, 0x2a2420), 0, -0.34, 0)); // Gürtel
   const limb = (w, h, color, x, y) => {
     const pivot = new THREE.Group(); pivot.position.set(x, y, 0);
     const m = at(box(w, h, w, color), 0, -h / 2, 0); pivot.add(m); return pivot;
@@ -150,7 +157,7 @@ export function person({ shirt = C.hoodie, pants = C.pants, skin = C.skin, cap =
   const legL = limb(0.22, 0.86, pants, -0.15, 0.02), legR = limb(0.22, 0.86, pants, 0.15, 0.02);
   for (const l of [legL, legR]) l.add(at(box(0.24, 0.12, 0.34, C.shoe), 0, -0.9, 0.05));
   hip.add(armL, armR, legL, legR);
-  g.userData = { hip, head, armL, armR, legL, legR, mouth, torso };
+  g.userData = { hip, head, armL, armR, legL, legR, mouth, torso, eyes };
   return g;
 }
 

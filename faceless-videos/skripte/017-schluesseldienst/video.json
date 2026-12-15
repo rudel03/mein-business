@@ -11,104 +11,107 @@
     "hook",
     "einsatz"
    ],
-   "audio": "audio/01.mp3",
-   "text": "Digga, dieser Typ macht dir in zwei Minuten die Tür auf. Und macht damit verfickt viel Kohle."
+   "audio": "audio_v2/01.mp3",
+   "text": "180 Euro für zwei Minuten Arbeit. Und du sagst ihm auch noch danke."
   },
   {
    "shot": "name",
-   "audio": "audio/02.mp3",
-   "text": "Schlüsseldienst, Bruder. Klingt scheiß langweilig, ist aber safe geil."
+   "audio": "audio_v2/02.mp3",
+   "text": "Der Schlüsseldienst lebt davon, dass Leute verpeilt sind. Und Silvester ist sein verficktes Weihnachten."
   },
   {
    "shot": [
     "silvester",
     "schluessel"
    ],
-   "audio": "audio/03.mp3",
-   "text": "Pass auf, ganz easy: Silvester, drei Uhr nachts, du kommst von der Party. Und dein scheiß Schlüssel liegt drinnen auf dem Tisch."
+   "audio": "audio_v2/03.mp3",
+   "text": "Silvester, drei Uhr. Du torkelst heim, die Tür knallt zu. Schlüssel? Liegt drinnen. Neben deinem scheiß Raclette."
   },
   {
    "shot": [
     "anruf",
     "preis"
    ],
-   "audio": "audio/04.mp3",
-   "text": "Also rufst du den Typen an. Tagsüber sind laut Verbraucherzentrale so 100 Euro okay. Nachts bis 180. Für ne verfickte Tür, die nur zugefallen ist."
+   "audio": "audio_v2/04.mp3",
+   "text": "Was ist fair? Tagsüber so 100 Euro. Nachts bis 180. Für ne verfickte Tür, die nur zugefallen ist."
   },
   {
    "shot": [
     "nacht",
     "stunden"
    ],
-   "audio": "audio/05.mp3",
-   "text": "Jetzt rechnen wir mal. Sagen wir, acht Einsätze in der Silvesternacht, je 180 Euro. Macht 1.440 Euro. In einer verfickten Nacht."
+   "audio": "audio_v2/05.mp3",
+   "text": "Kurz Taschenrechner raus. Acht Einsätze in der Silvesternacht, je 180 Euro. Macht 1.440 Euro. In einer einzigen scheiß Nacht."
   },
   {
    "shot": [
     "kosten",
     "chef"
    ],
-   "audio": "audio/06.mp3",
-   "text": "Aber ehrlich: Auto, Sprit, Werkzeug, teure Werbung für den Notdienst, und die Jungs wollen Nachtzuschlag. Der Rest gehört dem Chef."
+   "audio": "audio_v2/06.mp3",
+   "text": "Klingt nach Gelddruckmaschine? Abwarten. Auto, Sprit, Werkzeug, sauteure Werbung. Und die Jungs wollen Nachtzuschlag. Was übrig bleibt, kassiert der Chef."
   },
   {
    "shot": [
-    "karte",
-    "minute"
+    "callcenter",
+    "irgendwer"
    ],
-   "audio": "audio/07.mp3",
-   "text": "Und das Krasseste: Ist die Tür nur zugezogen und nicht abgeschlossen, ist der Scheiß oft in ner Minute offen. Ohne Bohren."
+   "audio": "audio_v2/07.mp3",
+   "text": "Jetzt wird's frech. Hinter mancher Notdienst-Nummer sitzt gar kein Schlosser. Sondern ein scheiß Callcenter, das irgendwen schickt. Davor warnen sogar Verbraucherschützer."
   },
   {
    "shot": "extras",
-   "audio": "audio/08.mp3",
-   "text": "Dann die Extras: Nachtzuschlag, extra. Wochenende, extra. Feiertag, extra. Alles scheiß extra."
+   "audio": "audio_v2/08.mp3",
+   "text": "Dann die Zuschlags-Hölle. Nacht kostet extra. Wochenende extra. Feiertag extra. Selbst die verfickte Anfahrt kostet extra."
   },
   {
    "shot": "zylinder",
-   "audio": "audio/09.mp3",
-   "text": "Und der fetteste Trick: Muss er doch bohren, verkauft er dir direkt nen neuen Zylinder. Und baut ihn auch noch geil teuer ein."
+   "audio": "audio_v2/09.mp3",
+   "text": "Sein eigentlicher Goldesel: Muss er doch bohren, verkauft er dir gleich nen neuen Zylinder. Natürlich geil teuer eingebaut."
   },
   {
    "shot": "tipp",
-   "audio": "audio/10.mp3",
-   "text": "Pro-Tipp: Mach am Telefon nen Festpreis aus. Mit Anfahrt und Zuschlag. Und gib dem Nachbarn nen scheiß Ersatzschlüssel."
+   "audio": "audio_v2/10.mp3",
+   "text": "Damit du nicht abgezockt wirst: Festpreis am Telefon ausmachen. Mit Anfahrt und Zuschlag. Und dem Nachbarn nen scheiß Ersatzschlüssel geben."
   },
   {
    "shot": "tresor",
-   "audio": "audio/11.mp3",
-   "text": "Und jetzt das Beste: Er baut dir ein neues Schloss ein, das so verfickt sicher ist, dass nur noch er es aufkriegt."
+   "audio": "audio_v2/11.mp3",
+   "text": "Und dann eskaliert's. Er baut dir ein Schloss ein, das so verfickt sicher ist, dass nur noch er es aufkriegt."
   },
   {
    "shot": "jedenabend",
-   "audio": "audio/12.mp3",
-   "text": "Jetzt steht er jeden Abend vor deiner Tür und fragt: Soll ich aufmachen? 180 Euro. Ist ja Nacht, Alter."
+   "audio": "audio_v2/12.mp3",
+   "text": "Seitdem klingelt er jeden Abend und fragt: Soll ich aufmachen? 180 Euro. Ist ja Nacht, Kollege."
   }
  ],
  "highlight": [
   "verfickt",
   "verfickte",
   "verfickten",
+  "verficktes",
+  "verfickter",
   "scheiß",
   "Scheiß",
   "geil",
-  "safe",
-  "Digga",
-  "Bruder",
-  "Alter",
+  "sauteuer",
+  "sauteure",
   "Kohle",
   "extra",
   "Euro",
-  "100",
+  "Kollege",
+  "Alter",
+  "mein Freund",
   "180",
   "1.440",
   "Silvester",
-  "Nachtzuschlag",
-  "Festpreis"
+  "Callcenter",
+  "Festpreis",
+  "Zylinder"
  ],
- "out": "../../ausgabe/017-schluesseldienst.mp4",
+ "out": "../../ausgabe/017-schluesseldienst-v2.mp4",
  "sound": {
-  "whoosh": "sound/whoosh.mp3",
+  "whoosh": "sound/whoosh_soft.mp3",
   "pop": "sound/pop.mp3",
   "kaching": "sound/kaching.mp3",
   "boom": "sound/boom.mp3",
@@ -117,11 +120,14 @@
   "ambience_start": 20
  },
  "sound_ids": {
-  "whoosh": "epidemic_sound:93505bfe-e95d-4b5f-96aa-508d405b7013",
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
   "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
   "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
   "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
   "ambience": "epidemic_sound:30c978fc-1326-4331-8b61-b7aee34c93a9",
   "music": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ },
+ "db": {
+  "whoosh": -17
  }
 }
