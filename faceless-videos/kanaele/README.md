@@ -42,8 +42,9 @@ Jeder Kanal hat `stil.md` (abgeleiteter Stil) und `referenzen/` (Analysen der Vo
 2. Claude findet die Datei unter `~/.claude/uploads/<sitzung>/` und analysiert sie dreifach:
    - **Bewegung/Schnitt/Tempo über JEDES Bild** (`pipeline/analyse_bewegung.py`, optischer Fluss): Kamerabewegung je Einstellung (Fahrt rein/raus, Schwenk, Neigung, Orbit, Handkamera, statisch), Art jedes Übergangs (harter Schnitt, Zoom-Kick, Wischer, Blende), Bewegungs-Kurve pro Sekunde, Rhythmus, Musik-BPM, Schnitte auf dem Beat, Lautheit, Sprechtempo je 5 s → `bewegung.md`, `tempo_kurve.png`.
    - **Ton + Text** (`pipeline/analyse_referenz.py`): Transkript mit Wortzeiten, Wörter/min, Pausen, Hook, Lautheit + Kontaktbögen für Look/Untertitel → `analyse.md`.
-   - **KI schaut das Video** (Higgsfield `video_analysis`, deep, kostet Credits, kurze Clips = genauer): Szene für Szene Kamera, Bewegung, Übergänge, Stimmung → `ki_analyse.md`.
-   Ein Befehl für die ersten beiden: `pipeline/referenz.sh <video> <kanal-id>`.
+   - **Google Gemini schaut das Video** (`pipeline/analyse_gemini.py`, Bild + Ton als Video): Hook, Schnitt-Liste, Kamera, Tempo, Untertitel-Animation, Overlays, Look, Musik + Soundeffekte, Struktur, 5 Stil-Regeln → `gemini_analyse.md`. Schlüssel liegt im Proxy der Cloud-Umgebung (nie im Code). Kostenloses Kontingent: Pro-Modell gesperrt → automatisch Flash.
+   - Optional: Higgsfield `video_analysis` (≈ 1 Credit) → `ki_analyse.md`.
+   **Ein Befehl für alles:** `pipeline/referenz.sh <video> <kanal-id>`.
 3. Claude führt alles zusammen, trägt den Stil in `stil.md` ein und baut ihn nach (Szenen, Kamera, Übergänge, Untertitel, Tempo, Ton).
 4. Probevideo → Inhaber gibt Feedback → `stil.md` wird fest.
 Regel: Stil übernehmen, **nie** Inhalt, Texte, Figuren, Logos, Musik oder Stimme der Vorlage. Fremde Videos werden nicht ins Repository übernommen (.gitignore).

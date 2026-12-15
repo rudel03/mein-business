@@ -15,6 +15,11 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Stimmtests 14.12. (Akzent-Check, match/Sicherheit): Marcus 0.97/0.95, Julian 0.95/0.94, Max 0.97/0.93, Caspian 0.89 (verschluckt „Zuckersirup“), Zoe 0.90/0.95, Skye 0.90/0.94, Sterling 1.00/0.97, Gideon 1.00/0.97, Andre 1.00/0.94, Knox 0.90 („Broder“). Datei für den Inhaber: `kanaele/_stimmtests/stimmproben-alle-kanaele.mp3`.
 - Higgsfield-Credits 14.12.: 159,6 (≈ 26 Videos à 6 Credits).
 
+## 🎬 Referenzvideos analysieren (seit 15.12.2026)
+- `pipeline/referenz.sh <video> <kanal-id>` → Ton/Text + Bewegung über jedes Bild (optischer Fluss, BPM, Übergänge) + **Gemini schaut das Video** → `kanaele/<kanal>/referenzen/<nr>/`. Uploads des Inhabers liegen unter `~/.claude/uploads/<sitzung>/`.
+- Gemini: Schlüssel für generativelanguage.googleapis.com im Netzwerk-Proxy der Default-Umgebung (OpenAI-kompatibler Zugang mit Bearer; der native Zugang lehnt Bearer ab). `gemini-pro-latest` → 429 im Gratis-Kontingent, Flash funktioniert.
+- Erkenntnis Stau-Vorlage: harte Schnitte statt Wischer, Pop/Whoosh-Soundeffekte auf jeder Einblendung, LoFi-Musik als Rhythmus, elastisches Pop-In, Loop am Ende.
+
 ## 🆕 Feedback 27.11.2026 (gilt ab Video 014)
 - **Kein Text oben/unten im Bild:** keine Serien-Zeile (`series`) und keine Quellen-Zeile (`source`) mehr in video.json. Quellen gehören in `skript.md` / Post-Beschreibung.
 - **Untertitel im unteren Drittel** (Style `Word`, Alignment 2, `caption_margin` 540 px vom unteren Rand, Größe 110) statt Bildmitte.
