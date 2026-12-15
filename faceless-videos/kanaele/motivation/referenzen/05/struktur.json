@@ -1,0 +1,121 @@
+{
+ "hook": {
+  "satz": "Stop giving a fuck about what these lame-ass motherfuckers have to say about you, bro.",
+  "bild_0_3s": "Schwarzer Hintergrund mit weißer, fetter Schrift (Kinetic Typography), die das Wort STOP betont.",
+  "text_overlay": "STOP. GIVING A F*CK",
+  "formel": "herausforderung",
+  "warum_wirkt_er": "Aggressive Tonalität und Tabubruch (Schimpfwort) erzeugen sofortige Aufmerksamkeit; die direkte Ansprache (bro) baut eine Pseudo-Intimität auf."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "Stop giving a fuck about what these lame-ass motherfuckers have to say about you, bro.",
+   "liefert_info": "Zentrale These des Videos: Ignoriere die Meinung anderer.",
+   "oeffnet_frage": "Warum sollte man das tun?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:05",
+   "satz": "You are the only person that will ever get to experience what it's like to be you.",
+   "liefert_info": "Philosophische Begründung (Einzigartigkeit der Existenz).",
+   "oeffnet_frage": "Was folgt daraus?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:10",
+   "satz": "So you better value that over anything else in this world.",
+   "liefert_info": "Handlungsaufforderung zur Selbstwertschätzung.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:05"
+  },
+  {
+   "t": "0:13",
+   "satz": "Don't let no opinion get to you.",
+   "liefert_info": "Wiederholung der Kernaussage zur Festigung.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:21",
+   "satz": "Live every single day as if it was your last.",
+   "liefert_info": "Steigerung der Dringlichkeit (Memento Mori).",
+   "oeffnet_frage": "Wie schnell soll ich handeln?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:23",
+   "satz": "And chase your goddamn dreams as if you had six months to achieve them.",
+   "liefert_info": "Konkrete mentale Deadline für maximale Motivation.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:21"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Warum ist die Meinung anderer egal?",
+   "aufgeloest": "0:05"
+  },
+  {
+   "geoeffnet": "0:21",
+   "frage": "Wie radikal muss die Verhaltensänderung sein?",
+   "aufgeloest": "0:26"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:05",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Wechsel von reinem Text zu einer Spotlight-Grafik einer Person."
+  },
+  {
+   "t": "0:11",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Einblendung eines Diamanten als Symbol für den eigenen Wert."
+  },
+  {
+   "t": "0:21",
+   "mittel": "Wendung",
+   "beschreibung": "Wechsel von 'Meinung anderer' zu 'eigener Zeitdruck' (Sanduhr/Kalender-Grafik)."
+  }
+ ],
+ "payoff": {
+  "wann": "0:26",
+  "was": "Die '6-Monate-Regel' als konkreter Mindset-Shift, um Träume zu verfolgen."
+ },
+ "techniken": [
+  "Direkte Du-Ansprache 0:00",
+  "Pattern Interrupt durch Fluchen 0:00",
+  "Kinetic Typography 0:00-0:28",
+  "Metaphern-Visualisierung (Diamant) 0:11",
+  "Rhythmischer Schnitt auf Beat-Elemente 0:00-0:30",
+  "Dringlichkeits-Framing 0:23"
+ ],
+ "ende": {
+  "loop": false,
+  "cta": "Keiner",
+  "pointe": "To be continued (Outro)"
+ },
+ "ton": "Aggressiv-motivierend, konfrontierend, autoritär",
+ "zielgruppe_vermutet": "Junge Männer, Hustle-Culture-Interessierte, Selbstoptimierer",
+ "laenge_s": 31,
+ "woerter_pro_satz_mittel": 10.3,
+ "uebernehmen": [
+  "Hook mit starkem Wort/Schimpfwort beginnen (Aufmerksamkeits-Schock).",
+  "Abstrakte Konzepte (Wert, Zeit) sofort durch einfache Icons (Diamant, Sanduhr) visualisieren.",
+  "Zentrale Begriffe der Voiceover als großen Text einblenden (Kinetic Typography).",
+  "Am Ende eine unmögliche Zahl/Deadline nutzen, um Dringlichkeit zu erzeugen (z. B. '6 Monate')."
+ ],
+ "vermeiden": [
+  "Fehlender CTA am Ende lässt Zuschauer ohne direkte nächste Handlung zurück.",
+  "Zu langes Outro (TikTok Logo) zerstört die Loop-Fähigkeit."
+ ],
+ "passt_zu_kanaelen": [
+  "psychotricks",
+  "geschaeftsmodelle"
+ ],
+ "_modell": "gemini-3-flash-preview",
+ "_quelle": "978d76a6-v24044gl0000dbm16jnog65gipboem40.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-15"
+}

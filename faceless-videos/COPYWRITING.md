@@ -198,3 +198,8 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - [ ] **Kaskade:** „Du willst X? Dann machst du A. Aber … Also machst du B. Aber …“ – besonders für Wie-gemacht und Erklärungen.
 - [ ] **Alltags-Anker:** ein Detail, das der Zuschauer draußen wiedererkennt („deshalb sind die Rohre auf Feldern gebogen“).
 - [ ] **Stummer Payoff** bei Storys: die Auflösung zeigen, nicht erklären.
+
+## 14. Testzuschauer richtig lesen (Eichung 15.12.2026)
+- Das vom Inhaber als „perfekt“ freigegebene Umzug-Skript (005 v2) bekommt von den Gemini-Testzuschauern **3/10**. Die Noten sind also systematisch hart → **nur relativ nutzen** (Variante A vs. B, alt vs. neu) und für die konkrete Kritik pro Satz. Ziel: besser als die Vorversion, nicht „≥ 7“.
+- Testzuschauer wollen immer „max. 30 s“ → ignorieren, Länge folgt Kanalvorgabe (Business Bruder 60–70 s; TikTok-Vergütung nur > 1 min).
+- Gemini Gratis-Kontingent: ca. 20 Anfragen/Tag pro Modell → Ausweichkette pro, flash, 3-flash-preview, flash-lite (automatisch).

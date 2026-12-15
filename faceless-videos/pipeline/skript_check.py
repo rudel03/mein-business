@@ -88,7 +88,7 @@ def testzuschauer(beats, ton):
 
 
 def frage_gemini(prompt):
-    for m in ["gemini-pro-latest", "gemini-flash-latest"]:
+    for m in ["gemini-pro-latest", "gemini-flash-latest", "gemini-3-flash-preview", "gemini-flash-lite-latest"]:
         body = {"model": m, "messages": [{"role": "user", "content": prompt}]}
         req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json", "Authorization": "Bearer proxy-injected"})
@@ -97,8 +97,8 @@ def frage_gemini(prompt):
                 with urllib.request.urlopen(req, timeout=300) as r:
                     return m, json.load(r)["choices"][0]["message"]["content"]
             except urllib.error.HTTPError as e:
-                print(f"{m}: HTTP {e.code}", file=sys.stderr)
-                if e.code == 429 and m != "gemini-pro-latest":
+                body429 = e.read().decode(errors="ignore"); print(f"{m}: HTTP {e.code}", file=sys.stderr)
+                if e.code == 429 and "per day" not in body429 and m != "gemini-pro-latest":
                     import time; time.sleep(20 * (versuch + 1)); continue  # Minutenlimit im Gratis-Kontingent
                 break
     return None, "Testzuschauer nicht erreichbar (Gemini-Kontingent/Schlüssel)."

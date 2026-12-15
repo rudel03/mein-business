@@ -45,7 +45,7 @@ def main(video, out, modell=None):
     os.remove(klein)
     # Pro-Modell ist im kostenlosen Kontingent oft gesperrt (429) → automatisch auf Flash ausweichen
     text = None
-    for m in ([modell] if modell else ["gemini-pro-latest", "gemini-flash-latest"]):
+    for m in ([modell] if modell else ["gemini-pro-latest", "gemini-flash-latest", "gemini-3-flash-preview", "gemini-flash-lite-latest"]):
         try:
             text = frage(m, b64); modell = m; break
         except urllib.error.HTTPError as e:

@@ -1,0 +1,20 @@
+{
+ "hook": {
+  "satz": "",
+  "bild_0_3s": "Zwei Strichmännchen stehen vor zwei Mauern; eines stürmt sofort hastig eine rote Leiter empor, das andere geht langsam zur weißen Leiter.",
+  "text_overlay": "",
+  "formel": "mitten_in_der_szene",
+  "warum_wirkt_er": "Erzeugt durch die direkte Gegenüberstellung zweier gegensätzlicher Verhaltensweisen sofort Neugier auf den Ausgang des Wettstreits."
+ },
+ "uebernehmen": [
+  "Komplexe Lebensweisheiten als simple, wortlose Bildmetaphern inszenieren.",
+  "Erst das Drama vollständig visuell ausspielen, bevor die schriftliche Moral eingeblendet wird.",
+  "Visuelle Dualität nutzen: Zwei Charaktere starten zeitgleich mit gegensätzlicher Strategie.",
+  "Pointen auf maximal 5 bis 8 prägnante Worte reduzieren."
+ ],
+ "vermeiden": [
+  "Kein Text-Hook in den ersten 3 Sekunden riskiert schnelles Weiterscrollen von Usern, die Animationen ignorieren.",
+  "TikTok-Endcard und fremde Wasserzeichen im Material belassen.",
+  "Reine Stille/Generik-Beat ohne markanten Audio-Punch beim Umschwung."
+ ]
+}

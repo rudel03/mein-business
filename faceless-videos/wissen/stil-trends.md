@@ -15,3 +15,8 @@ Regel: In `COPYWRITING.md` kommt nur, was ≥ 2 Referenzen oder echte Zahlen bes
 | **Hintergrund-Gags** (Zähler „2 Days since“, Gummiente im Pool) | Auffahrunfall | Hypothese |
 | **„Aufbrechen“-Szene** (Mechanismus physisch sichtbar machen) | Spielautomat, Bunker (Querschnitt) | bestätigt |
 | Schnittfrequenz je nach Genre: Erklärung ruhig (3–8 s), Story 3 s, Psycho/Casino 1 s | Bunker, Stau, Auffahrunfall, Spielautomat | Spannweite – je Kanal festlegen |
+| **Motivation: eine durchlaufende Animation ohne Schnitte**, Übergänge per Verwandlung | Motivation 01–06 (5/6 mit 0 Schnitten) | bestätigt für Kanal motivation |
+| **Abstraktes sichtbar machen** (Zahl zählt hoch, Balken, Treppe, Maschine, Flussdiagramm) | Motivation 02, 04, 05, 06 · Spielautomat | bestätigt, kanalübergreifend nutzbar |
+| **Einwand sofort abräumen** („ich meine nicht X, sondern Y“) | Motivation 01, 06 | bestätigt → COPYWRITING |
+| **Schlusssatz als Antithese ≤ 10 Wörter** | Motivation 02, 03, 06 | bestätigt |
+| Sprechtempo Motivation 155–178 Wörter/min mit Pausen (ruhiger als Erklärkanäle) | Motivation 01, 02, 04, 05, 06 | bestätigt für Kanal motivation |

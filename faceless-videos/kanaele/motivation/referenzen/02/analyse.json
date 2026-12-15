@@ -1,0 +1,1014 @@
+{
+ "datei": "4b97f621-v26044gc0000dbpkdd7og65p4ejtll30.mp4",
+ "dauer": 71.066667,
+ "breite": 1024,
+ "hoehe": 576,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 0,
+ "schnitte_pro_minute": 0.0,
+ "einstellung_mittel_s": 71.07,
+ "einstellung_min_s": 71.07,
+ "einstellung_max_s": 71.07,
+ "schnitt_zeiten": [],
+ "sprache": "en",
+ "woerter": 195,
+ "woerter_pro_minute": 165,
+ "sprechanteil": 0.81,
+ "lange_pausen": [
+  0.38,
+  0.52,
+  0.36,
+  0.56,
+  0.46,
+  0.5,
+  0.56,
+  0.38,
+  0.42,
+  0.46,
+  0.5,
+  0.36,
+  0.38,
+  0.38
+ ],
+ "hook_erste_3s": "The student who fails the most will end up making the most money.",
+ "lautheit_lufs": -11.9,
+ "transkript": "The student who fails the most will end up making the most money. Most people believe that failing means falling behind. In school, that was actually true because every mistake lowered your grade. But outside of school, the rules quietly reverse. In the real world, nobody is counting your mistakes. They're only counting what eventually works. And the fastest way to find what works is to fail your way through everything that doesn't. Imagine someone starting an online business. The first product doesn't sell. The second one gets ignored. And the third one makes a few sales for reasons he doesn't understand yet. Every attempt teaches him something about what people actually want. This happens because failure is only expensive when you stop. As long as you continue, every failed attempt turns into information. And information is exactly what separates the people who guess from the people who build. The person who has failed 10 times has learned 10 lessons. While the person protecting their perfect record hasn't even learned the first one. Because in school, failure was the price of being wrong. In the real world, it's the price of finding out what's right.",
+ "wort_zeiten": [
+  {
+   "w": "The",
+   "s": 0.0,
+   "e": 0.16
+  },
+  {
+   "w": "student",
+   "s": 0.16,
+   "e": 0.44
+  },
+  {
+   "w": "who",
+   "s": 0.44,
+   "e": 0.7
+  },
+  {
+   "w": "fails",
+   "s": 0.7,
+   "e": 1.06
+  },
+  {
+   "w": "the",
+   "s": 1.06,
+   "e": 1.28
+  },
+  {
+   "w": "most",
+   "s": 1.28,
+   "e": 1.58
+  },
+  {
+   "w": "will",
+   "s": 1.58,
+   "e": 1.8
+  },
+  {
+   "w": "end",
+   "s": 1.8,
+   "e": 2.02
+  },
+  {
+   "w": "up",
+   "s": 2.02,
+   "e": 2.16
+  },
+  {
+   "w": "making",
+   "s": 2.16,
+   "e": 2.4
+  },
+  {
+   "w": "the",
+   "s": 2.4,
+   "e": 2.66
+  },
+  {
+   "w": "most",
+   "s": 2.66,
+   "e": 2.96
+  },
+  {
+   "w": "money.",
+   "s": 2.96,
+   "e": 3.3
+  },
+  {
+   "w": "Most",
+   "s": 3.68,
+   "e": 3.88
+  },
+  {
+   "w": "people",
+   "s": 3.88,
+   "e": 4.14
+  },
+  {
+   "w": "believe",
+   "s": 4.14,
+   "e": 4.52
+  },
+  {
+   "w": "that",
+   "s": 4.52,
+   "e": 4.74
+  },
+  {
+   "w": "failing",
+   "s": 4.74,
+   "e": 5.14
+  },
+  {
+   "w": "means",
+   "s": 5.14,
+   "e": 5.64
+  },
+  {
+   "w": "falling",
+   "s": 5.64,
+   "e": 5.98
+  },
+  {
+   "w": "behind.",
+   "s": 5.98,
+   "e": 6.44
+  },
+  {
+   "w": "In",
+   "s": 6.96,
+   "e": 7.08
+  },
+  {
+   "w": "school,",
+   "s": 7.08,
+   "e": 7.42
+  },
+  {
+   "w": "that",
+   "s": 7.76,
+   "e": 7.9
+  },
+  {
+   "w": "was",
+   "s": 7.9,
+   "e": 8.04
+  },
+  {
+   "w": "actually",
+   "s": 8.04,
+   "e": 8.4
+  },
+  {
+   "w": "true",
+   "s": 8.4,
+   "e": 8.8
+  },
+  {
+   "w": "because",
+   "s": 8.8,
+   "e": 9.2
+  },
+  {
+   "w": "every",
+   "s": 9.2,
+   "e": 9.58
+  },
+  {
+   "w": "mistake",
+   "s": 9.58,
+   "e": 9.96
+  },
+  {
+   "w": "lowered",
+   "s": 9.96,
+   "e": 10.38
+  },
+  {
+   "w": "your",
+   "s": 10.38,
+   "e": 10.58
+  },
+  {
+   "w": "grade.",
+   "s": 10.58,
+   "e": 10.98
+  },
+  {
+   "w": "But",
+   "s": 11.24,
+   "e": 11.38
+  },
+  {
+   "w": "outside",
+   "s": 11.38,
+   "e": 11.78
+  },
+  {
+   "w": "of",
+   "s": 11.78,
+   "e": 12.0
+  },
+  {
+   "w": "school,",
+   "s": 12.0,
+   "e": 12.3
+  },
+  {
+   "w": "the",
+   "s": 12.66,
+   "e": 12.76
+  },
+  {
+   "w": "rules",
+   "s": 12.76,
+   "e": 12.98
+  },
+  {
+   "w": "quietly",
+   "s": 12.98,
+   "e": 13.62
+  },
+  {
+   "w": "reverse.",
+   "s": 13.62,
+   "e": 14.04
+  },
+  {
+   "w": "In",
+   "s": 14.6,
+   "e": 14.7
+  },
+  {
+   "w": "the",
+   "s": 14.7,
+   "e": 14.82
+  },
+  {
+   "w": "real",
+   "s": 14.82,
+   "e": 15.04
+  },
+  {
+   "w": "world,",
+   "s": 15.04,
+   "e": 15.44
+  },
+  {
+   "w": "nobody",
+   "s": 15.66,
+   "e": 15.98
+  },
+  {
+   "w": "is",
+   "s": 15.98,
+   "e": 16.22
+  },
+  {
+   "w": "counting",
+   "s": 16.22,
+   "e": 16.52
+  },
+  {
+   "w": "your",
+   "s": 16.52,
+   "e": 16.74
+  },
+  {
+   "w": "mistakes.",
+   "s": 16.74,
+   "e": 17.12
+  },
+  {
+   "w": "They're",
+   "s": 17.58,
+   "e": 17.72
+  },
+  {
+   "w": "only",
+   "s": 17.72,
+   "e": 18.0
+  },
+  {
+   "w": "counting",
+   "s": 18.0,
+   "e": 18.4
+  },
+  {
+   "w": "what",
+   "s": 18.4,
+   "e": 18.62
+  },
+  {
+   "w": "eventually",
+   "s": 18.62,
+   "e": 19.1
+  },
+  {
+   "w": "works.",
+   "s": 19.1,
+   "e": 19.54
+  },
+  {
+   "w": "And",
+   "s": 20.04,
+   "e": 20.14
+  },
+  {
+   "w": "the",
+   "s": 20.14,
+   "e": 20.26
+  },
+  {
+   "w": "fastest",
+   "s": 20.26,
+   "e": 20.62
+  },
+  {
+   "w": "way",
+   "s": 20.62,
+   "e": 20.88
+  },
+  {
+   "w": "to",
+   "s": 20.88,
+   "e": 21.02
+  },
+  {
+   "w": "find",
+   "s": 21.02,
+   "e": 21.26
+  },
+  {
+   "w": "what",
+   "s": 21.26,
+   "e": 21.44
+  },
+  {
+   "w": "works",
+   "s": 21.44,
+   "e": 21.84
+  },
+  {
+   "w": "is",
+   "s": 21.84,
+   "e": 22.1
+  },
+  {
+   "w": "to",
+   "s": 22.1,
+   "e": 22.24
+  },
+  {
+   "w": "fail",
+   "s": 22.24,
+   "e": 22.54
+  },
+  {
+   "w": "your",
+   "s": 22.54,
+   "e": 22.72
+  },
+  {
+   "w": "way",
+   "s": 22.72,
+   "e": 22.94
+  },
+  {
+   "w": "through",
+   "s": 22.94,
+   "e": 23.14
+  },
+  {
+   "w": "everything",
+   "s": 23.14,
+   "e": 23.64
+  },
+  {
+   "w": "that",
+   "s": 23.64,
+   "e": 23.94
+  },
+  {
+   "w": "doesn't.",
+   "s": 23.94,
+   "e": 24.36
+  },
+  {
+   "w": "Imagine",
+   "s": 24.7,
+   "e": 25.0
+  },
+  {
+   "w": "someone",
+   "s": 25.0,
+   "e": 25.4
+  },
+  {
+   "w": "starting",
+   "s": 25.4,
+   "e": 25.76
+  },
+  {
+   "w": "an",
+   "s": 25.76,
+   "e": 25.96
+  },
+  {
+   "w": "online",
+   "s": 25.96,
+   "e": 26.26
+  },
+  {
+   "w": "business.",
+   "s": 26.26,
+   "e": 26.7
+  },
+  {
+   "w": "The",
+   "s": 27.26,
+   "e": 27.36
+  },
+  {
+   "w": "first",
+   "s": 27.36,
+   "e": 27.58
+  },
+  {
+   "w": "product",
+   "s": 27.58,
+   "e": 28.0
+  },
+  {
+   "w": "doesn't",
+   "s": 28.0,
+   "e": 28.44
+  },
+  {
+   "w": "sell.",
+   "s": 28.44,
+   "e": 28.74
+  },
+  {
+   "w": "The",
+   "s": 28.74,
+   "e": 29.24
+  },
+  {
+   "w": "second",
+   "s": 29.24,
+   "e": 29.5
+  },
+  {
+   "w": "one",
+   "s": 29.5,
+   "e": 29.74
+  },
+  {
+   "w": "gets",
+   "s": 29.74,
+   "e": 30.0
+  },
+  {
+   "w": "ignored.",
+   "s": 30.0,
+   "e": 30.4
+  },
+  {
+   "w": "And",
+   "s": 30.74,
+   "e": 30.9
+  },
+  {
+   "w": "the",
+   "s": 30.9,
+   "e": 31.04
+  },
+  {
+   "w": "third",
+   "s": 31.04,
+   "e": 31.26
+  },
+  {
+   "w": "one",
+   "s": 31.26,
+   "e": 31.48
+  },
+  {
+   "w": "makes",
+   "s": 31.48,
+   "e": 31.68
+  },
+  {
+   "w": "a",
+   "s": 31.68,
+   "e": 31.86
+  },
+  {
+   "w": "few",
+   "s": 31.86,
+   "e": 32.06
+  },
+  {
+   "w": "sales",
+   "s": 32.06,
+   "e": 32.44
+  },
+  {
+   "w": "for",
+   "s": 32.44,
+   "e": 32.68
+  },
+  {
+   "w": "reasons",
+   "s": 32.68,
+   "e": 32.98
+  },
+  {
+   "w": "he",
+   "s": 32.98,
+   "e": 33.22
+  },
+  {
+   "w": "doesn't",
+   "s": 33.22,
+   "e": 33.52
+  },
+  {
+   "w": "understand",
+   "s": 33.52,
+   "e": 34.0
+  },
+  {
+   "w": "yet.",
+   "s": 34.0,
+   "e": 34.32
+  },
+  {
+   "w": "Every",
+   "s": 34.7,
+   "e": 34.96
+  },
+  {
+   "w": "attempt",
+   "s": 34.96,
+   "e": 35.36
+  },
+  {
+   "w": "teaches",
+   "s": 35.36,
+   "e": 35.82
+  },
+  {
+   "w": "him",
+   "s": 35.82,
+   "e": 36.06
+  },
+  {
+   "w": "something",
+   "s": 36.06,
+   "e": 36.4
+  },
+  {
+   "w": "about",
+   "s": 36.4,
+   "e": 36.68
+  },
+  {
+   "w": "what",
+   "s": 36.68,
+   "e": 36.9
+  },
+  {
+   "w": "people",
+   "s": 36.9,
+   "e": 37.2
+  },
+  {
+   "w": "actually",
+   "s": 37.2,
+   "e": 37.74
+  },
+  {
+   "w": "want.",
+   "s": 37.74,
+   "e": 38.16
+  },
+  {
+   "w": "This",
+   "s": 38.58,
+   "e": 38.78
+  },
+  {
+   "w": "happens",
+   "s": 38.78,
+   "e": 39.18
+  },
+  {
+   "w": "because",
+   "s": 39.18,
+   "e": 39.48
+  },
+  {
+   "w": "failure",
+   "s": 39.48,
+   "e": 39.96
+  },
+  {
+   "w": "is",
+   "s": 39.96,
+   "e": 40.24
+  },
+  {
+   "w": "only",
+   "s": 40.24,
+   "e": 40.54
+  },
+  {
+   "w": "expensive",
+   "s": 40.54,
+   "e": 41.1
+  },
+  {
+   "w": "when",
+   "s": 41.1,
+   "e": 41.42
+  },
+  {
+   "w": "you",
+   "s": 41.42,
+   "e": 41.58
+  },
+  {
+   "w": "stop.",
+   "s": 41.58,
+   "e": 41.96
+  },
+  {
+   "w": "As",
+   "s": 42.42,
+   "e": 42.56
+  },
+  {
+   "w": "long",
+   "s": 42.56,
+   "e": 42.74
+  },
+  {
+   "w": "as",
+   "s": 42.74,
+   "e": 42.9
+  },
+  {
+   "w": "you",
+   "s": 42.9,
+   "e": 42.98
+  },
+  {
+   "w": "continue,",
+   "s": 42.98,
+   "e": 43.46
+  },
+  {
+   "w": "every",
+   "s": 43.8,
+   "e": 44.12
+  },
+  {
+   "w": "failed",
+   "s": 44.12,
+   "e": 44.48
+  },
+  {
+   "w": "attempt",
+   "s": 44.48,
+   "e": 44.84
+  },
+  {
+   "w": "turns",
+   "s": 44.84,
+   "e": 45.18
+  },
+  {
+   "w": "into",
+   "s": 45.18,
+   "e": 45.5
+  },
+  {
+   "w": "information.",
+   "s": 45.5,
+   "e": 46.12
+  },
+  {
+   "w": "And",
+   "s": 46.62,
+   "e": 46.74
+  },
+  {
+   "w": "information",
+   "s": 46.74,
+   "e": 47.22
+  },
+  {
+   "w": "is",
+   "s": 47.22,
+   "e": 47.8
+  },
+  {
+   "w": "exactly",
+   "s": 47.8,
+   "e": 48.34
+  },
+  {
+   "w": "what",
+   "s": 48.34,
+   "e": 48.56
+  },
+  {
+   "w": "separates",
+   "s": 48.56,
+   "e": 48.98
+  },
+  {
+   "w": "the",
+   "s": 48.98,
+   "e": 49.24
+  },
+  {
+   "w": "people",
+   "s": 49.24,
+   "e": 49.48
+  },
+  {
+   "w": "who",
+   "s": 49.48,
+   "e": 49.66
+  },
+  {
+   "w": "guess",
+   "s": 49.66,
+   "e": 49.98
+  },
+  {
+   "w": "from",
+   "s": 49.98,
+   "e": 50.5
+  },
+  {
+   "w": "the",
+   "s": 50.5,
+   "e": 50.64
+  },
+  {
+   "w": "people",
+   "s": 50.64,
+   "e": 50.9
+  },
+  {
+   "w": "who",
+   "s": 50.9,
+   "e": 51.14
+  },
+  {
+   "w": "build.",
+   "s": 51.14,
+   "e": 51.44
+  },
+  {
+   "w": "The",
+   "s": 51.8,
+   "e": 51.96
+  },
+  {
+   "w": "person",
+   "s": 51.96,
+   "e": 52.24
+  },
+  {
+   "w": "who",
+   "s": 52.24,
+   "e": 52.44
+  },
+  {
+   "w": "has",
+   "s": 52.44,
+   "e": 52.56
+  },
+  {
+   "w": "failed",
+   "s": 52.56,
+   "e": 52.84
+  },
+  {
+   "w": "10",
+   "s": 52.84,
+   "e": 53.22
+  },
+  {
+   "w": "times",
+   "s": 53.22,
+   "e": 53.78
+  },
+  {
+   "w": "has",
+   "s": 53.78,
+   "e": 53.96
+  },
+  {
+   "w": "learned",
+   "s": 53.96,
+   "e": 54.26
+  },
+  {
+   "w": "10",
+   "s": 54.26,
+   "e": 54.66
+  },
+  {
+   "w": "lessons.",
+   "s": 54.66,
+   "e": 55.14
+  },
+  {
+   "w": "While",
+   "s": 55.14,
+   "e": 55.64
+  },
+  {
+   "w": "the",
+   "s": 55.64,
+   "e": 55.78
+  },
+  {
+   "w": "person",
+   "s": 55.78,
+   "e": 56.04
+  },
+  {
+   "w": "protecting",
+   "s": 56.04,
+   "e": 56.54
+  },
+  {
+   "w": "their",
+   "s": 56.54,
+   "e": 56.76
+  },
+  {
+   "w": "perfect",
+   "s": 56.76,
+   "e": 57.14
+  },
+  {
+   "w": "record",
+   "s": 57.14,
+   "e": 57.64
+  },
+  {
+   "w": "hasn't",
+   "s": 57.64,
+   "e": 58.16
+  },
+  {
+   "w": "even",
+   "s": 58.16,
+   "e": 58.3
+  },
+  {
+   "w": "learned",
+   "s": 58.3,
+   "e": 58.52
+  },
+  {
+   "w": "the",
+   "s": 58.52,
+   "e": 58.68
+  },
+  {
+   "w": "first",
+   "s": 58.68,
+   "e": 59.0
+  },
+  {
+   "w": "one.",
+   "s": 59.0,
+   "e": 59.28
+  },
+  {
+   "w": "Because",
+   "s": 59.56,
+   "e": 59.78
+  },
+  {
+   "w": "in",
+   "s": 59.78,
+   "e": 59.96
+  },
+  {
+   "w": "school,",
+   "s": 59.96,
+   "e": 60.32
+  },
+  {
+   "w": "failure",
+   "s": 60.7,
+   "e": 61.04
+  },
+  {
+   "w": "was",
+   "s": 61.04,
+   "e": 61.32
+  },
+  {
+   "w": "the",
+   "s": 61.32,
+   "e": 61.48
+  },
+  {
+   "w": "price",
+   "s": 61.48,
+   "e": 61.78
+  },
+  {
+   "w": "of",
+   "s": 61.78,
+   "e": 61.94
+  },
+  {
+   "w": "being",
+   "s": 61.94,
+   "e": 62.16
+  },
+  {
+   "w": "wrong.",
+   "s": 62.16,
+   "e": 62.56
+  },
+  {
+   "w": "In",
+   "s": 62.94,
+   "e": 63.08
+  },
+  {
+   "w": "the",
+   "s": 63.08,
+   "e": 63.18
+  },
+  {
+   "w": "real",
+   "s": 63.18,
+   "e": 63.42
+  },
+  {
+   "w": "world,",
+   "s": 63.42,
+   "e": 63.8
+  },
+  {
+   "w": "it's",
+   "s": 64.06,
+   "e": 64.22
+  },
+  {
+   "w": "the",
+   "s": 64.22,
+   "e": 64.32
+  },
+  {
+   "w": "price",
+   "s": 64.32,
+   "e": 64.62
+  },
+  {
+   "w": "of",
+   "s": 64.62,
+   "e": 64.82
+  },
+  {
+   "w": "finding",
+   "s": 64.82,
+   "e": 65.1
+  },
+  {
+   "w": "out",
+   "s": 65.1,
+   "e": 65.36
+  },
+  {
+   "w": "what's",
+   "s": 65.36,
+   "e": 65.76
+  },
+  {
+   "w": "right.",
+   "s": 65.76,
+   "e": 66.02
+  }
+ ]
+}

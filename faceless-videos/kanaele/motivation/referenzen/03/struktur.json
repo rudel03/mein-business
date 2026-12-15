@@ -1,0 +1,97 @@
+{
+ "hook": {
+  "satz": "",
+  "bild_0_3s": "Zwei Strichmännchen stehen vor zwei Mauern; eines stürmt sofort hastig eine rote Leiter empor, das andere geht langsam zur weißen Leiter.",
+  "text_overlay": "",
+  "formel": "mitten_in_der_szene",
+  "warum_wirkt_er": "Erzeugt durch die direkte Gegenüberstellung zweier gegensätzlicher Verhaltensweisen sofort Neugier auf den Ausgang des Wettstreits."
+ },
+ "satz_kette": [
+  {
+   "t": "0:15",
+   "satz": "CLIMBING FAST IS EASY.",
+   "liefert_info": "Stellt schnellen Fortschritt als triviale Leistung dar.",
+   "oeffnet_frage": "Was ist die eigentliche Herausforderung?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:16",
+   "satz": "CHECK THE WALL FIRST.",
+   "liefert_info": "Gibt die handlungsleitende Lektion: Zielwahl wiegt schwerer als Geschwindigkeit.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:15"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:01",
+   "frage": "Wer von beiden wird belohnt: der Schnelle oder der Langsame?",
+   "aufgeloest": "0:08"
+  },
+  {
+   "geoeffnet": "0:10",
+   "frage": "Was macht die Figur, die im Dunkeln gelandet ist?",
+   "aufgeloest": "0:18"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:05",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Der Schnelle erreicht das Plateau, steht jedoch in absoluter Dunkelheit."
+  },
+  {
+   "t": "0:08",
+   "mittel": "Wendung",
+   "beschreibung": "Der Langsame kommt oben an und steht unter einer hellen Laterne."
+  },
+  {
+   "t": "0:11",
+   "mittel": "Wendung",
+   "beschreibung": "Die erste Figur klettert beschämt den gesamten Weg zurück nach unten."
+  },
+  {
+   "t": "0:15",
+   "mittel": "andere",
+   "beschreibung": "Prägnanter Text blendet sich ein und fasst das visuelle Gleichnis zusammen."
+  }
+ ],
+ "payoff": {
+  "wann": "0:15",
+  "was": "Die Sinnlosigkeit blinder Hektik wird visualisiert; die Moral 'Check the wall first' liefert den intellektuellen Aha-Moment."
+ },
+ "techniken": [
+  "Visueller Kontrast 0:01 (Rot/Eile vs. Weiß/Bedacht)",
+  "Licht-Schatten-Metapher 0:08 (Finsternis als Sackgasse, Laterne als Erleuchtung/Erfolg)",
+  "Reverser Fortschritt 0:11 (Abstieg zeigt Reue und Zeitverlust)",
+  "Text-Punchline 0:15 (Zweiteilige Weisheit fasst 15 Sekunden Bildsprache in 8 Worten zusammen)"
+ ],
+ "ende": {
+  "loop": false,
+  "cta": "",
+  "pointe": "Climbing fast is easy. Check the wall first."
+ },
+ "ton": "metaphorisch-lehrreich",
+ "zielgruppe_vermutet": "Selbstoptimierer, Gründer, Produktivitäts- und Mindset-Interessierte",
+ "laenge_s": 23,
+ "woerter_pro_satz_mittel": 4,
+ "uebernehmen": [
+  "Komplexe Lebensweisheiten als simple, wortlose Bildmetaphern inszenieren.",
+  "Erst das Drama vollständig visuell ausspielen, bevor die schriftliche Moral eingeblendet wird.",
+  "Visuelle Dualität nutzen: Zwei Charaktere starten zeitgleich mit gegensätzlicher Strategie.",
+  "Pointen auf maximal 5 bis 8 prägnante Worte reduzieren."
+ ],
+ "vermeiden": [
+  "Kein Text-Hook in den ersten 3 Sekunden riskiert schnelles Weiterscrollen von Usern, die Animationen ignorieren.",
+  "TikTok-Endcard und fremde Wasserzeichen im Material belassen.",
+  "Reine Stille/Generik-Beat ohne markanten Audio-Punch beim Umschwung."
+ ],
+ "passt_zu_kanaelen": [
+  "psychotricks",
+  "geschaeftsmodelle"
+ ],
+ "_modell": "gemini-flash-latest",
+ "_quelle": "99dd72af-v26044gc0000dbibu2fog65pnpaj6gi0.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-15"
+}

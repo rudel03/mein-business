@@ -1,0 +1,90 @@
+{
+ "fps": 30.0,
+ "dauer": 23.967,
+ "schnitte": 1,
+ "uebergaenge": [
+  {
+   "t": 20.0,
+   "art": "Blende über Schwarz"
+  }
+ ],
+ "einstellungen": [
+  {
+   "start": 0,
+   "dauer": 20.0,
+   "kamera": "statisch",
+   "energie": 0.09
+  },
+  {
+   "start": 20.0,
+   "dauer": 4.0,
+   "kamera": "Bewegung im Bild, Kamera ruhig (Handkamera-Wackeln)",
+   "energie": 0.21
+  }
+ ],
+ "bewegung_pro_s": [
+  0.02,
+  0.15,
+  0.36,
+  0.34,
+  0.16,
+  0.06,
+  0.05,
+  0.04,
+  0.04,
+  0.01,
+  0.14,
+  0.25,
+  0.13,
+  0.05,
+  0.01,
+  0.02,
+  0.01,
+  0.01,
+  0.01,
+  0.02,
+  0.85,
+  0.01,
+  0.01,
+  0.01
+ ],
+ "rhythmus": "wird schneller",
+ "ton": {
+  "bpm": 144,
+  "beats": 51,
+  "schnitte_auf_beat": 0,
+  "anteil_auf_beat": 0.0,
+  "lautheit_db_pro_s": [
+   -20.6,
+   -20.1,
+   -18.8,
+   -17.6,
+   -17.3,
+   -18.1,
+   -18.6,
+   -18.5,
+   -19.9,
+   -18.4,
+   -20.1,
+   -18.9,
+   -17.7,
+   -17.5,
+   -17.9,
+   -18.6,
+   -18.4,
+   -19.7,
+   -19.4,
+   -19.9,
+   -10.8,
+   -57.4,
+   -120.0
+  ]
+ },
+ "sprechtempo_wpm_je_5s": [
+  12,
+  0,
+  0,
+  0,
+  0
+ ]
+}

@@ -37,7 +37,7 @@ TRANSKRIPT:
 def gemini(prompt, video_b64):
     inhalt = [{"type": "text", "text": prompt}]
     if video_b64: inhalt.append({"type": "image_url", "image_url": {"url": "data:video/mp4;base64," + video_b64}})
-    for m in ["gemini-pro-latest", "gemini-flash-latest"]:
+    for m in ["gemini-pro-latest", "gemini-flash-latest", "gemini-3-flash-preview", "gemini-flash-lite-latest"]:
         body = {"model": m, "messages": [{"role": "user", "content": inhalt}]}
         req = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={
             "Content-Type": "application/json", "Authorization": "Bearer proxy-injected"})  # Proxy setzt den echten Schlüssel
@@ -46,7 +46,8 @@ def gemini(prompt, video_b64):
                 with urllib.request.urlopen(req, timeout=600) as r:
                     return m, json.load(r)["choices"][0]["message"]["content"]
             except urllib.error.HTTPError as e:
-                if e.code == 429 and m != "gemini-pro-latest": time.sleep(20 * (versuch + 1)); continue
+                body429 = e.read().decode(errors="ignore")
+                if e.code == 429 and "per day" not in body429 and m != "gemini-pro-latest": time.sleep(20 * (versuch + 1)); continue
                 break
     sys.exit("Gemini nicht erreichbar")
 
