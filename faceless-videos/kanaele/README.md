@@ -38,9 +38,11 @@ KI-Label · keine Logos/Marken · jede Zahl mit Quelle in `skript.md` (nicht im 
 ## 🎬 Stil aus Referenzvideos (seit 15.12.2026)
 Jeder Kanal hat `stil.md` (abgeleiteter Stil) und `referenzen/` (Analysen der Vorlagen).
 1. Inhaber schickt ein Referenzvideo als **Datei** in den Chat (mp4/mov) und schreibt dazu: **für welchen Kanal** + **was ihm daran gefällt**.
-2. Claude findet die Datei unter `~/.claude/uploads/<sitzung>/` und startet:
-   `python3 -I pipeline/analyse_referenz.py <video> kanaele/<kanal>/referenzen/<nr>/`
-   → `analyse.md` (Länge, Schnitte/min, Ø Einstellung, Wörter/min, Pausen, Hook, Lautheit, Transkript) + Kontaktbögen `hook_*.jpg`, `schnitte_*.jpg`, `raster_*.jpg`.
-3. Claude sieht sich die Kontaktbögen an, trägt den Stil in `stil.md` ein und baut ihn nach (Szenen, Kamera, Untertitel, Tempo, Ton).
+2. Claude findet die Datei unter `~/.claude/uploads/<sitzung>/` und analysiert sie dreifach:
+   - **Bewegung/Schnitt/Tempo über JEDES Bild** (`pipeline/analyse_bewegung.py`, optischer Fluss): Kamerabewegung je Einstellung (Fahrt rein/raus, Schwenk, Neigung, Orbit, Handkamera, statisch), Art jedes Übergangs (harter Schnitt, Zoom-Kick, Wischer, Blende), Bewegungs-Kurve pro Sekunde, Rhythmus, Musik-BPM, Schnitte auf dem Beat, Lautheit, Sprechtempo je 5 s → `bewegung.md`, `tempo_kurve.png`.
+   - **Ton + Text** (`pipeline/analyse_referenz.py`): Transkript mit Wortzeiten, Wörter/min, Pausen, Hook, Lautheit + Kontaktbögen für Look/Untertitel → `analyse.md`.
+   - **KI schaut das Video** (Higgsfield `video_analysis`, deep, kostet Credits, kurze Clips = genauer): Szene für Szene Kamera, Bewegung, Übergänge, Stimmung → `ki_analyse.md`.
+   Ein Befehl für die ersten beiden: `pipeline/referenz.sh <video> <kanal-id>`.
+3. Claude führt alles zusammen, trägt den Stil in `stil.md` ein und baut ihn nach (Szenen, Kamera, Übergänge, Untertitel, Tempo, Ton).
 4. Probevideo → Inhaber gibt Feedback → `stil.md` wird fest.
 Regel: Stil übernehmen, **nie** Inhalt, Texte, Figuren, Logos, Musik oder Stimme der Vorlage. Fremde Videos werden nicht ins Repository übernommen (.gitignore).
