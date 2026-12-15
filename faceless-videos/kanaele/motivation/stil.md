@@ -11,6 +11,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 | 04 | TikTok-Motivation (Strichmännchen) | „Stop begging for love“ | `referenzen/04/ZUSAMMENFASSUNG.md` |
 | 05 | TikTok-Motivation (Strichmännchen) | „Stop giving a f*ck …“ – 6-Monats-Regel | `referenzen/05/ZUSAMMENFASSUNG.md` |
 | 06 | TikTok-Motivation (Strichmännchen) | „Zwei Millionäre und du wirst der dritte“ | `referenzen/06/ZUSAMMENFASSUNG.md` |
+| 07 | TikTok, deutsch, Wut-Motivation („Fick deinen Chef“) | „diese art von transcript auch interessant“ | `referenzen/07/ZUSAMMENFASSUNG.md` |
 
 ## Abgeleiteter Stil (aus 6 Referenzen, 15.12.2026)
 - **Länge / Tempo:** 30–70 s, ruhiger als unsere Erklärkanäle: 155–178 Wörter/min, bewusste Pausen (6–14 pro Video) vor der Kernaussage.
@@ -23,6 +24,12 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 - **Erzählstruktur:** These → Einwand abräumen („ich meine nicht …“) → Kontrast (alt/falsch vs. neu/richtig) → Mini-Beispiel in 3 Stufen → Alltags-Analogie als Beweis → Schlusssatz als Antithese in ≤ 10 Wörtern.
 - **Schluss:** Merksatz oder Loop (letzter Satz führt in den ersten). 3/6 ohne CTA.
 - **Frechheit:** Die Vorlagen fluchen hart („stop giving a f*ck“). Für uns: **ein** derbes Wort im Hook reicht (z. B. „scheiß drauf“), nie gegen Personen/Gruppen, sonst Reichweiten- und Werbe-Einschränkung.
+
+## Variante „Wut-Motivation“ (aus Referenz 07, deutsch)
+- Gleicher Look (schwarz, Gitterboden, weiße Strichmännchen, 1–2 Signalfarben), aber **Text als Hauptdarsteller**: Satz baut sich oben Zeile für Zeile auf, Zahlen gelb, Beleidigung rot und zensiert.
+- Skript-Raster: Anapher-Hook (3×) → 3 Figuren mit gleichem Satzbau + Status-Kontrast mit Zahl → Vorwurf an den Zuschauer → „Aber hör mir jetzt zu:“ → Lösung als Befehle → Machtumkehr → „Markier einen Bruder …“.
+- Tempo 165–170 Wörter/min, Hook-Schnitte im 0,5-s-Takt, danach Zoom statt Schnitt, Phonk-Beat, Lach-/Whoosh-SFX.
+- Härte: TikTok/IG-Fassung frech, YouTube-Fassung entschärft; nur erfundene Rollen beleidigen.
 
 ## Umsetzung in unserer Engine
 - Neuer Look `motivation`: Himmel/Hintergrund schwarz, Boden unsichtbar, Figuren weiß mit Outline (Toon-Material), kein Bloom außer auf dem Akzent.

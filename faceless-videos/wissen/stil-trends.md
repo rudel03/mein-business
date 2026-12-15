@@ -20,3 +20,7 @@ Regel: In `COPYWRITING.md` kommt nur, was ≥ 2 Referenzen oder echte Zahlen bes
 | **Einwand sofort abräumen** („ich meine nicht X, sondern Y“) | Motivation 01, 06 | bestätigt → COPYWRITING |
 | **Schlusssatz als Antithese ≤ 10 Wörter** | Motivation 02, 03, 06 | bestätigt |
 | Sprechtempo Motivation 155–178 Wörter/min mit Pausen (ruhiger als Erklärkanäle) | Motivation 01, 02, 04, 05, 06 | bestätigt für Kanal motivation |
+| **Schwarzer Hintergrund + weiße Strichmännchen + Kinetic Typography** | Motivation 01–07 (7/7, inkl. deutsch) | bestätigt → Standard-Look Kanal motivation |
+| **Wiederkehrender Satzbau/Anapher** (3× gleiches Muster, Figur für Figur) | Motivation 07, Motivation 01 (Staccato) | bestätigt → COPYWRITING |
+| **Machtumkehr/Rache-Payoff** am Ende („alter Chef bettelt um Job“) | Motivation 07, Fotobox-Idee (abgelehnt wegen Logik) | Hypothese |
+| **Teilen-CTA „Markier einen Bruder, der das hören muss“** | Motivation 07 | Hypothese (Teilen > Folgen) |

@@ -54,3 +54,11 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - Rhythmische B&W-Animationen zur Fokussteigerung nutzen
 - ⚠️ vermeiden: Zu langes negatives Framing ohne lösungsorientierten Abschluss
 - ⚠️ vermeiden: Zu hohe Frequenz von Schimpfwörtern (Schattenbann-Gefahr)
+
+### Aus Referenz `kanaele/motivation/referenzen/07` (2026-12-15)
+- Polarisierende Hooks durch Tabubruch.
+- Status-Kontraste (Geld/Auto) zur Argumentation nutzen.
+- Emotionale Machtumkehr (Rache-Szenario) als Payoff.
+- Minimalistische, schnell wechselnde Grafiken.
+- ⚠️ vermeiden: Fäkalsprache (Gefahr von Shadowbans).
+- ⚠️ vermeiden: Zu plumpe Feindbilder ohne konstruktive Lösung.
