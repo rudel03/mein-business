@@ -12,6 +12,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wie-gemacht | Wie wird das gemacht? | Max (Caspian verschluckt Wörter) | Profil, Probevideo offen |
 | tier-fakten | Krasse Tier-Fakten | Zoe oder Skye (Test ok) | Profil, Probevideo offen |
 | medizin-phaenomene | Krasse Körper-Phänomene | Sterling oder Gideon (Test) | Profil angelegt 15.12., Probevideo offen |
+| true-crime | True Crime in 60 Sekunden | Sterling, Gideon oder Andre (Test) | Profil angelegt 15.12., Probevideo offen; vorher Anwalt (Persönlichkeitsrechte) |
 | psychotricks | So wirst du ausgetrickst | Sterling oder Gideon (beide 100 %) | Profil, Probevideo offen |
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
