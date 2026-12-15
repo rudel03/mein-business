@@ -1,0 +1,1437 @@
+{
+ "fps": 30.0,
+ "dauer": 117.8,
+ "schnitte": 115,
+ "uebergaenge": [
+  {
+   "t": 0.53,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 1.17,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 2.23,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 2.97,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 3.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 3.63,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 4.43,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 4.9,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 6.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 7.1,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 7.73,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 8.27,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 9.93,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 10.47,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 11.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 12.47,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 13.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 14.1,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 14.53,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 15.0,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 15.83,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 16.8,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 17.67,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 18.0,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 18.67,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 19.5,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 20.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 21.03,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 22.17,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 22.47,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 22.87,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 23.37,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 24.03,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 25.87,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 26.63,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 28.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 29.53,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 31.13,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 31.8,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 32.73,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 33.77,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 34.53,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 35.17,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 35.43,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 36.43,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 37.47,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 38.9,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 39.73,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 40.37,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 41.37,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 42.4,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 43.17,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 43.73,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 44.0,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 44.4,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 45.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 46.37,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 47.67,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 48.1,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 48.73,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 50.5,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 51.77,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 53.03,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 54.6,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 55.67,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 56.5,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 57.07,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 58.7,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 59.77,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 61.43,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 62.13,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 63.23,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 64.03,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 65.33,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 65.7,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 66.47,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 68.77,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 70.17,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 72.13,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 73.23,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 74.3,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 74.97,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 76.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 78.53,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 79.67,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 80.57,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 81.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 83.17,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 84.5,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 85.7,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 86.77,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 87.5,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 88.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 89.23,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 90.3,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 91.77,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 93.23,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 94.63,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 95.6,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 96.33,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 97.17,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 99.0,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 100.43,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 101.53,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 103.47,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 104.8,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 106.73,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 107.67,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 108.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 110.2,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 110.87,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 112.23,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 113.93,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 115.37,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 116.83,
+   "art": "harter Schnitt"
+  }
+ ],
+ "einstellungen": [
+  {
+   "start": 0,
+   "dauer": 0.53,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.44
+  },
+  {
+   "start": 0.53,
+   "dauer": 0.63,
+   "kamera": "Neigung nach unten + Zoom (Handkamera-Wackeln)",
+   "energie": 0.86
+  },
+  {
+   "start": 1.17,
+   "dauer": 1.07,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 1.14
+  },
+  {
+   "start": 2.23,
+   "dauer": 0.73,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.48
+  },
+  {
+   "start": 2.97,
+   "dauer": 0.37,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.2
+  },
+  {
+   "start": 3.33,
+   "dauer": 0.3,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.31
+  },
+  {
+   "start": 3.63,
+   "dauer": 0.8,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 1.39
+  },
+  {
+   "start": 4.43,
+   "dauer": 0.47,
+   "kamera": "Zoom/Fahrt rein + Drehung",
+   "energie": 0.62
+  },
+  {
+   "start": 4.9,
+   "dauer": 1.43,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.38
+  },
+  {
+   "start": 6.33,
+   "dauer": 0.77,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.02
+  },
+  {
+   "start": 7.1,
+   "dauer": 0.63,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.6
+  },
+  {
+   "start": 7.73,
+   "dauer": 0.53,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.35
+  },
+  {
+   "start": 8.27,
+   "dauer": 1.67,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.63
+  },
+  {
+   "start": 9.93,
+   "dauer": 0.53,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.39
+  },
+  {
+   "start": 10.47,
+   "dauer": 1.17,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 1.29
+  },
+  {
+   "start": 11.63,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 0.76
+  },
+  {
+   "start": 12.47,
+   "dauer": 0.87,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.33
+  },
+  {
+   "start": 13.33,
+   "dauer": 0.77,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.41
+  },
+  {
+   "start": 14.1,
+   "dauer": 0.43,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.77
+  },
+  {
+   "start": 14.53,
+   "dauer": 0.47,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.21
+  },
+  {
+   "start": 15.0,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.89
+  },
+  {
+   "start": 15.83,
+   "dauer": 0.97,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.82
+  },
+  {
+   "start": 16.8,
+   "dauer": 0.87,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.85
+  },
+  {
+   "start": 17.67,
+   "dauer": 0.33,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.19
+  },
+  {
+   "start": 18.0,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.22
+  },
+  {
+   "start": 18.67,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.34
+  },
+  {
+   "start": 19.5,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.65
+  },
+  {
+   "start": 20.33,
+   "dauer": 0.7,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.26
+  },
+  {
+   "start": 21.03,
+   "dauer": 1.13,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.43
+  },
+  {
+   "start": 22.17,
+   "dauer": 0.3,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.19
+  },
+  {
+   "start": 22.47,
+   "dauer": 0.4,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.37
+  },
+  {
+   "start": 22.87,
+   "dauer": 0.5,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.22
+  },
+  {
+   "start": 23.37,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.16
+  },
+  {
+   "start": 24.03,
+   "dauer": 1.83,
+   "kamera": "Zoom/Fahrt rein + Drehung (Handkamera-Wackeln)",
+   "energie": 0.51
+  },
+  {
+   "start": 25.87,
+   "dauer": 0.77,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.26
+  },
+  {
+   "start": 26.63,
+   "dauer": 2.0,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.33
+  },
+  {
+   "start": 28.63,
+   "dauer": 0.9,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.4
+  },
+  {
+   "start": 29.53,
+   "dauer": 1.6,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 0.94
+  },
+  {
+   "start": 31.13,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.24
+  },
+  {
+   "start": 31.8,
+   "dauer": 0.93,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.52
+  },
+  {
+   "start": 32.73,
+   "dauer": 1.03,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.41
+  },
+  {
+   "start": 33.77,
+   "dauer": 0.77,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.68
+  },
+  {
+   "start": 34.53,
+   "dauer": 0.63,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.36
+  },
+  {
+   "start": 35.17,
+   "dauer": 0.27,
+   "kamera": "Drehung/Orbit + Neigung (Handkamera-Wackeln)",
+   "energie": 0.69
+  },
+  {
+   "start": 35.43,
+   "dauer": 1.0,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.29
+  },
+  {
+   "start": 36.43,
+   "dauer": 1.03,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.52
+  },
+  {
+   "start": 37.47,
+   "dauer": 1.43,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.61
+  },
+  {
+   "start": 38.9,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.32
+  },
+  {
+   "start": 39.73,
+   "dauer": 0.63,
+   "kamera": "Zoom/Fahrt rein + Drehung",
+   "energie": 0.6
+  },
+  {
+   "start": 40.37,
+   "dauer": 1.0,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.33
+  },
+  {
+   "start": 41.37,
+   "dauer": 1.03,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.43
+  },
+  {
+   "start": 42.4,
+   "dauer": 0.77,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 2.33
+  },
+  {
+   "start": 43.17,
+   "dauer": 0.57,
+   "kamera": "Zoom/Fahrt rein + Schwenk (Handkamera-Wackeln)",
+   "energie": 0.74
+  },
+  {
+   "start": 43.73,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.33
+  },
+  {
+   "start": 44.0,
+   "dauer": 0.4,
+   "kamera": "Bewegung im Bild, Kamera ruhig (Handkamera-Wackeln)",
+   "energie": 0.44
+  },
+  {
+   "start": 44.4,
+   "dauer": 1.23,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.1
+  },
+  {
+   "start": 45.63,
+   "dauer": 0.73,
+   "kamera": "Bewegung im Bild, Kamera ruhig (Handkamera-Wackeln)",
+   "energie": 0.44
+  },
+  {
+   "start": 46.37,
+   "dauer": 1.3,
+   "kamera": "Drehung/Orbit + Zoom (Handkamera-Wackeln)",
+   "energie": 0.46
+  },
+  {
+   "start": 47.67,
+   "dauer": 0.43,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.45
+  },
+  {
+   "start": 48.1,
+   "dauer": 0.63,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.35
+  },
+  {
+   "start": 48.73,
+   "dauer": 1.77,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.6
+  },
+  {
+   "start": 50.5,
+   "dauer": 1.27,
+   "kamera": "Zoom/Fahrt rein + Neigung",
+   "energie": 0.5
+  },
+  {
+   "start": 51.77,
+   "dauer": 1.27,
+   "kamera": "Neigung nach unten",
+   "energie": 0.3
+  },
+  {
+   "start": 53.03,
+   "dauer": 1.57,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.34
+  },
+  {
+   "start": 54.6,
+   "dauer": 1.07,
+   "kamera": "statisch",
+   "energie": 0.13
+  },
+  {
+   "start": 55.67,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.46
+  },
+  {
+   "start": 56.5,
+   "dauer": 0.57,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 3.56
+  },
+  {
+   "start": 57.07,
+   "dauer": 1.63,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.16
+  },
+  {
+   "start": 58.7,
+   "dauer": 1.07,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.29
+  },
+  {
+   "start": 59.77,
+   "dauer": 1.67,
+   "kamera": "Zoom/Fahrt rein + Drehung (Handkamera-Wackeln)",
+   "energie": 0.8
+  },
+  {
+   "start": 61.43,
+   "dauer": 0.7,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.55
+  },
+  {
+   "start": 62.13,
+   "dauer": 1.1,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 1.06
+  },
+  {
+   "start": 63.23,
+   "dauer": 0.8,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.73
+  },
+  {
+   "start": 64.03,
+   "dauer": 1.3,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.66
+  },
+  {
+   "start": 65.33,
+   "dauer": 0.37,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.44
+  },
+  {
+   "start": 65.7,
+   "dauer": 0.77,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.67
+  },
+  {
+   "start": 66.47,
+   "dauer": 2.3,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.43
+  },
+  {
+   "start": 68.77,
+   "dauer": 1.4,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.57
+  },
+  {
+   "start": 70.17,
+   "dauer": 1.97,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 0.75
+  },
+  {
+   "start": 72.13,
+   "dauer": 1.1,
+   "kamera": "Drehung/Orbit",
+   "energie": 0.37
+  },
+  {
+   "start": 73.23,
+   "dauer": 1.07,
+   "kamera": "Zoom/Fahrt rein + Drehung",
+   "energie": 0.37
+  },
+  {
+   "start": 74.3,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt rein + Drehung",
+   "energie": 0.44
+  },
+  {
+   "start": 74.97,
+   "dauer": 1.67,
+   "kamera": "statisch",
+   "energie": 0.1
+  },
+  {
+   "start": 76.63,
+   "dauer": 1.9,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.31
+  },
+  {
+   "start": 78.53,
+   "dauer": 1.13,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.69
+  },
+  {
+   "start": 79.67,
+   "dauer": 0.9,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.45
+  },
+  {
+   "start": 80.57,
+   "dauer": 1.07,
+   "kamera": "Neigung nach unten + Zoom",
+   "energie": 0.38
+  },
+  {
+   "start": 81.63,
+   "dauer": 1.53,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.22
+  },
+  {
+   "start": 83.17,
+   "dauer": 1.33,
+   "kamera": "Zoom/Fahrt raus + Neigung",
+   "energie": 0.57
+  },
+  {
+   "start": 84.5,
+   "dauer": 1.2,
+   "kamera": "statisch",
+   "energie": 0.07
+  },
+  {
+   "start": 85.7,
+   "dauer": 1.07,
+   "kamera": "statisch",
+   "energie": 0.07
+  },
+  {
+   "start": 86.77,
+   "dauer": 0.73,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.26
+  },
+  {
+   "start": 87.5,
+   "dauer": 1.13,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.55
+  },
+  {
+   "start": 88.63,
+   "dauer": 0.6,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.67
+  },
+  {
+   "start": 89.23,
+   "dauer": 1.07,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.33
+  },
+  {
+   "start": 90.3,
+   "dauer": 1.47,
+   "kamera": "statisch",
+   "energie": 0.1
+  },
+  {
+   "start": 91.77,
+   "dauer": 1.47,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.4
+  },
+  {
+   "start": 93.23,
+   "dauer": 1.4,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.21
+  },
+  {
+   "start": 94.63,
+   "dauer": 0.97,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.45
+  },
+  {
+   "start": 95.6,
+   "dauer": 0.73,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 1.64
+  },
+  {
+   "start": 96.33,
+   "dauer": 0.83,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.31
+  },
+  {
+   "start": 97.17,
+   "dauer": 1.83,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.18
+  },
+  {
+   "start": 99.0,
+   "dauer": 1.43,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.38
+  },
+  {
+   "start": 100.43,
+   "dauer": 1.1,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.15
+  },
+  {
+   "start": 101.53,
+   "dauer": 1.93,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.28
+  },
+  {
+   "start": 103.47,
+   "dauer": 1.33,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.23
+  },
+  {
+   "start": 104.8,
+   "dauer": 1.93,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.41
+  },
+  {
+   "start": 106.73,
+   "dauer": 0.93,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.26
+  },
+  {
+   "start": 107.67,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.3
+  },
+  {
+   "start": 108.33,
+   "dauer": 1.87,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.36
+  },
+  {
+   "start": 110.2,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.8
+  },
+  {
+   "start": 110.87,
+   "dauer": 1.37,
+   "kamera": "statisch",
+   "energie": 0.12
+  },
+  {
+   "start": 112.23,
+   "dauer": 1.7,
+   "kamera": "Bewegung im Bild, Kamera ruhig",
+   "energie": 0.21
+  },
+  {
+   "start": 113.93,
+   "dauer": 1.43,
+   "kamera": "Drehung/Orbit + Zoom (Handkamera-Wackeln)",
+   "energie": 0.96
+  },
+  {
+   "start": 115.37,
+   "dauer": 1.47,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.71
+  },
+  {
+   "start": 116.83,
+   "dauer": 1.0,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.46
+  }
+ ],
+ "bewegung_pro_s": [
+  0.81,
+  1.33,
+  0.84,
+  0.92,
+  1.24,
+  0.41,
+  0.97,
+  1.73,
+  0.65,
+  0.85,
+  1.05,
+  1.21,
+  0.65,
+  0.54,
+  0.87,
+  1.15,
+  1.16,
+  1.56,
+  0.62,
+  0.74,
+  0.71,
+  0.59,
+  0.56,
+  0.27,
+  0.57,
+  0.71,
+  1.17,
+  0.24,
+  0.53,
+  0.74,
+  1.03,
+  1.43,
+  0.69,
+  0.65,
+  1.29,
+  1.04,
+  0.51,
+  0.67,
+  0.86,
+  0.58,
+  0.66,
+  0.56,
+  1.81,
+  1.38,
+  0.84,
+  1.02,
+  0.64,
+  0.56,
+  0.54,
+  0.54,
+  0.81,
+  0.56,
+  0.33,
+  0.41,
+  0.45,
+  0.46,
+  2.1,
+  0.54,
+  0.34,
+  0.55,
+  0.89,
+  0.75,
+  1.19,
+  0.9,
+  0.66,
+  1.04,
+  0.63,
+  0.5,
+  0.75,
+  1.81,
+  1.07,
+  0.66,
+  0.53,
+  0.52,
+  0.73,
+  0.12,
+  0.24,
+  0.38,
+  0.47,
+  0.81,
+  0.67,
+  0.42,
+  0.25,
+  0.58,
+  0.49,
+  0.26,
+  0.23,
+  0.58,
+  0.79,
+  0.58,
+  0.41,
+  0.29,
+  0.47,
+  0.37,
+  0.51,
+  1.04,
+  0.97,
+  0.39,
+  0.21,
+  0.6,
+  0.39,
+  0.41,
+  0.3,
+  0.37,
+  0.38,
+  0.42,
+  0.6,
+  0.44,
+  0.39,
+  0.38,
+  1.2,
+  0.13,
+  0.3,
+  0.39,
+  0.94,
+  0.87,
+  0.99,
+  0.48
+ ],
+ "rhythmus": "wird langsamer",
+ "ton": {
+  "bpm": 123,
+  "beats": 240,
+  "schnitte_auf_beat": 49,
+  "anteil_auf_beat": 0.43,
+  "lautheit_db_pro_s": [
+   -15.7,
+   -17.2,
+   -16.8,
+   -16.3,
+   -17.0,
+   -15.8,
+   -18.2,
+   -18.5,
+   -16.4,
+   -18.3,
+   -16.7,
+   -18.3,
+   -17.9,
+   -19.4,
+   -15.9,
+   -17.3,
+   -16.4,
+   -18.0,
+   -17.1,
+   -18.9,
+   -16.8,
+   -20.0,
+   -18.7,
+   -20.1,
+   -18.0,
+   -17.2,
+   -17.0,
+   -17.9,
+   -20.4,
+   -18.5,
+   -20.9,
+   -15.7,
+   -16.0,
+   -18.7,
+   -18.6,
+   -18.7,
+   -17.6,
+   -17.8,
+   -18.6,
+   -19.3,
+   -20.5,
+   -18.1,
+   -16.3,
+   -18.0,
+   -17.7,
+   -17.0,
+   -16.6,
+   -16.5,
+   -18.8,
+   -17.3,
+   -17.7,
+   -18.3,
+   -18.1,
+   -19.0,
+   -19.0,
+   -17.4,
+   -17.6,
+   -16.5,
+   -17.9,
+   -15.5,
+   -15.8,
+   -18.6,
+   -17.9,
+   -18.7,
+   -18.1,
+   -17.2,
+   -19.1,
+   -17.2,
+   -18.4,
+   -16.9,
+   -20.4,
+   -19.9,
+   -19.4,
+   -18.4,
+   -17.7,
+   -16.4,
+   -17.5,
+   -18.3,
+   -17.2,
+   -17.3,
+   -15.9,
+   -17.3,
+   -15.9,
+   -15.5,
+   -18.2,
+   -16.9,
+   -18.0,
+   -14.8,
+   -17.0,
+   -16.3,
+   -17.0,
+   -18.5,
+   -16.7,
+   -18.7,
+   -19.2,
+   -17.9,
+   -17.3,
+   -17.0,
+   -18.4,
+   -21.4,
+   -18.2,
+   -17.5,
+   -17.5,
+   -18.8,
+   -18.5,
+   -16.1,
+   -17.3,
+   -17.1,
+   -16.5,
+   -15.5,
+   -17.8,
+   -19.1,
+   -17.1,
+   -19.3,
+   -16.9,
+   -18.6,
+   -17.0
+  ]
+ },
+ "sprechtempo_wpm_je_5s": [
+  300,
+  204,
+  312,
+  276,
+  276,
+  288,
+  276,
+  276,
+  276,
+  228,
+  240,
+  288,
+  288,
+  276,
+  252,
+  252,
+  276,
+  252,
+  276,
+  252,
+  240,
+  216,
+  276,
+  108
+ ]
+}
