@@ -66,9 +66,9 @@ export const shots = {
   },
   // 5a Vierzig Häuser poppen auf
   haeuser: {
-    setup(scene, ctx) { scene.add(W.snowGround()); ctx.scene = scene; ctx.hs = []; for (let i = 0; i < 40; i++) { const h = W.xmasHouse(); h.scale.setScalar(0.09); h.position.set(-1.35 + (i % 8) * 0.38, 0, -1.2 - Math.floor(i / 8) * 0.55); scene.add(h); ctx.hs.push(h); } W.snowfall(scene, 200, 10); },
-    update(t, d, cam, ctx) { const p = t / d; const n = Math.min(40, Math.round(ease(clamp01(p * 1.3)) * 40)); ctx.hs.forEach((h, i) => { h.visible = i < n; }); if (ctx.ln !== n) { if (ctx.a) ctx.scene.remove(ctx.a); ctx.a = W.tag(`${n} HÄUSER`, 'white', 0.65); ctx.a.position.set(0, 2.3, -1.8); ctx.scene.add(ctx.a); ctx.ln = n; }
-      camMove(cam, [0, 4.2, 2.4], [0, 4.6, 1.8], [0, 0.2, -2.2], [0, 0.2, -2.2], p); ctx.a.position.set(0, 2.9, -1.0); },
+    setup(scene, ctx) { scene.add(W.snowGround()); ctx.scene = scene; ctx.hs = []; for (let i = 0; i < 40; i++) { const h = W.xmasHouse(); h.scale.setScalar(0.055); h.position.set(-1.35 + (i % 8) * 0.38, 0, -1.2 - Math.floor(i / 8) * 0.55); scene.add(h); ctx.hs.push(h); } W.snowfall(scene, 200, 10); },
+    update(t, d, cam, ctx) { const p = t / d; const n = Math.min(40, Math.round(ease(clamp01(p * 1.3)) * 40)); ctx.hs.forEach((h, i) => { h.visible = i < n; }); if (ctx.ln !== n) { if (ctx.a) ctx.scene.remove(ctx.a); ctx.a = W.tag(`${n} ${n === 1 ? "HAUS" : "HÄUSER"}`, 'white', 0.65); ctx.a.position.set(0, 2.3, -1.8); ctx.scene.add(ctx.a); ctx.ln = n; }
+      camMove(cam, [0, 6.5, 4.2], [0, 6.0, 3.4], [0, 0, -2.3], [0, 0, -2.3], p); ctx.a.position.set(0, 2.4, -1.6); },
   },
   // 5b 24.000 € pro Winter
   winter: {
