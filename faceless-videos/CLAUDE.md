@@ -2,6 +2,9 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+## ⭐⭐ HAUPT-REFERENZ SEIT 15.12.2026: `ausgabe/016-weihnachtsbaum.mp4`
+Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … transkript tempo editing sinn frechheit alles so beibehalten.“ Muster Satz für Satz: **`FORMAT.md` Kasten ganz oben**. Postiz-Entwürfe 016 für YouTube, TikTok, Instagram (16.12., 17:00 Uhr).
+
 ## ⭐ FREIGEGEBENER STIL (26.11.2026) – IMMER SO PRODUZIEREN
 Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhalten.“**
 - **Referenzvideo:** `ausgabe/005-umzug-v2.mp4` · Config `skripte/005-umzug/video_v2.json` · Szenen `engine/scenes/umzug.js`
@@ -51,7 +54,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - **Akzent-Check Pflicht:** nach dem Download `python3 -I pipeline/check_voice.py skripte/<nr>/video.json` → markierte Zeilen neu sprechen (gleiche Stimme/Einstellungen), mehrere Takes per Whisper vergleichen (`takes/`). Gefunden: „Bruder“ kam als englisches „Brooder“, „Hüpfburg“ als „Hübsburg“ → solche Wörter am Zeilenende/neben Bindestrich-Wörtern meiden.
 
 ## Stand (26.11.2026)
-- ⏳ **016 Weihnachtsbaum-Verkäufer** (15.12.2026, Neuversuch nach Fotobox-Feedback): Hook „Digga, dieser Typ verkauft nur vier Wochen im Jahr Bäume. Und macht damit verfickt viel Kohle.“ 12 Beats, ≈ 240 Wörter, 73,2 s, Kraftausdruck in fast jedem Satz, 18 Einstellungen (`engine/scenes/weihnachtsbaum.js`: Verkaufsstand auf Supermarkt-Parkplatz bei Nacht + Schnee, Mama/leere Ecke, Maßlatte, Kasse mit Zähler, 4 Wochen, Bauer, Netzmaschine, Zeitraffer 12 Jahre, Januar-Abholung, Säge, Nadeln ankleben). Plotwist: klebt Nadeln wieder an, verkauft dir deinen Baum vom letzten Jahr + 10 € Inflation. Akzent-Check ok. Wartet auf Freigabe, noch nicht in Postiz.
+- ✅ **016 Weihnachtsbaum-Verkäufer (FREIGEGEBEN, Haupt-Referenz)** (15.12.2026, Neuversuch nach Fotobox-Feedback): Hook „Digga, dieser Typ verkauft nur vier Wochen im Jahr Bäume. Und macht damit verfickt viel Kohle.“ 12 Beats, ≈ 240 Wörter, 73,2 s, Kraftausdruck in fast jedem Satz, 18 Einstellungen (`engine/scenes/weihnachtsbaum.js`: Verkaufsstand auf Supermarkt-Parkplatz bei Nacht + Schnee, Mama/leere Ecke, Maßlatte, Kasse mit Zähler, 4 Wochen, Bauer, Netzmaschine, Zeitraffer 12 Jahre, Januar-Abholung, Säge, Nadeln ankleben). Plotwist: klebt Nadeln wieder an, verkauft dir deinen Baum vom letzten Jahr + 10 € Inflation. Akzent-Check ok. Postiz-Entwürfe angelegt.
 - 🆕 Kanäle 15.12.: `medizin-phaenomene`, `true-crime` (Profile + Themen + Rechtsregeln); `wahre-storys` jetzt mehrteilig (2–4 Teile).
 - ❌ **015 Fotobox (Probevideo, vom Inhaber abgelehnt, siehe Feedback 15.12.) Business Bruder, 15.12.2026):** Running Gag Onkel Jürgen, Plotwist: Jürgen wird viral, will 50 %, der Typ arbeitet für ihn. 13 Einstellungen (`engine/scenes/fotobox.js`, neue Bausteine `face` (Mimik), cowboyHat, beer, fotobox, photoPrint, bride, fridge, roundTable, weddingHall). 46,8 s (kürzer als 60–70-s-Regel → bei Bedarf 2–3 Zeilen ergänzen). Akzent-Check ohne Befund. **Postiz: Entwürfe** für YouTube + TikTok (16.12., 17:00 Uhr), KI-Label gesetzt; Instagram-Verbindung „Alexander Rudel“ nicht benutzt. Wartet auf Freigabe.
 - ✅ **Motivation: 6 Referenzen ausgewertet** (`kanaele/motivation/stil.md`): schwarz-weiße Strichmännchen, 1 Akzentfarbe, eine durchlaufende Animation ohne Schnitte, Kinetic Typography, 155–178 Wörter/min, These → Einwand abräumen → Kontrast → Beispiel → Antithese.

@@ -5,6 +5,15 @@
 
 Jedes neue Video wird **genau so** gemacht. Abweichungen nur, wenn der Inhaber es ausdrücklich sagt.
 
+> ## ⭐⭐ NEUE HAUPT-REFERENZ (15.12.2026): `ausgabe/016-weihnachtsbaum.mp4`
+> Inhaber: **„find ich sehr gut das video. versuche ab jetzt jedes video in diese richtung zu gestalten in der niche. achte auf jedes detail. transkript tempo editing sinn frechheit alles so beibehalten.“**
+> Config `skripte/016-weihnachtsbaum/video.json` · Szenen `engine/scenes/weihnachtsbaum.js` · Quellen `skripte/016-weihnachtsbaum/skript.md`. **Jedes neue Video Satz für Satz an diesem Muster ausrichten:**
+> - **Transkript (12 Beats, ≈ 240 Wörter):** 1 Hook „Digga, dieser Typ [macht X ganz Einfaches]. Und macht damit verfickt viel Kohle.“ → 2 Name + „Klingt scheiß langweilig, ist aber safe geil.“ → 3 „Pass auf, ganz easy:“ Alltagsszene des Zuschauers (Mama will …) → 4 Preis mit Quelle + frecher Nachsatz („Für nen scheiß Baum, der im Januar im Müll liegt.“) → 5 „Jetzt rechnen wir mal. Sagen wir …“ Menge × Preis = Summe „an einem verfickten Tag“ + Zeitraum → 6 „Aber ehrlich:“ alle Kosten in einem Satz (Einkauf, Miete, Mindestlohn) + „Der Rest gehört dem Chef.“ → 7 „Und das Krasseste:“ Kontrast-Fakt (8–12 Jahre wachsen vs. 2 Minuten verkauft) → 8 „Dann die Extras:“ Liste mit „extra. … extra. Alles scheiß extra.“ → 9 „Und der fetteste Trick:“ zweite Einnahme → 10 „Pro-Tipp:“ nützlich + derb → 11 „Und jetzt das Beste:“ Plotwist logisch aus dem Geschäft übertrieben → 12 trockene Pointe, die den Kunden trifft („verkauft dir deinen eigenen Baum … Zehn Euro teurer. Wegen Inflation, Alter.“).
+> - **Sinn:** Geschäft in Satz 1 klar, jeder Schritt realistisch und logisch, Absurdes NUR in Beat 11–12. Keine Nebenfiguren/Running Gags, die man erst erklären muss.
+> - **Frechheit:** Kraftausdruck („verfickt“, „scheiß“, „Scheiß-“, „geil“) in ≈ 10 von 12 Sätzen, „Digga“ 1× (Hook), „Bruder“/„Alter“ je 1×, nie am Zeilenende „Bruder“ (Akzent).
+> - **Tempo:** 73 s bei Orion-Rezept (🔒 unverändert). Länge vorab: fertig ≈ 0,76 × Summe der Roh-Sprachdateien → Ziel 60–75 s.
+> - **Editing:** 18 Einstellungen, lange Sätze auf 2 Einstellungen, jede Zahl als 3D-Etikett am Objekt (gelb Zahl, grün Gewinn, rot Kosten), Zähler die hochlaufen (Kasse, Jahre), Szene passt wörtlich zum Satz, Stimmung passend zur Saison (Nacht + Schnee + Lichterkette), Figuren mit Mimik (`W.face`), Schilder/Etiketten nie am Bildrand abgeschnitten (Kontaktbogen prüfen).
+
 > ## 🔒 STIMM-REZEPT EINGEFROREN (27.11.2026) – NUR MIT AUSDRÜCKLICHEM OK DES INHABERS ÄNDERN
 > Exakt wie im freigegebenen Referenzvideo `005-umzug-v2`: **Orion** (`ed69c516-92d2-4b30-a967-617737a342e5`), **jeder Satz/Beat als eigener Sprachauftrag** (`generate_audio_batch`, Beat-Feld `audio`), in video.json **`"voice": {"tempo": 1.15, "tight": true}`**, kein `audio_full`, kein `pitch`.
 > Der Versuch „ganzer Text in einem Stück“ (`audio_full`, tempo 1.12–1.2, tight 0.22–0.25; Videos 009 v2/v3, 010, 011 v1) klang laut Inhaber „scheiße“ → **nicht mehr verwenden**. Gegen Stockpausen nur am TEXT arbeiten (kurze Sätze, wenig Kommas), nie an der Stimmverarbeitung.

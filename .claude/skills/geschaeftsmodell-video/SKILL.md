@@ -5,6 +5,7 @@ description: "Produziert ein Faceless-Kurzvideo im vom Inhaber freigegebenen Sti
 
 # Geschäftsmodell-Video (freigegebener Stil)
 
+0. **Haupt-Referenz seit 15.12.2026: `faceless-videos/ausgabe/016-weihnachtsbaum.mp4`** (`skripte/016-weihnachtsbaum/video.json`). Transkript-Muster, Tempo, Editing, Sinn und Frechheit exakt so (FORMAT.md Kasten oben). 60–75 s, 12 Beats, ≈ 240 Wörter, Kraftausdruck in fast jedem Satz.
 1. **Zuerst lesen:** `faceless-videos/FORMAT.md` (Regeln, Muster-Skript, Ablauf) und `faceless-videos/CLAUDE.md` (Stand, Nicht-machen-Liste). Das Referenzvideo `faceless-videos/ausgabe/005-umzug-v2.mp4` und `skripte/005-umzug/video_v2.json` sind die Vorlage – Stil nicht eigenmächtig ändern.
 2. **Thema** aus `faceless-videos/skripte/themen.md` (oder vom Inhaber). Status dort pflegen (☐ → ▶ → ✅).
 3. **Recherche:** echte Zahlen mit Quelle (Preise, Löhne, Gebühren, Regeln, Zugangshürden). Mindestlohn aktuell prüfen. Rechnungen nachrechnen.
