@@ -3,7 +3,7 @@
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
 ## ⭐⭐ HAUPT-REFERENZ SEIT 15.12.2026: `ausgabe/016-weihnachtsbaum.mp4`
-Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … transkript tempo editing sinn frechheit alles so beibehalten.“ Muster Satz für Satz: **`FORMAT.md` Kasten ganz oben**. Postiz-Entwürfe 016 für YouTube, TikTok, Instagram (16.12., 17:00 Uhr).
+Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … transkript tempo editing sinn frechheit alles so beibehalten.“ Muster Satz für Satz: **`FORMAT.md` Kasten ganz oben**. Postiz 016: **YouTube geplant 15.12., 17:00 Uhr** (cmxorya9c03tppa07xb1knjkq); TikTok + Instagram als Entwürfe (16.12., 17:00 Uhr). Instagram-Verbindung heißt jetzt „Business Bruder“.
 
 ## ⭐ FREIGEGEBENER STIL (26.11.2026) – IMMER SO PRODUZIEREN
 Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhalten.“**
