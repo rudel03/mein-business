@@ -35,7 +35,7 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 - ☐ **Weihnachtsbaum-Verkauf** (4 Wochen Saison, Einkauf vs. Verkauf pro Meter) · Plotwist: Im Januar kauft er die alten Bäume zurück, klebt Nadeln dran und verkauft sie im Dezember wieder.
 - ☐ **Ringfinder mit Metalldetektor** (Leute zahlen Finderlohn/Pauschale für verlorene Eheringe am Strand) · Plotwist: Er findet so viele Ringe, dass er alle Leute am Strand gleichzeitig neu verheiratet.
 - ☐ **Hühner vermieten** (Rent-a-Huhn: Stall + Hühner für ein paar Wochen) · Plotwist: Die Hühner legen so viele Eier, dass der Kunde einen Eierstand aufmacht und den Vermieter pleitemacht.
-- ☐ **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
+- ❌ (015, abgelehnt 15.12.: verwirrend) **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
 - ☐ **Eiswürfel-Lieferant** (Gastro, Festivals, Sommer) · Plotwist: Stammkunde wird ein Eisbär aus dem Zoo – zahlt in Fisch.
 - ☐ **Hundekot-Service im Garten** (Abo pro Woche) · Plotwist: Er ist so gut, dass die Hunde ihn selbst anrufen.
 - ☐ **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
