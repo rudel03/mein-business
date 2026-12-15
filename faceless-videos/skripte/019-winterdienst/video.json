@@ -1,110 +1,127 @@
 {
-  "scene": "winterdienst",
-  "kanal": "geschaeftsmodelle",
-  "voice": {
-    "tempo": 1.15,
-    "tight": true
+ "scene": "winterdienst",
+ "kanal": "geschaeftsmodelle",
+ "voice": {
+  "tempo": 1.15,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "geld"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Digga, dieser Typ wird dafür bezahlt, dass es schneit. Und macht damit verfickt viel Kohle."
   },
-  "beats": [
-    {
-      "shot": [
-        "hook",
-        "geld"
-      ],
-      "audio": "audio/01.mp3",
-      "text": "Digga, dieser Typ wird dafür bezahlt, dass es schneit. Und macht damit verfickt viel Kohle."
-    },
-    {
-      "shot": "name",
-      "audio": "audio/02.mp3",
-      "text": "Winterdienst, Bruder. Klingt scheiß langweilig, ist aber safe geil."
-    },
-    {
-      "shot": [
-        "frueh",
-        "schaufel"
-      ],
-      "audio": "audio/03.mp3",
-      "text": "Pass auf, ganz easy: Vor deinem Haus liegt Schnee, du musst morgens früh räumen. Und hast null Bock auf die scheiß Schaufel."
-    },
-    {
-      "shot": [
-        "einsatz",
-        "pauschale"
-      ],
-      "audio": "audio/04.mp3",
-      "text": "Also bezahlst du den Typen. Entweder pro Einsatz, so 25 bis 80 Euro. Oder ne Pauschale für den ganzen verfickten Winter, 250 bis 850 Euro."
-    },
-    {
-      "shot": [
-        "haeuser",
-        "winter"
-      ],
-      "audio": "audio/05.mp3",
-      "text": "Jetzt rechnen wir mal. Sagen wir, vierzig Häuser, je 600 Euro Pauschale. Macht 24.000 Euro. Für einen verfickten Winter."
-    },
-    {
-      "shot": [
-        "kosten",
-        "chef"
-      ],
-      "audio": "audio/06.mp3",
-      "text": "Aber ehrlich: Der Räumtraktor kostet, das Streusalz kostet, die Versicherung kostet, und die Jungs kriegen mindestens 13,90 die Stunde. Der Rest gehört dem Chef."
-    },
-    {
-      "shot": [
-        "keinschnee",
-        "zahlt"
-      ],
-      "audio": "audio/07.mp3",
-      "text": "Und das Krasseste: Die Pauschale zahlst du auch, wenn den ganzen Winter keine einzige scheiß Flocke fällt."
-    },
-    {
-      "shot": "extras",
-      "audio": "audio/08.mp3",
-      "text": "Dann die Extras: Streuen, extra. Einfahrt, extra. Splitt im Frühling wegfegen, extra. Alles scheiß extra."
-    },
-    {
-      "shot": "sommer",
-      "audio": "audio/09.mp3",
-      "text": "Und der fetteste Trick: Im Sommer mäht er bei den gleichen Kunden Rasen. Gleiche Straße, gleiche Leute, geil doppelt kassiert."
-    },
-    {
-      "shot": "steuer",
-      "audio": "audio/10.mp3",
-      "text": "Pro-Tipp: Zwanzig Prozent der Arbeitskosten kannst du von der Steuer absetzen. Aber nur mit Rechnung und Überweisung, nicht scheiß bar."
-    },
-    {
-      "shot": "kanone",
-      "audio": "audio/11.mp3",
-      "text": "Und jetzt das Beste: Es schneit seit Wochen nicht. Also hat er sich ne verfickte Schneekanone gekauft."
-    },
-    {
-      "shot": "gehweg",
-      "audio": "audio/12.mp3",
-      "text": "Und schneit jede Nacht nur deinen Gehweg zu. Räumen kostet pro Einsatz. Wegen Glätte, Alter."
-    }
-  ],
-  "highlight": [
-    "verfickt",
-    "verfickte",
-    "verfickten",
-    "scheiß",
-    "Scheiß",
-    "geil",
-    "safe",
-    "Digga",
-    "Bruder",
-    "Alter",
-    "Kohle",
-    "extra",
-    "Euro",
-    "600",
-    "24.000",
-    "13,90",
-    "Pauschale",
-    "Zwanzig",
-    "Schneekanone"
-  ],
-  "out": "../../ausgabe/019-winterdienst.mp4"
+  {
+   "shot": "name",
+   "audio": "audio/02.mp3",
+   "text": "Winterdienst, Bruder. Klingt scheiß langweilig, ist aber safe geil."
+  },
+  {
+   "shot": [
+    "frueh",
+    "schaufel"
+   ],
+   "audio": "audio/03.mp3",
+   "text": "Pass auf, ganz easy: Vor deinem Haus liegt Schnee, du musst morgens früh räumen. Und hast null Bock auf die scheiß Schaufel."
+  },
+  {
+   "shot": [
+    "einsatz",
+    "pauschale"
+   ],
+   "audio": "audio/04.mp3",
+   "text": "Also bezahlst du den Typen. Entweder pro Einsatz, so 25 bis 80 Euro. Oder ne Pauschale für den ganzen verfickten Winter, 250 bis 850 Euro."
+  },
+  {
+   "shot": [
+    "haeuser",
+    "winter"
+   ],
+   "audio": "audio/05.mp3",
+   "text": "Jetzt rechnen wir mal. Sagen wir, vierzig Häuser, je 600 Euro Pauschale. Macht 24.000 Euro. Für einen verfickten Winter."
+  },
+  {
+   "shot": [
+    "kosten",
+    "chef"
+   ],
+   "audio": "audio/06.mp3",
+   "text": "Aber ehrlich: Der Räumtraktor kostet, das Streusalz kostet, die Versicherung kostet, und die Jungs kriegen mindestens 13,90 die Stunde. Der Rest gehört dem Chef."
+  },
+  {
+   "shot": [
+    "keinschnee",
+    "zahlt"
+   ],
+   "audio": "audio/07.mp3",
+   "text": "Und das Krasseste: Die Pauschale zahlst du auch, wenn den ganzen Winter keine einzige scheiß Flocke fällt."
+  },
+  {
+   "shot": "extras",
+   "audio": "audio/08.mp3",
+   "text": "Dann die Extras: Streuen, extra. Einfahrt, extra. Splitt im Frühling wegfegen, extra. Alles scheiß extra."
+  },
+  {
+   "shot": "sommer",
+   "audio": "audio/09.mp3",
+   "text": "Und der fetteste Trick: Im Sommer mäht er bei den gleichen Kunden Rasen. Gleiche Straße, gleiche Leute, geil doppelt kassiert."
+  },
+  {
+   "shot": "steuer",
+   "audio": "audio/10.mp3",
+   "text": "Pro-Tipp: Zwanzig Prozent der Arbeitskosten kannst du von der Steuer absetzen. Aber nur mit Rechnung und Überweisung, nicht scheiß bar."
+  },
+  {
+   "shot": "kanone",
+   "audio": "audio/11.mp3",
+   "text": "Und jetzt das Beste: Es schneit seit Wochen nicht. Also hat er sich ne verfickte Schneekanone gekauft."
+  },
+  {
+   "shot": "gehweg",
+   "audio": "audio/12.mp3",
+   "text": "Und schneit jede Nacht nur deinen Gehweg zu. Räumen kostet pro Einsatz. Wegen Glätte, Alter."
+  }
+ ],
+ "highlight": [
+  "verfickt",
+  "verfickte",
+  "verfickten",
+  "scheiß",
+  "Scheiß",
+  "geil",
+  "safe",
+  "Digga",
+  "Bruder",
+  "Alter",
+  "Kohle",
+  "extra",
+  "Euro",
+  "600",
+  "24.000",
+  "13,90",
+  "Pauschale",
+  "Zwanzig",
+  "Schneekanone"
+ ],
+ "out": "../../ausgabe/019-winterdienst.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "kaching": "sound/kaching.mp3",
+  "boom": "sound/boom.mp3",
+  "music": "../../kanaele/geschaeftsmodelle/musik/fluffing-a-duck.mp3",
+  "ambience": "sound/atmo.mp3",
+  "ambience_start": 10
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:93505bfe-e95d-4b5f-96aa-508d405b7013",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+  "ambience": "epidemic_sound:8434e8ec-4484-4ab8-bf73-c6388cd5f30a",
+  "music": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ }
 }

@@ -1,110 +1,127 @@
 {
-  "scene": "schluesseldienst2",
-  "kanal": "geschaeftsmodelle",
-  "voice": {
-    "tempo": 1.15,
-    "tight": true
+ "scene": "schluesseldienst2",
+ "kanal": "geschaeftsmodelle",
+ "voice": {
+  "tempo": 1.15,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "einsatz"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Digga, dieser Typ macht dir in zwei Minuten die Tür auf. Und macht damit verfickt viel Kohle."
   },
-  "beats": [
-    {
-      "shot": [
-        "hook",
-        "einsatz"
-      ],
-      "audio": "audio/01.mp3",
-      "text": "Digga, dieser Typ macht dir in zwei Minuten die Tür auf. Und macht damit verfickt viel Kohle."
-    },
-    {
-      "shot": "name",
-      "audio": "audio/02.mp3",
-      "text": "Schlüsseldienst, Bruder. Klingt scheiß langweilig, ist aber safe geil."
-    },
-    {
-      "shot": [
-        "silvester",
-        "schluessel"
-      ],
-      "audio": "audio/03.mp3",
-      "text": "Pass auf, ganz easy: Silvester, drei Uhr nachts, du kommst von der Party. Und dein scheiß Schlüssel liegt drinnen auf dem Tisch."
-    },
-    {
-      "shot": [
-        "anruf",
-        "preis"
-      ],
-      "audio": "audio/04.mp3",
-      "text": "Also rufst du den Typen an. Tagsüber sind laut Verbraucherzentrale so 100 Euro okay. Nachts bis 180. Für ne verfickte Tür, die nur zugefallen ist."
-    },
-    {
-      "shot": [
-        "nacht",
-        "stunden"
-      ],
-      "audio": "audio/05.mp3",
-      "text": "Jetzt rechnen wir mal. Sagen wir, acht Einsätze in der Silvesternacht, je 180 Euro. Macht 1.440 Euro. In einer verfickten Nacht."
-    },
-    {
-      "shot": [
-        "kosten",
-        "chef"
-      ],
-      "audio": "audio/06.mp3",
-      "text": "Aber ehrlich: Auto, Sprit, Werkzeug, teure Werbung für den Notdienst, und die Jungs wollen Nachtzuschlag. Der Rest gehört dem Chef."
-    },
-    {
-      "shot": [
-        "karte",
-        "minute"
-      ],
-      "audio": "audio/07.mp3",
-      "text": "Und das Krasseste: Ist die Tür nur zugezogen und nicht abgeschlossen, ist der Scheiß oft in ner Minute offen. Ohne Bohren."
-    },
-    {
-      "shot": "extras",
-      "audio": "audio/08.mp3",
-      "text": "Dann die Extras: Nachtzuschlag, extra. Wochenende, extra. Feiertag, extra. Alles scheiß extra."
-    },
-    {
-      "shot": "zylinder",
-      "audio": "audio/09.mp3",
-      "text": "Und der fetteste Trick: Muss er doch bohren, verkauft er dir direkt nen neuen Zylinder. Und baut ihn auch noch geil teuer ein."
-    },
-    {
-      "shot": "tipp",
-      "audio": "audio/10.mp3",
-      "text": "Pro-Tipp: Mach am Telefon nen Festpreis aus. Mit Anfahrt und Zuschlag. Und gib dem Nachbarn nen scheiß Ersatzschlüssel."
-    },
-    {
-      "shot": "tresor",
-      "audio": "audio/11.mp3",
-      "text": "Und jetzt das Beste: Er baut dir ein neues Schloss ein, das so verfickt sicher ist, dass nur noch er es aufkriegt."
-    },
-    {
-      "shot": "jedenabend",
-      "audio": "audio/12.mp3",
-      "text": "Jetzt steht er jeden Abend vor deiner Tür und fragt: Soll ich aufmachen? 180 Euro. Ist ja Nacht, Alter."
-    }
-  ],
-  "highlight": [
-    "verfickt",
-    "verfickte",
-    "verfickten",
-    "scheiß",
-    "Scheiß",
-    "geil",
-    "safe",
-    "Digga",
-    "Bruder",
-    "Alter",
-    "Kohle",
-    "extra",
-    "Euro",
-    "100",
-    "180",
-    "1.440",
-    "Silvester",
-    "Nachtzuschlag",
-    "Festpreis"
-  ],
-  "out": "../../ausgabe/017-schluesseldienst.mp4"
+  {
+   "shot": "name",
+   "audio": "audio/02.mp3",
+   "text": "Schlüsseldienst, Bruder. Klingt scheiß langweilig, ist aber safe geil."
+  },
+  {
+   "shot": [
+    "silvester",
+    "schluessel"
+   ],
+   "audio": "audio/03.mp3",
+   "text": "Pass auf, ganz easy: Silvester, drei Uhr nachts, du kommst von der Party. Und dein scheiß Schlüssel liegt drinnen auf dem Tisch."
+  },
+  {
+   "shot": [
+    "anruf",
+    "preis"
+   ],
+   "audio": "audio/04.mp3",
+   "text": "Also rufst du den Typen an. Tagsüber sind laut Verbraucherzentrale so 100 Euro okay. Nachts bis 180. Für ne verfickte Tür, die nur zugefallen ist."
+  },
+  {
+   "shot": [
+    "nacht",
+    "stunden"
+   ],
+   "audio": "audio/05.mp3",
+   "text": "Jetzt rechnen wir mal. Sagen wir, acht Einsätze in der Silvesternacht, je 180 Euro. Macht 1.440 Euro. In einer verfickten Nacht."
+  },
+  {
+   "shot": [
+    "kosten",
+    "chef"
+   ],
+   "audio": "audio/06.mp3",
+   "text": "Aber ehrlich: Auto, Sprit, Werkzeug, teure Werbung für den Notdienst, und die Jungs wollen Nachtzuschlag. Der Rest gehört dem Chef."
+  },
+  {
+   "shot": [
+    "karte",
+    "minute"
+   ],
+   "audio": "audio/07.mp3",
+   "text": "Und das Krasseste: Ist die Tür nur zugezogen und nicht abgeschlossen, ist der Scheiß oft in ner Minute offen. Ohne Bohren."
+  },
+  {
+   "shot": "extras",
+   "audio": "audio/08.mp3",
+   "text": "Dann die Extras: Nachtzuschlag, extra. Wochenende, extra. Feiertag, extra. Alles scheiß extra."
+  },
+  {
+   "shot": "zylinder",
+   "audio": "audio/09.mp3",
+   "text": "Und der fetteste Trick: Muss er doch bohren, verkauft er dir direkt nen neuen Zylinder. Und baut ihn auch noch geil teuer ein."
+  },
+  {
+   "shot": "tipp",
+   "audio": "audio/10.mp3",
+   "text": "Pro-Tipp: Mach am Telefon nen Festpreis aus. Mit Anfahrt und Zuschlag. Und gib dem Nachbarn nen scheiß Ersatzschlüssel."
+  },
+  {
+   "shot": "tresor",
+   "audio": "audio/11.mp3",
+   "text": "Und jetzt das Beste: Er baut dir ein neues Schloss ein, das so verfickt sicher ist, dass nur noch er es aufkriegt."
+  },
+  {
+   "shot": "jedenabend",
+   "audio": "audio/12.mp3",
+   "text": "Jetzt steht er jeden Abend vor deiner Tür und fragt: Soll ich aufmachen? 180 Euro. Ist ja Nacht, Alter."
+  }
+ ],
+ "highlight": [
+  "verfickt",
+  "verfickte",
+  "verfickten",
+  "scheiß",
+  "Scheiß",
+  "geil",
+  "safe",
+  "Digga",
+  "Bruder",
+  "Alter",
+  "Kohle",
+  "extra",
+  "Euro",
+  "100",
+  "180",
+  "1.440",
+  "Silvester",
+  "Nachtzuschlag",
+  "Festpreis"
+ ],
+ "out": "../../ausgabe/017-schluesseldienst.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "kaching": "sound/kaching.mp3",
+  "boom": "sound/boom.mp3",
+  "music": "../../kanaele/geschaeftsmodelle/musik/sneaky-snitch.mp3",
+  "ambience": "sound/atmo.mp3",
+  "ambience_start": 20
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:93505bfe-e95d-4b5f-96aa-508d405b7013",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+  "ambience": "epidemic_sound:30c978fc-1326-4331-8b61-b7aee34c93a9",
+  "music": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ }
 }

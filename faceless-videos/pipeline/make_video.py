@@ -133,6 +133,7 @@ def main(cfg_path):
     wm = WhisperModel("small", device="cpu", compute_type="int8")
     hl = {norm(w) for w in cfg.get("highlight", [])}
     ev = []
+    wt = []  # (Zeit, Wort, hervorgehoben) für die Soundeffekte
     for bi, b in enumerate(beats, 1):
         words = b["text"].split()
         times = word_times(wm, b["wav"], b["text"])
@@ -143,6 +144,7 @@ def main(cfg_path):
             disp = esc(re.sub(r"[,.:;]+$", "", w).upper())
             col = "&H0000D8FF&" if norm(w) in hl or re.search(r"\d", w) else "&H00FFFFFF&"
             sc = min(100, int(100 * 12 / max(12, len(disp))))  # lange Wörter verkleinern
+            wt.append((st, w, col != "&H00FFFFFF&"))
             ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},Word,,0,0,0,,{{\\c{col}\\fscx{int(sc*0.8)}\\fscy{int(sc*0.8)}\\t(0,80,\\fscx{sc}\\fscy{sc})}}{disp}")
         for lab in b.get("labels", []):
             idx = next((i for i, w in enumerate(words) if norm(w) == norm(lab["word"])), 0)
@@ -173,10 +175,19 @@ Style: Src,Inter Display SemiBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(ev) + "\n")
 
+    # 4b) Sounds (optional, Feld "sound" in video.json): Whoosh an Schnitten, Pop auf gelben Wörtern,
+    # Kasse auf dem Ergebnis ("Macht …"), Beat + Hintergrund-Atmo, unter der Stimme abgesenkt.
+    afilter, ainputs = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]", []
+    if cfg.get("sound"):
+        import sound_mix
+        mix = sound_mix.build(cfg["sound"], P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats])
+        ainputs = ["-i", mix]
+        afilter = "[1:a][2:a]amix=inputs=2:normalize=0[m];[m]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+
     # 5) Zusammensetzen
     out = P(cfg.get("out", "final.mp4"))
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", narr, "-filter_complex",
-                    f"[0:v]ass='{ass}'[v];[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]", "-map", "[v]", "-map", "[a]",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", narr, *ainputs, "-filter_complex",
+                    f"[0:v]ass='{ass}'[v];{afilter}", "-map", "[v]", "-map", "[a]",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
                     "-shortest", "-movflags", "+faststart", out], check=True)
     print(f"fertig: {out} ({dur(out):.1f} s)")

@@ -1,110 +1,127 @@
 {
-  "scene": "schornsteinfeger",
-  "kanal": "geschaeftsmodelle",
-  "voice": {
-    "tempo": 1.15,
-    "tight": true
+ "scene": "schornsteinfeger",
+ "kanal": "geschaeftsmodelle",
+ "voice": {
+  "tempo": 1.15,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "gesetz"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Digga, diesen Typen musst du per Gesetz in dein Haus lassen. Und er macht damit verfickt viel Kohle."
   },
-  "beats": [
-    {
-      "shot": [
-        "hook",
-        "gesetz"
-      ],
-      "audio": "audio/01.mp3",
-      "text": "Digga, diesen Typen musst du per Gesetz in dein Haus lassen. Und er macht damit verfickt viel Kohle."
-    },
-    {
-      "shot": "name",
-      "audio": "audio/02.mp3",
-      "text": "Schornsteinfeger, Bruder. Klingt scheiß altmodisch, ist aber safe geil."
-    },
-    {
-      "shot": [
-        "zettel",
-        "termin"
-      ],
-      "audio": "audio/03.mp3",
-      "text": "Pass auf, ganz easy: Im Briefkasten liegt ein Zettel. Dienstag, acht Uhr, Schornsteinfeger. Und du kannst nicht mal scheiß nein sagen."
-    },
-    {
-      "shot": [
-        "kehren",
-        "preis"
-      ],
-      "audio": "audio/04.mp3",
-      "text": "Der kehrt, misst und prüft deine Heizung. Bei Gas zahlst du laut Ratgebern so 30 bis 70 Euro im Jahr. Für nen kurzen Besuch auf deinem verfickten Dach."
-    },
-    {
-      "shot": [
-        "tag",
-        "summe"
-      ],
-      "audio": "audio/05.mp3",
-      "text": "Jetzt rechnen wir mal. Sagen wir, zwölf Häuser am Tag, je 70 Euro. Macht 840 Euro. An einem verfickten Tag."
-    },
-    {
-      "shot": [
-        "kosten",
-        "chef"
-      ],
-      "audio": "audio/06.mp3",
-      "text": "Aber ehrlich: Das Auto kostet, die scheiß Messgeräte sind teuer, und die Gesellen wollen auch Lohn. Der Rest gehört dem Chef."
-    },
-    {
-      "shot": [
-        "sieben",
-        "kunden"
-      ],
-      "audio": "audio/07.mp3",
-      "text": "Und das Krasseste: Der Bezirksschornsteinfeger wird für sieben Jahre bestellt. Sieben verfickte Jahre die gleichen Kunden."
-    },
-    {
-      "shot": "extras",
-      "audio": "audio/08.mp3",
-      "text": "Dann die Extras: Kaminofen, extra. Feuerstättenschau, extra. Zweiter Schornstein, extra. Alles scheiß extra."
-    },
-    {
-      "shot": "frei",
-      "audio": "audio/09.mp3",
-      "text": "Und der fetteste Trick: Neben der Pflicht verkauft er Wartung und Reinigung. Und da bestimmt er den Preis geil selber."
-    },
-    {
-      "shot": "tipp",
-      "audio": "audio/10.mp3",
-      "text": "Pro-Tipp: Fürs Kehren und Messen darfst du dir nen anderen Betrieb aussuchen. Preise vergleichen, sonst zahlst du scheiß drauf."
-    },
-    {
-      "shot": "china",
-      "audio": "audio/11.mp3",
-      "text": "Und jetzt das Beste: Er kehrt so verfickt gründlich, dass er unten aus nem Schornstein in China rauskommt."
-    },
-    {
-      "shot": "rechnung",
-      "audio": "audio/12.mp3",
-      "text": "Und die Anfahrt aus China? Zahlst du. Plus Glücksbringer-Zuschlag, Alter."
-    }
-  ],
-  "highlight": [
-    "verfickt",
-    "verfickte",
-    "verfickten",
-    "scheiß",
-    "Scheiß",
-    "geil",
-    "safe",
-    "Digga",
-    "Bruder",
-    "Alter",
-    "Kohle",
-    "extra",
-    "Euro",
-    "70",
-    "840",
+  {
+   "shot": "name",
+   "audio": "audio/02.mp3",
+   "text": "Schornsteinfeger, Bruder. Klingt scheiß altmodisch, ist aber safe geil."
+  },
+  {
+   "shot": [
+    "zettel",
+    "termin"
+   ],
+   "audio": "audio/03.mp3",
+   "text": "Pass auf, ganz easy: Im Briefkasten liegt ein Zettel. Dienstag, acht Uhr, Schornsteinfeger. Und du kannst nicht mal scheiß nein sagen."
+  },
+  {
+   "shot": [
+    "kehren",
+    "preis"
+   ],
+   "audio": "audio/04.mp3",
+   "text": "Der kehrt, misst und prüft deine Heizung. Bei Gas zahlst du laut Ratgebern so 30 bis 70 Euro im Jahr. Für nen kurzen Besuch auf deinem verfickten Dach."
+  },
+  {
+   "shot": [
+    "tag",
+    "summe"
+   ],
+   "audio": "audio/05.mp3",
+   "text": "Jetzt rechnen wir mal. Sagen wir, zwölf Häuser am Tag, je 70 Euro. Macht 840 Euro. An einem verfickten Tag."
+  },
+  {
+   "shot": [
+    "kosten",
+    "chef"
+   ],
+   "audio": "audio/06.mp3",
+   "text": "Aber ehrlich: Das Auto kostet, die scheiß Messgeräte sind teuer, und die Gesellen wollen auch Lohn. Der Rest gehört dem Chef."
+  },
+  {
+   "shot": [
     "sieben",
-    "Gesetz",
-    "China",
-    "Glücksbringer-Zuschlag"
-  ],
-  "out": "../../ausgabe/020-schornsteinfeger.mp4"
+    "kunden"
+   ],
+   "audio": "audio/07.mp3",
+   "text": "Und das Krasseste: Der Bezirksschornsteinfeger wird für sieben Jahre bestellt. Sieben verfickte Jahre die gleichen Kunden."
+  },
+  {
+   "shot": "extras",
+   "audio": "audio/08.mp3",
+   "text": "Dann die Extras: Kaminofen, extra. Feuerstättenschau, extra. Zweiter Schornstein, extra. Alles scheiß extra."
+  },
+  {
+   "shot": "frei",
+   "audio": "audio/09.mp3",
+   "text": "Und der fetteste Trick: Neben der Pflicht verkauft er Wartung und Reinigung. Und da bestimmt er den Preis geil selber."
+  },
+  {
+   "shot": "tipp",
+   "audio": "audio/10.mp3",
+   "text": "Pro-Tipp: Fürs Kehren und Messen darfst du dir nen anderen Betrieb aussuchen. Preise vergleichen, sonst zahlst du scheiß drauf."
+  },
+  {
+   "shot": "china",
+   "audio": "audio/11.mp3",
+   "text": "Und jetzt das Beste: Er kehrt so verfickt gründlich, dass er unten aus nem Schornstein in China rauskommt."
+  },
+  {
+   "shot": "rechnung",
+   "audio": "audio/12.mp3",
+   "text": "Und die Anfahrt aus China? Zahlst du. Plus Glücksbringer-Zuschlag, Alter."
+  }
+ ],
+ "highlight": [
+  "verfickt",
+  "verfickte",
+  "verfickten",
+  "scheiß",
+  "Scheiß",
+  "geil",
+  "safe",
+  "Digga",
+  "Bruder",
+  "Alter",
+  "Kohle",
+  "extra",
+  "Euro",
+  "70",
+  "840",
+  "sieben",
+  "Gesetz",
+  "China",
+  "Glücksbringer-Zuschlag"
+ ],
+ "out": "../../ausgabe/020-schornsteinfeger.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "kaching": "sound/kaching.mp3",
+  "boom": "sound/boom.mp3",
+  "music": "../../kanaele/geschaeftsmodelle/musik/investigations.mp3",
+  "ambience": "sound/atmo.mp3",
+  "ambience_start": 5
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:93505bfe-e95d-4b5f-96aa-508d405b7013",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+  "ambience": "epidemic_sound:fa6f2c4d-390b-4189-a08a-a220cfcec6bb",
+  "music": "\"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ }
 }
