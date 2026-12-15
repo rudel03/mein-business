@@ -5,6 +5,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 ## Referenzen
 | Nr | Datei/Kanal der Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
+| 01 | `referenzen/01-bunker-bauen` | Aber/deshalb-Kaskade, 3D-Querschnitt, Fachbegriff als Belohnung, Loop | `referenzen/01-bunker-bauen/ZUSAMMENFASSUNG.md` |
 
 ## Abgeleiteter Stil (wird nach der ersten Analyse ausgefüllt)
 - Länge / Tempo (Wörter pro Minute):

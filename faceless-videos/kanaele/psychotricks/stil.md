@@ -5,6 +5,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 ## Referenzen
 | Nr | Datei/Kanal der Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
+| 01 | `referenzen/01-spielautomat-knapp` | Du-Schmerzpunkt, Sidekick, Aufbrechen-Szene, sehr schnelle Schnitte | `referenzen/01-spielautomat-knapp/ZUSAMMENFASSUNG.md` |
 
 ## Abgeleiteter Stil (wird nach der ersten Analyse ausgefüllt)
 - Länge / Tempo (Wörter pro Minute):

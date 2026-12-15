@@ -5,6 +5,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 ## Referenzen
 | Nr | Datei/Kanal der Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
+| 01 | `referenzen/01-auffahrunfall-betrug` | Eskalationsleiter, Mini-Dialoge, stummer Payoff, Stickman-Hybrid | `referenzen/01-auffahrunfall-betrug/ZUSAMMENFASSUNG.md` |
 
 ## Abgeleiteter Stil (wird nach der ersten Analyse ausgefüllt)
 - Länge / Tempo (Wörter pro Minute):

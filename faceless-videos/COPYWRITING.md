@@ -190,3 +190,11 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - [ ] Aber/deshalb-Kette auch hier: Rückschlag → aber → kleine Handlung → deshalb → Ergebnis.
 - [ ] Keine Heil-/Therapieversprechen, kein „Depression heilen“, keine Erfolgsgarantien (UWG/HWG).
 - [ ] Ende: ein Satz, den man teilen will („Schick das jemandem, der gerade aufgeben will.“) – Share-Auslöser.
+
+## 13. Aus Referenzvideos bestätigt (15.12.2026, Details `wissen/stil-trends.md`)
+- [ ] **Text dichter:** Referenzen sprechen 200–225 Wörter/min fast ohne Pausen. Füllwörter raus, Sätze direkt aneinander (Stimm-Rezept bleibt, Tempo-Änderung nur mit OK des Inhabers).
+- [ ] **Frechheit über Figuren:** kurze wörtliche Rede/Sidekick-Spruch (1–2 pro Video) statt Beschimpfungen des Zuschauers. Beispiel-Muster: Vorwurf → trockene Ausrede.
+- [ ] **„Aufbrechen“-Moment:** den Mechanismus physisch öffnen/zeigen (Querschnitt, Maschine aufschneiden).
+- [ ] **Kaskade:** „Du willst X? Dann machst du A. Aber … Also machst du B. Aber …“ – besonders für Wie-gemacht und Erklärungen.
+- [ ] **Alltags-Anker:** ein Detail, das der Zuschauer draußen wiedererkennt („deshalb sind die Rohre auf Feldern gebogen“).
+- [ ] **Stummer Payoff** bei Storys: die Auflösung zeigen, nicht erklären.

@@ -1,0 +1,144 @@
+{
+ "hook": {
+  "satz": "You just watched two jackpot symbols land and the third one stopped one click short.",
+  "bild_0_3s": "3D-animierte Cartoon-Figur sitzt frustriert vor einem blinkenden Casino-Spielautomaten, an dem der Jackpot um ein einziges Symbol verfehlt wurde.",
+  "text_overlay": "Your buddy leans over to Jackpot",
+  "formel": "du_situation",
+  "warum_wirkt_er": "Aktiviert sofort den bekannten psychologischen Frust des 'Beinahe-Gewinns' (Near-Miss-Effekt) im Casino und bindet den Zuschauer über eine lebendige 'Du'-Erzählung direkt emotional ein."
+ },
+ "satz_kette": [
+  {
+   "t": "0:01",
+   "satz": "You just watched two jackpot symbols land and the third one stopped one click short.",
+   "liefert_info": "Ausgangssituation: Zwei Jackpot-Symbole stehen, das dritte stoppt genau ein Feld daneben.",
+   "oeffnet_frage": "Reines Pech oder System?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:06",
+   "satz": "So you move to the machine next door and the exact same thing happens.",
+   "liefert_info": "Wechsel zum Nachbarautomaten bringt exakt dasselbe Frust-Ergebnis.",
+   "oeffnet_frage": "Warum passiert das überall?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:10",
+   "satz": "Your buddy leans over and says, bro, it's just warming up.",
+   "liefert_info": "Der Kumpel liefert den typischen Spieler-Fehlschluss ('er wird warm').",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:13",
+   "satz": "So you put in another hundred.",
+   "liefert_info": "Der Spieler wirft weitere 100 Dollar ein.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:15",
+   "satz": "But it's starting to feel like the machine is teasing you on purpose.",
+   "liefert_info": "Der Verdacht keimt auf: Verarscht mich die Maschine absichtlich?",
+   "oeffnet_frage": "Wird der Beinahe-Gewinn absichtlich erzeugt?",
+   "beantwortet_frage_von": "0:01"
+  },
+  {
+   "t": "0:18",
+   "satz": "So let's crack it open.",
+   "liefert_info": "Blick hinter die Kulissen der Maschine wird eingeleitet.",
+   "oeffnet_frage": "Was ist im Inneren programmiert?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:19",
+   "satz": "Inside is a list of every place that last reel can stop.",
+   "liefert_info": "Zeigt die interne Mapping-Tabelle der möglichen Stopp-Positionen der letzten Walze.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:18"
+  },
+  {
+   "t": "0:23",
+   "satz": "The jackpot is on that list once.",
+   "liefert_info": "Der echte Jackpot existiert genau ein einziges Mal auf der Liste.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:25",
+   "satz": "One click short is on there over and over.",
+   "liefert_info": "Die Position 'Ein Feld daneben' ist dutzende Male hinterlegt.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:15"
+  },
+  {
+   "t": "0:27",
+   "satz": "So every time you spin, the machine is way more likely to stop one click short than on the jackpot.",
+   "liefert_info": "Mathematische Konsequenz: Die Wahrscheinlichkeit für den Beinahe-Gewinn ist künstlich massiv erhöht.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:06"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:15",
+   "frage": "Wird der Beinahe-Fehlschlag ('One Click Short') von der Maschine absichtlich inszeniert?",
+   "aufgeloest": "0:27"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:10",
+   "mittel": "Witz",
+   "beschreibung": "Kumpel bringt das Klischee 'Bro, it's just warming up' – erzeugt Wiedererkennung und Schmunzeln."
+  },
+  {
+   "t": "0:18",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Schnitt ins Innenleben: 'So let's crack it open' mit Röntgenblick auf Kabel, Platine und Auszahlungstabelle."
+  },
+  {
+   "t": "0:25",
+   "mittel": "Zahl",
+   "beschreibung": "Dynamischer Counter zählt rasant hoch (x1 auf x14), wie oft 'One Click Short' hinterlegt ist."
+  }
+ ],
+ "payoff": {
+  "wann": "0:27",
+  "was": "Die Enthüllung des Betrugs-Designs: Spielautomaten sind so programmiert, dass sie statistisch viel öfter knapp daneben stoppen als auf dem Jackpot, um Dopamin und Weiterspielen zu triggern."
+ },
+ "techniken": [
+  "Du-Ansprache 0:01 ('You just watched', 'Your buddy')",
+  "Gambler's Fallacy Zitat 0:10 ('Bro, it's just warming up')",
+  "Visueller Röntgenblick 0:19 (Öffnen des Gehäuses zur Visualisierung abstrakter Software-Logik)",
+  "Visuelle Mengendarstellung 0:25 (Counter 'x14' im direkten Kontrast zu Jackpot 'x1')",
+  "Nahtloser Audio-Loop 0:33 (Der Schlusssatz greift direkt in den Hooksatz über)"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "keiner",
+  "pointe": "Das Gefühl von 'fast gewonnen' ist kein Pech, sondern kalt kalkulierter Code."
+ },
+ "ton": "aufklärerisch-dynamisch, leicht sarkastisch, spannend",
+ "zielgruppe_vermutet": "Junge Erwachsene, Gelegenheitsspieler, Fans von Psychologie- und Betrugsaufklärungs-Content (18–35 Jahre)",
+ "laenge_s": 34,
+ "woerter_pro_satz_mittel": 10.5,
+ "uebernehmen": [
+  "Abstrakte Algorithmen/Quellcodes greifbar machen durch physisches 'Aufbrechen' der Maschine ('let's crack it open')",
+  "Alltäglichen emotionalen Schmerzpunkt (Near-Miss-Frust) als narratives Sprungbrett nutzen",
+  "Du-Formel mit typischem Sidekick-Dialog ('Your buddy says...') für sofortiges Storytelling einsetzen",
+  "Perfekten Satz-Loop bauen, bei dem der letzte Halbsatz das Subjekt des ersten Satzes wird"
+ ],
+ "vermeiden": [
+  "Transkript/Captions nicht unsauber schneiden (im Original fehlt der Beginn von 'You just watched' am Videoanfang)",
+  "Keine rein textbasierten Erklärungen ohne bildliche Metapher (hier gut gelöst durch die 'Stop-Liste')"
+ ],
+ "passt_zu_kanaelen": [
+  "psychotricks",
+  "wie-gemacht",
+  "geschaeftsmodelle"
+ ],
+ "_modell": "gemini-flash-latest",
+ "_quelle": "d8b70949-ScreenRecording_12-14-2026_10-15-40PM_1.mp4",
+ "_kanal": "psychotricks",
+ "_datum": "2026-12-15"
+}
