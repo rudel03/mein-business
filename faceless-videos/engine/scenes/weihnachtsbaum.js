@@ -18,7 +18,7 @@ function stand(scene, ctx, { autos = true, schild = false } = {}) { scene.add(W.
   for (let i = -5; i <= 5; i++) { const pf = W.box(0.08, 1.1, 0.08, 0x8a5a33); pf.position.set(i * 0.9, 0.55, -3); scene.add(pf); }
   const latte = W.box(9.5, 0.08, 0.05, 0x8a5a33); latte.position.set(0, 0.95, -3); scene.add(latte);
   ctx.reihe = []; for (let r = 0; r < 3; r++) for (let i = 0; i < 8; i++) { const t = tanne(1 + ((i + r) % 3) * 0.12, GRUEN, r === 0 && i % 2 === 0); t.position.set(-3.8 + i * 1.1, 0, -4 - r * 1.3); t.rotation.z = 0.06 * Math.sin(i * 3 + r); scene.add(t); ctx.reihe.push(t); }
-  const ls = W.lightString(10, [0xffe08a]); ls.position.set(0, 2.6, -3); scene.add(ls); const sc = W.signBoard('🎄 WEIHNACHTSBÄUME', 'green'); sc.scale.setScalar(1.3); sc.position.set(-1.8, 0, -2.6); scene.add(sc);
+  const ls = W.lightString(10, [0xffe08a]); ls.position.set(0, 2.6, -3); scene.add(ls); const sc = W.signBoard('🎄 WEIHNACHTSBÄUME', 'green'); sc.scale.setScalar(1.0); sc.position.set(0, 0, -2.7); scene.add(sc);
   W.snowfall(scene, 350, 24, [0, 0, -3]);
   if (autos) { const c1 = W.car(0x3b82f6); c1.position.set(6, 0, -10); scene.add(c1); const c2 = W.car(0xe53935); c2.position.set(-7, 0, -12); scene.add(c2); }
   const sm = W.box(18, 5, 6, 0xd7dbe0); sm.position.set(0, 2.5, -24); scene.add(sm); if (schild) { const st = W.tag('SUPERMARKT', 'white', 0.6); st.position.set(0, 4.4, -20.8); scene.add(st); } }
@@ -123,7 +123,7 @@ export const shots = {
   extras: {
     setup(scene, ctx) { stand(scene, ctx, { autos: false }); ctx.t = tanne(1, GRUEN, true); ctx.t.position.set(-0.7, 0.3, 0); scene.add(ctx.t); const fu = W.cyl(0.35, 0.4, 0.3, 0xb71c1c, 10); fu.position.set(-0.7, 0.15, 0); scene.add(fu);
       const v = W.van(0xffffff); v.position.set(2.2, 0, -1.5); v.rotation.y = -0.4; scene.add(v);
-      tag(ctx, scene, 'a', 'NETZ + €', 'yellow', 0.5, [-1.0, 3.0, 0]); tag(ctx, scene, 'b', 'STÄNDER + €', 'yellow', 0.5, [-0.4, 0.9, 0.6]); tag(ctx, scene, 'c', 'LIEFERUNG + €', 'yellow', 0.5, [0.8, 2.5, -1.2]); tag(ctx, scene, 'd', 'ALLES EXTRA', 'red', 0.7, [0, 3.6, 0]); },
+      tag(ctx, scene, 'a', 'NETZ + €', 'yellow', 0.5, [-1.0, 3.0, 0]); tag(ctx, scene, 'b', 'STÄNDER + €', 'yellow', 0.5, [-0.4, 1.5, 0.6]); tag(ctx, scene, 'c', 'LIEFERUNG + €', 'yellow', 0.5, [0.8, 2.5, -1.2]); tag(ctx, scene, 'd', 'ALLES EXTRA', 'red', 0.7, [0, 3.6, 0]); },
     update(t, d, cam, ctx) { const p = t / d; W.popIn(ctx.a, p * 5 - 0.3); W.popIn(ctx.b, p * 5 - 1.3); W.popIn(ctx.c, p * 5 - 2.3); W.popIn(ctx.d, p * 5 - 3.4); camMove(cam, [0.2, 1.8, 5.6], [0.1, 2.0, 5.0], [0, 1.6, -0.3], [0, 1.8, -0.3], p); },
   },
   // 9 Januar: braune Bäume am Straßenrand, er sammelt sie ein und kassiert
