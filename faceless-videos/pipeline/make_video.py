@@ -109,7 +109,13 @@ def main(cfg_path):
     silent = os.path.join(tmp, "silent.mp4")
     scene_file = os.path.join(ENGINE, "scenes", cfg["scene"] + ".js")
     same = (os.path.exists(silent) and os.path.exists(plan_path) and json.load(open(plan_path)) == plan
-            and os.path.getmtime(silent) > max(os.path.getmtime(scene_file), os.path.getmtime(os.path.join(ENGINE, "world.js"))))
+            and os.path.getmtime(silent) > max(os.path.getmtime(f) for f in [scene_file] + [os.path.join(ENGINE, x) for x in ("world.js", "detail.js", "index.html")] if os.path.exists(f)))
+    if same:  # abgebrochene Aufnahme (zu kurz) nie wiederverwenden
+        try:
+            sil_dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", silent], text=True).strip())
+            same = sil_dur >= sum(x["dur"] for x in shots) - 0.5
+        except Exception:
+            same = False
     if same:
         print("3D-Aufnahme unverändert -> wird wiederverwendet")
     else:
