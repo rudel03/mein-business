@@ -37,3 +37,11 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 - Untertitel 1–3 Wörter weiß, Schlüsselwort mit Akzentfarbe; Etiketten als Kinetic Typography in der Bildmitte.
 - Stimme: tiefe ruhige Stimme (Kandidaten Sterling/Gideon aus `_stimmtests`) – Auswahl durch den Inhaber.
 
+
+## ⚠️ Entscheidung 16.12.2026 (nach Ablehnung von m001 „1 Prozent“, Inhaber: „Katastrophe“)
+- **Gilt ab jetzt die Variante „Wut-Motivation“ (Ref. 07), nicht mehr der ruhige Stil oben.** Gründe der Ablehnung: Konzept trocken (Mathe), Bild grau/deprimierend, Animation zu langsam, Männerstimme ruhig, Sätze abgehackt (Einzelzeilen + Pausenkürzung), Musik schlecht.
+- **Stimme:** weiblich, Sloane, ganzer Text in einem Stück, keine Pausenkürzung.
+- **Bild:** Neon-Glow (kleiner Glow, Text muss lesbar bleiben: `fx.bloom = [0.5, 0.4, 0.42]`), Gitterboden, Farbbogen dunkel → hell nach der Wende, schnell (Pop-Ins ≤ 0,2 s, Zoom-Kicks, Wackler).
+- **Text:** Satz oben, baut sich Wort für Wort auf (`caption_style: "build"`), unten nichts. Inhalt der 3D-Szene in den unteren zwei Dritteln.
+- **Musik:** keine, bis der Inhaber selbst eine aussucht.
+- Muster: `skripte/m002-montag/` + `engine/scenes/montag.js`.

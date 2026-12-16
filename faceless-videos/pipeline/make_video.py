@@ -38,6 +38,63 @@ def tts(text, model, speed, out):
     os.replace(trimmed, out)
 
 
+def build_events(allw, total, hl, red, cfg):
+    """Kinetic Typography wie in den Motivations-Referenzen: oben, fette Schmalschrift, ein Satz baut sich Wort für Wort auf
+    (neues Wort poppt), Zahlen/Highlights gelb, Reizwörter neon-pink, alles mit weichem Leuchten. Neue Karte bei Satzende
+    oder wenn mehr als 3 Zeilen."""
+    WRAP, MAXL = cfg.get("build_wrap", 15), 3
+    cards, cur = [], []
+    def lines_of(ws):
+        ls, line = [], ""
+        for w in ws:
+            if line and len(line) + 1 + len(w) > WRAP:
+                ls.append(line); line = w
+            else:
+                line = (line + " " + w).strip()
+        return ls + ([line] if line else [])
+    for i, (t, w, bi) in enumerate(allw):
+        if cur and len(lines_of([x[1] for x in cur] + [w])) > MAXL:
+            cards.append(cur); cur = []
+        cur.append((t, w, bi))
+        nxt = allw[i + 1] if i + 1 < len(allw) else None
+        if re.search(r"[.!?:]$", w) or nxt is None or nxt[2] != bi:
+            cards.append(cur); cur = []
+    if cur:
+        cards.append(cur)
+    def colw(w):
+        c = re.sub(r"[,.:;!?]+$", "", w)
+        if norm(w) in red:
+            return "&H006F2DFF&", "&H006F2DFF&"
+        if norm(w) in hl or re.search(r"\d", w):
+            return "&H0000D4FF&", "&H0000D4FF&"
+        return "&H00FFFFFF&", "&H00FFFFFF&"
+    ev = []
+    for ci, card in enumerate(cards):
+        end = cards[ci + 1][0][0] if ci + 1 < len(cards) else total
+        for k, (t, w, bi) in enumerate(card):
+            t1 = card[k + 1][0] if k + 1 < len(card) else end
+            if t1 - t < 0.02:
+                continue
+            words = [x[1] for x in card[: k + 1]]
+            parts, line, n = [], "", 0
+            for j, ww in enumerate(words):
+                disp = esc(ww.upper())  # Satzzeichen bleiben (Rechtschreibprüfung: Kommas Pflicht)
+                c, g = colw(ww)
+                tok = f"{{\\c{c}\\3c{g}}}" + (f"{{\\fscx70\\fscy70\\t(0,110,\\fscx100\\fscy100)}}" if j == k else "") + disp + ("{\\fscx100\\fscy100}" if j == k else "")
+                plain = ww
+                if line and n + 1 + len(plain) > WRAP:
+                    parts.append(line); line, n = tok, len(plain)
+                else:
+                    line = (line + " " + tok) if line else tok; n += len(plain) + (1 if n else 0)
+            parts.append(line)
+            txt = "\\N".join(parts)
+            # Leuchten (weicher, farbiger Rand) unter dem scharfen Text
+            ev.append(f"Dialogue: 4,{ts(t)},{ts(t1)},Build,,0,0,0,,{{\\bord9\\blur14\\alpha&H70&}}{txt}")
+            sharp = re.sub(r"\\3c&H[0-9A-F]+&", "", txt)
+            ev.append(f"Dialogue: 5,{ts(t)},{ts(t1)},Build,,0,0,0,,{{\\bord2\\3c&H000000&}}{sharp}")
+    return ev
+
+
 def main(cfg_path):
     base = os.path.dirname(os.path.abspath(cfg_path))
     P = lambda x: os.path.join(base, x)
@@ -81,7 +138,8 @@ def main(cfg_path):
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", full, "-ss", f"{cuts[i-1]:.3f}", "-to", f"{cuts[i]:.3f}",
                             "-ar", "44100", wav], check=True)
             d = cuts[i] - cuts[i - 1]
-            beats.append({**b, "wav": wav, "start": t, "dur": d})
+            idx = [j for j, o in enumerate(owner) if o == i - 1]
+            beats.append({**b, "wav": wav, "start": t, "dur": d, "wt": [times[j][0] for j in idx]})
             t += d
     else:
         for i, b in enumerate(cfg["beats"], 1):
@@ -102,6 +160,15 @@ def main(cfg_path):
     shots = []
     for b in beats:  # "shot" darf auch eine Liste sein -> Zeile wird gleichmäßig auf mehrere Einstellungen verteilt
         names = b["shot"] if isinstance(b["shot"], list) else [b["shot"]]
+        if b.get("cut_at") and b.get("wt"):  # Schnitt genau vor einem Wort (statt gleichmäßig), z. B. "cut_at": ["du?"]
+            ws, j0, starts = b["text"].split(), 0, [b["start"]]
+            for cw in b["cut_at"]:
+                j0 = next(j for j in range(j0 + 1, len(ws)) if norm(ws[j]) == norm(cw))
+                starts.append(max(starts[-1] + 0.3, b["wt"][j0] - 0.12))
+            starts.append(b["start"] + b["dur"])
+            for k, n in enumerate(names):
+                shots.append({"name": n, "start": starts[k], "dur": starts[k + 1] - starts[k]})
+            continue
         for k, n in enumerate(names):
             shots.append({"name": n, "start": b["start"] + b["dur"] * k / len(names), "dur": b["dur"] / len(names)})
     plan = {"scene": cfg["scene"], "W": W, "H": H, "fps": 30, "shots": shots}
@@ -140,6 +207,9 @@ def main(cfg_path):
     hl = {norm(w) for w in cfg.get("highlight", [])}
     ev = []
     wt = []  # (Zeit, Wort, hervorgehoben) für die Soundeffekte
+    build = cfg.get("caption_style") == "build"  # Kinetic Typography oben (Motivation): Satz baut sich Wort für Wort auf
+    red = {norm(w) for w in cfg.get("highlight_red", [])}
+    allw = []  # (Start, Wort, Beat-Nr.) für den build-Modus
     for bi, b in enumerate(beats, 1):
         words = b["text"].split()
         times = word_times(wm, b["wav"], b["text"])
@@ -151,6 +221,9 @@ def main(cfg_path):
             col = "&H0000D8FF&" if norm(w) in hl or re.search(r"\d", w) else "&H00FFFFFF&"
             sc = min(100, int(100 * 12 / max(12, len(disp))))  # lange Wörter verkleinern
             wt.append((st, w, col != "&H00FFFFFF&"))
+            allw.append((st, w, bi))
+            if build:
+                continue
             ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},Word,,0,0,0,,{{\\c{col}\\fscx{int(sc*0.8)}\\fscy{int(sc*0.8)}\\t(0,80,\\fscx{sc}\\fscy{sc})}}{disp}")
         for lab in b.get("labels", []):
             idx = next((i for i, w in enumerate(words) if norm(w) == norm(lab["word"])), 0)
@@ -160,6 +233,8 @@ def main(cfg_path):
                       f"{{\\pos({lab.get('x', W // 2)},{lab.get('y', 560)})\\3c{boxc}\\c{txtc}\\fscx60\\fscy60\\t(0,120,\\fscx100\\fscy100)}}{esc(lab['text'])}")
         if cfg.get("source") and bi in cfg.get("source_beats", []):
             ev.append(f"Dialogue: 2,{ts(b['start'])},{ts(b['start'] + b['dur'])},Src,,0,0,0,,{esc(cfg['source'])}")
+    if build:
+        ev += build_events(allw, total, hl, red, cfg)
     if cfg.get("series"):  # Serien-Zeile oben links (wie bei hochwertigen Erklär-Kanälen)
         ev.append(f"Dialogue: 3,{ts(0)},{ts(total)},Head,,0,0,0,,{{\\c&H001F8AFF&}}●{{\\c&HFFFFFF&}}  {esc(cfg['series'].upper())}")
     ass = os.path.join(tmp, "subs.ass")
@@ -173,6 +248,7 @@ WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Word,{FONT},110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,9,4,2,40,40,{cfg.get('caption_margin', 540)},1
+Style: Build,{cfg.get('build_font', 'Anton')},{cfg.get('build_size', 118)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,0,8,60,60,{cfg.get('build_margin', 210)},1
 Style: Pill,{FONT},54,&H00101010,&H00FFFFFF,&H0000D8FF,&H00000000,-1,0,0,0,100,100,1,0,3,16,0,5,40,40,0,1
 Style: Head,Inter Display SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,0,2,7,60,60,150,1
 Style: Src,Inter Display SemiBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,70,1

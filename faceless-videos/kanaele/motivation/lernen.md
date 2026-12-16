@@ -62,3 +62,9 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - Minimalistische, schnell wechselnde Grafiken.
 - ⚠️ vermeiden: Fäkalsprache (Gefahr von Shadowbans).
 - ⚠️ vermeiden: Zu plumpe Feindbilder ohne konstruktive Lösung.
+
+## 16.12.2026 – m001 „1 Prozent“ abgelehnt
+- Rechen-Konzept (1,01^365) = zu trocken, kein Gefühl, kein Konflikt. Motivation braucht Schock-Hook, Vorwurf, Figuren mit Zahlen, Wende, Befehle, Machtumkehr.
+- Schwarz-weiß + Grau wirkt deprimierend → Neon-Farben, Gitter, Licht.
+- Ruhig = langweilig; ruhige Musik = „katastrophal“.
+- Einzelzeilen-TTS + Pausenkürzung = abgehackte Sätze (gleiches Problem wie früher bei 011 v1 umgekehrt) → bei Motivation ganzer Text in einem Stück.

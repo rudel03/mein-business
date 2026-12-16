@@ -59,7 +59,8 @@ window.init = async (p) => {
     composer = new EffectComposer(R);
     renderPass = new RenderPass(new THREE.Scene(), cam); composer.addPass(renderPass);
     composer.addPass(new ShaderPass(CleanShader));
-    bloom = new UnrealBloomPass(new THREE.Vector2(p.W / 2, p.H / 2), 0.32, 0.45, 0.93); composer.addPass(bloom);
+    const bl = (mod.fx && mod.fx.bloom) || [0.32, 0.45, 0.93]; // Szene kann Glow überschreiben (Neon-Look Motivation)
+    bloom = new UnrealBloomPass(new THREE.Vector2(p.W / 2, p.H / 2), bl[0], bl[1], bl[2]); composer.addPass(bloom);
     composer.addPass(new OutputPass());
     grade = new ShaderPass(GradeShader); composer.addPass(grade);
   }

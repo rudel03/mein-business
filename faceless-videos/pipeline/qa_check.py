@@ -78,8 +78,12 @@ def post_text(cfg_path):
 
 def subs_text(tmp):
     p = os.path.join(tmp, "subs.ass")
-    if not os.path.exists(p): return ""
-    return " ".join(re.sub(r"\{[^}]*\}", "", l.split(",", 9)[-1]).strip() for l in open(p, encoding="utf-8") if l.startswith("Dialogue:"))
+    lines = [l for l in open(p, encoding="utf-8") if l.startswith("Dialogue:")]
+    clean = lambda l: re.sub(r"\{[^}]*\}", "", l.split(",", 9)[-1]).replace("\\N", " ").strip()
+    build = [clean(l) for l in lines if l.startswith("Dialogue: 5,") and ",Build," in l]
+    if build:  # caption_style build: jeder Satz steht in vielen Aufbau-Stufen -> nur die vollständige letzte Stufe je Karte
+        return " ".join(t for i, t in enumerate(build) if i + 1 == len(build) or not build[i + 1].startswith(t))
+    return " ".join(clean(l) for l in lines)
 
 
 def rechtschreibung(beats, scene, cfg_path, tmp):

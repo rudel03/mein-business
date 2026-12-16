@@ -12,3 +12,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - ☐ Die 2-Minuten-Regel gegen Aufschieben
 - ☐ Ablehnung: wie oft berühmte Bücher abgelehnt wurden (belegen)
 - ☐ Neuanfang mit 30/40/50 – wahre Beispiele
+- Scheiß auf Montag (Aufschieben, „ab Montag“) ✅ m002 (16.12.2026)

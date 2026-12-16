@@ -246,3 +246,4 @@ function lift(c, t, d, speed) { // Überkopfdrücken: Hantel immer in den Hände
   u.aL.rotation.z = lerp(-2.0, -2.9, ph); u.aR.rotation.z = lerp(2.0, 2.9, ph); u.fL.rotation.z = lerp(-1.9, -0.25, ph); u.fR.rotation.z = lerp(1.9, 0.25, ph);
   c.p.updateMatrixWorld(true); const a = new THREE.Vector3(), b = new THREE.Vector3(); u.fL.userData.end.getWorldPosition(a); u.fR.userData.end.getWorldPosition(b);
   c.bar.position.set((a.x + b.x) / 2, (a.y + b.y) / 2, 0); }
+export { rest, walk, breathe, txt, counter, pop, fadeIn, polyline, mat, barbell, lift };
