@@ -91,7 +91,62 @@ function bookmark(color = YEL) {
 let FIG = 'bean', FIGOPT = {};
 export function setFigure(name, opt = {}) { FIG = name; FIGOPT = opt; }
 const FIGCOL = { bean: WHITE, mannequin: 0xd8b48c, block: 0xdedee4, chibi: 0xf2c9d4 };
+// 'person' = echte Typen, gesichtslos (Inhaber 17.12.2026): menschliche Proportionen, Kleidung + Frisur, glatter Kopf ohne Gesicht.
+//  setFigure('person', { type: 'sport' | 'buero' | 'student' | 'handwerk' | 'laeufer', top, bottom, hair }) – Farben optional überschreibbar.
+//  Graue Gegen-Figuren (color GREY/DIM) werden komplett einfarbig in diesem Grau gebaut.
+const SKIN = 0xe4d8cc;
+const TYPES = {
+  sport:    { top: 0x3f6f8e, bottom: 0x26262c, shoe: 0xeeeeee, hair: 0x3a2a20, hairStyle: 'ponytail', sleeves: false },
+  buero:    { top: 0xe9e9ee, bottom: 0x3a3f4a, shoe: 0x1e1e22, hair: 0x2b2522, hairStyle: 'short', sleeves: true, tie: 0x7a2a38 },
+  student:  { top: 0x6f7d62, bottom: 0x44556e, shoe: 0xdedede, hair: 0x4a3524, hairStyle: 'beanie', beanie: 0xb5653a, sleeves: true, hood: true },
+  handwerk: { top: 0x9a9aa0, bottom: 0x35506e, shoe: 0x3a2c22, hair: 0x2b2522, hairStyle: 'cap', cap: 0x35506e, sleeves: true, overall: true },
+  laeufer:  { top: 0xc4553f, bottom: 0x2a2a30, shoe: 0xeeeeee, hair: 0x1f1b18, hairStyle: 'short', sleeves: false, shorts: true },
+};
+function person(color, simple) {
+  const T = { ...TYPES[FIGOPT.type || 'sport'], ...FIGOPT };
+  const mono = color !== WHITE; // Gegen-Figur: alles in einer Farbe
+  const M = (c, r = 0.6) => new THREE.MeshStandardMaterial({ color: mono ? new THREE.Color(color).multiplyScalar(c === SKIN ? 1.08 : 0.92) : c, roughness: r, metalness: 0 });
+  const skin = M(SKIN, 0.5), top = M(T.top, 0.7), bot = M(T.bottom, 0.75), shoe = M(T.shoe, 0.5), hair = M(T.hair, 0.8);
+  const root = new THREE.Group(), tilt = new THREE.Group(), fig = new THREE.Group(), body = new THREE.Group();
+  root.add(tilt); tilt.add(fig); fig.add(body); fig.scale.setScalar(FIGOPT.scale ?? 0.93); // etwa so hoch wie die Bohne
+  const mesh = (g, m, parent, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); parent.add(o); return o; };
+  // Rumpf: Oberteil + Hüfte in Hosenfarbe
+  const torso = mesh(new THREE.CapsuleGeometry(0.2, 0.36, 8, 20), top, body, 0, 1.1); torso.scale.set(1.2, 1, 0.78);
+  const hips = mesh(new THREE.CapsuleGeometry(0.17, 0.08, 6, 16), T.overall ? top : bot, body, 0, 0.82); hips.scale.set(1.15, 1, 0.75);
+  if (T.overall) { hips.material = bot; const bib = mesh(new THREE.BoxGeometry(0.3, 0.3, 0.05), bot, body, 0, 1.08, 0.13);
+    for (const x of [-0.12, 0.12]) { const st = mesh(new THREE.BoxGeometry(0.05, 0.36, 0.3), bot, body, x, 1.3, 0); st.scale.z = 0.95; } bib.castShadow = true; }
+  if (T.tie) { const tie = mesh(new THREE.BoxGeometry(0.06, 0.3, 0.02), M(T.tie, 0.5), body, 0, 1.18, 0.15); tie.rotation.x = -0.12; }
+  if (T.hood) { const hd = mesh(new THREE.TorusGeometry(0.13, 0.055, 8, 18), top, body, 0, 1.4, -0.05); hd.rotation.x = Math.PI / 2 + 0.35; }
+  mesh(new THREE.CylinderGeometry(0.055, 0.065, 0.14, 12), skin, body, 0, 1.44);
+  const head = mesh(new THREE.SphereGeometry(0.15, 28, 20), skin, body, 0, 1.62); head.scale.set(0.9, 1.1, 0.98);
+  // Frisur / Kopfbedeckung (Kind von head → dreht mit)
+  const cap = (m, th = 0.55, sc = 1.07) => { const h = new THREE.Mesh(new THREE.SphereGeometry(0.15, 24, 14, 0, Math.PI * 2, 0, Math.PI * th), m); h.scale.setScalar(sc); h.rotation.x = -0.18; head.add(h); return h; };
+  if (T.hairStyle === 'ponytail') { cap(hair, 0.5); const pt = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.16, 6, 10), hair); pt.position.set(0, 0.02, -0.17); pt.rotation.x = 0.5; head.add(pt);
+    const tie = new THREE.Mesh(new THREE.SphereGeometry(0.05, 12, 8), hair); tie.position.set(0, 0.09, -0.14); head.add(tie); }
+  else if (T.hairStyle === 'beanie') { cap(M(T.beanie, 0.9), 0.5, 1.1); const rim = new THREE.Mesh(new THREE.TorusGeometry(0.152, 0.025, 8, 24), M(T.beanie, 0.9)); rim.rotation.x = Math.PI / 2 - 0.18; rim.position.y = 0.035; head.add(rim);
+    const bob = new THREE.Mesh(new THREE.SphereGeometry(0.045, 12, 8), M(T.beanie, 0.9)); bob.position.y = 0.175; head.add(bob); }
+  else if (T.hairStyle === 'cap') { cap(M(T.cap, 0.6), 0.48, 1.08); const br = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.015, 20, 1, false, -Math.PI / 2 - 0.9, 1.8), M(T.cap, 0.6)); br.position.set(0, 0.04, 0.07); br.scale.z = 1.3; head.add(br); }
+  else cap(hair, 0.42);
+  const u = { root, tilt, fig, body, torso, head, m: top, headY: head.position.y, style: 'person' };
+  if (!simple) {
+    const limb = (parent, x, y, r, len, mUp, mLow, hand, foot) => { const g = new THREE.Group(); g.position.set(x, y, 0);
+      const up = new THREE.Mesh(new THREE.CapsuleGeometry(r, len * 0.5, 6, 12), mUp); up.position.y = -len * 0.28; g.add(up);
+      const lo = new THREE.Mesh(new THREE.CapsuleGeometry(r * 0.9, len * 0.5, 6, 12), mLow); lo.position.y = -len * 0.75; g.add(lo);
+      if (hand) { const h = new THREE.Mesh(new THREE.SphereGeometry(r * 1.05, 12, 8), skin); h.position.y = -len * 1.08; g.add(h); }
+      if (foot) { const f = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.12, 6, 10), shoe); f.rotation.x = Math.PI / 2; f.position.set(0, -len * 1.05, 0.05); g.add(f); }
+      parent.add(g); return g; };
+    const armUp = T.sleeves ? top : skin, armLow = T.sleeves ? top : skin;
+    u.aL = limb(body, -0.27, 1.32, 0.058, 0.56, armUp, armLow, true); u.aR = limb(body, 0.27, 1.32, 0.058, 0.56, armUp, armLow, true);
+    const legLow = T.shorts ? skin : bot;
+    u.lL = limb(fig, -0.1, 0.78, 0.075, 0.68, bot, legLow, false, true); u.lR = limb(fig, 0.1, 0.78, 0.075, 0.68, bot, legLow, false, true);
+    u.shoes = [u.lL, u.lR].map((l) => { const s = new THREE.Mesh(new THREE.CapsuleGeometry(0.075, 0.14, 6, 12), new THREE.MeshStandardMaterial({ color: YEL, roughness: 0.4, emissive: YEL, emissiveIntensity: 0.25 }));
+      s.rotation.x = Math.PI / 2; s.position.set(0, -0.72, 0.06); s.visible = false; l.add(s); return s; });
+  }
+  root.traverse((o) => { if (o.isMesh) o.castShadow = true; });
+  root.userData = u; return root;
+}
 function bean(color = WHITE, simple = false, style = FIG) {
+  if (style === 'person') return person(color, simple);
   const base = FIGOPT.color ?? FIGCOL[style] ?? WHITE; const col = color === WHITE ? base : color;
   const m = style === 'chibi' ? new THREE.MeshStandardMaterial({ color: col, roughness: 0.22, metalness: 0.0 })
     : style === 'mannequin' ? new THREE.MeshStandardMaterial({ color: col, roughness: 0.62, metalness: 0 })

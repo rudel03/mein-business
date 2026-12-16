@@ -72,10 +72,11 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
   - `mannequin` – Holz-Gliederpuppe mit Gelenkkugeln, warmes Holzbraun
   - `block` – Bauklotz-Roboter, kantig, dunkles Visier
   - `chibi` – großer Kopf, kleiner Körper, glänzend; Farbe wählbar, z. B. `setFigure('chibi', { color: 0xa8e6cf })` (Mint), Standard Rosa
+  - ⭐ **`person` – echte Typen, gesichtslos (Inhaber 17.12.2026 bevorzugt diese Richtung: „guter Ansatz, aber eher anders“ → gewählt „echte Typen, gesichtslos“):** menschliche Proportionen, Kleidung + Frisur, glatter Kopf ohne Gesicht. `setFigure('person', { type })` mit `sport` (Sportlerin, Zopf, Tanktop) · `buero` (Hemd + Krawatte) · `student` (Hoodie + Mütze) · `handwerk` (Latzhose + Kappe) · `laeufer` (Laufshirt + kurze Hose). Farben per `top`/`bottom`/`hair` überschreibbar. Typ passend zum Thema wählen (Sport-Video → Sportlerin/Läufer, Arbeit/Prokrastination → Büro, Lernen → Student). Vorschau `kanaele/motivation/figuren-typen.jpg`. Bohne/Gliederpuppe/Bauklotz/Chibi nur noch selten als Abwechslung.
   - Graue/dunkle Figuren (Gegenbeispiel, „letzte Woche“) bleiben grau, egal welcher Stil.
   - Vorschau: `kanaele/motivation/figuren-varianten.jpg` (Testszene `_buehnen_test.js`, Name `look~figur__einstellung`).
   - Faustregel: Bühne **und** Figur nie beide gleich wie im Video davor; Figur mindestens jedes 2. Video wechseln.
-  - Reihenfolge bisher: m003 bean · m004 bean · m005 bean → **nächstes Video nicht bean**.
+  - Reihenfolge bisher: m003 bean · m004 bean · m005 bean → **nächstes Video `person`** (Typ zum Thema).
 
 - Weiche, gesichtslose, matt-weiße 3D-Figuren (Spielzeug-Look) statt Strichmännchen; Requisiten genauso schlicht.
 - Monochrom, Stimmung nur über Licht: Spotlight von oben, Rest dunkel, spiegelnder Boden, schwebender Staub, Vignette.
