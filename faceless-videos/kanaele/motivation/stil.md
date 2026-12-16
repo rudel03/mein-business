@@ -50,3 +50,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 - **Stimme verführerisch + frech + schnell:** Sloane mit Regie-Tags im Text ([seductive, teasing], [playful], [mocking], [smirking], [confident, commanding]), Tempo 1.18.
 - **Weniger Neon:** schwacher Glow (`fx.bloom [0.22, 0.3, 0.6]`), Gitter gedimmt.
 - **Geordnet + chronologisch:** jedes Objekt erscheint genau auf seinem Wort (`c.at('wort')` in der Szene), feste Plätze, wenige Dinge gleichzeitig.
+
+### Nachtrag 16.12.2026 spät (Feedback zu m002 v2)
+- **Kein Perspektiv-Boden/Gitter.** Bild stattdessen mit Ambient-Animation füllen (aufsteigende Partikel, Plus-Zeichen, Ringe, große blasse Umriss-Formen, die sich langsam drehen). Hintergrund bleibt dezent, die Objekte zum Wort stehen im Vordergrund.
+- **Schneller reden, kurze Lücken:** `voice {tempo 1.25, tight 0.18}` mit Sloane + Regie-Tags.

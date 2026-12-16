@@ -3,9 +3,10 @@
  "kanal": "motivation",
  "audio_full": "audio/full_v2_sloane.mp3",
  "voice": {
-  "tempo": 1.18
+  "tempo": 1.25,
+  "tight": 0.18
  },
- "voice_info": "v2 (Inhaber 16.12.: verführerischer, frecher, schneller): ElevenLabs Sloane mit Regie-Tags im Text ([seductive, teasing], [playful], [mocking], [smirking], [confident, commanding]) in EINEM Auftrag, Tempo 1.18. v1 = audio/full.mp3 (Tempo 1.07, ohne Tags).",
+ "voice_info": "v2 (Inhaber 16.12.: verführerischer, frecher, schneller): ElevenLabs Sloane mit Regie-Tags im Text ([seductive, teasing], [playful], [mocking], [smirking], [confident, commanding]) in EINEM Auftrag, Tempo 1.25, Pausen auf 0,18 s begrenzt (v3, Inhaber: schneller + kürzere Lücken; v2 = 1.18 ohne Pausenkürzung). v1 = audio/full.mp3 (Tempo 1.07, ohne Tags).",
  "caption_style": "build",
  "beats": [
   {
@@ -138,7 +139,7 @@
  "build_size": 170,
  "build_wrap": 12,
  "build_margin": 170,
- "out": "../../ausgabe/m002-montag-v2.mp4",
+ "out": "../../ausgabe/m002-montag-v3.mp4",
  "sound": {
   "whoosh": "sound/whoosh_soft.mp3",
   "pop": "sound/pop.mp3",

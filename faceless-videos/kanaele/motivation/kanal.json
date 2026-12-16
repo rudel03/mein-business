@@ -1,59 +1,60 @@
 {
- "id": "motivation",
- "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
- "status": "m002 v2 „Scheiß auf Montag“ fertig (16.12.2026), wartet auf Freigabe",
- "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
- "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
- "ton": "frech, schockend, direkt (Wut-Motivation wie Referenz 07): Tabubruch-Hook, Vorwurf an den Zuschauer, Befehle, Machtumkehr; 1 derbes Füllwort pro Satzgruppe ok, nie gegen Personen/Gruppen; kein Kalenderspruch-Kitsch",
- "aufbau": [
-  "Hook: Anapher-Schock 3× (‚Scheiß auf …‘), Tabubruch",
-  "offene Frage → 2 Figuren mit konkreten Zahlen (Status-Kontrast)",
-  "Vorwurf an den Zuschauer (‚Und du?‘)",
-  "Wende ‚Jetzt hör mir zu‘ (Muster-Bruch im Bild: Blitz/Schockwelle)",
-  "Einsicht + Beweis aus dem Alltag",
-  "Lösung als Befehle in Dreierreihe",
-  "Payoff: Machtumkehr mit Rückbezug auf den Hook",
-  "Teilen-Aufruf mit konkretem Empfänger (‚Schick das dem einen Freund, der …‘)"
- ],
- "laenge_s": [
-  55,
-  75
- ],
- "look": {
-  "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
-  "farben": "schwarz, leuchtendes Perspektiv-Gitter; Pink #ff2d6f = schlecht, Gelb #ffd400 = Zahlen, Gold/Cyan = gut; Bogen dunkel-lila → nach der Wende cyan/gold",
-  "kamera": "Zoom-Kick an jedem Schnitt, schnelle Pop-Ins, Wackler bei Treffern, Schnitt genau aufs Wort (cut_at)",
-  "extra": "Satz-Untertitel oben (caption_style build: Anton, Wort für Wort, Zahlen gelb, Reizwörter pink, Glow), keine Musik (Inhaber 16.12.), dezente SFX: weicher Whoosh −19 dB, Pop, Boom auf der Wende"
- },
- "stimme": {
-  "engine": "elevenlabs",
-  "name": "Sloane (weiblich, Inhaber 16.12.: weibliche Stimme; Gemini-Hörtest bester von 6)",
-  "voice_id": "b57b22a0-f287-405b-bc82-6f08f5e6bb1f",
-  "modus": "ganzer Text in EINEM Auftrag (audio_full), Pausen NICHT kürzen",
-  "tempo": 1.18,
-  "regie_tags": "[seductive, teasing] / [playful] / [mocking] / [smirking] / [confident, commanding] im Text"
- },
- "quellen_pflicht": "Geschichten und Fakten belegt; Zitate nur mit geprüfter Quelle (viele Motivationszitate sind falsch zugeordnet)",
- "recht": "Keine Heil-/Therapie-/Erfolgsversprechen; bei Themen wie Depression/Suizid keine Ratschläge, ggf. Hinweis auf Hilfsangebote (TelefonSeelsorge 0800 111 0 111); keine fremden Reden/Filmmusik (Urheberrecht, Content-ID).",
- "plattformen": [
-  "youtube_shorts",
-  "instagram_reels",
-  "tiktok"
- ],
- "posten_ueber": "postiz",
- "freigabe": true,
- "accounts": {
-  "youtube": null,
-  "instagram": null,
-  "tiktok": null
- },
- "posting_slots": [
-  "06:30",
-  "21:30"
- ],
- "videos_pro_woche": 4,
- "ki_label": true,
- "text_oben_unten": false,
- "akzent_check": true,
- "musik": null
+  "id": "motivation",
+  "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
+  "status": "m002 v2 „Scheiß auf Montag“ fertig (16.12.2026), wartet auf Freigabe",
+  "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
+  "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
+  "ton": "frech, schockend, direkt (Wut-Motivation wie Referenz 07): Tabubruch-Hook, Vorwurf an den Zuschauer, Befehle, Machtumkehr; 1 derbes Füllwort pro Satzgruppe ok, nie gegen Personen/Gruppen; kein Kalenderspruch-Kitsch",
+  "aufbau": [
+    "Hook: Anapher-Schock 3× (‚Scheiß auf …‘), Tabubruch",
+    "offene Frage → 2 Figuren mit konkreten Zahlen (Status-Kontrast)",
+    "Vorwurf an den Zuschauer (‚Und du?‘)",
+    "Wende ‚Jetzt hör mir zu‘ (Muster-Bruch im Bild: Blitz/Schockwelle)",
+    "Einsicht + Beweis aus dem Alltag",
+    "Lösung als Befehle in Dreierreihe",
+    "Payoff: Machtumkehr mit Rückbezug auf den Hook",
+    "Teilen-Aufruf mit konkretem Empfänger (‚Schick das dem einen Freund, der …‘)"
+  ],
+  "laenge_s": [
+    55,
+    75
+  ],
+  "look": {
+    "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
+    "farben": "schwarz, KEIN Boden/Gitter (Inhaber 16.12.), stattdessen Ambient-Hintergrund: aufsteigende Partikel + große blasse Umriss-Formen; Pink #ff2d6f = schlecht, Gelb #ffd400 = Zahlen, Gold/Cyan = gut; Bogen dunkel-lila → nach der Wende cyan/gold",
+    "kamera": "Zoom-Kick an jedem Schnitt, schnelle Pop-Ins, Wackler bei Treffern, Schnitt genau aufs Wort (cut_at)",
+    "extra": "Satz-Untertitel oben (caption_style build: Anton, Wort für Wort, Zahlen gelb, Reizwörter pink, Glow), keine Musik (Inhaber 16.12.), dezente SFX: weicher Whoosh −19 dB, Pop, Boom auf der Wende"
+  },
+  "stimme": {
+    "engine": "elevenlabs",
+    "name": "Sloane (weiblich, Inhaber 16.12.: weibliche Stimme; Gemini-Hörtest bester von 6)",
+    "voice_id": "b57b22a0-f287-405b-bc82-6f08f5e6bb1f",
+    "modus": "ganzer Text in EINEM Auftrag (audio_full), Pausen weich auf 0,18 s begrenzen (Inhaber 16.12.: schneller, kürzere Lücken)",
+    "tempo": 1.25,
+    "regie_tags": "[seductive, teasing] / [playful] / [mocking] / [smirking] / [confident, commanding] im Text",
+    "tight": 0.18
+  },
+  "quellen_pflicht": "Geschichten und Fakten belegt; Zitate nur mit geprüfter Quelle (viele Motivationszitate sind falsch zugeordnet)",
+  "recht": "Keine Heil-/Therapie-/Erfolgsversprechen; bei Themen wie Depression/Suizid keine Ratschläge, ggf. Hinweis auf Hilfsangebote (TelefonSeelsorge 0800 111 0 111); keine fremden Reden/Filmmusik (Urheberrecht, Content-ID).",
+  "plattformen": [
+    "youtube_shorts",
+    "instagram_reels",
+    "tiktok"
+  ],
+  "posten_ueber": "postiz",
+  "freigabe": true,
+  "accounts": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": null
+  },
+  "posting_slots": [
+    "06:30",
+    "21:30"
+  ],
+  "videos_pro_woche": 4,
+  "ki_label": true,
+  "text_oben_unten": false,
+  "akzent_check": true,
+  "musik": null
 }

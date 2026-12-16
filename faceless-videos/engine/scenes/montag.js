@@ -32,15 +32,28 @@ function neonCounter(s, fmt, opts, pos, parent = s) {
     o.mesh = neon(t, opts); o.mesh.position.set(...pos); o.mesh.scale.setScalar(o.scale); parent.add(o.mesh); } };
   return o;
 }
-function grid(s, color = PURPLE, near = 5, far = 30) {
-  s.fog = new THREE.Fog(0x000000, near, far);
-  const m = new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(0.45), toneMapped: false }); const g = new THREE.Group();
-  for (let x = -16.8; x <= 16.8; x += 1.4) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.035, 0.01, 80), m); b.position.set(x, 0, -34); g.add(b); }
-  const zs = new THREE.Group(); for (let z = -70; z <= 10; z += 1.4) { const b = new THREE.Mesh(new THREE.BoxGeometry(36, 0.01, 0.035), m); b.position.z = z; zs.add(b); }
-  g.add(zs); g.position.y = FY; s.add(g); g.userData = { m, zs }; return g;
+// Hintergrund (Inhaber 16.12.: kein Gitterboden) – Bild mit ruhigen Animationen füllen: schwebende Lichtpunkte, kleine Plus/Ringe,
+// große, langsam drehende Umriss-Formen weit hinten, dazu nur eine feine kurze Bodenlinie unter den Figuren.
+function grid(s, color = PURPLE) {
+  const g = new THREE.Group(); const m = new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(0.55), toneMapped: false, transparent: true, opacity: 0.8, fog: false });
+  const mf = new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(0.3), toneMapped: false, transparent: true, opacity: 0.7, fog: false });
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const parts = []; const dot = new THREE.SphereGeometry(0.035, 6, 4), plus = new THREE.BoxGeometry(0.16, 0.03, 0.01), ring = new THREE.TorusGeometry(0.09, 0.015, 6, 20);
+  for (let i = 0; i < 70; i++) { const kind = i % 7 === 0 ? 'plus' : i % 5 === 0 ? 'ring' : 'dot'; let o;
+    if (kind === 'plus') { o = new THREE.Group(); const a = new THREE.Mesh(plus, m), b = new THREE.Mesh(plus, m); b.rotation.z = Math.PI / 2; o.add(a, b); }
+    else o = new THREE.Mesh(kind === 'ring' ? ring : dot, m);
+    o.userData = { x: rnd() * 9 - 4.5, y: rnd() * 9, z: -1.5 - rnd() * 6, v: 0.15 + rnd() * 0.35, ph: rnd() * 6.28, sc: 0.6 + rnd() * 1.2 }; g.add(o); parts.push(o); }
+  const big = []; for (const [x, y, z, r, n] of [[-2.6, 3.2, -9, 1.6, 6], [2.8, 0.2, -10, 2.0, 4], [-2.2, -1.4, -8, 1.1, 64]]) {
+    const pts = []; for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2; pts.push([Math.cos(a) * r, Math.sin(a) * r]); }
+    const o = polyline(pts2(pts), 0xffffff, 0.025); o.traverse(q => { if (q.material) q.material = mf; }); o.position.set(x, y, z); g.add(o); big.push(o); }
+  const floor = new THREE.Group(); for (let i = 0; i < 9; i++) { const w = 0.6, b = new THREE.Mesh(new THREE.BoxGeometry(w, 0.025, 0.02), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.35 * (1 - Math.abs(i - 4) / 5), toneMapped: false, fog: false })); b.position.set((i - 4) * w, FY - 0.02, 0); floor.add(b); }
+  g.add(floor); s.add(g); g.userData = { m, mf, parts, big }; return g;
 }
-const scroll = (g, t, v = 2) => { g.userData.zs.position.z = (t * v) % 1.4; };
-const gcol = (g, a, b, k) => g.userData.m.color.lerpColors(new THREE.Color(a), new THREE.Color(b), c01(k)).multiplyScalar(0.45);
+const scroll = (g, t, v = 2) => { const sp = 0.4 + v * 0.08; // Geschwindigkeit des Hintergrunds folgt der Energie der Einstellung
+  for (const o of g.userData.parts) { const u = o.userData; o.position.set(u.x + Math.sin(t * 0.7 + u.ph) * 0.15, -3.5 + ((u.y + t * u.v * sp) % 9), u.z);
+    o.scale.setScalar(u.sc * (0.75 + 0.25 * Math.sin(t * 2.5 + u.ph))); o.rotation.z = t * 0.5 + u.ph; }
+  g.userData.big.forEach((o, i) => { o.rotation.z = t * (i % 2 ? -0.12 : 0.09) * sp; }); };
+const gcol = (g, a, b, k) => { const c = new THREE.Color().lerpColors(new THREE.Color(a), new THREE.Color(b), c01(k)); g.userData.m.color.copy(c).multiplyScalar(0.55); g.userData.mf.color.copy(c).multiplyScalar(0.3); };
 function pts2(arr, z = 0) { return arr.map(([x, y]) => new THREE.Vector3(x, y, z)); }
 function rrectPts(w, h, r = 0.15, n = 6) {
   const p = []; const cs = [[w / 2 - r, h / 2 - r, 0], [-w / 2 + r, h / 2 - r, Math.PI / 2], [-w / 2 + r, -h / 2 + r, Math.PI], [w / 2 - r, -h / 2 + r, 1.5 * Math.PI]];
