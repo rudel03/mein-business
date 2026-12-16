@@ -68,3 +68,12 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - Schwarz-weiß + Grau wirkt deprimierend → Neon-Farben, Gitter, Licht.
 - Ruhig = langweilig; ruhige Musik = „katastrophal“.
 - Einzelzeilen-TTS + Pausenkürzung = abgehackte Sätze (gleiches Problem wie früher bei 011 v1 umgekehrt) → bei Motivation ganzer Text in einem Stück.
+
+### Aus Referenz `kanaele/motivation/referenzen/08` (2026-12-16)
+- Paradoxon-Struktur: Das Gegenteil einer Volksweisheit als Hook-Satz behaupten.
+- Zwei Archetypen gegeneinander visualisieren (der getriebene Chaser vs. der geduldige Builder).
+- Zählanimationen für unsichtbare Prozesse nutzen (z. B. Tage oder Prozente hochzählen lassen, um Ausdauer greifbar zu machen).
+- Klares Ursache-Wirkung-Skript: Behauptung -> Begründung Scheitern -> Gegenmodell -> Mechanismus -> Schlusssatz.
+- ⚠️ vermeiden: Zu lange Einzelsätze (Schnittmenge fast 30 Wörter pro Satz verlangt extrem hohe Konzentration).
+- ⚠️ vermeiden: Monotone Sprachmelodie ohne Dynamiksprünge in der Audio-Spur.
+- ⚠️ vermeiden: Komplettes Fehlen eines CTAs oder interaktiven Elements am Ende.

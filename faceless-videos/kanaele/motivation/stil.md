@@ -12,6 +12,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 | 05 | TikTok-Motivation (Strichmännchen) | „Stop giving a f*ck …“ – 6-Monats-Regel | `referenzen/05/ZUSAMMENFASSUNG.md` |
 | 06 | TikTok-Motivation (Strichmännchen) | „Zwei Millionäre und du wirst der dritte“ | `referenzen/06/ZUSAMMENFASSUNG.md` |
 | 07 | TikTok, deutsch, Wut-Motivation („Fick deinen Chef“) | „diese art von transcript auch interessant“ | `referenzen/07/ZUSAMMENFASSUNG.md` |
+| 08 | TikTok, englisch, viral, weiche weiße 3D-Figuren im Spotlight + Spielstand-Zähler | „besonders die Art der Animation und der Gestaltung“ | `referenzen/08/ZUSAMMENFASSUNG.md` |
 
 ## Abgeleiteter Stil (aus 6 Referenzen, 15.12.2026)
 - **Länge / Tempo:** 30–70 s, ruhiger als unsere Erklärkanäle: 155–178 Wörter/min, bewusste Pausen (6–14 pro Video) vor der Kernaussage.
@@ -54,3 +55,11 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 ### Nachtrag 16.12.2026 spät (Feedback zu m002 v2)
 - **Kein Perspektiv-Boden/Gitter.** Bild stattdessen mit Ambient-Animation füllen (aufsteigende Partikel, Plus-Zeichen, Ringe, große blasse Umriss-Formen, die sich langsam drehen). Hintergrund bleibt dezent, die Objekte zum Wort stehen im Vordergrund.
 - **Schneller reden, kurze Lücken:** `voice {tempo 1.25, tight 0.18}` mit Sloane + Regie-Tags.
+
+### Gestaltung „Spielstand-Look“ (Referenz 08, 16.12.2026, Inhaber mag Animation + Gestaltung)
+- Weiche, gesichtslose, matt-weiße 3D-Figuren (Spielzeug-Look) statt Strichmännchen; Requisiten genauso schlicht.
+- Monochrom, Stimmung nur über Licht: Spotlight von oben, Rest dunkel, spiegelnder Boden, schwebender Staub, Vignette.
+- Abstraktes als **Spielstand**: kleiner Titel + große Zahl schwebt über der Figur und zählt live (Können, Tage, Geld, Versuche), Balken füllen sich, ✖-Kreis bei Aufgeben.
+- Zeit läuft nach rechts (Zeitstrahl mit Jahren am Boden), Kamera fährt seitlich mit, zoomt heraus für Vergleich zweier Figuren.
+- Finale: Szene wird zur leuchtenden Kurve (lange flach, dann steil) + Merksatz in gesperrten Großbuchstaben.
+- Hypothese (1 Referenz): ruhige Bildsprache ohne Neon wirkt hochwertiger; mit m002-Feedback „weniger Neon“ konsistent.
