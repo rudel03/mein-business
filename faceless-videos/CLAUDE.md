@@ -25,6 +25,7 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **YouTube:** Fassung mit freier Musik (`-v3.mp4`), automatisch über Postiz, 17:00 Uhr (16:00 UTC). Musik-Namensnennung in der Beschreibung.
 - **TikTok:** Fassung **ohne Musik** (`video_ohne_musik.json` → `-ohne-musik.mp4`), Postiz `content_posting_method: UPLOAD` → landet als Entwurf in der TikTok-App; Inhaber fügt Trend-Sound hinzu, Text + KI-Schalter von Hand (UPLOAD verwirft Text/Einstellungen). TikTok ist **Business-Konto** → nur kommerzielle Musikbibliothek. Alternative voll automatisch: Postiz `music`-Feld (DIRECT_POST, Suche nur nach Genre).
 - **Instagram:** Fassung ohne Musik, Inhaber postet selbst in der App mit Song (Postiz „instagram-standalone“ kann weder Entwurf noch Musik; über Facebook-Business-Verbindung gäbe es eine Audio-Suche – ungetestet).
+- **Aufwärmen (Recherche 16.12.):** keine offizielle Regel bei TikTok/Instagram, keine öffentliche Studie, die Wirkung belegt; Tageszahlen (3/5/7/14) stammen meist von Anbietern von Aufwärm-Tools. TikTok bewertet jedes Video nach Zuschauer-Reaktion, nicht nach Kontoalter. Unsere Regel: fertig, wenn Profil komplett, ≥ 3 Tage normale Nutzung von Hand, Für-dich-Seite zeigt fast nur die Nische, keine Sperren/Captchas → dann 1 Video/Tag.
 - Post-Texte zum Kopieren: `kanaele/geschaeftsmodelle/posts-017-020.md`. Geplant 17.–20.12.: YouTube 017–020 (Postiz QUEUE), TikTok-Entwürfe 017–020. 016 TikTok/IG-Entwürfe (16.12.) liegen noch als DRAFT in Postiz.
 
 ## ⭐ FREIGEGEBENER STIL (26.11.2026) – IMMER SO PRODUZIEREN
