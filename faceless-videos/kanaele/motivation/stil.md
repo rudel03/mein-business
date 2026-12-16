@@ -67,6 +67,16 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
   - Neue Looks gern ergänzen (z. B. Dach bei Nacht, Nebel-Wald, Kreidetafel), immer mit dunklem/ruhigem Hintergrund hinter den Anzeigen, damit Text lesbar bleibt.
   - Reihenfolge bisher: m003 spot · m004 spot · m005 spot → **nächstes Video nicht spot**.
 
+- **🧸 Figuren abwechseln (Inhaber 17.12.2026: „versuch die figürchen auch bisschen zu ändern manchmal“):** Rig und Posen bleiben gleich (alle Posen funktionieren mit jeder Figur), nur der Körper wechselt. In der Szene oben `setFigure('…')` aus `spielstand.js`, frei kombinierbar mit jeder Bühne:
+  - `bean` – weiche weiße Bohne (m003–m005)
+  - `mannequin` – Holz-Gliederpuppe mit Gelenkkugeln, warmes Holzbraun
+  - `block` – Bauklotz-Roboter, kantig, dunkles Visier
+  - `chibi` – großer Kopf, kleiner Körper, glänzend; Farbe wählbar, z. B. `setFigure('chibi', { color: 0xa8e6cf })` (Mint), Standard Rosa
+  - Graue/dunkle Figuren (Gegenbeispiel, „letzte Woche“) bleiben grau, egal welcher Stil.
+  - Vorschau: `kanaele/motivation/figuren-varianten.jpg` (Testszene `_buehnen_test.js`, Name `look~figur__einstellung`).
+  - Faustregel: Bühne **und** Figur nie beide gleich wie im Video davor; Figur mindestens jedes 2. Video wechseln.
+  - Reihenfolge bisher: m003 bean · m004 bean · m005 bean → **nächstes Video nicht bean**.
+
 - Weiche, gesichtslose, matt-weiße 3D-Figuren (Spielzeug-Look) statt Strichmännchen; Requisiten genauso schlicht.
 - Monochrom, Stimmung nur über Licht: Spotlight von oben, Rest dunkel, spiegelnder Boden, schwebender Staub, Vignette.
 - Abstraktes als **Spielstand**: kleiner Titel + große Zahl schwebt über der Figur und zählt live (Können, Tage, Geld, Versuche), Balken füllen sich, ✖-Kreis bei Aufgeben.

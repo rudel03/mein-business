@@ -82,18 +82,54 @@ function bookmark(color = YEL) {
   const fill = new THREE.Mesh(new THREE.ShapeGeometry(sh), basic(color, 0.95)); fill.position.z = -0.01; g.add(fill); g.userData.fill = fill; return g;
 }
 
-// ---------- Weiche Spielfigur (Bohne) ----------
-function bean(color = WHITE, simple = false) {
-  const m = new THREE.MeshStandardMaterial({ color, roughness: 0.42, metalness: 0 });
+// ---------- Spielfigur – mehrere Bauarten (Inhaber 17.12.2026: „die Figürchen auch mal ändern“) ----------
+//  'bean'      = weiche, matt-weiße Bohne (m003–m005)
+//  'mannequin' = Holz-Gliederpuppe: schmaler Körper aus Brust + Becken, ovaler Kopf, Kugelgelenke, warmes Holz
+//  'block'     = kantige Spielfigur aus Quadern (Kopf = Würfel), hellgrau, wie ein Bauklotz-Männchen
+//  'chibi'     = großer runder Kopf, kleiner Körper, glänzende Pastellfarbe (Farbe wählbar)
+// Gleiches Gerüst (body, torso, head, aL/aR, lL/lR, shoes) → alle Posen funktionieren mit jeder Bauart.
+let FIG = 'bean', FIGOPT = {};
+export function setFigure(name, opt = {}) { FIG = name; FIGOPT = opt; }
+const FIGCOL = { bean: WHITE, mannequin: 0xd8b48c, block: 0xdedee4, chibi: 0xf2c9d4 };
+function bean(color = WHITE, simple = false, style = FIG) {
+  const base = FIGOPT.color ?? FIGCOL[style] ?? WHITE; const col = color === WHITE ? base : color;
+  const m = style === 'chibi' ? new THREE.MeshStandardMaterial({ color: col, roughness: 0.22, metalness: 0.0 })
+    : style === 'mannequin' ? new THREE.MeshStandardMaterial({ color: col, roughness: 0.62, metalness: 0 })
+    : style === 'block' ? new THREE.MeshStandardMaterial({ color: col, roughness: 0.5, metalness: 0, flatShading: true })
+    : new THREE.MeshStandardMaterial({ color: col, roughness: 0.42, metalness: 0 });
+  const dark = new THREE.MeshStandardMaterial({ color: new THREE.Color(col).multiplyScalar(0.62), roughness: 0.6 });
   const root = new THREE.Group(), tilt = new THREE.Group(), fig = new THREE.Group(), body = new THREE.Group();
   root.add(tilt); tilt.add(fig); fig.add(body);
-  const torso = new THREE.Mesh(new THREE.CapsuleGeometry(0.33, 0.4, 8, 20), m); torso.position.y = 0.75; torso.scale.z = 0.86; body.add(torso);
-  const head = new THREE.Mesh(new THREE.SphereGeometry(0.26, 28, 18), m); head.position.y = 1.5; body.add(head);
-  const u = { root, tilt, fig, body, torso, head, m, headY: 1.5 };
+  let torso, head;
+  if (style === 'mannequin') {
+    torso = new THREE.Group(); const chest = new THREE.Mesh(new THREE.SphereGeometry(0.3, 24, 16), m); chest.scale.set(1.0, 1.15, 0.7); chest.position.y = 0.95;
+    const hip = new THREE.Mesh(new THREE.SphereGeometry(0.22, 20, 14), m); hip.scale.set(1.1, 0.8, 0.75); hip.position.y = 0.45;
+    const waist = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.3, 14), dark); waist.position.y = 0.66; torso.add(chest, hip, waist); body.add(torso);
+    const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.18, 10), dark); neck.position.y = 1.33; body.add(neck);
+    head = new THREE.Mesh(new THREE.SphereGeometry(0.2, 24, 16), m); head.scale.set(0.9, 1.2, 0.95); head.position.y = 1.55; body.add(head);
+  } else if (style === 'block') {
+    torso = new THREE.Mesh(new THREE.BoxGeometry(0.66, 0.82, 0.44), m); torso.position.y = 0.78; body.add(torso);
+    head = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.46, 0.46), m); head.position.y = 1.5; body.add(head);
+    const vis = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.1, 0.02), new THREE.MeshStandardMaterial({ color: 0x23232a, roughness: 0.3 })); vis.position.set(0, 0.03, 0.235); head.add(vis);
+  } else if (style === 'chibi') {
+    torso = new THREE.Mesh(new THREE.CapsuleGeometry(0.27, 0.22, 8, 20), m); torso.position.y = 0.66; torso.scale.z = 0.9; body.add(torso);
+    head = new THREE.Mesh(new THREE.SphereGeometry(0.4, 32, 22), m); head.position.y = 1.36; body.add(head);
+  } else {
+    torso = new THREE.Mesh(new THREE.CapsuleGeometry(0.33, 0.4, 8, 20), m); torso.position.y = 0.75; torso.scale.z = 0.86; body.add(torso);
+    head = new THREE.Mesh(new THREE.SphereGeometry(0.26, 28, 18), m); head.position.y = 1.5; body.add(head);
+  }
+  const u = { root, tilt, fig, body, torso, head, m, headY: head.position.y, style };
   if (!simple) {
-    const limb = (parent, x, y, r, len, cy) => { const g = new THREE.Group(); g.position.set(x, y, 0); const a = new THREE.Mesh(new THREE.CapsuleGeometry(r, len, 6, 12), m); a.position.y = cy; g.add(a); parent.add(g); return g; };
-    u.aL = limb(body, -0.38, 1.08, 0.085, 0.32, -0.24); u.aR = limb(body, 0.38, 1.08, 0.085, 0.32, -0.24);
-    u.lL = limb(fig, -0.15, 0.32, 0.1, 0.14, -0.15); u.lR = limb(fig, 0.15, 0.32, 0.1, 0.14, -0.15);
+    const limb = (parent, x, y, r, len, cy) => { const g = new THREE.Group(); g.position.set(x, y, 0);
+      const a = style === 'block' ? new THREE.Mesh(new THREE.BoxGeometry(r * 2, len + r * 2, r * 2), m) : new THREE.Mesh(new THREE.CapsuleGeometry(r, len, 6, 12), m); a.position.y = cy; g.add(a);
+      if (style === 'mannequin') { const j = new THREE.Mesh(new THREE.SphereGeometry(r * 1.15, 12, 8), dark); g.add(j); const k = new THREE.Mesh(new THREE.SphereGeometry(r * 1.05, 12, 8), dark); k.position.y = cy; g.add(k); }
+      parent.add(g); return g; };
+    const ar = style === 'mannequin' ? 0.065 : style === 'block' ? 0.09 : style === 'chibi' ? 0.08 : 0.085;
+    const ax = style === 'block' ? 0.43 : style === 'chibi' ? 0.31 : style === 'mannequin' ? 0.34 : 0.38, ay = style === 'chibi' ? 0.88 : 1.08;
+    const al = style === 'chibi' ? 0.22 : 0.32, acy = style === 'chibi' ? -0.17 : -0.24;
+    u.aL = limb(body, -ax, ay, ar, al, acy); u.aR = limb(body, ax, ay, ar, al, acy);
+    const lr = style === 'mannequin' ? 0.075 : 0.1;
+    u.lL = limb(fig, -0.15, 0.32, lr, 0.14, -0.15); u.lR = limb(fig, 0.15, 0.32, lr, 0.14, -0.15);
     u.shoes = [u.lL, u.lR].map((l) => { const s = new THREE.Mesh(new THREE.CapsuleGeometry(0.1, 0.14, 6, 12), new THREE.MeshStandardMaterial({ color: YEL, roughness: 0.4, emissive: YEL, emissiveIntensity: 0.25 }));
       s.rotation.x = Math.PI / 2; s.position.set(0, -0.19, 0.06); s.scale.set(1.12, 1.0, 1.0); s.visible = false; l.add(s); return s; });
   }

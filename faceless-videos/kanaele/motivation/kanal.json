@@ -60,5 +60,6 @@
   "regel": "Inhaber 16.12.2026: am Ende IMMER zum Speichern UND Kommentieren animieren (Engagement). Speichern mit konkretem Grund ('Speicher dir das für Tag 22'), Kommentar mit leichter, persönlicher Frage ('welche Gewohnheit startest du heute?'). Beides im Bild zeigen (Lesezeichen füllt sich, Kommentar-Blase). Die Frage zusätzlich in Beschreibung + angepinntem Kommentar.",
   "optional": "Teilen-Aufruf mit konkretem Empfänger nur, wenn er natürlich passt; nicht mehr als 2 Aufforderungen am Ende."
  },
- "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md."
+ "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
+  "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md."
 }
