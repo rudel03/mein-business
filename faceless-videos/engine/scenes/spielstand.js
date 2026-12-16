@@ -120,21 +120,41 @@ const A = (c, keys, fb, n = 1) => { for (const k of keys) { const v = c.at(k, nu
 function gradTex() { const cv = document.createElement('canvas'); cv.width = 2; cv.height = 256; const g = cv.getContext('2d');
   const gr = g.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, 'rgba(255,255,255,0.05)'); gr.addColorStop(1, 'rgba(255,255,255,1)'); g.fillStyle = gr; g.fillRect(0, 0, 2, 256);
   const t = new THREE.CanvasTexture(cv); return t; }
-function stage(s, { x = 0, z = 0, ang = 0.42, int = 4.2, h = 5.2, cone = true } = {}) {
-  s.children.forEach((o) => { if (o.isAmbientLight) o.intensity = 0.18; });
-  const st = {};
-  const refl = new Reflector(new THREE.PlaneGeometry(40, 40), { clipBias: 0.003, textureWidth: 540, textureHeight: 960, color: 0x7a7a7a });
+// Bühnen-Looks (Inhaber 17.12.2026: „nicht jedes Mal Spotlight mit Lichtkegel … Variation“):
+//  'spot'   = dunkler Raum, Spiegelboden, Scheinwerfer + Lichtkegel (m003–m005)
+//  'dusk'   = Abenddämmerung: violett-orangener Verlauf, große tiefe Sonne, Spiegelboden, Gegenlicht
+//  'window' = dunkles Zimmer, Licht fällt durch zwei hohe Fenster schräg auf den Boden (Lichtflecken, lange Schatten)
+//  'color'  = einfarbiges Studio (Farbe wählbar), matter Boden, weiches Licht, große blasse Ringe an der Rückwand
+// Je Video setLook('…') (oder je Einstellung stage(s, { look })). Nie zwei Videos hintereinander im selben Look.
+let LOOK = 'spot', LOOKOPT = {};
+export function setLook(name, opt = {}) { LOOK = name; LOOKOPT = opt; }
+function bgGrad(s, stops) { const cv = document.createElement('canvas'); cv.width = 4; cv.height = 512; const g = cv.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+  stops.forEach(([p, c]) => gr.addColorStop(p, c)); g.fillStyle = gr; g.fillRect(0, 0, 4, 512); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; s.background = t; }
+function mirrorFloor(s, tint = 0x7a7a7a, matte = 0x1b1b20, op = 0.8) {
+  const refl = new Reflector(new THREE.PlaneGeometry(60, 60), { clipBias: 0.003, textureWidth: 540, textureHeight: 960, color: tint });
   refl.rotation.x = -Math.PI / 2; refl.position.y = FY - 0.002; s.add(refl);
   const ob = refl.onBeforeRender; refl.onBeforeRender = function (...a) { // Texte, Diagramm-Linien und Lichtkegel nicht spiegeln (sonst Spiegelschrift)
     const hid = []; s.traverse((o) => { if (o.userData.noReflect && o.visible) { o.visible = false; hid.push(o); } }); ob.apply(this, a); hid.forEach((o) => (o.visible = true)); };
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0x1b1b20, roughness: 0.6, metalness: 0, transparent: true, opacity: 0.8 }));
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshStandardMaterial({ color: matte, roughness: 0.6, metalness: 0, transparent: true, opacity: op }));
   floor.rotation.x = -Math.PI / 2; floor.position.y = FY; floor.receiveShadow = true; s.add(floor);
-  const L = new THREE.SpotLight(0xffffff, int, 0, ang, 1.0, 0); L.castShadow = true; L.shadow.mapSize.set(1024, 1024); L.shadow.bias = -0.0005; L.shadow.radius = 5;
+}
+function shadowLight(L, size = 1024) { L.castShadow = true; L.shadow.mapSize.set(size, size); L.shadow.bias = -0.0005; L.shadow.radius = 5;
+  if (L.isDirectionalLight) { const c = L.shadow.camera; c.left = -6; c.right = 6; c.top = 6; c.bottom = -6; c.near = 0.5; c.far = 40; } }
+function dustCloud(s, st, color = 0xffffff, n = 70) {
+  const dust = []; let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const dg = new THREE.SphereGeometry(0.014, 6, 4); for (let i = 0; i < n; i++) { const m = new THREE.Mesh(dg, basic(color, 0.55)); m.userData = { x: rnd() * 3.4 - 1.7, y: rnd() * 5, z: rnd() * 2.4 - 1.4, v: 0.05 + rnd() * 0.12, ph: rnd() * 6.3 }; s.add(m); dust.push(m); }
+  return (t) => { for (const m of dust) { const u = m.userData; m.position.set(st.x + u.x + Math.sin(t * 0.4 + u.ph) * 0.12, FY + ((u.y + t * u.v) % 5), st.z + u.z); } };
+}
+function stage(s, { x = 0, z = 0, ang = 0.42, int = 4.2, h = 5.2, cone = true, look = LOOK, ...o } = {}) {
+  const opt = { ...LOOKOPT, ...o };
+  if (look === 'dusk') return stageDusk(s, { x, z, int, ...opt });
+  if (look === 'window') return stageWindow(s, { x, z, int, ...opt });
+  if (look === 'color') return stageColor(s, { x, z, int, ...opt });
+  s.children.forEach((o) => { if (o.isAmbientLight) o.intensity = 0.18; });
+  const st = {}; mirrorFloor(s);
+  const L = new THREE.SpotLight(0xffffff, int, 0, ang, 1.0, 0); shadowLight(L);
   s.add(L, L.target); const fill = new THREE.DirectionalLight(0x8f9ab8, 0.45); fill.position.set(-3, 2.5, 6); s.add(fill);
   let cn = null; if (cone) { cn = new THREE.Mesh(new THREE.ConeGeometry(1, 1, 48, 1, true), new THREE.MeshBasicMaterial({ color: 0xffffff, map: gradTex(), transparent: true, opacity: 0.035, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, toneMapped: false, fog: false })); cn.userData.noReflect = true; s.add(cn); }
-  // Staub im Licht
-  const dust = []; let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const dg = new THREE.SphereGeometry(0.014, 6, 4); for (let i = 0; i < 70; i++) { const m = new THREE.Mesh(dg, basic(0xffffff, 0.55)); m.userData = { x: rnd() * 3.4 - 1.7, y: rnd() * 5, z: rnd() * 2.4 - 1.4, v: 0.05 + rnd() * 0.12, ph: rnd() * 6.3 }; s.add(m); dust.push(m); }
   // feines Punkt-Raster weit hinten
   const pp = []; for (let ix = -24; ix <= 24; ix++) for (let iy = -4; iy <= 26; iy++) pp.push(ix * 0.55, FY + iy * 0.55, -9);
   const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pp, 3));
@@ -143,7 +163,55 @@ function stage(s, { x = 0, z = 0, ang = 0.42, int = 4.2, h = 5.2, cone = true } 
     if (cn) { const top = L.position.clone(), bot = new THREE.Vector3(ax, FY, az); const d = top.distanceTo(bot); cn.scale.set(d * Math.tan(ang) * 0.9, d, d * Math.tan(ang) * 0.9);
       cn.position.copy(top).add(bot).multiplyScalar(0.5); cn.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), top.clone().sub(bot).normalize()); cn.material.opacity = 0.035 * I / int; }
     st.x = ax; st.z = az; };
-  st.tick = (t) => { for (const m of dust) { const u = m.userData; m.position.set(st.x + u.x + Math.sin(t * 0.4 + u.ph) * 0.12, FY + ((u.y + t * u.v) % 5), st.z + u.z); } };
+  st.x = x; st.z = z; const dust = dustCloud(s, st); st.tick = (t) => dust(t);
+  st.aim(x, z); return st;
+}
+// Abenddämmerung: Verlauf, tiefe Sonne am Horizont, Spiegelboden, warmes Gegenlicht + kühles Fülllicht, kein Lichtkegel
+function stageDusk(s, { x = 0, z = 0, int = 4.2, sun = 0xff9466 } = {}) {
+  const st = {}; bgGrad(s, [[0, '#07081a'], [0.45, '#1d1840'], [0.72, '#4a2a5c'], [0.9, '#a0506a'], [1, '#e0886a']]);
+  s.fog = new THREE.Fog(0x2a1d3f, 9, 32); s.children.forEach((o) => { if (o.isAmbientLight) o.intensity = 0.3; });
+  mirrorFloor(s, 0x6a5a70, 0x1a1426, 0.72);
+  const disc = new THREE.Mesh(new THREE.CircleGeometry(1.7, 64), new THREE.MeshBasicMaterial({ color: sun, toneMapped: false, fog: false })); disc.position.set(-4.6, FY + 0.35, -24); s.add(disc);
+  const halo = new THREE.Mesh(new THREE.CircleGeometry(4.0, 64), new THREE.MeshBasicMaterial({ color: sun, transparent: true, opacity: 0.09, toneMapped: false, fog: false, depthWrite: false })); halo.position.set(-4.6, FY + 0.35, -24.1); s.add(halo);
+  const hl = new THREE.Mesh(new THREE.PlaneGeometry(80, 0.05), new THREE.MeshBasicMaterial({ color: 0xffc9a0, transparent: true, opacity: 0.6, toneMapped: false, fog: false })); hl.position.set(0, FY + 0.02, -23.5); s.add(hl);
+  const rim = new THREE.DirectionalLight(0xffb48a, 2.6); rim.position.set(2.5, 4, -6); shadowLight(rim); s.add(rim, rim.target);
+  const fill = new THREE.DirectionalLight(0x7f8fd6, 1.1); fill.position.set(-3, 3, 7); s.add(fill);
+  const hemi = new THREE.HemisphereLight(0x6a5aa8, 0x201830, 0.9); s.add(hemi);
+  st.aim = (ax, az = z, I = int) => { rim.target.position.set(ax, FY, az); rim.position.set(ax + 2.5, FY + 6, az - 6); rim.intensity = 2.6 * I / int; fill.intensity = 1.1 * Math.min(1, I / int); st.x = ax; st.z = az; };
+  st.x = x; st.z = z; const dust = dustCloud(s, st, 0xffd2b0, 50); st.tick = (t) => { dust(t); halo.scale.setScalar(1 + Math.sin(t * 0.8) * 0.03); };
+  st.aim(x, z); return st;
+}
+// Dunkles Zimmer mit Fensterlicht: Rückwand mit zwei hohen Fenstern, schräge Lichtflecken auf dem Boden
+function stageWindow(s, { x = 0, z = 0, int = 4.2, warm = 0xffe2b8 } = {}) {
+  const st = {}; bgGrad(s, [[0, '#0c0b0a'], [1, '#14110e']]); s.children.forEach((o) => { if (o.isAmbientLight) o.intensity = 0.22; });
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0x2a231d, roughness: 0.55, metalness: 0.05 })); fl.rotation.x = -Math.PI / 2; fl.position.y = FY; fl.receiveShadow = true; s.add(fl);
+  const WZ = -3.2; const wall = new THREE.Mesh(new THREE.PlaneGeometry(30, 14), new THREE.MeshStandardMaterial({ color: 0x24201c, roughness: 0.9 })); wall.position.set(0, FY + 7, WZ); wall.receiveShadow = true; s.add(wall);
+  const glow = new THREE.MeshBasicMaterial({ color: new THREE.Color(warm).multiplyScalar(0.42), toneMapped: false }); const frameM = new THREE.MeshStandardMaterial({ color: 0x15120f, roughness: 0.8 });
+  for (const wx of [-2.9, 2.6]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 3.2), glow); w.position.set(wx, FY + 2.6, WZ + 0.01); s.add(w);
+    for (const [bw, bh, bx, by] of [[0.08, 3.2, 0, 0], [1.5, 0.08, 0, 0.4], [1.5, 0.08, 0, -0.8]]) { const b = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.06), frameM); b.position.set(wx + bx, FY + 2.6 + by, WZ + 0.04); s.add(b); } }
+  // Lichtflecken (schräg nach vorn gezogene Fensterform) + feine Lichtsäulen
+  const patchM = new THREE.MeshBasicMaterial({ color: warm, transparent: true, opacity: 0.08, toneMapped: false, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
+  for (const wx of [-2.9, 2.6]) { const sh = new THREE.Shape(); const dx = 1.1; sh.moveTo(wx - 0.75, WZ + 0.1); sh.lineTo(wx + 0.75, WZ + 0.1); sh.lineTo(wx + 0.75 + dx, 2.2); sh.lineTo(wx - 0.75 + dx, 2.2); sh.lineTo(wx - 0.75, WZ + 0.1);
+    const p = new THREE.Mesh(new THREE.ShapeGeometry(sh), patchM); p.rotation.x = Math.PI / 2; p.position.y = FY + 0.006; s.add(p); }
+  const key = new THREE.DirectionalLight(warm, 3.0); key.position.set(-3.5, FY + 5.5, WZ - 2); shadowLight(key); s.add(key, key.target);
+  const fill = new THREE.DirectionalLight(0xc8c0b4, 1.3); fill.position.set(2, 3, 7); s.add(fill);
+  st.aim = (ax, az = z, I = int) => { key.target.position.set(ax, FY, az); key.intensity = 3.0 * I / int; st.x = ax; st.z = az; };
+  st.x = x; st.z = z; const dust = dustCloud(s, st, warm, 80); st.tick = (t) => dust(t);
+  st.aim(x, z); return st;
+}
+// Einfarbiges Studio: Hohlkehle in einer Farbe, matter Boden, weiches Licht, große blasse Ringe an der Rückwand
+function stageColor(s, { x = 0, z = 0, int = 4.2, color = 0x0f3d44, ring: rc = 0x2c6a72 } = {}) {
+  const st = {}; const c = new THREE.Color(color); const top = c.clone().multiplyScalar(0.55), bot = c.clone().multiplyScalar(1.15);
+  bgGrad(s, [[0, '#' + top.getHexString()], [1, '#' + bot.getHexString()]]); s.children.forEach((o) => { if (o.isAmbientLight) o.intensity = 0.35; });
+  const m = new THREE.MeshStandardMaterial({ color, roughness: 0.85 });
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), m); fl.rotation.x = -Math.PI / 2; fl.position.y = FY; fl.receiveShadow = true; s.add(fl);
+  const cyc = new THREE.Mesh(new THREE.CylinderGeometry(4, 4, 40, 32, 1, true, Math.PI, Math.PI / 2), m); cyc.rotation.z = Math.PI / 2; cyc.position.set(0, FY + 4, -6); cyc.material.side = THREE.DoubleSide; cyc.receiveShadow = true; s.add(cyc);
+  const wall = new THREE.Mesh(new THREE.PlaneGeometry(40, 20), m); wall.position.set(0, FY + 14, -10); s.add(wall);
+  const rings = []; for (let i = 0; i < 3; i++) { const r = new THREE.Mesh(new THREE.TorusGeometry(2.2 + i * 1.3, 0.025, 8, 96), basic(rc)); r.position.set(0.4, FY + 3.2, -9.5); s.add(r); rings.push(r); }
+  const hemi = new THREE.HemisphereLight(0xffffff, c.getHex(), 1.2); s.add(hemi);
+  const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(-3, 6, 5); shadowLight(key); s.add(key, key.target);
+  st.aim = (ax, az = z, I = int) => { key.target.position.set(ax, FY, az); key.position.set(ax - 3, FY + 8, az + 5); key.intensity = 2.2 * I / int; hemi.intensity = 1.2 * Math.min(1, 0.4 + 0.6 * I / int); st.x = ax; st.z = az; };
+  st.x = x; st.z = z; st.tick = (t) => rings.forEach((r, i) => { r.scale.setScalar(1 + Math.sin(t * 0.7 + i) * 0.02); r.rotation.z = t * 0.05 * (i % 2 ? 1 : -1); });
   st.aim(x, z); return st;
 }
 function cam(camera, px, py, pz, lx, ly, lz = 0) { camera.position.set(px, py + 0.35, pz); camera.lookAt(lx, ly + 0.75, lz); } // Inhalt tiefer: oberes Drittel = Untertitel
@@ -361,4 +429,4 @@ export const shots = {
 
 // Bausteine für weitere Videos im Spielstand-Look (m004, m005 …)
 export { c01, lerp, out3, ease, WHITE, GREY, DIM, YEL, RED, FY, txt, title, counter, hud, basic, pts2, rrectPts, card, xMark, check, ring, quitIcon, dashes, bar, bubble, bookmark,
-  bean, reset, idle, walkPose, slump, flex, cheer, pushPose, pushArms, P, A, stage, cam, bigNum, bigGo, title2 };
+  bean, reset, idle, walkPose, slump, flex, cheer, pushPose, pushArms, P, A, stage, cam, bigNum, bigGo, title2, mirrorFloor };

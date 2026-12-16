@@ -58,6 +58,14 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 
 ### ⭐ FREIGEGEBEN: Gestaltung „Spielstand-Look“ (Referenz 08, 16.12.2026)
 **m003 „66 Tage“ = Haupt-Referenz des Kanals** (Inhaber: „sensationell das ist perfekt. produziere 2 weitere“). Jedes neue Motivations-Video in genau diesem Look + Aufbau, Szenen aus `engine/scenes/spielstand.js` + `spielicons.js` (Symbole, `saveShot`/`commentShot`, `roomFrame`, `threeCards`). Serie: m004 „Willenskraft“, m005 „Fortschritt“.
+- **🔄 Bühne abwechseln (Inhaber 17.12.2026: „nicht jedes Mal dieses Spotlight mit dem Lichtkegel von oben … Variation, damit der Zuschauer auch mal was anderes sieht“):** Figuren, Spielstand-Anzeigen, Aufbau bleiben; die **Bühne wechselt von Video zu Video**, nie zweimal hintereinander dieselbe. In der Szene oben `setLook('…')` aus `spielstand.js`:
+  - `spot` – dunkler Raum, Spiegelboden, Scheinwerfer mit Lichtkegel (m003–m005)
+  - `dusk` – Abenddämmerung: Verlauf Nachtblau → Orange, tiefe Sonne am Horizont, Spiegelboden, warmes Gegenlicht
+  - `window` – dunkles Zimmer, zwei hohe Fenster seitlich, Lichtflecken auf dem Boden, lange Schatten
+  - `color` – einfarbiges Studio mit blassen Ringen an der Rückwand; Farbe wählbar, z. B. `setLook('color', { color: 0x0f3d44, ring: 0x2c6a72 })` (Petrol) oder `{ color: 0x3a1420, ring: 0x6a2c3c }` (Weinrot)
+  - Vorschau aller Looks: `kanaele/motivation/buehnen-looks.jpg` (Testszene `engine/scenes/_buehnen_test.js`, Name `look__einstellung`).
+  - Neue Looks gern ergänzen (z. B. Dach bei Nacht, Nebel-Wald, Kreidetafel), immer mit dunklem/ruhigem Hintergrund hinter den Anzeigen, damit Text lesbar bleibt.
+  - Reihenfolge bisher: m003 spot · m004 spot · m005 spot → **nächstes Video nicht spot**.
 
 - Weiche, gesichtslose, matt-weiße 3D-Figuren (Spielzeug-Look) statt Strichmännchen; Requisiten genauso schlicht.
 - Monochrom, Stimmung nur über Licht: Spotlight von oben, Rest dunkel, spiegelnder Boden, schwebender Staub, Vignette.
