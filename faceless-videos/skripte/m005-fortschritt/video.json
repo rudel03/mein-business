@@ -1,0 +1,112 @@
+{
+ "scene": "fortschritt",
+ "kanal": "motivation",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.22,
+  "tight": 0.18
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield) mit Regie-Tags in EINEM Auftrag, Tempo 1.25, Pausen weich auf 0,18 s (Rezept m002 v3). Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": "f_hook",
+   "text": "Du bist nicht faul. Du siehst nur nicht, wie weit du schon bist. Und genau deshalb hörst du auf."
+  },
+  {
+   "shot": "f_amabile",
+   "text": "Eine Harvard-Professorin hat fast 12.000 Tagebucheinträge von 238 Berufstätigen ausgewertet."
+  },
+  {
+   "shot": "f_beste",
+   "text": "Was hatten ihre besten Tage gemeinsam? Nicht Lob. Nicht Geld. Sondern Fortschritt. Oft ein winziger."
+  },
+  {
+   "shot": [
+    "f_harkin",
+    "f_schreiben"
+   ],
+   "text": "Und eine Auswertung von 138 Studien zeigt: Wer seinen Fortschritt regelmäßig festhält, erreicht seine Ziele eher. Am stärksten, wenn er es aufschreibt.",
+   "cut_at": [
+    "Am"
+   ]
+  },
+  {
+   "shot": "f_sichtbar",
+   "text": "Also mach deinen Fortschritt sichtbar. Drei Regeln."
+  },
+  {
+   "shot": "f_r1",
+   "text": "1: Jeden Abend einen kleinen Sieg aufschreiben. Ein Satz reicht. Zehn Liegestütze. Eine Mail, die du ewig vor dir hergeschoben hast."
+  },
+  {
+   "shot": "f_r2",
+   "text": "2: Ein Kalender an die Wand. Jeder Tag, den du's machst, bekommt ein Kreuz. Und dann willst du die Kette nicht mehr reißen lassen."
+  },
+  {
+   "shot": "f_r3",
+   "text": "3: Vergleich dich nicht mit dem Highlight-Video von Fremden. Vergleich dich mit dir von letzter Woche."
+  },
+  {
+   "shot": "f_merksatz",
+   "text": "Motivation kommt nicht vor dem Fortschritt. Sie kommt danach."
+  },
+  {
+   "shot": [
+    "f_save",
+    "f_comment"
+   ],
+   "text": "Speicher dir das. Und schreib in die Kommentare: Was war heute dein kleiner Sieg?",
+   "cut_at": [
+    "Und"
+   ]
+  }
+ ],
+ "highlight": [
+  "Fortschritt",
+  "sichtbar",
+  "Sieg",
+  "Kalender",
+  "Kreuz",
+  "Kette",
+  "aufschreibt",
+  "aufschreiben",
+  "danach",
+  "Speicher",
+  "Kommentare",
+  "heute",
+  "winziger",
+  "Regeln",
+  "dir"
+ ],
+ "highlight_red": [
+  "faul",
+  "aufhörst",
+  "hörst",
+  "Lob",
+  "Geld",
+  "Fremden",
+  "reißen"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m005-fortschritt.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   8
+  ],
+  "db": {
+   "whoosh": -21
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

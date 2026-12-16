@@ -56,7 +56,9 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 - **Kein Perspektiv-Boden/Gitter.** Bild stattdessen mit Ambient-Animation füllen (aufsteigende Partikel, Plus-Zeichen, Ringe, große blasse Umriss-Formen, die sich langsam drehen). Hintergrund bleibt dezent, die Objekte zum Wort stehen im Vordergrund.
 - **Schneller reden, kurze Lücken:** `voice {tempo 1.25, tight 0.18}` mit Sloane + Regie-Tags.
 
-### Gestaltung „Spielstand-Look“ (Referenz 08, 16.12.2026, Inhaber mag Animation + Gestaltung)
+### ⭐ FREIGEGEBEN: Gestaltung „Spielstand-Look“ (Referenz 08, 16.12.2026)
+**m003 „66 Tage“ = Haupt-Referenz des Kanals** (Inhaber: „sensationell das ist perfekt. produziere 2 weitere“). Jedes neue Motivations-Video in genau diesem Look + Aufbau, Szenen aus `engine/scenes/spielstand.js` + `spielicons.js` (Symbole, `saveShot`/`commentShot`, `roomFrame`, `threeCards`). Serie: m004 „Willenskraft“, m005 „Fortschritt“.
+
 - Weiche, gesichtslose, matt-weiße 3D-Figuren (Spielzeug-Look) statt Strichmännchen; Requisiten genauso schlicht.
 - Monochrom, Stimmung nur über Licht: Spotlight von oben, Rest dunkel, spiegelnder Boden, schwebender Staub, Vignette.
 - Abstraktes als **Spielstand**: kleiner Titel + große Zahl schwebt über der Figur und zählt live (Können, Tage, Geld, Versuche), Balken füllen sich, ✖-Kreis bei Aufgeben.

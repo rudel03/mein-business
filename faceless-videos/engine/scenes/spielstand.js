@@ -358,3 +358,7 @@ export const shots = {
       c.st.aim(-0.2); cam(camera, 0, 0.95, lerp(7.0, 6.6, ease(t / d)), 0, -0.45); },
   },
 };
+
+// Bausteine für weitere Videos im Spielstand-Look (m004, m005 …)
+export { c01, lerp, out3, ease, WHITE, GREY, DIM, YEL, RED, FY, txt, title, counter, hud, basic, pts2, rrectPts, card, xMark, check, ring, quitIcon, dashes, bar, bubble, bookmark,
+  bean, reset, idle, walkPose, slump, flex, cheer, pushPose, pushArms, P, A, stage, cam, bigNum, bigGo, title2 };
