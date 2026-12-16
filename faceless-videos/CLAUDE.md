@@ -21,6 +21,12 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **Inhaber-Wunsch 15.12. spät: „The Funny Bassoon – Juno Foster“** (TikTok-Sound). Dahinter steckt sehr wahrscheinlich „Funny Bassoon“ von Warner Chappell Production Music (Label Elbroar): bezahlte Produktionsmusik, nicht frei → nicht fest einbauen; nur in der TikTok-/IG-App hinzufügen, falls dort angeboten. Freie Klangverwandte (Kevin MacLeod, Fagott/Flöte/Pizzicato, laut Gemini): Quirky Dog, Hep Cats, Carefree, Hidden Agenda → Hörprobe vom Inhaber freigegeben („die hörprobe ist gut“). **017–020 v3** = v2 + neue Musik (017 Hidden Agenda, 018 Quirky Dog, 019 Carefree, 020 Hep Cats), `ausgabe/0xx-*-v3.mp4`. Ab jetzt Comedy-Musik in diesem Stil (Fagott/Pizzicato) für Business Bruder.
 - vidIQ-Trendsound-Suche (15.12.): aktuelle TikTok-Trends in der Nische sind Lip-Sync-/Sprach-Audios, keine Hintergrund-Beats → für unser Format ungeeignet.
 
+## 📅 Posting-Ablauf seit 16.12.2026 (Inhaber: „erstmal mit sound posten, für youtube freie musik“)
+- **YouTube:** Fassung mit freier Musik (`-v3.mp4`), automatisch über Postiz, 17:00 Uhr (16:00 UTC). Musik-Namensnennung in der Beschreibung.
+- **TikTok:** Fassung **ohne Musik** (`video_ohne_musik.json` → `-ohne-musik.mp4`), Postiz `content_posting_method: UPLOAD` → landet als Entwurf in der TikTok-App; Inhaber fügt Trend-Sound hinzu, Text + KI-Schalter von Hand (UPLOAD verwirft Text/Einstellungen). TikTok ist **Business-Konto** → nur kommerzielle Musikbibliothek. Alternative voll automatisch: Postiz `music`-Feld (DIRECT_POST, Suche nur nach Genre).
+- **Instagram:** Fassung ohne Musik, Inhaber postet selbst in der App mit Song (Postiz „instagram-standalone“ kann weder Entwurf noch Musik; über Facebook-Business-Verbindung gäbe es eine Audio-Suche – ungetestet).
+- Post-Texte zum Kopieren: `kanaele/geschaeftsmodelle/posts-017-020.md`. Geplant 17.–20.12.: YouTube 017–020 (Postiz QUEUE), TikTok-Entwürfe 017–020. 016 TikTok/IG-Entwürfe (16.12.) liegen noch als DRAFT in Postiz.
+
 ## ⭐ FREIGEGEBENER STIL (26.11.2026) – IMMER SO PRODUZIEREN
 Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhalten.“**
 - **Referenzvideo:** `ausgabe/005-umzug-v2.mp4` · Config `skripte/005-umzug/video_v2.json` · Szenen `engine/scenes/umzug.js`
