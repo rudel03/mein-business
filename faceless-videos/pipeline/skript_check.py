@@ -49,6 +49,12 @@ def regeln(beats):
     rehook = [i for i, b in enumerate(beats) if re.search(r"\b(und das krasseste|und jetzt|aber|plötzlich|doch|der trick|pro-tipp|stell dir vor)\b|\?|\d", b.lower())]
     luecke = max((b - a for a, b in zip([0] + rehook, rehook + [len(beats)])), default=0) * (dauer / max(1, len(beats)))
     ampel(luecke <= 12, True, f"Längste Strecke ohne Re-Hook ≈ {luecke:.0f} s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)")
+    # Regeln 16.12.2026 (Inhaber): Zuschauer macht das Geschäft SELBST + Aufruf am Ende
+    dritte = re.findall(r"\b(dieser typ|der typ|dieser kerl|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", text.lower())
+    unt = sum(1 for b in beats if re.search(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|du verlangst|du startest)\b", b.lower()))
+    ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
+    cta = re.search(r"(kommentar|kommentier|schreib|folg|abonnier|like|teil das|schick das)", " ".join(beats[-2:]).lower())
+    ampel(bool(cta), False, "Aufruf am Ende (Kommentar-Frage + Folgen) " + ("vorhanden" if cta else "FEHLT"))
     return out, rot, gelb, dauer
 
 
@@ -72,7 +78,7 @@ SKRIPT:
 {skript}"""
 
 
-PFLICHT = "Hook ohne Einleitung; einfache Erklärung für Leute ohne Vorwissen; kurze Rechnung zum Mitrechnen (Menge × Preis = Umsatz) mit ehrlichem Kosten-Hinweis; absurder Plotwist mit trockener Pointe am Ende"
+PFLICHT = "Zuschauer macht das Geschäft SELBST (Du-Perspektive als Unternehmer, nicht Kunde); kurzer Aufruf am Ende (Kommentar-Frage + Folgen); Hook ohne Einleitung; einfache Erklärung für Leute ohne Vorwissen; kurze Rechnung zum Mitrechnen (Menge × Preis = Umsatz) mit ehrlichem Kosten-Hinweis; absurder Plotwist mit trockener Pointe am Ende"
 
 
 def testzuschauer(beats, ton):

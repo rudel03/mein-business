@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import * as W from '../world.js';
 import * as D from '../detail.js';
 import { flyBills, updateBills } from './_common.js';
-import { tag, towTruck, blink, supermarketLot, towYard } from './_auto.js';
+import { tag, towTruck, blink, supermarketLot, towYard, towLoad, bedPose, TOW_START } from './_auto.js';
 const { pose, pose2, camMove, clamp01, ease, lerp } = W;
 
 function fahrer() { const p = W.person({ shirt: 0xff8f00, pants: 0x263238, hat: 'cap', cap: 0x263238 }); const v = W.box(0.62, 0.08, 0.34, 0xd4ff3a, { emissive: 0x9acd32, emissiveIntensity: 0.5 }); v.position.set(0, 0.35, 0); p.userData.hip.add(v); return p; }
@@ -16,10 +16,10 @@ function hauptAuto() { const c = D.carDetail(0x1d4f7a); return c; }
 export const shots = {
   // 1a Auto wird auf den Abschleppwagen gezogen – „legal entführt“
   hook: {
-    setup(scene, ctx) { supermarketLot(scene, { seed: 4 }); ctx.tt = towTruck(); ctx.tt.position.set(0.6, 0, -2.2); ctx.tt.rotation.y = Math.PI; scene.add(ctx.tt); ctx.c = hauptAuto(); scene.add(ctx.c); ctx.f = fahrer(); ctx.f.position.set(-1.8, 0, 1.2); ctx.f.rotation.y = 0.6; scene.add(ctx.f);
-      tag(ctx, scene, 'a', 'LEGAL ENTFÜHRT', 'red', 0.65, [0, 3.6, 0]); },
-    update(t, d, cam, ctx) { const p = t / d; const k = ease(clamp01(p * 1.4)); ctx.c.position.set(0.6, lerp(0, 1.15, k), lerp(3.6, 0.2, k)); ctx.c.rotation.x = -0.18 * (1 - Math.abs(k * 2 - 1)); blink(ctx.tt, t); pose.reset(ctx.f); W.face(ctx.f, 'smug'); ctx.f.userData.armR.rotation.z = -1.2;
-      W.popIn(ctx.a, p * 3 - 0.4); camMove(cam, [4.5, 2.2, 7.5], [3.2, 2.4, 6.2], [0.6, 1.2, 0.8], [0.6, 1.5, 0.4], p); },
+    setup(scene, ctx) { supermarketLot(scene, { seed: 4 }); ctx.tt = towTruck(); ctx.tt.position.set(0.6, 0, 2.4 + TOW_START); ctx.tt.rotation.y = Math.PI; scene.add(ctx.tt); ctx.c = hauptAuto(); scene.add(ctx.c); towLoad(ctx.tt, ctx.c, 0); ctx.f = fahrer(); ctx.f.position.set(-1.9, 0, -0.5); ctx.f.rotation.y = 0.9; scene.add(ctx.f);
+      tag(ctx, scene, 'a', 'LEGAL ENTFÜHRT', 'red', 0.65, [0.6, 3.9, -2.5]); },
+    update(t, d, cam, ctx) { const p = t / d; towLoad(ctx.tt, ctx.c, clamp01(p * 1.12)); blink(ctx.tt, t); pose.reset(ctx.f); W.face(ctx.f, 'smug'); ctx.f.userData.armR.rotation.z = -1.2;
+      W.popIn(ctx.a, p * 3 - 0.4); camMove(cam, [4.2, 2.6, 7.8], [3.0, 2.9, 6.2], [0.6, 1.0, -2.0], [0.6, 1.4, -3.4], p); },
   },
   // 1b Parkschein abgelaufen → fast 600 €
   schein: {
@@ -51,10 +51,10 @@ export const shots = {
   },
   // 4a Am Haken: 100–150 €
   haken: {
-    setup(scene, ctx) { towYard(scene, { seed: 3 }); ctx.tt = towTruck(); ctx.tt.position.set(0, 0, -1); ctx.tt.rotation.y = -Math.PI / 2; scene.add(ctx.tt); ctx.c = hauptAuto(); ctx.c.rotation.y = Math.PI / 2; scene.add(ctx.c);
-      tag(ctx, scene, 'a', 'ABSCHLEPPEN', 'white', 0.5, [0, 3.7, 0]); tag(ctx, scene, 'b', '100–150 €', 'yellow', 0.75, [0, 3.15, 0]); },
-    update(t, d, cam, ctx) { const p = t / d; blink(ctx.tt, t); ctx.c.position.set(lerp(2.8, 0.6, ease(clamp01(p * 1.5))), lerp(0, 1.15, ease(clamp01(p * 1.5))), -1); W.popIn(ctx.a, p * 4); W.popIn(ctx.b, p * 3 - 0.8);
-      camMove(cam, [1.5, 2.2, 7.4], [0.8, 2.4, 6.4], [0.6, 1.5, -1], [0.6, 1.8, -1], p); },
+    setup(scene, ctx) { towYard(scene, { seed: 3 }); ctx.tt = towTruck(); ctx.tt.position.set(4.6 + TOW_START, 0, -1); ctx.tt.rotation.y = -Math.PI / 2; scene.add(ctx.tt); ctx.c = hauptAuto(); scene.add(ctx.c); towLoad(ctx.tt, ctx.c, 0);
+      tag(ctx, scene, 'a', 'ABSCHLEPPEN', 'white', 0.5, [0.2, 3.9, -1]); tag(ctx, scene, 'b', '100–150 €', 'yellow', 0.75, [0.2, 3.35, -1]); },
+    update(t, d, cam, ctx) { const p = t / d; blink(ctx.tt, t); towLoad(ctx.tt, ctx.c, clamp01(p * 1.08)); W.popIn(ctx.a, p * 4); W.popIn(ctx.b, p * 3 - 0.8);
+      camMove(cam, [7.5, 2.8, 7.5], [6.2, 3.0, 6.6], [1.4, 1.2, -1], [0.0, 1.6, -1], p); },
   },
   // 4b Zuschläge + Standgeld-Zähler
   preis: {
@@ -65,9 +65,16 @@ export const shots = {
   },
   // 5a Sechs Autos an einem Samstag – Zähler über leeren Parkbuchten
   samstag: {
-    setup(scene, ctx) { supermarketLot(scene, { seed: 30, cars: 0 }); ctx.scene = scene; ctx.cs = []; for (let i = 0; i < 6; i++) { const c = D.carDetail([0x2f3b4c, 0x8a1c1c, 0xd8d8d8, 0x1d4f7a, 0x3c3c3c, 0x6b7a4a][i]); c.position.set(-8 + i * 3.2, 0, -1); scene.add(c); ctx.cs.push(c); } ctx.tt = towTruck(); ctx.tt.rotation.y = Math.PI / 2; scene.add(ctx.tt); },
-    update(t, d, cam, ctx) { const p = t / d; const x = lerp(-10, 9, p); ctx.tt.position.set(x, 0, 2.8); blink(ctx.tt, t); ctx.cs.forEach((c) => { const gone = c.position.x < x - 0.5; c.visible = !gone; }); const n = Math.max(0, Math.min(6, ctx.cs.filter((c) => !c.visible).length));
-      if (ctx.ln !== n) { if (ctx.a) ctx.scene.remove(ctx.a); ctx.a = W.tag(`SAMSTAG: ${n} AUTOS`, 'white', 0.6); ctx.scene.add(ctx.a); ctx.ln = n; } ctx.a.position.set(x, 3.6, 1); camMove(cam, [x - 2, 3.2, 10], [x - 1, 3.2, 10], [x, 1.2, 0], [x, 1.2, 0], 0); },
+    setup(scene, ctx) { supermarketLot(scene, { seed: 30, cars: 0 }); ctx.scene = scene; ctx.cs = []; for (let i = 0; i < 6; i++) { const c = D.carDetail([0x2f3b4c, 0x8a1c1c, 0xd8d8d8, 0x1d4f7a, 0x3c3c3c, 0x6b7a4a][i]); c.userData.x0 = -6.5 + i * 2.6; c.position.set(c.userData.x0, 0, -1); scene.add(c); ctx.cs.push(c); } ctx.tt = towTruck(); scene.add(ctx.tt); ctx.uhr = W.clock(); ctx.uhr.scale.setScalar(0.45); ctx.uhr.position.set(0, 5.6, -1); scene.add(ctx.uhr); tag(ctx, scene, 'z', 'ZEITRAFFER', 'yellow', 0.4, [0, 4.4, -1]); },
+    update(t, d, cam, ctx) { const p = t / d; const q = p * 6; const i = Math.min(5, Math.floor(q)); const f = q - i; const zT = -1 - TOW_START; blink(ctx.tt, t); ctx.uhr.userData.mh.rotation.z = -t * 20;
+      // zustandslos (Standbilder springen direkt zu t): vorherige Autos weg, spätere stehen in ihrer Bucht, das aktuelle wird geladen
+      ctx.cs.forEach((c, j) => { if (j === i) return; if (c.parent !== ctx.scene) { c.parent && c.parent.remove(c); ctx.scene.add(c); } c.position.set(c.userData.x0, 0, -1); c.rotation.set(0, 0, 0); c.visible = j > i; });
+      const c = ctx.cs[i]; c.visible = true; const xi = c.userData.x0;
+      if (f < 0.2) { ctx.tt.position.set(xi, 0, zT + (1 - W.ease(f / 0.2)) * 12); if (c.parent !== ctx.scene) { c.parent && c.parent.remove(c); ctx.scene.add(c); } c.position.set(xi, 0, -1); c.rotation.set(0, 0, 0); bedPose(ctx.tt, 0); ctx.tt.userData.cable.visible = false; }
+      else if (f < 0.8) { ctx.tt.position.set(xi, 0, zT); towLoad(ctx.tt, c, (f - 0.2) / 0.6); }
+      else { towLoad(ctx.tt, c, 1); ctx.tt.position.set(xi, 0, zT + W.ease((f - 0.8) / 0.2) * 16); }
+      const n = i + (f >= 0.8 ? 1 : 0);
+      if (ctx.ln !== n) { if (ctx.a) ctx.scene.remove(ctx.a); ctx.a = W.tag(`SAMSTAG: ${n} ${n === 1 ? 'AUTO' : 'AUTOS'}`, 'white', 0.6); ctx.scene.add(ctx.a); ctx.ln = n; } ctx.a.position.set(0, 3.4, -1); camMove(cam, [0, 12, 21], [0, 12.5, 21.5], [0, 0.5, 0], [0, 0.5, 0], p); },
   },
   // 5b 6 × 250 € = 1.500 €
   summe: {
@@ -123,9 +130,10 @@ export const shots = {
   },
   // 11a Hof komplett voll – Autos stapeln sich
   voll: {
-    setup(scene, ctx) { towYard(scene, { seed: 31, n: 21, x0: -12 }); ctx.cs = []; for (let i = 0; i < 8; i++) { const c = D.carDetail([0x8a1c1c, 0xd8d8d8, 0x1d4f7a, 0xe0a800][i % 4]); c.position.set(-6 + (i % 4) * 3.6, 1.35 + Math.floor(i / 4) * 1.35, -9 + Math.floor(i / 4) * 0.4); c.rotation.y = Math.PI / 2 + (i % 3 - 1) * 0.15; scene.add(c); ctx.cs.push(c); }
+    setup(scene, ctx) { towYard(scene, { seed: 31, n: 14, x0: -12 }); ctx.cs = []; for (let i = 0; i < 8; i++) { const c = D.carDetail([0x8a1c1c, 0xd8d8d8, 0x1d4f7a, 0xe0a800][i % 4]); c.position.set(-4.8 + (i % 4) * 3.6, 1.38 + Math.floor(i / 4) * 1.38, -9); c.rotation.y = Math.PI / 2 + (i % 3 - 1) * 0.06; scene.add(c); ctx.cs.push(c); }
+      ctx.tt = towTruck(); ctx.tt.rotation.y = -Math.PI / 2; scene.add(ctx.tt); const ca = D.carDetail(0x6b7a4a); ca.position.set(0, 1.125, -0.6); ctx.tt.add(ca); ctx.f = fahrer(); ctx.f.position.set(-1.6, 0, 2.6); ctx.f.rotation.y = 0.4; scene.add(ctx.f);
       tag(ctx, scene, 'a', 'HOF: VERFICKT VOLL', 'red', 0.65, [0, 5.4, -6]); },
-    update(t, d, cam, ctx) { const p = t / d; ctx.cs.forEach((c, i) => { c.position.y = (1.35 + Math.floor(i / 4) * 1.35) + Math.max(0, 3 - (p * 10 - i * 0.3) * 3); }); W.popIn(ctx.a, p * 3 - 0.5); camMove(cam, [0, 5, 10], [0, 4.4, 8.5], [0, 2, -6], [0, 2.4, -6], p); },
+    update(t, d, cam, ctx) { const p = t / d; ctx.tt.position.set(lerp(13, 3.2, W.ease(clamp01(p * 1.3))), 0, 0.6); blink(ctx.tt, t); pose.reset(ctx.f); W.face(ctx.f, 'shock'); pose.handsOnHead(ctx.f, clamp01(p * 2 - 0.6)); W.popIn(ctx.a, p * 3 - 0.3); camMove(cam, [0.5, 5, 11.5], [0.5, 4.6, 10.5], [0.5, 2, -3], [0.5, 2.2, -3], p); },
   },
   // 11b Sein eigener Wagen steht im Halteverbot
   selbst: {
@@ -135,10 +143,10 @@ export const shots = {
   },
   // 12 Er schleppt sich selbst ab und schickt sich ne Rechnung
   rechnung: {
-    setup(scene, ctx) { towYard(scene, { seed: 50 }); ctx.t1 = towTruck(); ctx.t1.position.set(0, 0, -2); ctx.t1.rotation.y = Math.PI / 2; scene.add(ctx.t1); ctx.f = fahrer(); ctx.f.position.set(1.6, 0, 1.2); ctx.f.rotation.y = -0.3; scene.add(ctx.f); ctx.r = W.paper(0.55, 0.78); scene.add(ctx.r);
+    setup(scene, ctx) { towYard(scene, { seed: 50 }); ctx.t2 = towTruck(0xe65100); ctx.t2.position.set(0, 0, -2); ctx.t2.rotation.y = Math.PI / 2; scene.add(ctx.t2); ctx.t1 = towTruck(); ctx.t1.scale.setScalar(0.62); ctx.t1.position.set(0, 1.125, -0.6); ctx.t2.add(ctx.t1); ctx.f = fahrer(); ctx.f.position.set(1.6, 0, 1.2); ctx.f.rotation.y = -0.3; scene.add(ctx.f); ctx.r = W.paper(0.55, 0.78); scene.add(ctx.r);
       tag(ctx, scene, 'a', 'AN: SICH SELBST', 'white', 0.5, [0.4, 3.9, 0]); tag(ctx, scene, 'b', 'FAST 600 €', 'red', 0.75, [0.4, 3.35, 0]); },
-    update(t, d, cam, ctx) { const p = t / d; blink(ctx.t1, t); ctx.t1.rotation.z = Math.sin(t * 2) * 0.02; ctx.t1.position.y = 0.6 + Math.sin(t * 3) * 0.05; pose.reset(ctx.f); W.face(ctx.f, p > 0.5 ? 'sad' : 'neutral'); ctx.f.userData.armR.rotation.x = -1.3; ctx.f.userData.armL.rotation.x = -1.3; ctx.r.position.set(1.6, 1.4, 1.65); ctx.r.rotation.x = -0.25;
-      W.popIn(ctx.a, p * 4 - 0.6); W.popIn(ctx.b, p * 3 - 1.4); camMove(cam, [2.2, 2.2, 6.0], [1.9, 2.1, 5.0], [1.2, 1.9, 0.6], [1.4, 2.0, 0.8], p); },
+    update(t, d, cam, ctx) { const p = t / d; blink(ctx.t1, t); blink(ctx.t2, t); pose.reset(ctx.f); W.face(ctx.f, p > 0.5 ? 'sad' : 'neutral'); ctx.f.userData.armR.rotation.x = -1.3; ctx.f.userData.armL.rotation.x = -1.3; ctx.r.position.set(1.6, 1.4, 1.65); ctx.r.rotation.x = -0.25;
+      W.popIn(ctx.a, p * 4 - 0.6); W.popIn(ctx.b, p * 3 - 1.4); camMove(cam, [3.2, 5.4, 10.5], [2.8, 5.0, 9.4], [0.2, 1.8, -2.0], [0.4, 1.9, -1.6], p); },
   },
 };
 export const sky = { hook: 'day', schein: 'day', name: 'day', doener: 'day', weg: 'day', haken: 'sunset', preis: 'night', samstag: 'day', summe: 'sunset', kosten: 'sunset', chef: 'sunset', hof: 'sunset', pfand: 'sunset', sofort: 'day', extras: 'sunset', tipp: 'day', voll: 'sunset', selbst: 'day', rechnung: 'sunset' };

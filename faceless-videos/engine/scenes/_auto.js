@@ -24,14 +24,47 @@ export function towTruck(color = 0xf5b400) {
   const cab = W.box(2.3, 1.9, 1.9, color); cab.position.set(0, 1.55, 2.6); g.add(cab);
   const win = W.box(2.1, 0.75, 0.05, 0x1e2a36); win.position.set(0, 1.95, 3.56); g.add(win);
   const grill = W.box(1.6, 0.4, 0.05, 0x333333); grill.position.set(0, 0.95, 3.56); g.add(grill);
-  const bed = W.box(2.4, 0.25, 5.2, 0x4a4f55); bed.position.set(0, 1.0, -0.6); bed.rotation.x = 0.0; g.add(bed); g.userData.bed = bed;
+  // Plateau an einem Drehpunkt (vorne): kann nach hinten fahren und kippen → Rampe bis zum Boden (towLoad)
+  const piv = new THREE.Group(); piv.position.set(0, 1.0, 2.0); g.add(piv);
+  const bed = W.box(2.4, 0.25, 5.2, 0x4a4f55); bed.position.set(0, 0, -2.6); piv.add(bed);
+  for (const x of [-0.75, 0.75]) { const r = W.box(0.4, 0.03, 5.0, 0x666d74); r.position.set(x, 0.14, -2.6); piv.add(r); }
+  const lip = W.box(2.4, 0.06, 0.5, 0x3a3f44); lip.position.set(0, -0.06, -5.35); lip.rotation.x = 0.25; piv.add(lip);
+  const winch = W.cyl(0.2, 0.2, 0.7, 0x222222, 10); winch.rotation.z = Math.PI / 2; winch.position.set(0, 0.35, -0.2); piv.add(winch);
   const chassis = W.box(1.8, 0.4, 6.6, 0x2a2d31); chassis.position.set(0, 0.6, 0.2); g.add(chassis);
-  const arm = W.box(0.25, 0.25, 2.2, 0x2a2d31); arm.position.set(0, 1.4, -3.3); arm.rotation.x = 0.35; g.add(arm);
+  const ram = W.box(0.2, 1, 0.2, 0x9aa1a8); ram.visible = false; g.add(ram);
+  const cable = W.box(0.04, 0.04, 1, 0x111111); cable.visible = false; g.add(cable);
   for (const x of [-0.9, 0.9]) { const b = W.ball(0.14, 0xff9800, 1, { emissive: 0xff7a00, emissiveIntensity: 2 }); b.position.set(x, 2.6, 2.6); g.add(b); (g.userData.beacons ||= []).push(b); }
   const bar = W.box(2.2, 0.12, 0.3, 0x222222); bar.position.set(0, 2.52, 2.6); g.add(bar);
   for (const [x, z] of [[-1.15, 2.6], [1.15, 2.6], [-1.15, -1.6], [1.15, -1.6], [-1.15, -2.6], [1.15, -2.6]]) { const w = W.cyl(0.48, 0.48, 0.35, 0x161616, 12); w.rotation.z = Math.PI / 2; w.position.set(x, 0.48, z); g.add(w); }
   const stripe = W.box(2.32, 0.12, 1.92, 0x111111); stripe.position.set(0, 1.0, 2.6); g.add(stripe);
+  Object.assign(g.userData, { bed: piv, ram, cable });
   return g;
+}
+// Plateau-Stellung b: 0 = flach auf dem Wagen, 0..0.5 nach hinten fahren, 0.5..1 anheben + kippen (Hinterkante auf dem Boden)
+const TILT = 0.268, SLIDE = 3.0, LIFT = 0.5;
+export function bedPose(tt, b) {
+  const s = W.ease(W.clamp01(b * 2)), u = W.ease(W.clamp01(b * 2 - 1)); const piv = tt.userData.bed;
+  piv.position.set(0, 1.0 + LIFT * u, 2.0 - SLIDE * s); piv.rotation.x = -TILT * u;
+  const ram = tt.userData.ram; const zr = piv.position.z - 1.2; const top = piv.position.y - 0.125 - 1.2 * Math.sin(TILT * u); const h = top - 0.8;
+  ram.visible = h > 0.05; if (ram.visible) { ram.scale.y = h; ram.position.set(0, 0.8 + h / 2, zr); }
+}
+function surf(piv, s) { const a = -piv.rotation.x; return [piv.position.y + 0.125 * Math.cos(a) - s * Math.sin(a), piv.position.z - 0.125 * Math.sin(a) - s * Math.cos(a)]; }
+// Realistisches Aufladen: Plateau fährt aus und kippt, Seilwinde zieht das Auto die Rampe hoch, Plateau fährt zurück.
+// k = 0..1 (Fortschritt), Auto wird Kind des Abschleppwagens, ry = Ausrichtung zum Wagen (0 = Front Richtung Fahrerhaus).
+// Startpunkt des Autos (k=0) in Wagen-Koordinaten: z = TOW_START (≈ 9,1 m hinter dem Wagen-Ursprung).
+export const TOW_START = -(SLIDE - 2.0) - 0.125 * Math.sin(TILT) - 8.4 * Math.cos(TILT);
+export function towLoad(tt, car, k, ry = 0) {
+  if (car.parent !== tt) tt.add(car);
+  const b = k < 0.3 ? k / 0.3 : k < 0.72 ? 1 : 1 - (k - 0.72) / 0.28; bedPose(tt, b);
+  const piv = tt.userData.bed; const a = -piv.rotation.x;
+  const S0 = 8.4, S1 = 2.7; const s = k < 0.3 ? S0 : W.lerp(S0, S1, W.ease(W.clamp01((k - 0.3) / 0.42)));
+  let y, z, f;
+  if (k < 0.3) { y = 0; z = TOW_START; f = 0; }
+  else { [y, z] = surf(piv, s); y = Math.max(0, y); f = W.clamp01((6.6 - s) / 2.2); f = f * f * (3 - 2 * f); }
+  car.position.set(0, y, z); car.rotation.set(-a * f, ry, 0);
+  const cab = tt.userData.cable; cab.visible = k > 0.22 && k < 0.74;
+  if (cab.visible) { const [wy, wz] = surf(piv, 0.2); const p0 = new THREE.Vector3(0, wy + 0.25, wz); const p1 = new THREE.Vector3(0, y + 0.4 + 2.0 * Math.sin(a * f), z + 2.0 * Math.cos(a * f));
+    const dir = p1.clone().sub(p0); const len = dir.length(); cab.position.copy(p0).addScaledVector(dir, 0.5); cab.scale.set(1, 1, len); cab.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), dir.normalize()); }
 }
 export function blink(truck, t) { (truck.userData.beacons || []).forEach((b, i) => { b.material.emissiveIntensity = Math.sin(t * 12 + i * Math.PI) > 0 ? 3 : 0.2; }); }
 

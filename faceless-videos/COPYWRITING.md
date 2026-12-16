@@ -219,3 +219,7 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - **„Speichern“-Grund** nur bei echtem Nutzwert, in der Beschreibung („Speicher dir das für den Notfall“).
 - Skript-Entwurf: unsichere Aussagen mit `[PRÜFEN]` markieren, erst mit Quelle vertonen.
 - Hypothese (nicht bestätigt): Serien-Zählung „Teil X von Y“ gesprochen im Hook als Folge-Auslöser für mehrteilige Kanäle.
+
+## 17. Perspektive + Aufruf (Inhaber, 16.12.2026 – gilt für Business Bruder)
+- **Du = Unternehmer.** Der Zuschauer macht das Geschäft selbst („Du schleppst ab …, die Leute zahlen dir …“), Kunden sind andere. Nie „dieser Typ … du zahlst“. Details + Beispielsätze: `FORMAT.md` Kasten 🆕🔴 ganz oben.
+- **Letzter Satz = Aufruf:** Kommentar-Frage + Folgen, jedes Video anders formuliert. `skript_check.py` und `qa_check.py` prüfen beides (rot, wenn es fehlt).

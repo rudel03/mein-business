@@ -5,6 +5,16 @@
 
 Jedes neue Video wird **genau so** gemacht. Abweichungen nur, wenn der Inhaber es ausdrücklich sagt.
 
+> ## 🆕🔴 PFLICHT-REGELN SEIT 16.12.2026 (Inhaber: „mach es als Regel, damit ich mich nicht wiederholen muss“) – Vorrang vor allem darunter
+> **1. Perspektive: DU machst das Geschäft.** Der Zuschauer ist der Unternehmer, nicht der Kunde. Nie „Dieser Typ macht X … und du zahlst“, sondern „Du machst X. Die Leute zahlen dir …“.
+> - Hook: „Du schleppst Falschparker ab. Und jedes Auto bringt dir fast 600 Euro.“ · Name: „Das heißt Abschleppdienst. Klingt scheiß langweilig …“ · Alltag: „Pass auf: Samstag, Supermarkt-Parkplatz, einer holt nur schnell nen Döner …“ (der Kunde ist ein ANDERER) · Rechnung: „Sagen wir, du schleppst sechs Autos …“ · Kosten: „Aber ehrlich: Du brauchst nen Abschleppwagen für …“ · Krassestes/Trick/Tipp: aus Unternehmersicht („Du darfst die Karre behalten, bis die zahlen.“) · Plotwist: trifft DICH als Unternehmer (z. B. „dein Hof ist so voll, dass du dich selbst abschleppen musst“).
+> - Ersetzt im 016-Muster „Digga, dieser Typ …“ und „Der Rest gehört dem Chef“ → „Der Rest gehört dir. Vor Steuern.“
+> - Recht (UWG): Du-Perspektive ist KEIN Einkommensversprechen. Immer „sagen wir“ / Beispielrechnung, Kosten ehrlich, Zugangshürden nennen (Schein, Versicherung, Gewerbe). Nie „du wirst reich“ / „du verdienst sicher X“.
+> - Bild: Hauptfigur = „du“ (der Unternehmer), Kunden sind Nebenfiguren.
+> **2. Aufruf am Ende (immer).** Nach der Pointe ein kurzer letzter Satz (≈ 3–4 s, 8–14 Wörter) mit Kommentar-Frage + Folgen, z. B. „Würdest du das machen? Schreib's in die Kommentare. Und folg für Teil zwei.“ Formulierung jedes Mal wechseln (Ja/Nein-Frage, „Welches Geschäft als Nächstes?“, „Was würdest du verlangen?“). Bild: Hauptfigur zeigt auf Kamera + Etikett „FOLGEN“/„KOMMENTIER“. Dieselbe Frage zusätzlich in Beschreibung + angepinntem Kommentar.
+> **3. Endkontrolle vor jedem Upload (Pflicht):** `python3 -I pipeline/qa_check.py skripte/<nr>/video.json` → `qa_bericht.md` + `qa_kontaktbogen.jpg` (4 Bilder je Einstellung). Prüft Rechtschreibung/Grammatik (Sprechtext, Untertitel, jedes Etikett im Bild, Post-Text), Sprachfehler (Whisper Wort für Wort gegen Skript), Animation (schwarz/eingefroren automatisch; Gemini schaut das Video; Kontaktbogen selbst ansehen). Jeder Fund wird behoben, dann neu rendern und **erneut prüfen**, bis alles ✅. Erst dann Postiz.
+> **4. Animation wie in echt:** Dinge bewegen sich, wie sie sich in echt bewegen. Nichts fliegt, schwebt, taucht auf oder verschwindet einfach. Auto aufs Abschleppplateau = Plateau kippt, Seilwinde zieht (`_auto.js` → `towLoad`); Gegenstände werden getragen, gerollt, gekippt, per Kran gehoben; wer etwas verschwinden lassen will, lässt es aus dem Bild fahren/tragen. Zeitraffer nur mit Etikett „ZEITRAFFER“ + Uhr. Standbild-Logik zustandslos schreiben (Stills springen direkt zu t).
+
 > ## ⭐⭐ NEUE HAUPT-REFERENZ (15.12.2026): `ausgabe/016-weihnachtsbaum.mp4`
 > Inhaber: **„find ich sehr gut das video. versuche ab jetzt jedes video in diese richtung zu gestalten in der niche. achte auf jedes detail. transkript tempo editing sinn frechheit alles so beibehalten.“**
 > Config `skripte/016-weihnachtsbaum/video.json` · Szenen `engine/scenes/weihnachtsbaum.js` · Quellen `skripte/016-weihnachtsbaum/skript.md`. **Jedes neue Video Satz für Satz an diesem Muster ausrichten:**
