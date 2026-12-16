@@ -19,6 +19,7 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 3. **Aufruf am Ende:** letzter Satz = Kommentar-Frage + Folgen (jedes Mal anders formuliert), Etikett im Bild.
 4. **Animation wie in echt:** nichts fliegt/schwebt/teleportiert. Anlass: 021 – Auto „flog“ auf den Abschleppwagen → jetzt `_auto.js` `towLoad` (Plateau fährt aus + kippt, Seilwinde zieht, Plateau zurück); Zeitraffer-Szene 021 „samstag“ holt Autos nacheinander ab statt sie verschwinden zu lassen; 021 „voll“ ohne fallende Autos; 021 „rechnung“ Abschleppwagen auf zweitem Abschleppwagen statt schwebend.
 - `skript_check.py` prüft Perspektive + Aufruf schon vor der Vertonung (rot, wenn es fehlt).
+- **021–024 bleiben unverändert wie in Postiz geplant** (Inhaber 16.12.: „so lassen … merk dir das ab jetzt für die Zukunft“). Neue Regeln gelten **ab Video 025**. Die verbesserte Abschlepp-Animation liegt im Code, 021 wird nicht neu gerendert.
 
 ## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
 - **Musik = nur freie Kult-Beats** (Inhaber-Entscheidung): Kevin MacLeod, CC BY 4.0, aus `kanaele/geschaeftsmodelle/musik/` (+ `LIZENZ.md`). **Namensnennung in jeder Post-Beschreibung Pflicht.** Keine geschützten Trend-Songs fest einbauen (YouTube Content ID, TikTok-Business nur kommerzielle Bibliothek). Keinen Beat per KI generieren (Inhaber: nein).
