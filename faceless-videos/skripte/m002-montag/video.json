@@ -1,11 +1,11 @@
 {
  "scene": "montag",
  "kanal": "motivation",
- "audio_full": "audio/full.mp3",
+ "audio_full": "audio/full_v2_sloane.mp3",
  "voice": {
-  "tempo": 1.07
+  "tempo": 1.18
  },
- "voice_info": "ElevenLabs Sloane (b57b22a0-f287-405b-bc82-6f08f5e6bb1f) über Higgsfield text2speech_v2, ganzer Text in EINEM Auftrag (natürlicher Fluss), Pausen nicht gekürzt",
+ "voice_info": "v2 (Inhaber 16.12.: verführerischer, frecher, schneller): ElevenLabs Sloane mit Regie-Tags im Text ([seductive, teasing], [playful], [mocking], [smirking], [confident, commanding]) in EINEM Auftrag, Tempo 1.18. v1 = audio/full.mp3 (Tempo 1.07, ohne Tags).",
  "caption_style": "build",
  "beats": [
   {
@@ -138,7 +138,7 @@
  "build_size": 170,
  "build_wrap": 12,
  "build_margin": 170,
- "out": "../../ausgabe/m002-montag.mp4",
+ "out": "../../ausgabe/m002-montag-v2.mp4",
  "sound": {
   "whoosh": "sound/whoosh_soft.mp3",
   "pop": "sound/pop.mp3",

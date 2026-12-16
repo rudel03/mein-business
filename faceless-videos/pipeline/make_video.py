@@ -171,6 +171,9 @@ def main(cfg_path):
             continue
         for k, n in enumerate(names):
             shots.append({"name": n, "start": b["start"] + b["dur"] * k / len(names), "dur": b["dur"] / len(names)})
+    allwt = [(w, at) for b in beats if b.get("wt") for w, at in zip(b["text"].split(), b["wt"])]
+    for sh in shots:  # Wörter mit Zeit relativ zur Einstellung -> Szenen können Objekte genau aufs Wort einblenden (ctx.at)
+        sh["words"] = [[w, round(at - sh["start"], 3)] for w, at in allwt if sh["start"] - 0.05 <= at < sh["start"] + sh["dur"]]
     plan = {"scene": cfg["scene"], "W": W, "H": H, "fps": 30, "shots": shots}
     plan_path = os.path.join(tmp, "plan.json")
     silent = os.path.join(tmp, "silent.mp4")

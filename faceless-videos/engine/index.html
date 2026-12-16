@@ -72,7 +72,11 @@ window.frame = (t) => {
   const s = plan.shots[i];
   if (i !== cur) {
     disposeScene(scene);
-    scene = new THREE.Scene(); ctx = {};
+    scene = new THREE.Scene();
+    // Wort-Zeiten der Einstellung (aus make_video): ctx.at('kumpel') = Sekunde, in der das Wort beginnt -> Animation genau aufs Wort
+    const nw = (w) => String(w).toLowerCase().replace(/[^a-zäöüß0-9]/g, '');
+    ctx = { words: s.words || [], at(key, fb = 0, n = 1) { const k = nw(key); let c = 0;
+      for (const [w, t] of this.words) if (nw(w).startsWith(k) && ++c === n) return t; return fb; } };
     setupWorld(scene, R, { sky: (mod.sky || {})[s.name] || 'sunset' });
     mod.shots[s.name].setup(scene, ctx);
     animatePeople(scene); // Blinzeln + Atmen für alle Figuren

@@ -1,7 +1,7 @@
 {
  "id": "motivation",
  "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
- "status": "m001 „1 Prozent“ abgelehnt (16.12.2026: „Katastrophe“). m002 „Scheiß auf Montag“ im neuen Neon-Stil fertig, wartet auf Freigabe",
+ "status": "m002 v2 „Scheiß auf Montag“ fertig (16.12.2026), wartet auf Freigabe",
  "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
  "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
  "ton": "frech, schockend, direkt (Wut-Motivation wie Referenz 07): Tabubruch-Hook, Vorwurf an den Zuschauer, Befehle, Machtumkehr; 1 derbes Füllwort pro Satzgruppe ok, nie gegen Personen/Gruppen; kein Kalenderspruch-Kitsch",
@@ -30,7 +30,8 @@
   "name": "Sloane (weiblich, Inhaber 16.12.: weibliche Stimme; Gemini-Hörtest bester von 6)",
   "voice_id": "b57b22a0-f287-405b-bc82-6f08f5e6bb1f",
   "modus": "ganzer Text in EINEM Auftrag (audio_full), Pausen NICHT kürzen",
-  "tempo": 1.07
+  "tempo": 1.18,
+  "regie_tags": "[seductive, teasing] / [playful] / [mocking] / [smirking] / [confident, commanding] im Text"
  },
  "quellen_pflicht": "Geschichten und Fakten belegt; Zitate nur mit geprüfter Quelle (viele Motivationszitate sind falsch zugeordnet)",
  "recht": "Keine Heil-/Therapie-/Erfolgsversprechen; bei Themen wie Depression/Suizid keine Ratschläge, ggf. Hinweis auf Hilfsangebote (TelefonSeelsorge 0800 111 0 111); keine fremden Reden/Filmmusik (Urheberrecht, Content-ID).",

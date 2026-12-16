@@ -45,3 +45,8 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 - **Text:** Satz oben, baut sich Wort für Wort auf (`caption_style: "build"`), unten nichts. Inhalt der 3D-Szene in den unteren zwei Dritteln.
 - **Musik:** keine, bis der Inhaber selbst eine aussucht.
 - Muster: `skripte/m002-montag/` + `engine/scenes/montag.js`.
+
+## Nachtrag 16.12.2026 abends (Feedback zu m002 v1)
+- **Stimme verführerisch + frech + schnell:** Sloane mit Regie-Tags im Text ([seductive, teasing], [playful], [mocking], [smirking], [confident, commanding]), Tempo 1.18.
+- **Weniger Neon:** schwacher Glow (`fx.bloom [0.22, 0.3, 0.6]`), Gitter gedimmt.
+- **Geordnet + chronologisch:** jedes Objekt erscheint genau auf seinem Wort (`c.at('wort')` in der Szene), feste Plätze, wenige Dinge gleichzeitig.
