@@ -1,0 +1,46 @@
+{
+ "id": "beziehungstipps",
+ "name": "Beziehungs-Hacks (Arbeitstitel)",
+ "status": "Profil angelegt 16.12.2026 – Probevideo offen, Ton/Name vom Inhaber bestätigen lassen",
+ "nische": "Beziehungstipps mit Psychologie-Belegen: Streit, Dating, Bindung, Alltag als Paar – was Studien zeigen und was du heute anders machen kannst",
+ "zielgruppe": "18–35, DE, Paare + Singles; hohe Speicher- und Teilrate (Partner markieren)",
+ "ton": "locker, ehrlich, leicht frech wie ein guter Kumpel/eine gute Freundin, kein Therapeuten-Ton; wenige Kraftausdrücke (max. 'scheiß' 1–2×)",
+ "aufbau": [
+  "Hook: Situation, die jeder kennt ('Wenn dein Partner beim Streit DAS sagt …') oder überraschende Studien-Zahl",
+  "Szene zeigen (Paar in Alltagssituation)",
+  "Was dahinter steckt + Name des Effekts (Etikett)",
+  "Studie/Zahl (Quelle in skript.md)",
+  "Was DU konkret anders machst (1 Satz, sofort umsetzbar)",
+  "Mini-Beispiel vorher/nachher",
+  "Pointe",
+  "Aufruf: Kommentar-Frage + 'schick das deinem Schatz' / Folgen"
+ ],
+ "laenge_s": [45, 65],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "warm, Abend/Wohnung",
+  "farben": "warme Töne (Rosé, Orange), 1 Akzentfarbe für Etiketten",
+  "etiketten": true,
+  "extra": "Herz-/Akku-Anzeige über den Figuren (Beziehungs-Konto), Split-Screen er/sie-Gedanken"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test offen: warme Stimme, z. B. Zoe/Skye oder Julian – Inhaber wählt)",
+  "voice_id": null,
+  "tempo": 1.1,
+  "tight": true
+ },
+ "quellen_pflicht": "Peer-Review-Studie oder Fachbuch pro Aussage; populäre Mythen (5 Liebessprachen als 'Wissenschaft', '93 % Körpersprache') als Mythos kennzeichnen",
+ "recht": "Keine Therapie-/Heilversprechen (HWG), keine Diagnosen; keine Manipulations-/Pick-up-Tricks ('so kriegst du jede'); nie abwertend gegen Geschlechter/Gruppen (§ 130/185 StGB, Plattformregeln); keine echten Privatpersonen; bei Themen Gewalt/Kontrolle immer Hilfetelefon nennen (Gewalt gegen Frauen 116 016, Männerhilfetelefon 0800 1239900); keine erfundenen 'Zuschauer-Geschichten'",
+ "plattformen": ["youtube_shorts", "instagram_reels", "tiktok"],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {"youtube": null, "instagram": null, "tiktok": null},
+ "posting_slots": ["20:30"],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true,
+ "pflicht_ab_start": "Endkontrolle qa_check.py, Animation wie in echt, Aufruf am Ende (Regeln 16.12.2026)"
+}

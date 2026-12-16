@@ -17,6 +17,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |
+| beziehungstipps | Beziehungs-Hacks (Psychologie, belegt) | Test offen (warm) | Profil angelegt 16.12., Probevideo offen |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.
