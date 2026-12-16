@@ -1,0 +1,29 @@
+{
+  "scene": "einprozent",
+  "kanal": "motivation",
+  "voice": {"tempo": 1.0, "tight": 0.3},
+  "voice_info": "ElevenLabs Gideon (1ad38ba4-9cc4-4f2f-9fde-b0fefdf67ae5) über Higgsfield text2speech_v2, je Zeile ein Auftrag",
+  "beats": [
+    {"shot": "hook", "audio": "audio/01.mp3", "text": "Du musst nicht motiviert sein. Du musst nur 1 Prozent besser werden."},
+    {"shot": ["neu", "seite"], "audio": "audio/02.mp3", "text": "Ich meine nicht: morgen ein komplett neues Leben. Ich meine: heute eine Seite mehr. Eine Liegestütze mehr."},
+    {"shot": "merkt", "audio": "audio/03.mp3", "text": "1 Prozent. Das merkt keiner. Nicht mal du."},
+    {"shot": "jahr", "audio": "audio/04.mp3", "text": "Aber rechne mal nach. Jeden Tag 1 Prozent besser. Ein ganzes Jahr lang."},
+    {"shot": "formel", "audio": "audio/05.mp3", "text": "1,01. 365 Mal mit sich selbst malgenommen."},
+    {"shot": "hoch", "audio": "audio/06.mp3", "text": "Da kommt nicht 4 raus. Nicht 10. Sondern fast 38."},
+    {"shot": "runter", "audio": "audio/07.mp3", "text": "Und andersrum? Jeden Tag 1 Prozent schlechter. Nach einem Jahr bleibt fast nichts übrig. 0,03."},
+    {"shot": "tag1", "audio": "audio/08.mp3", "text": "Am ersten Tag liegen beide Wege nur 2 Prozent auseinander. Unsichtbar."},
+    {"shot": "getrennt", "audio": "audio/09.mp3", "text": "Nach einem Jahr sind es zwei völlig verschiedene Menschen."},
+    {"shot": ["woche", "aufhoeren"], "audio": "audio/10.mp3", "text": "Genau deshalb hören die meisten auf. Nach einer Woche sehen sie nichts. Und denken, es bringt nichts."},
+    {"shot": ["training1", "training2"], "audio": "audio/11.mp3", "text": "Wie beim Training. Ein Tag macht keinen Unterschied. Ein Jahr macht alles."},
+    {"shot": "treppe", "audio": "audio/12.mp3", "text": "Du musst heute nicht gewinnen. Du musst heute nur nicht aufhören."},
+    {"shot": "cta", "audio": "audio/13.mp3", "text": "Was ist dein 1 Prozent für heute? Schreib's in die Kommentare."}
+  ],
+  "caption_margin": 330,
+  "highlight": ["motiviert", "Prozent", "Jahr", "alles", "aufhören", "unsichtbar", "Kommentare"],
+  "sound": {
+    "music": "../../kanaele/motivation/musik/touching-moments-two---higher.mp3",
+    "db": {"music": -17}
+  },
+  "musik_credit": "Musik: „Touching Moments Two – Higher“ – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "out": "../../ausgabe/m001-ein-prozent.mp4"
+}
