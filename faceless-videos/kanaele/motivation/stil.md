@@ -1,0 +1,39 @@
+# Stil – motivation
+
+Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + Kontaktbögen). Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache, Untertitel, Tempo, Ton übernehmen – **nie** Inhalte, Texte, Figuren, Logos, Musik oder Stimme der Vorlage kopieren.
+
+## Referenzen
+| Nr | Datei/Kanal der Vorlage | Was dem Inhaber daran gefällt | Analyse |
+|---|---|---|---|
+| 01 | TikTok-Motivation (Strichmännchen) | „LARP until you live it“ – so tun als ob | `referenzen/01/ZUSAMMENFASSUNG.md` |
+| 02 | TikTok-Motivation (Strichmännchen) | Der, der am meisten scheitert, verdient am meisten | `referenzen/02/ZUSAMMENFASSUNG.md` |
+| 03 | TikTok-Motivation (Strichmännchen) | Zwei Figuren, zwei Leitern – wortlos | `referenzen/03/ZUSAMMENFASSUNG.md` |
+| 04 | TikTok-Motivation (Strichmännchen) | „Stop begging for love“ | `referenzen/04/ZUSAMMENFASSUNG.md` |
+| 05 | TikTok-Motivation (Strichmännchen) | „Stop giving a f*ck …“ – 6-Monats-Regel | `referenzen/05/ZUSAMMENFASSUNG.md` |
+| 06 | TikTok-Motivation (Strichmännchen) | „Zwei Millionäre und du wirst der dritte“ | `referenzen/06/ZUSAMMENFASSUNG.md` |
+| 07 | TikTok, deutsch, Wut-Motivation („Fick deinen Chef“) | „diese art von transcript auch interessant“ | `referenzen/07/ZUSAMMENFASSUNG.md` |
+
+## Abgeleiteter Stil (aus 6 Referenzen, 15.12.2026)
+- **Länge / Tempo:** 30–70 s, ruhiger als unsere Erklärkanäle: 155–178 Wörter/min, bewusste Pausen (6–14 pro Video) vor der Kernaussage.
+- **Hook (erste 3 s):** steile These, Paradox oder Verbot in Du-Form („Hör auf, …“, „Wer am meisten scheitert, …“). Der Hook-Satz steht zusätzlich als großer Text im Bild. Einmal: Staccato-Wiederholung eines Wortes.
+- **Schnitt-Rhythmus:** **keine harten Schnitte.** 5 von 6 Videos sind eine einzige durchlaufende Animation; Wechsel nur durch Verwandlung (Objekt wird zu neuem Objekt, Kamera fährt weiter).
+- **Look:** **Schwarzer Hintergrund, weiße minimalistische Strichmännchen und Linien-Icons**, ein einziger Akzent (Rot/Gold) für das Wichtige. Lichtkegel/Laterne als Erkenntnis-Metapher.
+- **Grafiken:** abstrakte Dinge sichtbar machen: hochzählende Zahl, Fortschrittsbalken, Timer, Treppe, Leiter, Mauer, Maschine/Förderband, Flussdiagramm, Diamant, Sanduhr.
+- **Text im Bild:** Kinetic Typography, nur die Schlüsselwörter groß (1–3 Wörter), weiß auf schwarz, Pop-In.
+- **Ton:** eine tiefe, ruhige, selbstsichere Männerstimme; leiser Beat 96–144 BPM; dezente SFX auf jedem Pop.
+- **Erzählstruktur:** These → Einwand abräumen („ich meine nicht …“) → Kontrast (alt/falsch vs. neu/richtig) → Mini-Beispiel in 3 Stufen → Alltags-Analogie als Beweis → Schlusssatz als Antithese in ≤ 10 Wörtern.
+- **Schluss:** Merksatz oder Loop (letzter Satz führt in den ersten). 3/6 ohne CTA.
+- **Frechheit:** Die Vorlagen fluchen hart („stop giving a f*ck“). Für uns: **ein** derbes Wort im Hook reicht (z. B. „scheiß drauf“), nie gegen Personen/Gruppen, sonst Reichweiten- und Werbe-Einschränkung.
+
+## Variante „Wut-Motivation“ (aus Referenz 07, deutsch)
+- Gleicher Look (schwarz, Gitterboden, weiße Strichmännchen, 1–2 Signalfarben), aber **Text als Hauptdarsteller**: Satz baut sich oben Zeile für Zeile auf, Zahlen gelb, Beleidigung rot und zensiert.
+- Skript-Raster: Anapher-Hook (3×) → 3 Figuren mit gleichem Satzbau + Status-Kontrast mit Zahl → Vorwurf an den Zuschauer → „Aber hör mir jetzt zu:“ → Lösung als Befehle → Machtumkehr → „Markier einen Bruder …“.
+- Tempo 165–170 Wörter/min, Hook-Schnitte im 0,5-s-Takt, danach Zoom statt Schnitt, Phonk-Beat, Lach-/Whoosh-SFX.
+- Härte: TikTok/IG-Fassung frech, YouTube-Fassung entschärft; nur erfundene Rollen beleidigen.
+
+## Umsetzung in unserer Engine
+- Neuer Look `motivation`: Himmel/Hintergrund schwarz, Boden unsichtbar, Figuren weiß mit Outline (Toon-Material), kein Bloom außer auf dem Akzent.
+- Statt Schnitte: eine `shot`-Kette mit Morph-Übergängen (Objekt skaliert weg, neues wächst an gleicher Stelle) und durchgehender Kamerafahrt.
+- Untertitel 1–3 Wörter weiß, Schlüsselwort mit Akzentfarbe; Etiketten als Kinetic Typography in der Bildmitte.
+- Stimme: tiefe ruhige Stimme (Kandidaten Sterling/Gideon aus `_stimmtests`) – Auswahl durch den Inhaber.
+

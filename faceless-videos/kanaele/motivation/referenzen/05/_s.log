@@ -1,0 +1,19 @@
+{
+ "hook": {
+  "satz": "Stop giving a fuck about what these lame-ass motherfuckers have to say about you, bro.",
+  "bild_0_3s": "Schwarzer Hintergrund mit weißer, fetter Schrift (Kinetic Typography), die das Wort STOP betont.",
+  "text_overlay": "STOP. GIVING A F*CK",
+  "formel": "herausforderung",
+  "warum_wirkt_er": "Aggressive Tonalität und Tabubruch (Schimpfwort) erzeugen sofortige Aufmerksamkeit; die direkte Ansprache (bro) baut eine Pseudo-Intimität auf."
+ },
+ "uebernehmen": [
+  "Hook mit starkem Wort/Schimpfwort beginnen (Aufmerksamkeits-Schock).",
+  "Abstrakte Konzepte (Wert, Zeit) sofort durch einfache Icons (Diamant, Sanduhr) visualisieren.",
+  "Zentrale Begriffe der Voiceover als großen Text einblenden (Kinetic Typography).",
+  "Am Ende eine unmögliche Zahl/Deadline nutzen, um Dringlichkeit zu erzeugen (z. B. '6 Monate')."
+ ],
+ "vermeiden": [
+  "Fehlender CTA am Ende lässt Zuschauer ohne direkte nächste Handlung zurück.",
+  "Zu langes Outro (TikTok Logo) zerstört die Loop-Fähigkeit."
+ ]
+}

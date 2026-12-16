@@ -30,6 +30,13 @@ Neu aus coreyhaines31/marketingskills: conversion-tracking, influencer-marketing
 
 Aktualisieren: Repository neu klonen, Änderungen lesen, nur geprüfte Skills übernehmen.
 
+## YouTube-Agent (16.12.2026, geprüft: `sicherheit/BERICHT-2026-12-16-youtube-agent-skill.md`, APPROVE)
+Quelle github.com/Jakeschincariol/youtube-agent-skill @ a2feb21 (MIT, `LICENSE-youtube-agent-skill-MIT.txt`), unverändert übernommen. 11 Skills: `yt-script` (Hooks nach 21 Formeln + `hookscore.py`), `yt-package` (Titel + Thumbnail, `title.py`), `yt-shorts`, `yt-retention` (YouTube-Studio-Export → `retention.py`), `yt-seo`, `yt-chapters`, `yt-comment`, `yt-plan`, `yt-viral` (Ausreißer nach Kanal-Median, `swipe.py`), `yt-edit` (`deadair.py`), `yt-audit`.
+- Für Business Bruder am nützlichsten: **yt-retention** (sobald es Zuschauerbindungs-Daten gibt), **yt-package / yt-seo** (Titel + Beschreibung), **yt-comment** (Antworten + welcher Kommentar angepinnt wird), **yt-viral** (was in der Nische läuft), **yt-audit**.
+- `hookscore.py` kennt nur englische Wörter → deutsche Hooks werden unterbewertet. Für unsere Skripte zählen `faceless-videos/pipeline/skript_check.py` und `FORMAT.md`/`COPYWRITING.md`.
+- Die Skills suchen `~/.claude/youtube/voice.md` (geht mit dem Container verloren). Bei uns stattdessen `faceless-videos/FORMAT.md` + `COPYWRITING.md` als Stimmprofil nennen.
+- `yt-plan` (3 Uploads/Woche) gilt nicht für uns. Deutsches Recht (UWG, KI-Kennzeichnung) hat Vorrang. Nichts wird automatisch veröffentlicht.
+
 ## Eigene Skills
 - **meta-ads-de** (04.11.2026, selbst geschrieben): Meta-Werbung nach deutschem/EU-Recht und unseren Regeln (Einwilligung, Claims, Meta-Richtlinien, Entscheidungsregeln, Auswertung über Windsor.ai). Ergänzt ads, ad-creative, conversion-tracking.
 - `geschaeftsmodell-video` (eigener Skill, 26.11.2026): Faceless-Kurzvideo im freigegebenen Stil „Geschäftsmodelle, auf die keiner kommt“ (Projekt `faceless-videos/`).

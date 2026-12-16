@@ -1,0 +1,281 @@
+{
+ "hook": {
+  "satz": "Warum stehst du 20 Minuten im Stau und wenn du endlich vorne ankommst, ist da nichts?",
+  "bild_0_3s": "3D-animierte Autobahn aus der Vogelperspektive mit endloser Kolonne roter Bremslichter, die sich nach vorne hin plötzlich komplett auflöst.",
+  "text_overlay": "Warum stehst du 20 Minuten im Stau,",
+  "formel": "widerspruch",
+  "warum_wirkt_er": "Spricht ein universelles Alltags-Ärgernis an, das jeder Autofahrer hasst, und formuliert das absurde Paradoxon (langer Stau, aber kein ersichtlicher Grund)."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "Warum stehst du 20 Minuten im Stau und wenn du endlich vorne ankommst, ist da nichts?",
+   "liefert_info": "Stellt das Kernproblem / Phantomstau vor",
+   "oeffnet_frage": "Warum entsteht dieser Stau ohne Grund?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:05",
+   "satz": "Kein Unfall.",
+   "liefert_info": "Schließt typische Ursache 1 aus",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:05",
+   "satz": "Keine Baustelle, nicht mal ein Hütchen.",
+   "liefert_info": "Schließt typische Ursachen 2 und 3 aus und verstärkt das Rätsel",
+   "oeffnet_frage": "Was ist dann die Ursache?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:08",
+   "satz": "Schuld ist ein Fahrer, der vor einer halben Stunde kurz zu stark gebremst hat.",
+   "liefert_info": "Nennt den eigentlichen Auslöser",
+   "oeffnet_frage": "Wie kann eine einzige Bremsung 30 Minuten später noch wirken?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:12",
+   "satz": "Der hinter ihm reagiert zu spät und muss stärker bremsen.",
+   "liefert_info": "Erklärt den Dominoeffekt / Reaktionsverzögerung",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:15",
+   "satz": "Der nächste noch stärker, bis irgendwann einer ganz stehen bleibt.",
+   "liefert_info": "Erklärt die Eskalation bis zum Stillstand",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:18",
+   "satz": "Und diese Bremswelle hört nicht mehr auf.",
+   "liefert_info": "Etabliert den Begriff 'Bremswelle'",
+   "oeffnet_frage": "Warum hört sie nicht auf?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:21",
+   "satz": "Sie wandert nach hinten, von Auto zu Auto, mit etwa 15 Kilometern pro Stunde.",
+   "liefert_info": "Gibt der Welle eine konkrete physikalische Eigenschaft (Geschwindigkeit/Richtung)",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:25",
+   "satz": "Wie die Laola -Welle im Stadion.",
+   "liefert_info": "Greifbare Alltagsanalogie zur Veranschaulichung",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:27",
+   "satz": "Sie läuft einmal rundherum, aber niemand verlässt seinen Platz.",
+   "liefert_info": "Festigt das mentale Modell der Welle",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:31",
+   "satz": "Du fährst rein, wartest, fährst wieder raus.",
+   "liefert_info": "Beschreibt die individuelle Erfahrung des Fahrers",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:33",
+   "satz": "Aber der Stau bleibt.",
+   "liefert_info": "Hebt die Diskrepanz zwischen Individuum und System hervor",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:35",
+   "satz": "Für alle hinter dir.",
+   "liefert_info": "Zeigt die Konsequenz für nachfolgende Fahrer",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:36",
+   "satz": "In Japan haben Forscher das getestet.",
+   "liefert_info": "Führt wissenschaftliche Beweisführung ein",
+   "oeffnet_frage": "Was kam beim Experiment heraus?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:38",
+   "satz": "22 Autos fahren in Kreis, alle mit 30.",
+   "liefert_info": "Beschreibt das Experiment-Setting",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:41",
+   "satz": "Keine Ampel, keine Kreuzung, kein Hindernis.",
+   "liefert_info": "Schließt erneut alle externen Faktoren aus",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:44",
+   "satz": "Trotzdem entsteht nach kurzer Zeit ein Stau, ganz von allein.",
+   "liefert_info": "Beweist die These experimentell",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:36"
+  },
+  {
+   "t": "0:48",
+   "satz": "Und er wandert rückwärts durch den Kreis.",
+   "liefert_info": "Visuelle Bestätigung des Wellen-Phänomens",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:50",
+   "satz": "Die Lösung?",
+   "liefert_info": "Leitet den Lösungsteil ein",
+   "oeffnet_frage": "Wie verhindert man das?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:51",
+   "satz": "Abstand halten, mindestens halber Tacho.",
+   "liefert_info": "Konkrete Faustformel als Lösung",
+   "oeffnet_frage": "Warum löst Abstand das Problem?",
+   "beantwortet_frage_von": "0:50"
+  },
+  {
+   "t": "0:53",
+   "satz": "Wer nicht dicht auffährt, muss nicht hart bremsen.",
+   "liefert_info": "Kausale Begründung für die Wirksamkeit",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:56",
+   "satz": "Und die Welle endet bei dir.",
+   "liefert_info": "Gibt dem Zuschauer Handlungsermächtigung (Puffer sein)",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:57",
+   "satz": "Der Fahrer von vorhin liegt übrigens längst auf dem Sofa.",
+   "liefert_info": "Humoristischer Abschluss zum ursprünglichen Verursacher",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:00",
+   "satz": "Und du stehst hier und badest seine Bremsung aus.",
+   "liefert_info": "Verstärkt noch einmal die emotionale Identifikation",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:03",
+   "satz": "Schick das dem, der immer zu dicht auffährt.",
+   "liefert_info": "Handlungsaufforderung zum Teilen",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:05",
+   "satz": "Also nochmal.",
+   "liefert_info": "Leitet den nahtlosen Audio-Loop ein",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Warum steht man 20 Minuten im Stau, obwohl vorne absolut nichts ist?",
+   "aufgeloest": "0:18"
+  },
+  {
+   "geoeffnet": "0:36",
+   "frage": "Was beweist das japanische Kreis-Experiment?",
+   "aufgeloest": "0:44"
+  },
+  {
+   "geoeffnet": "0:50",
+   "frage": "Wie kann man den Phantomstau verhindern?",
+   "aufgeloest": "0:56"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:21",
+   "mittel": "Zahl",
+   "beschreibung": "Nennung der präzisen Ausbreitungsgeschwindigkeit ('15 km/h') mit dynamischem Richtungspfeil auf der Fahrbahn."
+  },
+  {
+   "t": "0:25",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Visueller und thematischer Wechsel ins Fußballstadion ('Laola-Welle') als einleuchtende Metapher."
+  },
+  {
+   "t": "0:36",
+   "mittel": "Ortswechsel",
+   "beschreibung": "'In Japan haben Forscher das getestet' – Wechsel zu wissenschaftlichem Experiment mit 22 Autos im Kreis."
+  },
+  {
+   "t": "0:50",
+   "mittel": "Frage",
+   "beschreibung": "Kurze Ein-Wort-Frage 'Die Lösung?' bricht die Erklärung und leitet den praktischen Nutzen ein."
+  },
+  {
+   "t": "0:57",
+   "mittel": "Witz",
+   "beschreibung": "Schnitt auf animiertes Haus mit schlafendem Fahrer auf dem Sofa: 'Der Fahrer von vorhin liegt übrigens längst auf dem Sofa.'"
+  }
+ ],
+ "payoff": {
+  "wann": "0:51",
+  "was": "Die vollständige Auflösung des Phänomens: Warum Phantomstaus physikalisch entstehen und wie man sie durch Einhalten des Sicherheitsabstands ('halber Tacho') als Wellenbrecher selbst stoppen kann."
+ },
+ "techniken": [
+  "Direkte Du-Ansprache 0:00, 0:31, 0:56, 1:00",
+  "Dreisatz der Verneinung 0:05 ('Kein Unfall. Keine Baustelle, nicht mal ein Hütchen') und 0:41 ('Keine Ampel, keine Kreuzung, kein Hindernis')",
+  "Visuelle Telemetrie / Tacho-HUD 0:08–0:18 (Herunterzählen von 76 auf 0 km/h visualisiert Eskalation)",
+  "Alltagsanalogie 0:25 (Laola-Welle überträgt abstrakte Physik in ein bekanntes Bild)",
+  "Wissenschaftlicher Autoritätsbeweis 0:36 (Bekanntes japanisches Ring-Experiment validiert die Behauptung)",
+  "Emotionaler Kontrast 0:57–1:01 (Fauler Verursacher auf Couch vs. wütender Zuschauer im Stau)",
+  "Spezifischer Beziehungs-CTA 1:03 ('Schick das dem, der immer zu dicht auffährt' triggert Tagging von Drängler-Freunden)",
+  "Nahtloser Audio-Loop 1:05 ('Also nochmal.' verbindet sich perfekt mit 'Warum stehst du...')"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "Schick das dem, der immer zu dicht auffährt.",
+  "pointe": "Der Verursacher liegt längst gemütlich zu Hause auf dem Sofa, während du seine Bremsung ausbaden musst."
+ },
+ "ton": "didaktisch, bildhaft, alltagsnah und mit feiner Alltagsironie",
+ "zielgruppe_vermutet": "Autofahrer, Fahrschüler, Pendler und Fans von Alltagsphänomenen",
+ "laenge_s": 67,
+ "woerter_pro_satz_mittel": 7.8,
+ "uebernehmen": [
+  "Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.",
+  "Zweimaligen Dreisatz der Verneinung einbauen, um Ausreden oder naheliegende Erklärungen blitzschnell aus dem Weg zu räumen.",
+  "Komplexe Systemdynamiken mit einer sofort verständlichen Massen-Analogie erklären (hier: Laola-Welle).",
+  "Wissenschaftliche Experimente als grafische Mini-Simulation einbauen, um theoretische Thesen unanfechtbar zu beweisen.",
+  "Share-CTA hochspezifisch an eine Charaktereigenschaft koppeln ('Schick das dem, der...'), statt generisches 'Abonnieren'."
+ ],
+ "vermeiden": [
+  "Statische Erklärungen ohne animierte Demonstration von Ursache-Wirkung-Ketten (die Tacho-Labels und Farbwechsel machten die Physik erst verständlich).",
+  "Reine Frustration ohne Handlungsfähigkeit zurücklassen (die Lösungs-Sektion ab 0:50 gibt dem Zuschauer die Kontrolle zurück).",
+  "Zu langes Verweilen auf einer einzigen Kameraeinstellung (hier: ständiger Wechsel zwischen Makro-Highway, Auto-Perspektive, Stadion, Kreisbahn und Sofa)."
+ ],
+ "passt_zu_kanaelen": [
+  "wie-gemacht",
+  "psychotricks",
+  "wahre-storys"
+ ],
+ "_modell": "gemini-flash-latest",
+ "_quelle": "006720c4-v24300gl0001dc1i5bvog65gvli7r73g.mp4",
+ "_kanal": "geschaeftsmodelle",
+ "_datum": "2026-12-15"
+}

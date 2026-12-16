@@ -1,0 +1,21 @@
+{
+ "hook": {
+  "satz": "Surround yourself with two millionaires and you will become the third.",
+  "bild_0_3s": "Animation von drei Figuren, bei der die Net Worth der mittleren Figur durch zwei Millionäre rechts und links beeinflusst wird.",
+  "text_overlay": "Surround yourself with two millionaires and you will become the third.",
+  "formel": "absurder_fakt",
+  "warum_wirkt_er": "Er stellt eine prägnante, fast mathematische Behauptung auf, die sofort neugierig macht und das Denken über den eigenen Bekanntenkreis herausfordert."
+ },
+ "uebernehmen": [
+  "Komplexe psychologische Konzepte durch minimalistische Strichgrafiken und Diagramme visualisieren",
+  "Starken Hook mit einer klaren, fast provokanten These starten",
+  "Einen nahtlosen Loop einbauen, indem der letzte Satz direkt an den ersten anknüpft",
+  "Visuelle Metaphern nutzen (z.B. Radar für Chancen, Entscheidungsschritte als Flussdiagramm)",
+  "Gleichmäßiges Sprechtempo mit einer beruhigenden, aber bestimmten Voiceover-Stimme"
+ ],
+ "vermeiden": [
+  "Zu lange Passagen ohne visuelle Veränderung im Hintergrund",
+  "Reine Textvideos ohne erklärende Grafiken",
+  "Platitüden ohne psychologische Erklärung oder Herleitung"
+ ]
+}

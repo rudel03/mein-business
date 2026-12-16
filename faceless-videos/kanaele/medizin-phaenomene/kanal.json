@@ -1,0 +1,62 @@
+{
+ "id": "medizin-phaenomene",
+ "name": "Krasse Körper-Phänomene (Arbeitstitel)",
+ "status": "Profil angelegt (15.12.2026) – Probevideo offen",
+ "nische": "Echte, verrückte medizinische Phänomene erklärt: was im Körper/Gehirn passiert (z. B. Phantomschmerz nach Amputation)",
+ "zielgruppe": "16–40, neugierig, Wissens-/Gruselfans",
+ "ton": "staunend, leicht gruselig, locker; Kraftausdrücke sparsam (max. 1–2), nie über Kranke/Betroffene lustig machen",
+ "aufbau": [
+  "Hook: unglaubliches Phänomen als Du-Situation (0–3 s)",
+  "Was die Betroffenen erleben (konkret, Bild)",
+  "Aber warum? Erste Teilantwort öffnet neue Frage",
+  "Der Mechanismus im Gehirn/Körper, sichtbar gemacht (Aufbrechen-Szene)",
+  "Krassester Fakt / Studie",
+  "Was hilft laut Forschung (ohne Heilversprechen)",
+  "Loop- oder Aha-Ende"
+ ],
+ "laenge_s": [
+  60,
+  75
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "indoor / dunkles Labor",
+  "farben": "dunkel mit Neon-Akzent (Nervenbahnen leuchten)",
+  "etiketten": true,
+  "extra": "Querschnitt durch Körper/Gehirn, leuchtende Nervensignale, Landkarte im Gehirn"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Sterling oder Gideon – ruhig, tief)",
+  "voice_id": null,
+  "tempo": 1.12,
+  "tight": true
+ },
+ "quellen_pflicht": "Nur Fachquellen (PubMed/Studien, Fachgesellschaften, Unikliniken, RKI/AWMF-Leitlinien). Zahlen mit Quelle in skript.md.",
+ "recht": [
+  "Keine Heil- oder Therapieversprechen (HWG), keine Diagnose- oder Behandlungstipps",
+  "Hinweis in der Beschreibung: 'Keine medizinische Beratung – bei Beschwerden Arzt fragen'",
+  "Keine echten Patienten, keine Fotos/Videos von echten Verletzungen",
+  "Plattformregeln Medizin-Fehlinformation beachten (YouTube/TikTok)"
+ ],
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "19:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

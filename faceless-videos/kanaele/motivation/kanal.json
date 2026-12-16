@@ -1,0 +1,55 @@
+{
+ "id": "motivation",
+ "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
+ "status": "Profil angelegt – Referenzen + Probevideo offen",
+ "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
+ "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
+ "ton": "ruhig, warm, eindringlich, direkte Du-Ansprache, kurze Sätze mit Pausen; kein Kalenderspruch-Kitsch, keine Hustle-Bro-Übertreibung, keine Kraftausdrücke",
+ "aufbau": [
+  "Hook: konkrete Szene/Gefühl in 1 Satz ('Es ist 5:40 Uhr. Alle schlafen. Du nicht.')",
+  "Rückschlag/Problem (aber)",
+  "Wendepunkt: kleine Handlung oder wahre Geschichte (deshalb)",
+  "Steigerung mit Musik-Aufbau",
+  "Kernsatz, den man teilen will",
+  "Stille + Bild als Ende (Share-Auslöser)"
+ ],
+ "laenge_s": [
+  30,
+  60
+ ],
+ "look": {
+  "engine": "3D-Low-Poly, filmisch – Silhouetten-Figur, Gegenlicht, Sonnenauf-/untergang, Nebel, Regen, Stadt bei Nacht, Berge",
+  "farben": "warm Gold/Orange vs. kühles Blau, weiches Licht, viel Glow, langsame Partikel",
+  "kamera": "langsame Fahrten, Aufzug von unten nach oben (Hoffnung), Zeitlupe",
+  "extra": "eigene oder lizenzfreie emotionale Musik (Klavier/Streicher), Musik-Aufbau zum Kernsatz, Untertitel ruhig (2–4 Wörter, sanftes Einblenden)"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test offen – tief, ruhig, warm, z. B. Gideon oder Sterling)",
+  "voice_id": null,
+  "tempo": 1.0,
+  "tight": false
+ },
+ "quellen_pflicht": "Geschichten und Fakten belegt; Zitate nur mit geprüfter Quelle (viele Motivationszitate sind falsch zugeordnet)",
+ "recht": "Keine Heil-/Therapie-/Erfolgsversprechen; bei Themen wie Depression/Suizid keine Ratschläge, ggf. Hinweis auf Hilfsangebote (TelefonSeelsorge 0800 111 0 111); keine fremden Reden/Filmmusik (Urheberrecht, Content-ID).",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "06:30",
+  "21:30"
+ ],
+ "videos_pro_woche": 4,
+ "ki_label": true,
+ "text_oben_unten": false,
+ "akzent_check": true
+}

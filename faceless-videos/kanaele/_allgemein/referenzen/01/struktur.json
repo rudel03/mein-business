@@ -1,0 +1,112 @@
+{
+ "hook": {
+  "satz": "Tag 1 von 30. Einsatz an Claude bringt dir 5 Minuten Langeweile.",
+  "bild_0_3s": "Tag 1/30 Anzeige über vier Smartphone-Screens mit Millionen-Views.",
+  "text_overlay": "Tag 1 von 30 / 6,6 MIO. AUFRUFE IN 7 TAGEN",
+  "formel": "vorher_nachher",
+  "warum_wirkt_er": "Kombiniert Serienstart mit Schmerzpunkt (Zeitverschwendung) und Erfolgsaussicht."
+ },
+ "satz_kette": [
+  {
+   "t": "00:00",
+   "satz": "Tag 1 von 30.",
+   "liefert_info": "Serien-Auftakt.",
+   "oeffnet_frage": "Was passiert in der Serie?"
+  },
+  {
+   "t": "00:01",
+   "satz": "Einsatz an Claude bringt dir 5 Minuten Langeweile.",
+   "liefert_info": "Problem-Identifikation.",
+   "oeffnet_frage": "Wie macht man es besser?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "00:04",
+   "satz": "Dieser Prompt bringt dir ein virales Skript.",
+   "liefert_info": "Lösungsversprechen.",
+   "oeffnet_frage": "Wie lautet der Prompt?",
+   "beantwortet_frage_von": "00:01"
+  },
+  {
+   "t": "00:15",
+   "satz": "5 Regeln machen den Unterschied.",
+   "liefert_info": "Struktur-Ankündigung.",
+   "oeffnet_frage": "Welche Regeln sind das?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "00:41",
+   "satz": "Claude liefert dir alles.",
+   "liefert_info": "Leistungsbeweis.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "00:04"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "00:04",
+   "frage": "Wie sieht der konkrete Prompt aus?",
+   "aufgeloest": "00:40"
+  },
+  {
+   "geoeffnet": "00:15",
+   "frage": "Was sind die 5 Erfolgsregeln?",
+   "aufgeloest": "00:33"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "00:15",
+   "mittel": "Zahl",
+   "beschreibung": "Ankündigung von 5 konkreten Regeln."
+  },
+  {
+   "t": "00:35",
+   "mittel": "Wendung",
+   "beschreibung": "Hinweis auf Monetarisierung durch Videolänge."
+  },
+  {
+   "t": "00:40",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Wechsel auf UI-Ansicht von Claude."
+  }
+ ],
+ "payoff": {
+  "wann": "00:40",
+  "was": "Einblendung des komplexen Prompts und des resultierenden Skripts."
+ },
+ "techniken": [
+  "Social-Proof 0:00",
+  "Problem-Agitierung 0:01",
+  "Listen-Struktur 0:17-0:31",
+  "Nischen-Hack (Monetarisierung) 0:35",
+  "Direkter Vergleich 0:46"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "Speichern und Folgen für Tag 2.",
+  "pointe": "Teaser auf Animations-Erstellung morgen."
+ },
+ "ton": "Instruktiv, schnell, kompetent.",
+ "zielgruppe_vermutet": "Content Creator & AI-Anwender.",
+ "laenge_s": 62,
+ "woerter_pro_satz_mittel": 7,
+ "uebernehmen": [
+  "Challenge-Format (Tag X von Y) für Bindung.",
+  "Regeln numerisch einblenden.",
+  "Bild-pro-Satz-Taktung beibehalten.",
+  "Software-Screenshots als Vertrauensbeweis."
+ ],
+ "vermeiden": [
+  "CTA-Platzierung mitten im Informationsfluss.",
+  "Zu kleine Textwüsten in Screenshots."
+ ],
+ "passt_zu_kanaelen": [
+  "geschaeftsmodelle",
+  "wie-gemacht"
+ ],
+ "_modell": "gemini-3-flash-preview",
+ "_quelle": "18dbd6a2-v26044gc0000dc678e7og65v10kg2lcg.mp4",
+ "_kanal": "geschaeftsmodelle",
+ "_datum": "2026-12-15"
+}

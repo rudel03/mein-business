@@ -1,0 +1,554 @@
+{
+ "datei": "7694ed38-v15044gf0000dbsnhp7og65odr4qphj0.mp4",
+ "dauer": 40.423991,
+ "breite": 1024,
+ "hoehe": 576,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 0,
+ "schnitte_pro_minute": 0.0,
+ "einstellung_mittel_s": 40.42,
+ "einstellung_min_s": 40.42,
+ "einstellung_max_s": 40.42,
+ "schnitt_zeiten": [],
+ "sprache": "en",
+ "woerter": 104,
+ "woerter_pro_minute": 154,
+ "sprechanteil": 0.74,
+ "lange_pausen": [
+  0.38,
+  0.58,
+  0.42,
+  0.48,
+  0.46,
+  0.5,
+  0.58,
+  0.76,
+  0.72
+ ],
+ "hook_erste_3s": "Bro, stop fucking begging for love! You're",
+ "lautheit_lufs": -21.0,
+ "transkript": "Bro, stop fucking begging for love! You're not a homeless person asking for attention. If someone can go an entire day without checking on you, but somehow has time for everybody else, you need to open your fucking eyes. Stop making excuses for people who keep showing you that you're not a priority. Stop falling in love with their potential while ignoring how they're actually treating you. And listen, being alone might hurt for a little while. But you know what's worse? Staying with someone makes you feel lonely every single day. Never sacrifice your self -respect just because you're afraid of losing someone.",
+ "wort_zeiten": [
+  {
+   "w": "Bro,",
+   "s": 0.0,
+   "e": 0.34
+  },
+  {
+   "w": "stop",
+   "s": 0.64,
+   "e": 0.94
+  },
+  {
+   "w": "fucking",
+   "s": 0.94,
+   "e": 1.54
+  },
+  {
+   "w": "begging",
+   "s": 1.54,
+   "e": 1.92
+  },
+  {
+   "w": "for",
+   "s": 1.92,
+   "e": 2.22
+  },
+  {
+   "w": "love!",
+   "s": 2.22,
+   "e": 2.52
+  },
+  {
+   "w": "You're",
+   "s": 2.9,
+   "e": 3.14
+  },
+  {
+   "w": "not",
+   "s": 3.14,
+   "e": 3.24
+  },
+  {
+   "w": "a",
+   "s": 3.24,
+   "e": 3.4
+  },
+  {
+   "w": "homeless",
+   "s": 3.4,
+   "e": 3.7
+  },
+  {
+   "w": "person",
+   "s": 3.7,
+   "e": 4.16
+  },
+  {
+   "w": "asking",
+   "s": 4.16,
+   "e": 4.44
+  },
+  {
+   "w": "for",
+   "s": 4.44,
+   "e": 4.66
+  },
+  {
+   "w": "attention.",
+   "s": 4.66,
+   "e": 5.08
+  },
+  {
+   "w": "If",
+   "s": 5.66,
+   "e": 5.88
+  },
+  {
+   "w": "someone",
+   "s": 5.88,
+   "e": 6.16
+  },
+  {
+   "w": "can",
+   "s": 6.16,
+   "e": 6.38
+  },
+  {
+   "w": "go",
+   "s": 6.38,
+   "e": 6.52
+  },
+  {
+   "w": "an",
+   "s": 6.52,
+   "e": 6.66
+  },
+  {
+   "w": "entire",
+   "s": 6.66,
+   "e": 7.08
+  },
+  {
+   "w": "day",
+   "s": 7.08,
+   "e": 7.42
+  },
+  {
+   "w": "without",
+   "s": 7.42,
+   "e": 7.68
+  },
+  {
+   "w": "checking",
+   "s": 7.68,
+   "e": 8.02
+  },
+  {
+   "w": "on",
+   "s": 8.02,
+   "e": 8.26
+  },
+  {
+   "w": "you,",
+   "s": 8.26,
+   "e": 8.44
+  },
+  {
+   "w": "but",
+   "s": 8.68,
+   "e": 8.82
+  },
+  {
+   "w": "somehow",
+   "s": 8.82,
+   "e": 9.16
+  },
+  {
+   "w": "has",
+   "s": 9.16,
+   "e": 9.44
+  },
+  {
+   "w": "time",
+   "s": 9.44,
+   "e": 9.66
+  },
+  {
+   "w": "for",
+   "s": 9.66,
+   "e": 9.84
+  },
+  {
+   "w": "everybody",
+   "s": 9.84,
+   "e": 10.4
+  },
+  {
+   "w": "else,",
+   "s": 10.4,
+   "e": 10.72
+  },
+  {
+   "w": "you",
+   "s": 11.14,
+   "e": 11.32
+  },
+  {
+   "w": "need",
+   "s": 11.32,
+   "e": 11.44
+  },
+  {
+   "w": "to",
+   "s": 11.44,
+   "e": 11.54
+  },
+  {
+   "w": "open",
+   "s": 11.54,
+   "e": 11.82
+  },
+  {
+   "w": "your",
+   "s": 11.82,
+   "e": 12.0
+  },
+  {
+   "w": "fucking",
+   "s": 12.0,
+   "e": 12.36
+  },
+  {
+   "w": "eyes.",
+   "s": 12.36,
+   "e": 12.74
+  },
+  {
+   "w": "Stop",
+   "s": 13.22,
+   "e": 13.6
+  },
+  {
+   "w": "making",
+   "s": 13.6,
+   "e": 13.88
+  },
+  {
+   "w": "excuses",
+   "s": 13.88,
+   "e": 14.4
+  },
+  {
+   "w": "for",
+   "s": 14.4,
+   "e": 14.7
+  },
+  {
+   "w": "people",
+   "s": 14.7,
+   "e": 14.94
+  },
+  {
+   "w": "who",
+   "s": 14.94,
+   "e": 15.1
+  },
+  {
+   "w": "keep",
+   "s": 15.1,
+   "e": 15.32
+  },
+  {
+   "w": "showing",
+   "s": 15.32,
+   "e": 15.68
+  },
+  {
+   "w": "you",
+   "s": 15.68,
+   "e": 15.92
+  },
+  {
+   "w": "that",
+   "s": 15.92,
+   "e": 16.04
+  },
+  {
+   "w": "you're",
+   "s": 16.04,
+   "e": 16.18
+  },
+  {
+   "w": "not",
+   "s": 16.18,
+   "e": 16.42
+  },
+  {
+   "w": "a",
+   "s": 16.42,
+   "e": 16.54
+  },
+  {
+   "w": "priority.",
+   "s": 16.54,
+   "e": 17.0
+  },
+  {
+   "w": "Stop",
+   "s": 17.46,
+   "e": 17.74
+  },
+  {
+   "w": "falling",
+   "s": 17.74,
+   "e": 18.1
+  },
+  {
+   "w": "in",
+   "s": 18.1,
+   "e": 18.24
+  },
+  {
+   "w": "love",
+   "s": 18.24,
+   "e": 18.48
+  },
+  {
+   "w": "with",
+   "s": 18.48,
+   "e": 18.64
+  },
+  {
+   "w": "their",
+   "s": 18.64,
+   "e": 18.74
+  },
+  {
+   "w": "potential",
+   "s": 18.74,
+   "e": 19.22
+  },
+  {
+   "w": "while",
+   "s": 19.22,
+   "e": 19.5
+  },
+  {
+   "w": "ignoring",
+   "s": 19.5,
+   "e": 19.88
+  },
+  {
+   "w": "how",
+   "s": 19.88,
+   "e": 20.16
+  },
+  {
+   "w": "they're",
+   "s": 20.16,
+   "e": 20.34
+  },
+  {
+   "w": "actually",
+   "s": 20.34,
+   "e": 20.76
+  },
+  {
+   "w": "treating",
+   "s": 20.76,
+   "e": 21.12
+  },
+  {
+   "w": "you.",
+   "s": 21.12,
+   "e": 21.4
+  },
+  {
+   "w": "And",
+   "s": 21.9,
+   "e": 22.1
+  },
+  {
+   "w": "listen,",
+   "s": 22.1,
+   "e": 22.36
+  },
+  {
+   "w": "being",
+   "s": 22.94,
+   "e": 23.12
+  },
+  {
+   "w": "alone",
+   "s": 23.12,
+   "e": 23.46
+  },
+  {
+   "w": "might",
+   "s": 23.46,
+   "e": 23.8
+  },
+  {
+   "w": "hurt",
+   "s": 23.8,
+   "e": 24.12
+  },
+  {
+   "w": "for",
+   "s": 24.12,
+   "e": 24.34
+  },
+  {
+   "w": "a",
+   "s": 24.34,
+   "e": 24.44
+  },
+  {
+   "w": "little",
+   "s": 24.44,
+   "e": 24.64
+  },
+  {
+   "w": "while.",
+   "s": 24.64,
+   "e": 24.86
+  },
+  {
+   "w": "But",
+   "s": 25.62,
+   "e": 25.82
+  },
+  {
+   "w": "you",
+   "s": 25.82,
+   "e": 25.86
+  },
+  {
+   "w": "know",
+   "s": 25.86,
+   "e": 25.96
+  },
+  {
+   "w": "what's",
+   "s": 25.96,
+   "e": 26.16
+  },
+  {
+   "w": "worse?",
+   "s": 26.16,
+   "e": 26.36
+  },
+  {
+   "w": "Staying",
+   "s": 27.08,
+   "e": 27.8
+  },
+  {
+   "w": "with",
+   "s": 27.8,
+   "e": 27.96
+  },
+  {
+   "w": "someone",
+   "s": 27.96,
+   "e": 28.12
+  },
+  {
+   "w": "makes",
+   "s": 28.12,
+   "e": 28.66
+  },
+  {
+   "w": "you",
+   "s": 28.66,
+   "e": 28.78
+  },
+  {
+   "w": "feel",
+   "s": 28.78,
+   "e": 29.04
+  },
+  {
+   "w": "lonely",
+   "s": 29.04,
+   "e": 29.4
+  },
+  {
+   "w": "every",
+   "s": 29.4,
+   "e": 30.06
+  },
+  {
+   "w": "single",
+   "s": 30.06,
+   "e": 30.42
+  },
+  {
+   "w": "day.",
+   "s": 30.42,
+   "e": 31.26
+  },
+  {
+   "w": "Never",
+   "s": 31.26,
+   "e": 31.78
+  },
+  {
+   "w": "sacrifice",
+   "s": 31.78,
+   "e": 32.34
+  },
+  {
+   "w": "your",
+   "s": 32.34,
+   "e": 32.6
+  },
+  {
+   "w": "self",
+   "s": 32.6,
+   "e": 32.82
+  },
+  {
+   "w": "-respect",
+   "s": 32.82,
+   "e": 33.2
+  },
+  {
+   "w": "just",
+   "s": 33.2,
+   "e": 33.58
+  },
+  {
+   "w": "because",
+   "s": 33.58,
+   "e": 33.84
+  },
+  {
+   "w": "you're",
+   "s": 33.84,
+   "e": 34.08
+  },
+  {
+   "w": "afraid",
+   "s": 34.08,
+   "e": 34.4
+  },
+  {
+   "w": "of",
+   "s": 34.4,
+   "e": 34.56
+  },
+  {
+   "w": "losing",
+   "s": 34.56,
+   "e": 34.88
+  },
+  {
+   "w": "someone.",
+   "s": 34.88,
+   "e": 35.34
+  }
+ ]
+}

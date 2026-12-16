@@ -1,0 +1,155 @@
+{
+ "hook": {
+  "satz": "Surround yourself with two millionaires and you will become the third.",
+  "bild_0_3s": "Animation von drei Figuren, bei der die Net Worth der mittleren Figur durch zwei Millionäre rechts und links beeinflusst wird.",
+  "text_overlay": "Surround yourself with two millionaires and you will become the third.",
+  "formel": "absurder_fakt",
+  "warum_wirkt_er": "Er stellt eine prägnante, fast mathematische Behauptung auf, die sofort neugierig macht und das Denken über den eigenen Bekanntenkreis herausfordert."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "Surround yourself with two millionaires and you will become the third.",
+   "liefert_info": "Behauptung über den Einfluss von Reichtum im Umkreis",
+   "oeffnet_frage": "Wie genau beeinflusst das mein Leben?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:04",
+   "satz": "Most people underestimate how much their environment influences what they believe is possible.",
+   "liefert_info": "Das Umfeld unterschätzt seinen Einfluss auf Glaubenssätze",
+   "oeffnet_frage": "Welche Mechanismen stecken dahinter?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:09",
+   "satz": "If everyone around you believes that becoming rich is unrealistic, you'll probably start seeing it the same way.",
+   "liefert_info": "Negative Beeinflussung durch das soziale Umfeld",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:15",
+   "satz": "But something interesting happens when you spend time with people who have already achieved what you're dreaming about.",
+   "liefert_info": "Wende: Positive Beeinflussung durch erfolgreiche Vorbilder",
+   "oeffnet_frage": "Was passiert konkret?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:21",
+   "satz": "Things that once seemed impossible slowly start feeling achievable.",
+   "liefert_info": "Verschiebung der mentalen Grenzen",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:15"
+  },
+  {
+   "t": "0:25",
+   "satz": "Not because their success automatically becomes yours, but because you begin understanding how they think and make decisions.",
+   "liefert_info": "Es geht um Denkweisen und Entscheidungen, nicht um Zauberei",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:32",
+   "satz": "You notice opportunities you would have previously ignored, and you start questioning limitations you once accepted without thinking.",
+   "liefert_info": "Konkreter Effekt: Bessere Wahrnehmung und Hinterfragen von Grenzen",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:38",
+   "satz": "This happens because our perception of what's normal is heavily influenced by the people around us.",
+   "liefert_info": "Erklärung des psychologischen Hintergrunds",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:44",
+   "satz": "When success is something you only see on the Internet, it can feel like a completely different world.",
+   "liefert_info": "Kontrast zwischen digitaler Distanz und realer Nähe",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:49",
+   "satz": "But when you regularly interact with people who've achieved it, that distance begins to disappear.",
+   "liefert_info": "Reduzierung der psychologischen Distanz",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:54",
+   "satz": "And that's why your environment can become such a powerful influence on your future.",
+   "liefert_info": "Zusammenfassung der Kernbotschaft",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:59",
+   "satz": "Because the people around you don't just influence who you are today, they influence who you believe you can become tomorrow.",
+   "liefert_info": "Starker Schlusssatz mit Fokus auf die Zukunft",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Wie wird man durch zwei Millionäre zum dritten?",
+   "aufgeloest": "0:25"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:15",
+   "mittel": "Wendung",
+   "beschreibung": "Der Übergang von der negativen zur positiven Dynamik ('But something interesting happens...')"
+  },
+  {
+   "t": "0:44",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Einblendung einer Smartphone-Grafik verdeutlicht die digitale Distanz zu Erfolg."
+  }
+ ],
+ "payoff": {
+  "wann": "0:25",
+  "was": "Die Erklärung, dass nicht der Erfolg selbst übertragen wird, sondern das Verständnis für Entscheidungen und Denkweisen."
+ },
+ "techniken": [
+  "Minimalistische Vektor-Animationen 0:00",
+  "Du-Ansprache 0:00",
+  "Kontrast-Darstellung (negatives vs. positives Umfeld) 0:09–0:15",
+  "Visualisierung von Daten und Entscheidungswegen (Flowcharts) 0:30",
+  "Loop-Übergang am Ende 1:07"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "",
+  "pointe": "Die Menschen um dich herum formen nicht nur dein Heute, sondern dein morgiges Potenzial."
+ },
+ "ton": "Inspirierend, analytisch, ruhig, motivierend",
+ "zielgruppe_vermutet": "Junge Erwachsene, die sich für Persönlichkeitsentwicklung, Business und finanzielle Freiheit interessieren",
+ "laenge_s": 67,
+ "woerter_pro_satz_mittel": 12,
+ "uebernehmen": [
+  "Komplexe psychologische Konzepte durch minimalistische Strichgrafiken und Diagramme visualisieren",
+  "Starken Hook mit einer klaren, fast provokanten These starten",
+  "Einen nahtlosen Loop einbauen, indem der letzte Satz direkt an den ersten anknüpft",
+  "Visuelle Metaphern nutzen (z.B. Radar für Chancen, Entscheidungsschritte als Flussdiagramm)",
+  "Gleichmäßiges Sprechtempo mit einer beruhigenden, aber bestimmten Voiceover-Stimme"
+ ],
+ "vermeiden": [
+  "Zu lange Passagen ohne visuelle Veränderung im Hintergrund",
+  "Reine Textvideos ohne erklärende Grafiken",
+  "Platitüden ohne psychologische Erklärung oder Herleitung"
+ ],
+ "passt_zu_kanaelen": [
+  "geschaeftsmodelle",
+  "psychotricks",
+  "wie-gemacht"
+ ],
+ "_modell": "gemini-flash-lite-latest",
+ "_quelle": "544d906a-v26044gc0000dbjkj6nog65taaijk4n0.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-15"
+}

@@ -1,0 +1,29 @@
+{
+ "datei": "99dd72af-v26044gc0000dbibu2fog65pnpaj6gi0.mp4",
+ "dauer": 24.030998,
+ "breite": 576,
+ "hoehe": 1024,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 0,
+ "schnitte_pro_minute": 0.0,
+ "einstellung_mittel_s": 24.03,
+ "einstellung_min_s": 24.03,
+ "einstellung_max_s": 24.03,
+ "schnitt_zeiten": [],
+ "sprache": "en",
+ "woerter": 1,
+ "woerter_pro_minute": 2,
+ "sprechanteil": 0.06,
+ "lange_pausen": [],
+ "hook_erste_3s": "Music",
+ "lautheit_lufs": -15.1,
+ "transkript": "Music",
+ "wort_zeiten": [
+  {
+   "w": "Music",
+   "s": 2.82,
+   "e": 4.22
+  }
+ ]
+}

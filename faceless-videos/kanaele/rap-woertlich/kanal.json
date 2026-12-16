@@ -1,0 +1,55 @@
+{
+ "id": "rap-woertlich",
+ "name": "Rap wörtlich genommen (Arbeitstitel)",
+ "status": "Profil angelegt – Rechtsfrage zuerst klären",
+ "nische": "Rap-Zeilen werden 1:1 wörtlich animiert – die Bilder nehmen jede Metapher absolut ernst (Komik durch Wörtlichkeit)",
+ "zielgruppe": "14–28, DE, Rap-Fans",
+ "ton": "Erzähler kommentiert trocken, was die Zeile 'wirklich' bedeutet, Jugendsprache",
+ "aufbau": [
+  "Hook: Zeile wird angesagt",
+  "Zeile wörtlich animiert (absurd)",
+  "Erzähler: 'Bruder, so meint er das nicht'",
+  "nächste Zeile",
+  "Steigerung",
+  "Pointe"
+ ],
+ "laenge_s": [
+  30,
+  50
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "night/Neon",
+  "farben": "Neon, Bling, Bass-Puls",
+  "etiketten": true,
+  "extra": "Zeilen als große Kinetic-Typo, Bilder wörtlich"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Andre/Knox)",
+  "voice_id": null,
+  "tempo": 1.15,
+  "tight": true
+ },
+ "recht": "⚠️ Songtexte sind urheberrechtlich geschützt (auch einzelne Zeilen, wenn originell). Fremde Songs/Beats NIE als Audio verwenden (Content-ID-Sperre). Empfehlung: EIGENE Rap-Zeilen eines fiktiven Rappers bzw. Parodie-Stil ohne echte Texte; echte Zeilen nur kurz als Zitat mit echter Auseinandersetzung (§ 51 UrhG) nach Rücksprache.",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "windsor.ai",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

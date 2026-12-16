@@ -1,0 +1,69 @@
+{
+ "id": "wahre-storys",
+ "name": "Wahre Geschichten im Thriller-Stil (Arbeitstitel, Namensvorschläge siehe README)",
+ "status": "Profil angelegt – Probevideo offen, Start nach Business Bruder + Fabrikgeheimnis",
+ "nische": "Wahre, gut belegte Geschichten als Thriller erzählt: Coups, Ausbrüche, Hochstapler, Entführungen von Kunstwerken, verrückte Zufälle – historisch oder gerichtlich dokumentiert",
+ "zielgruppe": "16–40, DE, Spannung/Storytime",
+ "ton": "ruhig, leise, spannungsgeladen wie ein Thriller-Trailer; kurze Sätze; Cliffhanger; keine Kraftausdrücke nötig; nie reißerisch über Opfer",
+ "aufbau": [
+  "Kalter Einstieg mitten in der Szene (Uhrzeit, Ort, Gefahr): '3:12 Uhr. Der Tresor ist leer. Und niemand hat etwas gesehen.'",
+  "Wer ist die Hauptfigur?",
+  "Der Plan (Schritt für Schritt, Etiketten mit Datum/Ort/Beute)",
+  "Der Moment, in dem alles schiefgehen kann (Spannungsspitze)",
+  "Die Wendung",
+  "Auflösung: was wirklich passiert ist + verblüffendes Detail",
+  "Cliffhanger/Teil-2-Hinweis oder trockene Schlusszeile"
+ ],
+ "laenge_s": [
+  60,
+  90
+ ],
+ "mehrteiler": true,
+ "look": {
+  "engine": "3D-Low-Poly, filmisch",
+  "himmel": "night (Mondlicht, Sterne), indoor mit Taschenlampen/Spotlights",
+  "farben": "Teal & Orange, viel Schatten, Nebel, Blaulicht-Akzente",
+  "etiketten": true,
+  "extra": "Uhrzeit-/Ort-Einblendungen wie im Film, Zeitlupe bei der Spannungsspitze, langsame Kamerafahrten, Herzschlag-Sounddesign (eigene/lizenzfreie Sounds)"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Sterling oder Gideon – beide 100 % im Akzent-Check)",
+  "voice_id": null,
+  "tempo": 1.05,
+  "tight": true
+ },
+ "quellen_pflicht": "Gerichtsakten/Urteile, seriöse Presse, Museen/Archive; Datum, Ort, Zahlen belegt",
+ "recht": "Nur belegte Fakten, nichts dazuerfinden (sonst als 'nachgestellt' kennzeichnen). Keine identifizierbaren Privatpersonen, besonders keine Opfer/Angehörigen. Keine Gewaltverherrlichung, keine Anleitung zu Straftaten (Methoden nur so grob, wie es zur Story nötig ist). Lebende verurteilte Täter: nur das, was öffentlich und gerichtlich festgestellt ist. Kein True Crime mit Mord/Gewalt gegen Personen (Persönlichkeitsrechte, YouTube-Werbebeschränkung).",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "21:00"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights rot/gelb",
+ "text_oben_unten": false,
+ "akzent_check": true,
+ "mehrteilig": {
+  "seit": "15.12.2026 (Wunsch des Inhabers)",
+  "teile": "2–4 Teile pro Story, je 60–75 s; Anzahl vorher festlegen, wenn das Skript für alle Teile steht",
+  "teil_1": "Hook + Ausgangslage + Eskalation, endet auf echtem Cliffhanger (offene Frage, die die Story selbst stellt – kein Fake-Cliffhanger)",
+  "folgeteile": "Start mit 3-s-Rückblick ('Was bisher geschah: …') + eigenem Hook, damit der Teil auch allein funktioniert; nur der letzte Teil hat die Auflösung",
+  "kennzeichnung": "Im Bild kleines Etikett 'TEIL 1/3' in den ersten 2 s (Ausnahme zur Regel 'kein Text oben/unten': nur als 3D-Etikett, kurz), im Titel 'Teil 1' + Story-Name",
+  "veroeffentlichen": "Alle Teile vorher fertig produzieren und freigeben; Abstand 12–24 h, gleiche Uhrzeit. Nie Teil 1 posten, bevor Teil 2 fertig ist.",
+  "verknuepfen": "YouTube: Teile als Playlist + 'Verwandtes Video' auf den nächsten Teil; TikTok: Serie/Playlist + angehefteter Kommentar 'Teil 2 ist online'; Instagram: angehefteter Kommentar + Teil im Profil anpinnen",
+  "ordner": "skripte/<nr>-<story>/teil1/, teil2/ … mit je eigener video.json; gemeinsame skript.md mit Quellen und Gesamtbogen"
+ },
+ "aufbau_hinweis": "Bei mehrteiligen Storys gilt der Aufbau pro Teil, siehe 'mehrteilig'."
+}

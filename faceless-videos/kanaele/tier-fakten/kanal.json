@@ -1,0 +1,54 @@
+{
+ "id": "tier-fakten",
+ "name": "Krasse Tier-Fakten (Arbeitstitel)",
+ "status": "Profil angelegt – Probevideo offen",
+ "nische": "Verrückte, wahre Fakten über Tiere (3–4 pro Video oder ein Tier tief)",
+ "zielgruppe": "breit 10–40, familienfreundlich",
+ "ton": "aufgedreht, witzig, KEINE Kraftausdrücke (jüngere Zuschauer), Tier bekommt eine Persönlichkeit",
+ "aufbau": [
+  "Hook: unglaublicher Fakt",
+  "Fakt erklärt + Vergleich mit Menschen",
+  "Fakt 2",
+  "Fakt 3 (der krasseste)",
+  "Pointe"
+ ],
+ "laenge_s": [
+  40,
+  55
+ ],
+ "look": {
+  "engine": "3D-Low-Poly, Comic-Farben",
+  "himmel": "day/underwater/night je Tier",
+  "farben": "knallig, Pastell",
+  "etiketten": true,
+  "extra": "Tiere mit großen Augen, Vergleichs-Grafiken (Mensch vs. Tier)"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Zoe/Skye – weiblich, energisch)",
+  "voice_id": null,
+  "tempo": 1.12,
+  "tight": true
+ },
+ "quellen_pflicht": "Wissenschaftliche Quelle (Studie, Zoo, Uni), keine Mythen",
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "windsor.ai",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:30"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

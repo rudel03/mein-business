@@ -1,0 +1,221 @@
+{
+ "hook": {
+  "satz": "If you dig a hole in your yard and put a roof over it, you have a bunker.",
+  "bild_0_3s": "3D-Schnittanimation eines Gartens, Erde fällt heraus und ein einfaches Wellblechdach setzt sich auf die Erdgrube.",
+  "text_overlay": "dig / yard / over / bunker",
+  "formel": "du_situation",
+  "warum_wirkt_er": "Er stellt eine extrem naive, leicht nachvollziehbare Behauptung auf, die sofort Widerspruch und Neugier provoziert, wie das schiefgehen wird."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "If you dig a hole in your yard and put a roof over it, you have a bunker.",
+   "liefert_info": "Einfachste Definition eines Bunkers wird aufgestellt.",
+   "oeffnet_frage": "Reicht das wirklich aus?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:04",
+   "satz": "But it rains, and by morning the muddy walls are caving in.",
+   "liefert_info": "Regen bringt die ungesicherte Erdgrube zum Einsturz.",
+   "oeffnet_frage": "Wie stabilisiert man die Wände?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:07",
+   "satz": "So you pour a concrete box and bury it under three feet of dirt.",
+   "liefert_info": "Lösung: Ein Kasten aus gegossenem Beton unter Erde.",
+   "oeffnet_frage": "Ist er jetzt sicher?",
+   "beantwortet_frage_von": "0:04"
+  },
+  {
+   "t": "0:11",
+   "satz": "Now it can protect you, but once you pull the door shut, in a few hours there's no air left.",
+   "liefert_info": "Neues Problem: Luftmangel im luftdichten Raum nach Schließen der Tür.",
+   "oeffnet_frage": "Wie kommt Sauerstoff hinein?",
+   "beantwortet_frage_von": "0:07"
+  },
+  {
+   "t": "0:16",
+   "satz": "So you run a pipe up to the yard.",
+   "liefert_info": "Lösung: Ein Belüftungsrohr an die Oberfläche legen.",
+   "oeffnet_frage": "Was passiert bei schlechtem Wetter?",
+   "beantwortet_frage_von": "0:11"
+  },
+  {
+   "t": "0:18",
+   "satz": "But the rain falls straight down it, so you bend the top over to face the ground.",
+   "liefert_info": "Problem Regenwasser im Rohr wird durch Biegen nach unten gelöst.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:16"
+  },
+  {
+   "t": "0:23",
+   "satz": "This is a goose neck, and that is why the pipes you see sticking out of fields are bent like candy canes.",
+   "liefert_info": "Aha-Moment: Erklärung von realen, bekannten Rohren auf Feldern (Schwanenhals).",
+   "oeffnet_frage": "Reicht die Krümmung für passive Belüftung?",
+   "beantwortet_frage_von": "0:18"
+  },
+  {
+   "t": "0:28",
+   "satz": "But air will not crawl down a pipe by itself.",
+   "liefert_info": "Neues physikalisches Problem: Luft zirkuliert nicht von alleine nach unten.",
+   "oeffnet_frage": "Wie saugt man Luft aktiv an?",
+   "beantwortet_frage_von": "0:23"
+  },
+  {
+   "t": "0:31",
+   "satz": "So you add a fan and a filter to catch the smoke.",
+   "liefert_info": "Lösung: Ventilator und Rauch-/Partikelfilter.",
+   "oeffnet_frage": "Was passiert bei Stromausfall?",
+   "beantwortet_frage_von": "0:28"
+  },
+  {
+   "t": "0:34",
+   "satz": "And it works, until the power dies and the fan dies with it.",
+   "liefert_info": "Problem: Elektrischer Ausfall stoppt die Belüftung.",
+   "oeffnet_frage": "Wie belüftet man ohne Strom?",
+   "beantwortet_frage_von": "0:31"
+  },
+  {
+   "t": "0:39",
+   "satz": "So you give it a crank, and now somebody has a job.",
+   "liefert_info": "Lösung: Mechanische Handkurbel.",
+   "oeffnet_frage": "Was passiert bei einer Detonation oben?",
+   "beantwortet_frage_von": "0:34"
+  },
+  {
+   "t": "0:42",
+   "satz": "But one big blast up top would ram a wall of air down that pipe and pop your eardrums.",
+   "liefert_info": "Problem: Druckwelle drückt komprimierte Luft durchs Rohr und zerstört Trommelfelle.",
+   "oeffnet_frage": "Wie stoppt man die Druckwelle im Rohr?",
+   "beantwortet_frage_von": "0:39"
+  },
+  {
+   "t": "0:47",
+   "satz": "So you add a flap that slams shut when the air pushes too hard.",
+   "liefert_info": "Lösung: Rückschlagklappe schließt bei Überdruck.",
+   "oeffnet_frage": "Bleibt sie dauerhaft zu?",
+   "beantwortet_frage_von": "0:42"
+  },
+  {
+   "t": "0:51",
+   "satz": "This is a blast valve, and it pops back open the moment the push is gone.",
+   "liefert_info": "Erklärung des 'Blast Valve' (öffnet sich nach Druckabfall sofort wieder).",
+   "oeffnet_frage": "Was ist mit dem Eingang selbst?",
+   "beantwortet_frage_von": "0:47"
+  },
+  {
+   "t": "0:55",
+   "satz": "But that same blast would fold a normal door like paper.",
+   "liefert_info": "Problem: Normale Einstiegstüren knicken unter Explosionsdruck ein.",
+   "oeffnet_frage": "Wie baut man eine druckfeste Tür?",
+   "beantwortet_frage_von": "0:51"
+  },
+  {
+   "t": "0:59",
+   "satz": "So you hang a steel door on the outside of its frame, and the harder the blast pushes, the tighter it shuts.",
+   "liefert_info": "Lösung: Stahltür außen auf dem Rahmen nutzt den Druck zur Selbstabdichtung.",
+   "oeffnet_frage": "Was fehlt noch zum Überleben?",
+   "beantwortet_frage_von": "0:55"
+  },
+  {
+   "t": "1:04",
+   "satz": "This is a blast door.",
+   "liefert_info": "Fachbegriff für die Außentür wird geliefert.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:59"
+  },
+  {
+   "t": "1:06",
+   "satz": "Add bunk beds, a tank of water, and a year of canned food.",
+   "liefert_info": "Letzte Ausstattungsmerkmale (Möbel, Wasser, Konserven).",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:10",
+   "satz": "Congratulations, you have built a bunker.",
+   "liefert_info": "Kreisschluss und Abschluss der Bauanleitung.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:00"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Wie baut man einen echten, funktionierenden Bunker Schritt für Schritt?",
+   "aufgeloest": "1:10"
+  },
+  {
+   "geoeffnet": "0:23",
+   "frage": "Warum sieht man überall gekrümmte Rohre auf Wiesen stehen?",
+   "aufgeloest": "0:27"
+  },
+  {
+   "geoeffnet": "0:42",
+   "frage": "Wie überlebt man den extremen Druckstoß einer Detonation im Bunker?",
+   "aufgeloest": "1:04"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:11",
+   "mittel": "Wendung",
+   "beschreibung": "Umschwung von scheinbarer Sicherheit zur Erstickungsgefahr ('in a few hours there's no air left')."
+  },
+  {
+   "t": "0:23",
+   "mittel": "Ortswechsel",
+   "beschreibung": "Schnitt auf mehrere Rohre in einem offenen Feld mit Alltagsbezug ('pipes sticking out of fields')."
+  },
+  {
+   "t": "0:42",
+   "mittel": "Soundeffekt",
+   "beschreibung": "Explosionsknall und Atompilz-Druckwelle an der Oberfläche bringen akute Bedrohung ins Video."
+  },
+  {
+   "t": "0:55",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Wechsel von der Lüftungsröhre zurück zum oberen Lukeneingang mit Druckpfeilen."
+  }
+ ],
+ "payoff": {
+  "wann": "01:10",
+  "was": "Der Bunker verwandelt sich von einer kahlen Betonkiste in ein komplett ausgestattetes, autarkes Schutzquartier mit Möbeln und Vorräten."
+ },
+ "techniken": [
+  "Du-Ansprache durchgehend von 0:00 bis 1:10 ('you dig', 'you pour', 'protect you')",
+  "Problem-Lösungs-Ping-Pong (But... So you...) 0:04–1:04",
+  "Aha-Moment / Real-World-Transfer bei 0:23 ('candy canes')",
+  "Visuelle Strömungspfeile zur Prozess-Erklärung bei 0:12, 0:35, 0:45",
+  "Steigerung der Bedrohung von Regen (0:04) über Ersticken (0:11) bis zur Druckwelle/Explosion (0:42)",
+  "Pacing-Auflockerung durch Humor bei 0:40 ('now somebody has a job')"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "",
+  "pointe": "Congratulations, you have built a bunker."
+ },
+ "ton": "didaktisch, sachlich, lösungsorientiert, leicht trocken-humorvoll",
+ "zielgruppe_vermutet": "Engineering- und Survival-Interessierte, Liebhaber von Erkläranimationen und 'How things work'",
+ "laenge_s": 72,
+ "woerter_pro_satz_mittel": 11,
+ "uebernehmen": [
+  "Kaskadierende Problemlösungs-Mechanik: 'Lösung A erzeugt Problem B, welches Lösung C erfordert' als unaufhaltsamen Vorwärtstrieb nutzen.",
+  "Reale Alltagsobjekte erklären: Technische Details an visuellen Referenzen verankern, die der Zuschauer draußen schon gesehen hat (z. B. 'Rohre auf Feldern').",
+  "Rhythmische Satzstruktur: Strikter Wechsel zwischen 'But...' (Problem) und 'So you...' (Lösung) hält das Tempo extrem hoch.",
+  "Einfache 3D-Cross-Section-Visualisierung synchron zu jedem einzelnen Halbsatz aufbauen lassen."
+ ],
+ "vermeiden": [
+  "Kein CTA am Ende des Clips (verschenktes Potenzial für Follower-Bindung).",
+  "Zu monotone Sprechmelodie ohne dynamische Lautstärken-Wechsel bei drastischen Wendungen (wie der Explosion bei 0:42)."
+ ],
+ "passt_zu_kanaelen": [
+  "wie-gemacht"
+ ],
+ "_modell": "gemini-flash-latest",
+ "_quelle": "a5394ce2-ScreenRecording_12-14-2026_10-13-51PM_1.mp4",
+ "_kanal": "wie-gemacht",
+ "_datum": "2026-12-15"
+}

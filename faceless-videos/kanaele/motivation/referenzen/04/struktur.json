@@ -1,0 +1,105 @@
+{
+ "hook": {
+  "satz": "Bro, stop fucking begging for love!",
+  "bild_0_3s": "Strichmännchen schießt erfolglos auf ein schwebendes Herz.",
+  "text_overlay": "STOP BEGGING FOR LOVE",
+  "formel": "verbot",
+  "warum_wirkt_er": "Aggressives Verbot und Schockmoment durch direkte Sprache."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "Bro, stop fucking begging for love!",
+   "liefert_info": "Zentrales Problem: Mangel an Selbstachtung.",
+   "oeffnet_frage": "Warum sollte ich aufhören?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:02",
+   "satz": "You're not a homeless person asking for attention.",
+   "liefert_info": "Status-Vergleich zur Schamerzeugung.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:05",
+   "satz": "If someone can go an entire day without checking on you...",
+   "liefert_info": "Realitätscheck bzgl. Prioritäten.",
+   "oeffnet_frage": "Was ist die Konsequenz?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:26",
+   "satz": "But you know what's worse?",
+   "liefert_info": "Steigerung des emotionalen Drucks.",
+   "oeffnet_frage": "Was ist schlimmer?",
+   "beantwortet_frage_von": ""
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Warum bettle ich um Liebe?",
+   "aufgeloest": "0:13"
+  },
+  {
+   "geoeffnet": "0:26",
+   "frage": "Welcher Schmerz übertrifft das Alleinsein?",
+   "aufgeloest": "0:27"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:13",
+   "mittel": "Wendung",
+   "beschreibung": "Aufforderung, die Augen zu öffnen (Wake-up call)."
+  },
+  {
+   "t": "0:21",
+   "mittel": "Wendung",
+   "beschreibung": "Umschwung von Vorwurf zu emotionalem Verständnis ('Listen')."
+  },
+  {
+   "t": "0:26",
+   "mittel": "Frage",
+   "beschreibung": "Rhetorische Frage erzeugt Spannungs-Peak vor dem Payoff."
+  }
+ ],
+ "payoff": {
+  "wann": "0:31",
+  "was": "Die Erkenntnis, dass Selbstrespekt wichtiger ist als die Angst vor Verlust."
+ },
+ "techniken": [
+  "Direktansprache 0:00",
+  "Status-Erniedrigung (Metapher) 0:03",
+  "Datenvisualisierung (Timer/Balken) 0:07",
+  "Empathie-Pivot 0:21",
+  "Steigerung (Alleine vs. Einsam) 0:25"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "keine",
+  "pointe": "Schild-Visualisierung symbolisiert wiedergewonnenen Selbstwert."
+ },
+ "ton": "Konfrontierend, stoisch, motivierend",
+ "zielgruppe_vermutet": "Junge Männer, Menschen in toxischen Beziehungsdynamiken",
+ "laenge_s": 36,
+ "woerter_pro_satz_mittel": 11,
+ "uebernehmen": [
+  "Abstrakte Emotionen durch Fortschrittsbalken/Metaphern visualisieren",
+  "Hook mit aggressivem Imperativ oder Verbot starten",
+  "Rhythmische B&W-Animationen zur Fokussteigerung nutzen"
+ ],
+ "vermeiden": [
+  "Zu langes negatives Framing ohne lösungsorientierten Abschluss",
+  "Zu hohe Frequenz von Schimpfwörtern (Schattenbann-Gefahr)"
+ ],
+ "passt_zu_kanaelen": [
+  "psychotricks",
+  "wahre-storys"
+ ],
+ "_modell": "gemini-3-flash-preview",
+ "_quelle": "7694ed38-v15044gf0000dbsnhp7og65odr4qphj0.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-15"
+}

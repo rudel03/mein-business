@@ -1,0 +1,981 @@
+{
+ "datei": "544d906a-v26044gc0000dbjkj6nog65taaijk4n0.mp4",
+ "dauer": 71.4,
+ "breite": 1024,
+ "hoehe": 576,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 0,
+ "schnitte_pro_minute": 0.0,
+ "einstellung_mittel_s": 71.4,
+ "einstellung_min_s": 71.4,
+ "einstellung_max_s": 71.4,
+ "schnitt_zeiten": [],
+ "sprache": "en",
+ "woerter": 189,
+ "woerter_pro_minute": 159,
+ "sprechanteil": 0.84,
+ "lange_pausen": [
+  0.42,
+  0.5,
+  0.64,
+  0.44,
+  0.48,
+  0.44,
+  0.58,
+  0.5,
+  0.48,
+  0.4,
+  0.44
+ ],
+ "hook_erste_3s": "Surround yourself with two millionaires and you will become",
+ "lautheit_lufs": -13.2,
+ "transkript": "Surround yourself with two millionaires and you will become the third. Most people underestimate how much their environment influences what they believe is possible. If everyone around you believes that becoming rich is unrealistic, you'll probably start seeing it the same way. But something interesting happens when you spend time with people who have already achieved what you're dreaming about. Things that once seemed impossible slowly start feeling achievable. Not because their success automatically becomes yours, but because you begin understanding how they think and make decisions. You notice opportunities you would have previously ignored, and you start questioning limitations you once accepted without thinking. This happens because our perception of what's normal is heavily influenced by the people around us. When success is something you only see on the Internet, it can feel like a completely different world. But when you regularly interact with people who've achieved it, that distance begins to disappear. And that's why your environment can become such a powerful influence on your future. Because the people around you don't just influence who you are today, they influence who you believe you can become tomorrow.",
+ "wort_zeiten": [
+  {
+   "w": "Surround",
+   "s": 0.0,
+   "e": 0.44
+  },
+  {
+   "w": "yourself",
+   "s": 0.44,
+   "e": 0.82
+  },
+  {
+   "w": "with",
+   "s": 0.82,
+   "e": 1.08
+  },
+  {
+   "w": "two",
+   "s": 1.08,
+   "e": 1.38
+  },
+  {
+   "w": "millionaires",
+   "s": 1.38,
+   "e": 2.0
+  },
+  {
+   "w": "and",
+   "s": 2.0,
+   "e": 2.42
+  },
+  {
+   "w": "you",
+   "s": 2.42,
+   "e": 2.66
+  },
+  {
+   "w": "will",
+   "s": 2.66,
+   "e": 2.78
+  },
+  {
+   "w": "become",
+   "s": 2.78,
+   "e": 3.12
+  },
+  {
+   "w": "the",
+   "s": 3.12,
+   "e": 3.38
+  },
+  {
+   "w": "third.",
+   "s": 3.38,
+   "e": 3.66
+  },
+  {
+   "w": "Most",
+   "s": 4.08,
+   "e": 4.3
+  },
+  {
+   "w": "people",
+   "s": 4.3,
+   "e": 4.56
+  },
+  {
+   "w": "underestimate",
+   "s": 4.56,
+   "e": 5.1
+  },
+  {
+   "w": "how",
+   "s": 5.1,
+   "e": 5.72
+  },
+  {
+   "w": "much",
+   "s": 5.72,
+   "e": 5.96
+  },
+  {
+   "w": "their",
+   "s": 5.96,
+   "e": 6.16
+  },
+  {
+   "w": "environment",
+   "s": 6.16,
+   "e": 6.72
+  },
+  {
+   "w": "influences",
+   "s": 6.72,
+   "e": 7.42
+  },
+  {
+   "w": "what",
+   "s": 7.42,
+   "e": 7.72
+  },
+  {
+   "w": "they",
+   "s": 7.72,
+   "e": 7.88
+  },
+  {
+   "w": "believe",
+   "s": 7.88,
+   "e": 8.18
+  },
+  {
+   "w": "is",
+   "s": 8.18,
+   "e": 8.34
+  },
+  {
+   "w": "possible.",
+   "s": 8.34,
+   "e": 8.84
+  },
+  {
+   "w": "If",
+   "s": 9.34,
+   "e": 9.52
+  },
+  {
+   "w": "everyone",
+   "s": 9.52,
+   "e": 9.92
+  },
+  {
+   "w": "around",
+   "s": 9.92,
+   "e": 10.24
+  },
+  {
+   "w": "you",
+   "s": 10.24,
+   "e": 10.46
+  },
+  {
+   "w": "believes",
+   "s": 10.46,
+   "e": 10.76
+  },
+  {
+   "w": "that",
+   "s": 10.76,
+   "e": 10.94
+  },
+  {
+   "w": "becoming",
+   "s": 10.94,
+   "e": 11.28
+  },
+  {
+   "w": "rich",
+   "s": 11.28,
+   "e": 11.62
+  },
+  {
+   "w": "is",
+   "s": 11.62,
+   "e": 11.76
+  },
+  {
+   "w": "unrealistic,",
+   "s": 11.76,
+   "e": 12.2
+  },
+  {
+   "w": "you'll",
+   "s": 12.84,
+   "e": 13.1
+  },
+  {
+   "w": "probably",
+   "s": 13.1,
+   "e": 13.52
+  },
+  {
+   "w": "start",
+   "s": 13.52,
+   "e": 13.8
+  },
+  {
+   "w": "seeing",
+   "s": 13.8,
+   "e": 14.1
+  },
+  {
+   "w": "it",
+   "s": 14.1,
+   "e": 14.3
+  },
+  {
+   "w": "the",
+   "s": 14.3,
+   "e": 14.38
+  },
+  {
+   "w": "same",
+   "s": 14.38,
+   "e": 14.62
+  },
+  {
+   "w": "way.",
+   "s": 14.62,
+   "e": 14.92
+  },
+  {
+   "w": "But",
+   "s": 15.36,
+   "e": 15.54
+  },
+  {
+   "w": "something",
+   "s": 15.54,
+   "e": 15.78
+  },
+  {
+   "w": "interesting",
+   "s": 15.78,
+   "e": 16.26
+  },
+  {
+   "w": "happens",
+   "s": 16.26,
+   "e": 16.88
+  },
+  {
+   "w": "when",
+   "s": 16.88,
+   "e": 17.1
+  },
+  {
+   "w": "you",
+   "s": 17.1,
+   "e": 17.24
+  },
+  {
+   "w": "spend",
+   "s": 17.24,
+   "e": 17.46
+  },
+  {
+   "w": "time",
+   "s": 17.46,
+   "e": 17.74
+  },
+  {
+   "w": "with",
+   "s": 17.74,
+   "e": 17.94
+  },
+  {
+   "w": "people",
+   "s": 17.94,
+   "e": 18.22
+  },
+  {
+   "w": "who",
+   "s": 18.22,
+   "e": 18.42
+  },
+  {
+   "w": "have",
+   "s": 18.42,
+   "e": 18.56
+  },
+  {
+   "w": "already",
+   "s": 18.56,
+   "e": 19.0
+  },
+  {
+   "w": "achieved",
+   "s": 19.0,
+   "e": 19.52
+  },
+  {
+   "w": "what",
+   "s": 19.52,
+   "e": 19.74
+  },
+  {
+   "w": "you're",
+   "s": 19.74,
+   "e": 19.9
+  },
+  {
+   "w": "dreaming",
+   "s": 19.9,
+   "e": 20.2
+  },
+  {
+   "w": "about.",
+   "s": 20.2,
+   "e": 20.54
+  },
+  {
+   "w": "Things",
+   "s": 21.02,
+   "e": 21.22
+  },
+  {
+   "w": "that",
+   "s": 21.22,
+   "e": 21.44
+  },
+  {
+   "w": "once",
+   "s": 21.44,
+   "e": 21.68
+  },
+  {
+   "w": "seemed",
+   "s": 21.68,
+   "e": 21.96
+  },
+  {
+   "w": "impossible",
+   "s": 21.96,
+   "e": 22.66
+  },
+  {
+   "w": "slowly",
+   "s": 22.66,
+   "e": 23.34
+  },
+  {
+   "w": "start",
+   "s": 23.34,
+   "e": 23.7
+  },
+  {
+   "w": "feeling",
+   "s": 23.7,
+   "e": 24.02
+  },
+  {
+   "w": "achievable.",
+   "s": 24.02,
+   "e": 24.62
+  },
+  {
+   "w": "Not",
+   "s": 25.06,
+   "e": 25.32
+  },
+  {
+   "w": "because",
+   "s": 25.32,
+   "e": 25.58
+  },
+  {
+   "w": "their",
+   "s": 25.58,
+   "e": 25.78
+  },
+  {
+   "w": "success",
+   "s": 25.78,
+   "e": 26.18
+  },
+  {
+   "w": "automatically",
+   "s": 26.18,
+   "e": 26.82
+  },
+  {
+   "w": "becomes",
+   "s": 26.82,
+   "e": 27.32
+  },
+  {
+   "w": "yours,",
+   "s": 27.32,
+   "e": 27.72
+  },
+  {
+   "w": "but",
+   "s": 27.72,
+   "e": 28.22
+  },
+  {
+   "w": "because",
+   "s": 28.22,
+   "e": 28.48
+  },
+  {
+   "w": "you",
+   "s": 28.48,
+   "e": 28.72
+  },
+  {
+   "w": "begin",
+   "s": 28.72,
+   "e": 29.02
+  },
+  {
+   "w": "understanding",
+   "s": 29.02,
+   "e": 29.58
+  },
+  {
+   "w": "how",
+   "s": 29.58,
+   "e": 30.04
+  },
+  {
+   "w": "they",
+   "s": 30.04,
+   "e": 30.26
+  },
+  {
+   "w": "think",
+   "s": 30.26,
+   "e": 30.66
+  },
+  {
+   "w": "and",
+   "s": 30.66,
+   "e": 30.88
+  },
+  {
+   "w": "make",
+   "s": 30.88,
+   "e": 31.06
+  },
+  {
+   "w": "decisions.",
+   "s": 31.06,
+   "e": 31.52
+  },
+  {
+   "w": "You",
+   "s": 32.1,
+   "e": 32.24
+  },
+  {
+   "w": "notice",
+   "s": 32.24,
+   "e": 32.48
+  },
+  {
+   "w": "opportunities",
+   "s": 32.48,
+   "e": 33.06
+  },
+  {
+   "w": "you",
+   "s": 33.06,
+   "e": 33.44
+  },
+  {
+   "w": "would",
+   "s": 33.44,
+   "e": 33.56
+  },
+  {
+   "w": "have",
+   "s": 33.56,
+   "e": 33.66
+  },
+  {
+   "w": "previously",
+   "s": 33.66,
+   "e": 34.02
+  },
+  {
+   "w": "ignored,",
+   "s": 34.02,
+   "e": 34.64
+  },
+  {
+   "w": "and",
+   "s": 34.94,
+   "e": 35.1
+  },
+  {
+   "w": "you",
+   "s": 35.1,
+   "e": 35.18
+  },
+  {
+   "w": "start",
+   "s": 35.18,
+   "e": 35.4
+  },
+  {
+   "w": "questioning",
+   "s": 35.4,
+   "e": 35.94
+  },
+  {
+   "w": "limitations",
+   "s": 35.94,
+   "e": 36.48
+  },
+  {
+   "w": "you",
+   "s": 36.48,
+   "e": 36.9
+  },
+  {
+   "w": "once",
+   "s": 36.9,
+   "e": 37.08
+  },
+  {
+   "w": "accepted",
+   "s": 37.08,
+   "e": 37.58
+  },
+  {
+   "w": "without",
+   "s": 37.58,
+   "e": 37.9
+  },
+  {
+   "w": "thinking.",
+   "s": 37.9,
+   "e": 38.34
+  },
+  {
+   "w": "This",
+   "s": 38.84,
+   "e": 39.12
+  },
+  {
+   "w": "happens",
+   "s": 39.12,
+   "e": 39.52
+  },
+  {
+   "w": "because",
+   "s": 39.52,
+   "e": 39.86
+  },
+  {
+   "w": "our",
+   "s": 39.86,
+   "e": 40.12
+  },
+  {
+   "w": "perception",
+   "s": 40.12,
+   "e": 40.54
+  },
+  {
+   "w": "of",
+   "s": 40.54,
+   "e": 40.82
+  },
+  {
+   "w": "what's",
+   "s": 40.82,
+   "e": 41.1
+  },
+  {
+   "w": "normal",
+   "s": 41.1,
+   "e": 41.44
+  },
+  {
+   "w": "is",
+   "s": 41.44,
+   "e": 41.84
+  },
+  {
+   "w": "heavily",
+   "s": 41.84,
+   "e": 42.24
+  },
+  {
+   "w": "influenced",
+   "s": 42.24,
+   "e": 42.8
+  },
+  {
+   "w": "by",
+   "s": 42.8,
+   "e": 43.08
+  },
+  {
+   "w": "the",
+   "s": 43.08,
+   "e": 43.18
+  },
+  {
+   "w": "people",
+   "s": 43.18,
+   "e": 43.42
+  },
+  {
+   "w": "around",
+   "s": 43.42,
+   "e": 43.76
+  },
+  {
+   "w": "us.",
+   "s": 43.76,
+   "e": 44.08
+  },
+  {
+   "w": "When",
+   "s": 44.56,
+   "e": 44.7
+  },
+  {
+   "w": "success",
+   "s": 44.7,
+   "e": 45.0
+  },
+  {
+   "w": "is",
+   "s": 45.0,
+   "e": 45.3
+  },
+  {
+   "w": "something",
+   "s": 45.3,
+   "e": 45.54
+  },
+  {
+   "w": "you",
+   "s": 45.54,
+   "e": 45.8
+  },
+  {
+   "w": "only",
+   "s": 45.8,
+   "e": 46.08
+  },
+  {
+   "w": "see",
+   "s": 46.08,
+   "e": 46.32
+  },
+  {
+   "w": "on",
+   "s": 46.32,
+   "e": 46.48
+  },
+  {
+   "w": "the",
+   "s": 46.48,
+   "e": 46.6
+  },
+  {
+   "w": "Internet,",
+   "s": 46.6,
+   "e": 47.0
+  },
+  {
+   "w": "it",
+   "s": 47.3,
+   "e": 47.4
+  },
+  {
+   "w": "can",
+   "s": 47.4,
+   "e": 47.5
+  },
+  {
+   "w": "feel",
+   "s": 47.5,
+   "e": 47.76
+  },
+  {
+   "w": "like",
+   "s": 47.76,
+   "e": 47.96
+  },
+  {
+   "w": "a",
+   "s": 47.96,
+   "e": 48.08
+  },
+  {
+   "w": "completely",
+   "s": 48.08,
+   "e": 48.56
+  },
+  {
+   "w": "different",
+   "s": 48.56,
+   "e": 49.04
+  },
+  {
+   "w": "world.",
+   "s": 49.04,
+   "e": 49.48
+  },
+  {
+   "w": "But",
+   "s": 49.88,
+   "e": 50.06
+  },
+  {
+   "w": "when",
+   "s": 50.06,
+   "e": 50.18
+  },
+  {
+   "w": "you",
+   "s": 50.18,
+   "e": 50.32
+  },
+  {
+   "w": "regularly",
+   "s": 50.32,
+   "e": 50.78
+  },
+  {
+   "w": "interact",
+   "s": 50.78,
+   "e": 51.36
+  },
+  {
+   "w": "with",
+   "s": 51.36,
+   "e": 51.58
+  },
+  {
+   "w": "people",
+   "s": 51.58,
+   "e": 51.82
+  },
+  {
+   "w": "who've",
+   "s": 51.82,
+   "e": 52.08
+  },
+  {
+   "w": "achieved",
+   "s": 52.08,
+   "e": 52.36
+  },
+  {
+   "w": "it,",
+   "s": 52.36,
+   "e": 52.64
+  },
+  {
+   "w": "that",
+   "s": 52.88,
+   "e": 53.06
+  },
+  {
+   "w": "distance",
+   "s": 53.06,
+   "e": 53.46
+  },
+  {
+   "w": "begins",
+   "s": 53.46,
+   "e": 53.92
+  },
+  {
+   "w": "to",
+   "s": 53.92,
+   "e": 54.14
+  },
+  {
+   "w": "disappear.",
+   "s": 54.14,
+   "e": 54.58
+  },
+  {
+   "w": "And",
+   "s": 54.58,
+   "e": 55.32
+  },
+  {
+   "w": "that's",
+   "s": 55.32,
+   "e": 55.76
+  },
+  {
+   "w": "why",
+   "s": 55.76,
+   "e": 55.92
+  },
+  {
+   "w": "your",
+   "s": 55.92,
+   "e": 56.08
+  },
+  {
+   "w": "environment",
+   "s": 56.08,
+   "e": 56.56
+  },
+  {
+   "w": "can",
+   "s": 56.56,
+   "e": 56.78
+  },
+  {
+   "w": "become",
+   "s": 56.78,
+   "e": 57.1
+  },
+  {
+   "w": "such",
+   "s": 57.1,
+   "e": 57.4
+  },
+  {
+   "w": "a",
+   "s": 57.4,
+   "e": 57.54
+  },
+  {
+   "w": "powerful",
+   "s": 57.54,
+   "e": 58.0
+  },
+  {
+   "w": "influence",
+   "s": 58.0,
+   "e": 58.64
+  },
+  {
+   "w": "on",
+   "s": 58.64,
+   "e": 58.88
+  },
+  {
+   "w": "your",
+   "s": 58.88,
+   "e": 59.0
+  },
+  {
+   "w": "future.",
+   "s": 59.0,
+   "e": 59.4
+  },
+  {
+   "w": "Because",
+   "s": 59.68,
+   "e": 60.06
+  },
+  {
+   "w": "the",
+   "s": 60.06,
+   "e": 60.24
+  },
+  {
+   "w": "people",
+   "s": 60.24,
+   "e": 60.5
+  },
+  {
+   "w": "around",
+   "s": 60.5,
+   "e": 60.86
+  },
+  {
+   "w": "you",
+   "s": 60.86,
+   "e": 61.08
+  },
+  {
+   "w": "don't",
+   "s": 61.08,
+   "e": 61.42
+  },
+  {
+   "w": "just",
+   "s": 61.42,
+   "e": 61.58
+  },
+  {
+   "w": "influence",
+   "s": 61.58,
+   "e": 62.02
+  },
+  {
+   "w": "who",
+   "s": 62.02,
+   "e": 62.3
+  },
+  {
+   "w": "you",
+   "s": 62.3,
+   "e": 62.44
+  },
+  {
+   "w": "are",
+   "s": 62.44,
+   "e": 62.62
+  },
+  {
+   "w": "today,",
+   "s": 62.62,
+   "e": 62.94
+  },
+  {
+   "w": "they",
+   "s": 63.38,
+   "e": 63.6
+  },
+  {
+   "w": "influence",
+   "s": 63.6,
+   "e": 63.98
+  },
+  {
+   "w": "who",
+   "s": 63.98,
+   "e": 64.44
+  },
+  {
+   "w": "you",
+   "s": 64.44,
+   "e": 64.58
+  },
+  {
+   "w": "believe",
+   "s": 64.58,
+   "e": 64.92
+  },
+  {
+   "w": "you",
+   "s": 64.92,
+   "e": 65.14
+  },
+  {
+   "w": "can",
+   "s": 65.14,
+   "e": 65.26
+  },
+  {
+   "w": "become",
+   "s": 65.26,
+   "e": 65.68
+  },
+  {
+   "w": "tomorrow.",
+   "s": 65.68,
+   "e": 66.24
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "scene": "weihnachtsbaum",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "stand"
+      ],
+      "audio": "audio/01.mp3",
+      "text": "Digga, dieser Typ verkauft nur vier Wochen im Jahr Bäume. Und macht damit verfickt viel Kohle."
+    },
+    {
+      "shot": "name",
+      "audio": "audio/02.mp3",
+      "text": "Weihnachtsbaum-Verkäufer, Bruder. Klingt scheiß langweilig, ist aber safe geil."
+    },
+    {
+      "shot": [
+        "mama",
+        "fahrt"
+      ],
+      "audio": "audio/03.mp3",
+      "text": "Pass auf, ganz easy: Es ist Dezember, deine Mutter will nen Baum. Also fährst du zum Typen auf den scheiß Supermarkt-Parkplatz."
+    },
+    {
+      "shot": [
+        "meter",
+        "muell"
+      ],
+      "audio": "audio/04.mp3",
+      "text": "Der nimmt für ne Nordmanntanne 25 bis 33 Euro. Pro Meter. Zwei Meter Baum? Bis zu 66 Euro. Für nen scheiß Baum, der im Januar im Müll liegt."
+    },
+    {
+      "shot": [
+        "kasse",
+        "kalender"
+      ],
+      "audio": "audio/05.mp3",
+      "text": "Jetzt rechnen wir mal. Sagen wir, dreißig Bäume am Tag, je 55 Euro. Macht 1.650 Euro. An einem verfickten Tag. Und das vier Wochen lang."
+    },
+    {
+      "shot": [
+        "bauer",
+        "netz"
+      ],
+      "audio": "audio/06.mp3",
+      "text": "Aber ehrlich: Die Bäume kauft er beim Bauern, der verfickte Parkplatz kostet Miete, und die Jungs am Netz kriegen mindestens 13,90 die Stunde. Der Rest gehört dem Chef."
+    },
+    {
+      "shot": [
+        "wachsen",
+        "zack"
+      ],
+      "audio": "audio/07.mp3",
+      "text": "Und das Krasseste: So ein Baum wächst acht bis zwölf Jahre. Verkauft ist der Scheiß in zwei Minuten."
+    },
+    {
+      "shot": "extras",
+      "audio": "audio/08.mp3",
+      "text": "Dann die Extras: Netz drum, extra. Ständer, extra. Bis vor die Haustür liefern, extra. Alles scheiß extra."
+    },
+    {
+      "shot": "januar",
+      "audio": "audio/09.mp3",
+      "text": "Und der fetteste Trick: Im Januar holt er die alten Bäume wieder ab. Und lässt sich dafür nochmal geil bezahlen."
+    },
+    {
+      "shot": "saege",
+      "audio": "audio/10.mp3",
+      "text": "Pro-Tipp: Lass unten ne frische Scheibe absägen. Sonst säuft der Scheißbaum kein Wasser und nadelt dir die Bude voll."
+    },
+    {
+      "shot": "kleben",
+      "audio": "audio/11.mp3",
+      "text": "Und jetzt das Beste: Die abgeholten Bäume schmeißt er nicht weg. Er klebt jede verfickte Nadel einzeln wieder dran."
+    },
+    {
+      "shot": "zurueck",
+      "audio": "audio/12.mp3",
+      "text": "Und im Dezember verkauft er dir deinen eigenen scheiß Baum vom letzten Jahr. Zehn Euro teurer. Wegen Inflation, Alter."
+    }
+  ],
+  "highlight": [
+    "verfickt",
+    "verfickten",
+    "verfickte",
+    "scheiß",
+    "Scheiß",
+    "Scheißbaum",
+    "geil",
+    "safe",
+    "Digga",
+    "Bruder",
+    "Alter",
+    "Kohle",
+    "extra",
+    "25",
+    "33",
+    "66",
+    "55",
+    "1.650",
+    "13,90",
+    "Euro",
+    "Inflation"
+  ],
+  "out": "../../ausgabe/016-weihnachtsbaum.mp4"
+}

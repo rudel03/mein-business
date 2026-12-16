@@ -1,0 +1,135 @@
+{
+ "hook": {
+  "satz": "LARP LARP LARP LARP until you live it bro",
+  "bild_0_3s": "Schlichter schwarzer Hintergrund mit minimalistischen weißen Linien-Icons und rhythmisch aufpoppendem Text 'LARP LARP LARP LARP'.",
+  "text_overlay": "LARP LARP LARP LARP UNTIL YOU LIVE IT BRO",
+  "formel": "widerspruch",
+  "warum_wirkt_er": "Die vierfache Wiederholung eines provokanten Internet-Slang-Begriffs ('LARP' = Live Action Role Play) erzeugt rhythmische Verwirrung und Neugier, wie Rollenspiel zu realem Erfolg führen soll."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "LARP LARP LARP LARP until you live it bro.",
+   "liefert_info": "Stellt die radikale Kernthese im Slang auf.",
+   "oeffnet_frage": "Was meint er mit LARP im echten Leben?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:04",
+   "satz": "You guys don't seem to understand that in order to become the successful version of you, you have to act as if you're already there.",
+   "liefert_info": "Erklärt das Prinzip: Man muss bereits so handeln, als hätte man das Ziel erreicht.",
+   "oeffnet_frage": "Heißt das, ich soll mich selbst anlügen?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:11",
+   "satz": "And I don't mean lie to yourself.",
+   "liefert_info": "Grenzt das Konzept von Selbstbetrug ab.",
+   "oeffnet_frage": "Was bedeutet es dann konkret?",
+   "beantwortet_frage_von": "0:04"
+  },
+  {
+   "t": "0:13",
+   "satz": "I mean you have to do every single thing as if you were already living your dream life.",
+   "liefert_info": "Definiert es als handlungsorientierte Identitätsübernahme.",
+   "oeffnet_frage": "In welchen Lebensbereichen?",
+   "beantwortet_frage_von": "0:11"
+  },
+  {
+   "t": "0:18",
+   "satz": "Routine wise, mental wise, work wise, physique wise.",
+   "liefert_info": "Nennt die vier konkreten Dimensionen.",
+   "oeffnet_frage": "Wie begründet sich diese Denkweise psychologisch?",
+   "beantwortet_frage_von": "0:13"
+  },
+  {
+   "t": "0:23",
+   "satz": "Like I said, the only way you can become something is by pretending it's already happened.",
+   "liefert_info": "Verdichtet die These zur universellen Regel.",
+   "oeffnet_frage": "Gibt es dafür einen handfesten Beweis?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:28",
+   "satz": "In order to fall asleep, you have to pretend to be asleep.",
+   "liefert_info": "Liefert die unschlagbare Alltags-Analogie (Schlafen).",
+   "oeffnet_frage": "Wie schließt sich der Kreis?",
+   "beantwortet_frage_von": "0:23"
+  },
+  {
+   "t": "0:32",
+   "satz": "So apply that same mindset into your life.",
+   "liefert_info": "Schlussfolgernder Transfer auf alle Lebensbereiche.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:28"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Wie soll Rollenspiel/So-tun-als-ob ('LARP') zu echtem Lebenserfolg führen?",
+   "aufgeloest": "0:28"
+  },
+  {
+   "geoeffnet": "0:04",
+   "frage": "Wie kann man so tun als ob, ohne sich ungesund selbst zu belügen?",
+   "aufgeloest": "0:13"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:11",
+   "mittel": "Wendung",
+   "beschreibung": "Antizipiert den Einwand des Zuschauers ('And I don't mean lie to yourself') und rettet vor dem Drop-off."
+  },
+  {
+   "t": "0:18",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Schnelle visuelle Symbolkette synchron zum Voiceover: Uhr, Kopf, Aktentasche, Hantel."
+  },
+  {
+   "t": "0:28",
+   "mittel": "Wendung",
+   "beschreibung": "Völliger Perspektivwechsel durch die Alltags-Analogie des Einschlafens ('Aha-Moment')."
+  }
+ ],
+ "payoff": {
+  "wann": "0:28",
+  "was": "Die Schlaf-Analogie: Jeder Mensch tut bereits jede Nacht so, als würde er schlafen, um einzuschlafen – das beweist die Wirksamkeit des Prinzips sofort unumstößlich."
+ },
+ "techniken": [
+  "Rhythmische Staccato-Wortwiederholung im Hook 0:00",
+  "Direkte Vorwurfshaltung ('You don't seem to understand') 0:04",
+  "Präventives Einwand-Killen ('And I don't mean...') 0:11",
+  "Vierteilige Aufzählung mit -wise Suffixen für Flow 0:18",
+  "Aha-Analogie aus dem Alltag als logischer Beweis 0:28",
+  "Minimalistischer Linien-Animationsstil mit synchronem SFX-Design"
+ ],
+ "ende": {
+  "loop": false,
+  "cta": "",
+  "pointe": "Die logische Übertragung des Schlaf-Verhaltens auf jedes Lebensziel."
+ },
+ "ton": "direkt, konfrontierend, motivierend-belehrend",
+ "zielgruppe_vermutet": "Gen Z / junge Männer in der Self-Improvement- und Hustle-Bubble",
+ "laenge_s": 35,
+ "woerter_pro_satz_mittel": 11.5,
+ "uebernehmen": [
+  "Sofortige Einwandbehandlung: Nach einer steilen These direkt mit 'Ich meine damit nicht X, sondern Y' abgrenzen.",
+  "Universal-Analogie als Beweis nutzen: Abstrakte Psychologie durch eine physische Alltagshandlung beweisen, die jeder Mensch kennt (z. B. Einschlafen).",
+  "Rhythmischer Staccato-Hook: Ein Schlüsselwort 3–4 Mal im Takt wiederholen, um den Audio-Scroll-Stop zu maximieren.",
+  "Wortfeld-Gleichklang für Flow: Aufzählungen mit einheitlicher Endung (z. B. 'Routine-wise, mental-wise...') strukturieren."
+ ],
+ "vermeiden": [
+  "Abgedroschene 'Fake it till you make it'-Phrasen ohne neue Framing-Begriffe verwenden.",
+  "Abruptes Ende ohne Call-to-Action oder nahtlosen Loop vor dem TikTok-Outro-Screen."
+ ],
+ "passt_zu_kanaelen": [
+  "psychotricks",
+  "geschaeftsmodelle"
+ ],
+ "_modell": "gemini-flash-latest",
+ "_quelle": "f34a3d9a-v15044gf0000dbp7bcnog65sas0tjb2g.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-15"
+}

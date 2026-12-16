@@ -1,0 +1,132 @@
+{
+  "scene": "autoaufbereitung",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "krumen"
+      ],
+      "audio": "audio/01.mp3",
+      "text": "Dein ekliges Auto ist für diesen Typen bares Geld. Über hundert Euro. Pro scheiß Karre."
+    },
+    {
+      "shot": "name",
+      "audio": "audio/02.mp3",
+      "text": "Autoaufbereiter. Klingt nach Staubsauger-Job. Ist aber ein verficktes Geschäft mit deinem Dreck."
+    },
+    {
+      "shot": [
+        "dreck",
+        "verkauf"
+      ],
+      "audio": "audio/03.mp3",
+      "text": "So sieht's aus: Pommes unterm Sitz, Hundehaare überall, und irgendwas riecht nach Tod. Du willst die verfickte Karre verkaufen. Also fährst du zu ihm."
+    },
+    {
+      "shot": "preis",
+      "audio": "audio/04.mp3",
+      "text": "Komplette Innenreinigung? Kostet so 100 bis 180 Euro. Je nach Größe von deinem scheiß Auto."
+    },
+    {
+      "shot": [
+        "tag",
+        "summe"
+      ],
+      "audio": "audio/05.mp3",
+      "text": "Einmal nachgezählt: Vier Autos am Tag, sagen wir je 150 Euro. Macht 600 Euro. An einem einzigen verfickten Tag."
+    },
+    {
+      "shot": [
+        "kosten",
+        "chef"
+      ],
+      "audio": "audio/06.mp3",
+      "text": "Bevor du kündigst: Halle, Strom, Profi-Sauger, Poliermaschine, Chemie. Und der Helfer will mindestens 13,90 die Stunde. Der Rest geht an den Chef."
+    },
+    {
+      "shot": "wert",
+      "audio": "audio/07.mp3",
+      "text": "Und das Verrückte: Beim Verkauf zahlt sich der Scheiß oft aus. Sauberes Auto, besserer Preis."
+    },
+    {
+      "shot": [
+        "extras",
+        "ozon"
+      ],
+      "audio": "audio/08.mp3",
+      "text": "Dann die Aufpreise. Hundehaare? Mehr. Raucherauto? Mehr. Ozon gegen den verfickten Gestank? Rund 120 Euro extra."
+    },
+    {
+      "shot": "lack",
+      "audio": "audio/09.mp3",
+      "text": "Das richtige Geld steckt im Lack. Polieren, Versiegeln, Keramik. Da wird aus nem scheiß Kleinwagen plötzlich ne richtig fette Rechnung."
+    },
+    {
+      "shot": "tipp",
+      "audio": "audio/10.mp3",
+      "text": "Spar-Hack: Viele rechnen nach Stunde ab, so 50 Euro. Jede Minute, die er deine scheiß Pommes sucht, zahlst du. Also Müll vorher raus."
+    },
+    {
+      "shot": [
+        "dreckig",
+        "bewohner"
+      ],
+      "audio": "audio/11.mp3",
+      "text": "Bis ihm einer ein Auto bringt, das so verfickt dreckig ist, dass unterm Rücksitz ein Typ wohnt. Seit 2019."
+    },
+    {
+      "shot": "miete",
+      "audio": "audio/12.mp3",
+      "text": "Jetzt wohnt der da offiziell. Und zahlt die Innenreinigung. Einmal im Monat, mein Lieber."
+    }
+  ],
+  "highlight": [
+    "verfickt",
+    "verfickte",
+    "verfickten",
+    "verficktes",
+    "verfickter",
+    "verfickter",
+    "scheiß",
+    "Scheiß",
+    "geil",
+    "sauteuer",
+    "Kohle",
+    "extra",
+    "Euro",
+    "Chef",
+    "180",
+    "150",
+    "600",
+    "120",
+    "50",
+    "2019",
+    "Pommes",
+    "Ozon",
+    "mein Lieber"
+  ],
+  "out": "../../ausgabe/023-autoaufbereitung-ohne-musik.mp4",
+  "sound": {
+    "whoosh": "sound/whoosh_soft.mp3",
+    "pop": "sound/pop.mp3",
+    "kaching": "sound/kaching.mp3",
+    "boom": "sound/boom.mp3",
+    "ambience": "sound/atmo.mp3",
+    "ambience_start": 5
+  },
+  "sound_ids": {
+    "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+    "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+    "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+    "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+    "ambience": "epidemic_sound:1b76f2e7-1b36-4627-b7d6-b05fe0ee5a21"
+  },
+  "db": {
+    "whoosh": -17
+  }
+}

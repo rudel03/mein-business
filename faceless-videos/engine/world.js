@@ -129,7 +129,11 @@ export function person({ shirt = C.hoodie, pants = C.pants, skin = C.skin, cap =
   const torso = at(box(0.62, 0.72, 0.36, shirt), 0, 0.38, 0); hip.add(torso);
   const head = new THREE.Group(); head.position.y = 0.98; hip.add(head);
   const skull = new THREE.Mesh(new THREE.SphereGeometry(0.27, 18, 14), new THREE.MeshLambertMaterial({ color: skin })); skull.castShadow = true; skull.position.y = 0.12; head.add(skull);
-  for (const x of [-0.09, 0.09]) head.add(at(box(0.05, 0.08, 0.02, 0x111111), x, 0.16, 0.255));
+  const eyes = []; // Augen mit Weiß, Pupille, Glanzpunkt (blinzeln über detail.animatePeople)
+  for (const x of [-0.09, 0.09]) { const e = new THREE.Group(); e.position.set(x, 0.155, 0.245); const wh = new THREE.Mesh(new THREE.SphereGeometry(0.052, 12, 8), M(0xffffff)); wh.scale.z = 0.55; e.add(wh);
+    const pu = new THREE.Mesh(new THREE.SphereGeometry(0.03, 10, 6), M(0x1a1410)); pu.position.z = 0.022; pu.scale.z = 0.6; e.add(pu); const hl = new THREE.Mesh(new THREE.SphereGeometry(0.009, 6, 4), new THREE.MeshBasicMaterial({ color: 0xffffff })); hl.position.set(0.01, 0.012, 0.042); e.add(hl); head.add(e); eyes.push(e); }
+  const nose = new THREE.Mesh(new THREE.SphereGeometry(0.045, 8, 6), new THREE.MeshLambertMaterial({ color: skin })); nose.scale.set(0.8, 1, 0.9); nose.position.set(0, 0.085, 0.265); head.add(nose);
+  for (const x of [-0.27, 0.27]) { const ear = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshLambertMaterial({ color: skin })); ear.scale.set(0.5, 1, 0.8); ear.position.set(x, 0.12, 0); head.add(ear); }
   const mouth = at(box(0.11, 0.025, 0.02, 0x7a3b2a), 0, 0.03, 0.25); head.add(mouth);
   if (hat === 'cap') {
     head.add(at(cyl(0.28, 0.29, 0.16, cap, 10), 0, 0.3, 0));
@@ -141,6 +145,9 @@ export function person({ shirt = C.hoodie, pants = C.pants, skin = C.skin, cap =
   } else {
     head.add(at(ball(0.28, hair, 1), 0, 0.2, -0.04));
   }
+  hip.add(at(cyl(0.1, 0.11, 0.16, skin, 10), 0, 0.8, 0)); // Hals
+  torso.add(at(box(0.4, 0.06, 0.38, shirt), 0, 0.35, 0)); // Kragen
+  torso.add(at(box(0.64, 0.08, 0.38, 0x2a2420), 0, -0.34, 0)); // Gürtel
   const limb = (w, h, color, x, y) => {
     const pivot = new THREE.Group(); pivot.position.set(x, y, 0);
     const m = at(box(w, h, w, color), 0, -h / 2, 0); pivot.add(m); return pivot;
@@ -150,7 +157,7 @@ export function person({ shirt = C.hoodie, pants = C.pants, skin = C.skin, cap =
   const legL = limb(0.22, 0.86, pants, -0.15, 0.02), legR = limb(0.22, 0.86, pants, 0.15, 0.02);
   for (const l of [legL, legR]) l.add(at(box(0.24, 0.12, 0.34, C.shoe), 0, -0.9, 0.05));
   hip.add(armL, armR, legL, legR);
-  g.userData = { hip, head, armL, armR, legL, legR, mouth, torso };
+  g.userData = { hip, head, armL, armR, legL, legR, mouth, torso, eyes };
   return g;
 }
 
@@ -875,3 +882,53 @@ export function sparkles(scene, center = [0, 1, 0], n = 10, r = 0.6) { const ss 
   scene.userData.tickers.push((t) => ss.forEach((s, i) => { const k = (t * 1.5 + i / n) % 1; s.position.set(center[0] + Math.sin(i * 3.3) * r, center[1] + Math.cos(i * 2.1) * r * 0.8, center[2] + 0.4 + Math.cos(i * 1.7) * 0.2); s.scale.setScalar(Math.sin(k * Math.PI) * 1.6); s.rotation.y = t * 3; })); return ss; }
 export function shinyMat() { return new THREE.MeshStandardMaterial({ color: 0xe8edf2, metalness: 0.9, roughness: 0.12, emissive: 0x6c7a88, emissiveIntensity: 0.35 }); }
 export function shine(obj) { const m = shinyMat(); obj.traverse(o => { if (o.isMesh && !o.userData.keep) o.material = m; }); }
+
+// ---------- Fotobox-Welt (015) + Mimik ----------
+export function face(p, expr = 'neutral') { // freche Gesichter (Lehre aus Stickman-Referenzen): Augenbrauen + Mund
+  const h = p.userData.head; if (!h.userData.brows) { const bl = box(0.11, 0.025, 0.02, 0x2b1d14), br = box(0.11, 0.025, 0.02, 0x2b1d14); bl.position.set(-0.09, 0.24, 0.255); br.position.set(0.09, 0.24, 0.255); h.add(bl, br); h.userData.brows = [bl, br]; }
+  const [bl, br] = h.userData.brows, m = p.userData.mouth; m.rotation.z = 0; m.scale.set(1, 1, 1); bl.rotation.z = br.rotation.z = 0; bl.position.y = br.position.y = 0.24;
+  if (expr === 'smug') { bl.rotation.z = -0.25; br.rotation.z = 0.05; br.position.y = 0.27; m.rotation.z = 0.25; m.scale.x = 1.2; }
+  else if (expr === 'shock') { bl.position.y = br.position.y = 0.29; m.scale.set(0.7, 5, 1); }
+  else if (expr === 'angry') { bl.rotation.z = -0.4; br.rotation.z = 0.4; m.scale.x = 1.3; }
+  else if (expr === 'happy') { bl.position.y = br.position.y = 0.27; m.scale.set(1.5, 2, 1); }
+  else if (expr === 'sad') { bl.rotation.z = 0.35; br.rotation.z = -0.35; m.rotation.z = Math.PI; }
+}
+export function cowboyHat(color = 0x8b5a2b) { const g = new THREE.Group(); g.add(at(cyl(0.5, 0.5, 0.03, color, 16), 0, 0, 0)); g.add(at(cyl(0.22, 0.27, 0.26, color, 12), 0, 0.14, 0)); g.add(at(cyl(0.275, 0.275, 0.05, 0x3b2a1a, 12), 0, 0.05, 0)); return g; }
+export function beer() { const g = new THREE.Group(); g.add(at(cyl(0.06, 0.06, 0.22, 0x6b3e10, 10, { transparent: true, opacity: 0.9 }), 0, 0.11, 0)); g.add(at(cyl(0.025, 0.05, 0.08, 0x6b3e10, 8), 0, 0.26, 0)); g.add(at(cyl(0.061, 0.061, 0.07, 0xf2d16b, 10), 0, 0.12, 0)); return g; }
+export function fotobox() { // Säule + Kopf mit Objektiv, Blitz, Bildschirm, Druckerschlitz
+  const g = new THREE.Group(); g.add(at(cyl(0.12, 0.18, 1.2, 0x222222, 10), 0, 0.6, 0)); g.add(at(box(0.7, 0.04, 0.5, 0x333333), 0, 0.02, 0));
+  const head = new THREE.Group(); head.position.y = 1.55; g.add(head);
+  head.add(box(0.75, 0.7, 0.45, 0xf4f1ea)); head.add(at(box(0.77, 0.08, 0.47, 0xd4af37), 0, 0.3, 0));
+  const lens = cyl(0.11, 0.11, 0.1, 0x111111, 16); lens.rotation.x = Math.PI / 2; lens.position.set(0, 0.12, 0.25); head.add(lens);
+  const glas = new THREE.Mesh(new THREE.CircleGeometry(0.07, 16), new THREE.MeshBasicMaterial({ color: 0x3b6ea8 })); glas.position.set(0, 0.12, 0.305); head.add(glas);
+  const flash = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.1), new THREE.MeshBasicMaterial({ color: 0xffffff })); flash.position.set(0, 0.29, 0.231); head.add(flash);
+  const scr = at(box(0.36, 0.22, 0.02, 0x2ecc71, { emissive: 0x2ecc71, emissiveIntensity: 0.5 }), 0, -0.15, 0.23); head.add(scr);
+  const slot = at(box(0.4, 0.03, 0.05, 0x111111), 0, -0.32, 0.22); head.add(slot);
+  const btn = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.06, 14), new THREE.MeshBasicMaterial({ color: 0xe53935 })); btn.position.set(0.48, 1.15, 0.1); g.add(btn); g.add(at(box(0.06, 0.25, 0.06, 0x222222), 0.48, 1.0, 0.1));
+  g.userData = { head, flash, btn, slot }; return g;
+}
+export function photoPrint(label = '☎ DER FOTOBOX-TYP', seed = 0) { // gedrucktes Foto mit Kopfzeile unten (Werbung)
+  const cv = document.createElement('canvas'); cv.width = 256; cv.height = 360; const c = cv.getContext('2d');
+  c.fillStyle = '#ffffff'; c.fillRect(0, 0, 256, 360); const bg = ['#f6b26b', '#8fd3ff', '#ff9ccf', '#b6e388'][seed % 4]; c.fillStyle = bg; c.fillRect(14, 14, 228, 270);
+  c.fillStyle = '#ffd2b0'; c.beginPath(); c.arc(128, 150, 55, 0, 6.3); c.fill(); c.fillStyle = '#8b5a2b'; c.fillRect(48, 78, 160, 16); c.fillRect(88, 40, 80, 45);
+  c.fillStyle = '#111'; c.fillRect(103, 140, 12, 16); c.fillRect(141, 140, 12, 16); c.fillRect(100, 172, 56, 10);
+  c.fillStyle = '#111'; c.font = 'bold 22px sans-serif'; c.textAlign = 'center'; c.fillText(label, 128, 325);
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.5), new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide })); m.castShadow = true; return m;
+}
+export function bride() { const p = person({ shirt: 0xfafafa, pants: 0xfafafa, hat: 'hair', hair: 0x9c6b3d });
+  const skirt = new THREE.Mesh(new THREE.ConeGeometry(0.75, 1.1, 16, 1, true), M(0xfafafa, { side: THREE.DoubleSide })); skirt.position.y = 0.5; p.add(skirt);
+  const veil = new THREE.Mesh(new THREE.ConeGeometry(0.34, 0.9, 12, 1, true), new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.55, side: THREE.DoubleSide })); veil.position.set(0, 0.05, -0.08); p.userData.head.add(veil);
+  return p; }
+export function fridge() { const g = new THREE.Group(); g.add(at(box(0.9, 1.9, 0.7, 0xf2f2f2), 0, 0.95, 0)); g.add(at(box(0.9, 0.02, 0.72, 0xcccccc), 0, 1.25, 0)); g.add(at(box(0.04, 0.4, 0.06, 0x999999), 0.38, 1.55, 0.37)); return g; }
+export function roundTable(cloth = 0xffffff) { const g = new THREE.Group(); g.add(at(cyl(0.9, 0.9, 0.06, cloth, 20), 0, 0.78, 0)); g.add(at(cyl(0.92, 1.0, 0.7, cloth, 20, { side: THREE.DoubleSide }), 0, 0.42, 0)); g.add(at(cyl(0.05, 0.05, 0.25, 0xd4af37, 8), 0, 0.93, 0)); g.add(at(ball(0.12, 0xff8fb1, 1), 0, 1.1, 0)); return g; }
+export function weddingHall(scene, { w = 16, d = 14 } = {}) { // Saal: Boden, Wände, Lichterketten, runde Tische, Blumenbogen
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(w, d), M(0xb08a62)); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+  const back = box(w, 4.5, 0.2, 0xf3e6d6); back.position.set(0, 2.25, -d / 2); scene.add(back);
+  for (const x of [-w / 2, w / 2]) { const s = box(0.2, 4.5, d, 0xf3e6d6); s.position.set(x, 2.25, 0); scene.add(s); }
+  for (let i = 0; i < 4; i++) { const ls = lightString(5, [0xfff2c2, 0xffe08a]); ls.position.set(-6 + i * 4, 4.1, -2 + (i % 2) * 2); scene.add(ls); }
+  const tables = []; for (const [x, z] of [[-4.5, -2], [4.5, -2], [-5, 2.5], [5, 2.5], [0, -4.5]]) { const t = roundTable(); t.position.set(x, 0, z); scene.add(t); tables.push(t); }
+  const arch = new THREE.Mesh(new THREE.TorusGeometry(1.6, 0.12, 8, 24, Math.PI), M(0xffffff)); arch.position.set(0, 0, -d / 2 + 0.5); scene.add(arch);
+  for (let i = 0; i < 14; i++) { const a = i / 13 * Math.PI; const f = ball(0.16, [0xff8fb1, 0xffffff, 0xffd1dc][i % 3], 1); f.position.set(Math.cos(a) * 1.6, Math.sin(a) * 1.6, -d / 2 + 0.6); scene.add(f); }
+  return { tables };
+}

@@ -1,0 +1,132 @@
+{
+  "scene": "schornsteinfeger",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "gesetz"
+      ],
+      "audio": "audio_v2/01.mp3",
+      "text": "Dieser Typ darf in dein Haus. Ob du willst oder nicht. Und bezahlen musst du ihn auch noch. Per scheiß Gesetz."
+    },
+    {
+      "shot": "name",
+      "audio": "audio_v2/02.mp3",
+      "text": "Der Schornsteinfeger. Alle halten ihn für nen Glücksbringer. Das verfickte Glück hat aber nur er."
+    },
+    {
+      "shot": [
+        "zettel",
+        "termin"
+      ],
+      "audio": "audio_v2/03.mp3",
+      "text": "Ein Zettel im Briefkasten: Dienstag, acht Uhr, ich komme. Gefragt wirst du nicht. Und du nimmst dir dafür nen scheiß Tag frei."
+    },
+    {
+      "shot": [
+        "kehren",
+        "preis"
+      ],
+      "audio": "audio_v2/04.mp3",
+      "text": "Gasheizung? Laut Ratgebern zahlst du so 30 bis 70 Euro im Jahr. Für nen kurzen Besuch auf deinem verfickten Dach."
+    },
+    {
+      "shot": [
+        "tag",
+        "summe"
+      ],
+      "audio": "audio_v2/05.mp3",
+      "text": "Und jetzt Mathe. Zwölf Häuser am Tag, je 70 Euro. Macht 840 Euro. An einem einzigen scheiß Tag."
+    },
+    {
+      "shot": [
+        "kosten",
+        "chef"
+      ],
+      "audio": "audio_v2/06.mp3",
+      "text": "Gelddruckmaschine? Nicht ganz. Auto, teure Messgeräte, Gesellen. Und auf Dächern rumklettern ist kein verfickter Spaziergang."
+    },
+    {
+      "shot": [
+        "sieben",
+        "kunden"
+      ],
+      "audio": "audio_v2/07.mp3",
+      "text": "Jetzt wird's frech. Dein Viertel kriegt er vom Amt. Für sieben Jahre. So lange ist dein Haus sein verficktes Revier."
+    },
+    {
+      "shot": "frei",
+      "audio": "audio_v2/08.mp3",
+      "text": "Sein Goldesel: Nebenbei verkauft er dir Wartung und Reinigung. Und da macht er den Preis geil selber."
+    },
+    {
+      "shot": "tipp",
+      "audio": "audio_v2/09.mp3",
+      "text": "Kleiner Hack: Kehren und Messen darf seit 2013 auch ein anderer Betrieb machen. Angebote vergleichen. Nicht jeden verfickten Preis schlucken."
+    },
+    {
+      "shot": "china",
+      "audio": "audio_v2/10.mp3",
+      "text": "Und irgendwann übertreibt er's. Er kehrt so verfickt gründlich, dass er unten in China wieder rauskommt."
+    },
+    {
+      "shot": "zettelchina",
+      "audio": "audio_v2/11.mp3",
+      "text": "Die Leute dort gucken komisch. Er zückt nur seinen Zettel. Dienstag, acht Uhr."
+    },
+    {
+      "shot": "rechnung",
+      "audio": "audio_v2/12.mp3",
+      "text": "Und die Anfahrt aus China? Zahlst du. Plus Glücksbringer-Zuschlag, Alter."
+    }
+  ],
+  "highlight": [
+    "verfickt",
+    "verfickte",
+    "verfickten",
+    "verficktes",
+    "verfickter",
+    "scheiß",
+    "Scheiß",
+    "geil",
+    "sauteuer",
+    "sauteure",
+    "Kohle",
+    "extra",
+    "Euro",
+    "Kollege",
+    "Alter",
+    "mein Freund",
+    "840",
+    "70",
+    "Gesetz",
+    "sieben",
+    "China",
+    "2013",
+    "Glücksbringer"
+  ],
+  "out": "../../ausgabe/020-schornsteinfeger-ohne-musik.mp4",
+  "sound": {
+    "whoosh": "sound/whoosh_soft.mp3",
+    "pop": "sound/pop.mp3",
+    "kaching": "sound/kaching.mp3",
+    "boom": "sound/boom.mp3",
+    "ambience": "sound/atmo.mp3",
+    "ambience_start": 5
+  },
+  "sound_ids": {
+    "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+    "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+    "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+    "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+    "ambience": "epidemic_sound:fa6f2c4d-390b-4189-a08a-a220cfcec6bb"
+  },
+  "db": {
+    "whoosh": -17
+  }
+}

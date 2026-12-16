@@ -3,18 +3,18 @@
 Vom Inhaber genannt: ✅/▶ Entrümpelung (004) · ☐ Umzugsfirma · ☐ Callcenter · ☐ Folierer (Autofolierung)
 Weitere Ideen (unterschätzt, viele Details, Plotwist-Potenzial):
 - ✅ Golfball-Taucher (009)
-- ☐ Schlüsseldienst (Anfahrt, Nachtzuschlag, warum manche 400 € nehmen)
+- ✅ Schlüsseldienst (017, 15.12.2026) (Anfahrt, Nachtzuschlag, warum manche 400 € nehmen)
 - ☐ Tatortreiniger / Leichenfundortreinigung (heikel → respektvoll)
 - ☐ Fahrradkurier / Lieferdienst-Subunternehmer
-- ☐ Autoaufbereitung / Smart Repair
-- ☐ Kaugummi-/Graffitientfernung für Städte
+- ✅ Autoaufbereitung (023) / ☐ Smart Repair
+- ✅ Kaugummientfernung für Städte (022) / ☐ Graffiti
 - ☐ Automatenaufsteller (Snack-/Kaffeeautomaten)
 - ☐ Waschsalon
-- ☐ Abschleppdienst (Privatparkplätze)
-- ☐ Hausmeisterservice / Winterdienst
+- ✅ Abschleppdienst (Privatparkplätze) (021)
+- ☐ Hausmeisterservice · Winterdienst ✅ 019
 - ☐ Bestatter
 - ☐ Gerüstbauer
-- ☐ Mobile Reifenwechsel
+- ✅ Reifenwechsel + Reifenhotel (024) / ☐ mobil
 - ☐ Pfandsammel-/Leergut-Logistik
 - ☐ Hochzeits-DJ / Fotobox-Vermietung
 - ☐ Haushaltsauflösung vs. Entrümpelung (Folge 2)
@@ -25,22 +25,22 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 ### Top 5
 - ⭐ ✅ **Kaugummiautomaten an Hauswänden** (010) · Hook: „Dieser Typ verdient Geld mit 20-Cent-Kugeln an fremden Häusern.“ · Einkauf pro Kugel ein paar Cent, Verkauf 20–50 Cent, Hausbesitzer kriegt kleine Miete · Automat arbeitet 24/7 ohne Personal · Plotwist: Ein Kind kauft so viele Kugeln, dass es selbst Aufsteller wird und ihm die Hauswand wegschnappt.
 - ⭐ ✅ (012) **Schafe im Solarpark** · Hook: „Dieser Schäfer kriegt Geld dafür, dass seine Schafe Gras fressen.“ · Solarpark-Betreiber zahlen für Beweidung statt Mähen, Schäfer verdient doppelt (Pflege + Wolle/Fleisch) · Schafe mähen gratis · Plotwist: Die Schafe lernen Module putzen, gründen eine Firma – der Schäfer arbeitet jetzt für die Schafe.
-- ⭐ ☐ **Schornsteinfeger** · Hook: „Diesen Typen musst du per Gesetz reinlassen. Und bezahlen.“ · Pflichttermine, Gebühren nach Gebührenordnung, Kehrbezirk wird für Jahre vergeben · gesetzlich garantierte Kunden · Plotwist: Er kehrt so gründlich, dass er in China aus einem Schornstein kommt – und kassiert da auch Gebühr.
+- ⭐ ✅ **Schornsteinfeger** (020) · Hook: „Diesen Typen musst du per Gesetz reinlassen. Und bezahlen.“ · Pflichttermine, Gebühren nach Gebührenordnung, Kehrbezirk wird für Jahre vergeben · gesetzlich garantierte Kunden · Plotwist: Er kehrt so gründlich, dass er in China aus einem Schornstein kommt – und kassiert da auch Gebühr.
 - ⭐ ✅ (014) **Mülltonnen-Reinigung** · Hook: „Leute zahlen jeden Monat dafür, dass jemand ihre Mülltonne wäscht.“ · Abo pro Tonne, Route mit vielen Tonnen am Abfuhrtag, Wasser recyceln · Abo = jeden Monat Geld ohne Akquise · Plotwist: Die Tonne ist so sauber, dass die Müllabfuhr sie für Deko hält und nicht mehr leert.
 - ⭐ ✅ (013) **Hüpfburg-Vermietung** · Hook: „Dieser Typ verdient am Wochenende mit Luft.“ · Miete pro Tag, Anschaffung einmalig, Lieferung + Aufbau extra · Ding hält jahrelang · Plotwist: Hüpfburg zu prall aufgepumpt, hebt mit Kindergeburtstag ab, landet auf Mallorca – Anfahrt wird trotzdem berechnet.
 
 ### Weitere
 - ☐ **Taubenabwehr** (Spikes, Netze, pro Meter) · Plotwist: Die Tauben gründen eine Gegenfirma – Menschenabwehr-Spikes auf Parkbänken.
-- ☐ **Kaugummi-Entfernung für Städte** (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
+- ✅ **Kaugummi-Entfernung für Städte** (022) (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
 - ☐ **Weihnachtsbaum-Verkauf** (4 Wochen Saison, Einkauf vs. Verkauf pro Meter) · Plotwist: Im Januar kauft er die alten Bäume zurück, klebt Nadeln dran und verkauft sie im Dezember wieder.
 - ☐ **Ringfinder mit Metalldetektor** (Leute zahlen Finderlohn/Pauschale für verlorene Eheringe am Strand) · Plotwist: Er findet so viele Ringe, dass er alle Leute am Strand gleichzeitig neu verheiratet.
 - ☐ **Hühner vermieten** (Rent-a-Huhn: Stall + Hühner für ein paar Wochen) · Plotwist: Die Hühner legen so viele Eier, dass der Kunde einen Eierstand aufmacht und den Vermieter pleitemacht.
-- ☐ **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
+- ❌ (015, abgelehnt 15.12.: verwirrend) **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
 - ☐ **Eiswürfel-Lieferant** (Gastro, Festivals, Sommer) · Plotwist: Stammkunde wird ein Eisbär aus dem Zoo – zahlt in Fisch.
 - ☐ **Hundekot-Service im Garten** (Abo pro Woche) · Plotwist: Er ist so gut, dass die Hunde ihn selbst anrufen.
 - ☐ **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
 - ☐ **Werbung auf Toilettentüren** (Clubs, Raststätten, Preis pro Fläche/Monat) · Plotwist: Die Werbung ist so gut, dass keiner mehr das Klo verlässt.
-- ☐ **Winterdienst / Schneeräumen** (Saisonpauschale, egal ob's schneit) · Plotwist: Er räumt so gründlich, dass er den Winter abbestellt – Pauschale kassiert er trotzdem.
+- ✅ **Winterdienst (019) / Schneeräumen** (Saisonpauschale, egal ob's schneit) · Plotwist: Er räumt so gründlich, dass er den Winter abbestellt – Pauschale kassiert er trotzdem.
 - ☐ **Grabpflege-Verträge** (Dauergrabpflege über viele Jahre, Treuhand) – respektvoll halten · Plotwist: Der Vertrag läuft so lange, dass der Gärtner am Ende sein eigenes Grab mitpflegt – zum Kundenpreis.
 - ☐ **Einkaufswagen-Rückholung** (Supermärkte zahlen für eingesammelte Wagen) · Plotwist: Er findet einen Wagen auf dem Mond – vom Umzugs-Video (Crossover!).
 - ☐ **Kerzen-/Teelicht-Recycling** oder **Sargträger auf Abruf** (Reserve, je nach Recherche).
@@ -84,3 +84,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ gepostet. Zahlen werden erst beim Skri
 - ☐ Warum Wasser im Restaurant mehr kostet als Wein im Laden
 - ☐ Warum Hotels Minibars haben
 - ☐ Warum Supermärkte Milch hinten platzieren
+- ✅ **Glühweinstand** (018, 15.12.2026) · Pfand-Trick, Eis-Slush-Plotwist

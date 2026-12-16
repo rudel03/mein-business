@@ -1,0 +1,89 @@
+{
+  "scene": "fotobox",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "werbung"
+      ],
+      "text": "Onkel Jürgen hat auf ner Hochzeit achtzig Fotos von sich gemacht. Und jedes war Werbung für diesen Typen.",
+      "audio": "audio/01.mp3"
+    },
+    {
+      "shot": "ecke",
+      "text": "Der Typ stellt ne Fotobox in die Ecke. Und kassiert dafür bis zu 390 Euro. Pro Abend.",
+      "audio": "audio/02.mp3"
+    },
+    {
+      "shot": "auftritt",
+      "text": "Aber das eigentliche Geld bringt ihm Jürgen.",
+      "audio": "audio/03.mp3"
+    },
+    {
+      "shot": "knopf",
+      "text": "Du kennst Jürgen. Zwei Bier, Cowboyhut, und der Finger klebt am Knopf.",
+      "audio": "audio/04.mp3"
+    },
+    {
+      "shot": "braut",
+      "text": "Die Braut fragt, wer achtzig Fotos gemacht hat. Jürgen sagt: Die Box hat nicht nein gesagt.",
+      "audio": "audio/05.mp3"
+    },
+    {
+      "shot": "druck",
+      "text": "Jedes Foto kommt sofort gedruckt raus. Und unten drauf steht die Nummer vom Typen.",
+      "audio": "audio/06.mp3"
+    },
+    {
+      "shot": "verteilen",
+      "text": "Jürgen verteilt sie an jeden Gast. Achtzig Visitenkarten. Kostenlos.",
+      "audio": "audio/07.mp3"
+    },
+    {
+      "shot": "anruf",
+      "text": "Deshalb braucht der Typ kaum Werbung. Die nächste Braut ruft direkt bei ihm an.",
+      "audio": "audio/08.mp3"
+    },
+    {
+      "shot": "rechnung",
+      "text": "Die Box kostet ihn einmal ab 3.000 Euro. Bei zwei Hochzeiten pro Wochenende ist die nach fünf Wochenenden drin.",
+      "audio": "audio/09.mp3"
+    },
+    {
+      "shot": "kosten",
+      "text": "Minus Papier, Sprit und jeder freie Samstag.",
+      "audio": "audio/10.mp3"
+    },
+    {
+      "shot": "viral",
+      "text": "Bis Jürgens Fotos viral gehen. Jetzt will jede Braut die Box nur noch mit Jürgen.",
+      "audio": "audio/11.mp3"
+    },
+    {
+      "shot": "chef",
+      "text": "Und Jürgen will die Hälfte. Der Typ hat ein Business aufgebaut. Und arbeitet jetzt für Onkel Jürgen.",
+      "audio": "audio/12.mp3"
+    }
+  ],
+  "highlight": [
+    "achtzig",
+    "Werbung",
+    "390",
+    "Jürgen.",
+    "Knopf.",
+    "nein",
+    "Nummer",
+    "Kostenlos.",
+    "3.000",
+    "fünf",
+    "viral",
+    "Hälfte.",
+    "Jürgen."
+  ],
+  "out": "../../ausgabe/015-fotobox.mp4"
+}

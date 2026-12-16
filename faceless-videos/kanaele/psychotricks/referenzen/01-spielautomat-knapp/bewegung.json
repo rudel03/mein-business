@@ -1,0 +1,404 @@
+{
+ "fps": 60.0,
+ "dauer": 34.433,
+ "schnitte": 30,
+ "uebergaenge": [
+  {
+   "t": 2.47,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 2.92,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 3.37,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 6.35,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 6.82,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 7.08,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 7.35,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 7.62,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 8.08,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 8.35,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 14.95,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 15.22,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 15.48,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 15.75,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 18.55,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 19.22,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 19.48,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 19.75,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 20.02,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 20.88,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 27.47,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 27.9,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 28.17,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 31.3,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 31.57,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 31.83,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 32.1,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 32.92,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 33.5,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 33.77,
+   "art": "harter Schnitt"
+  }
+ ],
+ "einstellungen": [
+  {
+   "start": 0,
+   "dauer": 2.47,
+   "kamera": "Bewegung im Bild, Kamera ruhig (Handkamera-Wackeln)",
+   "energie": 0.19
+  },
+  {
+   "start": 2.47,
+   "dauer": 0.45,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.3
+  },
+  {
+   "start": 2.92,
+   "dauer": 0.45,
+   "kamera": "Schwenk nach rechts (Handkamera-Wackeln)",
+   "energie": 1.97
+  },
+  {
+   "start": 3.37,
+   "dauer": 2.98,
+   "kamera": "Zoom/Fahrt rein + Schwenk (Handkamera-Wackeln)",
+   "energie": 0.71
+  },
+  {
+   "start": 6.35,
+   "dauer": 0.47,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 0.48
+  },
+  {
+   "start": 6.82,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.15
+  },
+  {
+   "start": 7.08,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.58
+  },
+  {
+   "start": 7.35,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.76
+  },
+  {
+   "start": 7.62,
+   "dauer": 0.47,
+   "kamera": "Schwenk nach rechts (Handkamera-Wackeln)",
+   "energie": 0.84
+  },
+  {
+   "start": 8.08,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.87
+  },
+  {
+   "start": 8.35,
+   "dauer": 6.6,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.26
+  },
+  {
+   "start": 14.95,
+   "dauer": 0.27,
+   "kamera": "Neigung nach oben + Schwenk (Handkamera-Wackeln)",
+   "energie": 1.58
+  },
+  {
+   "start": 15.22,
+   "dauer": 0.27,
+   "kamera": "Neigung nach oben + Schwenk (Handkamera-Wackeln)",
+   "energie": 2.56
+  },
+  {
+   "start": 15.48,
+   "dauer": 0.27,
+   "kamera": "Neigung nach oben + Schwenk (Handkamera-Wackeln)",
+   "energie": 2.5
+  },
+  {
+   "start": 15.75,
+   "dauer": 2.8,
+   "kamera": "Bewegung im Bild, Kamera ruhig (Handkamera-Wackeln)",
+   "energie": 0.28
+  },
+  {
+   "start": 18.55,
+   "dauer": 0.67,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.58
+  },
+  {
+   "start": 19.22,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 1.54
+  },
+  {
+   "start": 19.48,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 3.18
+  },
+  {
+   "start": 19.75,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 3.94
+  },
+  {
+   "start": 20.02,
+   "dauer": 0.87,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 1.21
+  },
+  {
+   "start": 20.88,
+   "dauer": 6.58,
+   "kamera": "Neigung nach unten + Zoom (Handkamera-Wackeln)",
+   "energie": 0.87
+  },
+  {
+   "start": 27.47,
+   "dauer": 0.43,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.35
+  },
+  {
+   "start": 27.9,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 1.82
+  },
+  {
+   "start": 28.17,
+   "dauer": 3.13,
+   "kamera": "Drehung/Orbit (Handkamera-Wackeln)",
+   "energie": 0.53
+  },
+  {
+   "start": 31.3,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus + Neigung (Handkamera-Wackeln)",
+   "energie": 1.28
+  },
+  {
+   "start": 31.57,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus + Neigung (Handkamera-Wackeln)",
+   "energie": 1.86
+  },
+  {
+   "start": 31.83,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus + Neigung (Handkamera-Wackeln)",
+   "energie": 1.62
+  },
+  {
+   "start": 32.1,
+   "dauer": 0.82,
+   "kamera": "Zoom/Fahrt raus + Neigung (Handkamera-Wackeln)",
+   "energie": 0.44
+  },
+  {
+   "start": 32.92,
+   "dauer": 0.58,
+   "kamera": "Zoom/Fahrt raus (Handkamera-Wackeln)",
+   "energie": 0.53
+  },
+  {
+   "start": 33.5,
+   "dauer": 0.27,
+   "kamera": "Zoom/Fahrt raus + Drehung (Handkamera-Wackeln)",
+   "energie": 2.44
+  },
+  {
+   "start": 33.77,
+   "dauer": 0.68,
+   "kamera": "Neigung nach unten (Handkamera-Wackeln)",
+   "energie": 0.76
+  }
+ ],
+ "bewegung_pro_s": [
+  0.15,
+  0.26,
+  0.76,
+  1.74,
+  0.44,
+  0.32,
+  0.68,
+  1.4,
+  0.72,
+  0.16,
+  0.26,
+  0.12,
+  0.15,
+  0.26,
+  0.5,
+  2.22,
+  0.12,
+  0.15,
+  0.42,
+  2.57,
+  1.37,
+  1.62,
+  0.96,
+  0.35,
+  0.51,
+  0.9,
+  0.89,
+  1.08,
+  0.92,
+  0.49,
+  0.5,
+  1.3,
+  0.65,
+  1.38,
+  0.43
+ ],
+ "rhythmus": "gleichmäßig",
+ "ton": {
+  "bpm": 144,
+  "beats": 77,
+  "schnitte_auf_beat": 9,
+  "anteil_auf_beat": 0.3,
+  "lautheit_db_pro_s": [
+   -15.1,
+   -17.1,
+   -22.3,
+   -19.9,
+   -17.0,
+   -15.9,
+   -16.7,
+   -14.3,
+   -15.6,
+   -16.0,
+   -16.1,
+   -16.1,
+   -17.0,
+   -16.6,
+   -17.3,
+   -21.6,
+   -16.7,
+   -17.5,
+   -19.9,
+   -16.3,
+   -15.0,
+   -17.0,
+   -17.1,
+   -17.0,
+   -16.1,
+   -17.1,
+   -14.5,
+   -17.7,
+   -15.6,
+   -15.5,
+   -15.9,
+   -16.4,
+   -20.2,
+   -18.1
+  ]
+ },
+ "sprechtempo_wpm_je_5s": [
+  180,
+  216,
+  204,
+  228,
+  216,
+  216,
+  168
+ ]
+}

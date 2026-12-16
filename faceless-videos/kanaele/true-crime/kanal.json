@@ -1,0 +1,64 @@
+{
+ "id": "true-crime",
+ "name": "True Crime in 60 Sekunden (Arbeitstitel)",
+ "status": "Profil angelegt (15.12.2026) – Probevideo offen",
+ "nische": "Echte Kriminalfälle in einer Minute: Tat, Ermittlung, der eine Fehler/Beweis, der den Fall gelöst hat. Anders als 'wahre-storys' (Coups/Hochstapler ohne Gewalt) hier auch Mord- und Gewaltfälle – sachlich, ohne blutige Details.",
+ "zielgruppe": "18–40, True-Crime-Fans (Podcast-Hörer), eher weiblich",
+ "ton": "ruhig, spannend, ernst; KEINE Kraftausdrücke, kein Humor über Opfer",
+ "aufbau": [
+  "Hook: rätselhaftes Detail des Falls (0–3 s), z. B. ein Beweisstück",
+  "Ausgangslage in 2 Sätzen (Ort, Jahr)",
+  "Die Ermittlung steckt fest – offene Frage",
+  "Wendung: der entscheidende Beweis/Fehler des Täters",
+  "Auflösung + Urteil (gerichtlich festgestellt)",
+  "Nachhall: was sich durch den Fall geändert hat (Aha-Ende)"
+ ],
+ "laenge_s": [
+  60,
+  75
+ ],
+ "look": {
+  "engine": "3D-Low-Poly",
+  "himmel": "night / indoor",
+  "farben": "dunkel, entsättigt, ein Akzent (Rot/Blaulicht)",
+  "etiketten": true,
+  "extra": "Beweisstücke als Nahaufnahme, Pinnwand mit roten Fäden, Karte, Zeitstempel-Etiketten (Datum/Uhrzeit); Figuren gesichtslos/stilisiert"
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Sterling, Gideon oder Andre – ruhig, ernst)",
+  "voice_id": null,
+  "tempo": 1.1,
+  "tight": true
+ },
+ "quellen_pflicht": "Urteile, Gerichts-/Polizeimitteilungen, seriöse Presse (mehrere unabhängige Quellen). Jede Aussage in skript.md belegen.",
+ "recht": [
+  "Bevorzugt abgeschlossene, historische Fälle (Jahrzehnte alt, rechtskräftig verurteilt, breit dokumentiert)",
+  "Opfer und Angehörige: keine Namen von Privatpersonen (nur wenn historisch allgemein bekannt), keine Fotos, Würde wahren (Persönlichkeitsrecht, postmortales Persönlichkeitsrecht)",
+  "Täter: nur gerichtlich Festgestelltes; Resozialisierungsinteresse beachten (lange zurückliegende Fälle ohne vollen Namen lebender Täter)",
+  "Ungelöste Fälle: niemanden verdächtigen (Unschuldsvermutung, üble Nachrede § 186 StGB)",
+  "Keine blutigen Details, keine Tatanleitung, keine Verherrlichung (Plattformregeln Gewalt, Werbeeinschränkung YouTube)",
+  "Nachgestellte Szenen als 'nachgestellt' kennzeichnen; KI-Label + sichtbarer Hinweis in den ersten Sekunden (Art. 50 KI-VO)",
+  "Vor dem Start: Anwalt zu Persönlichkeitsrechten fragen (offen seit Tiefenrecherche 15.12.)"
+ ],
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "21:00"
+ ],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights rot/gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

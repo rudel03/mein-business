@@ -1,0 +1,114 @@
+{
+ "hook": {
+  "satz": "Fick deinen Chef! Fick deinen Lehrer! Fick deinen Meister!",
+  "bild_0_3s": "Minimalistische Icons (Strichmännchen) mit rotem X und pulsierendem Text.",
+  "text_overlay": "F*CK DEINEN LEHRER!",
+  "formel": "herausforderung",
+  "warum_wirkt_er": "Extremer Tabubruch und Angriff auf Autoritäten triggert sofortige emotionale Reaktion."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "Fick deinen Chef/Lehrer/Meister.",
+   "liefert_info": "Thematisiert Rebellion.",
+   "oeffnet_frage": "Warum diese Aggression?"
+  },
+  {
+   "t": "0:11",
+   "satz": "Der Typ verdient 2000 Netto, fährt einen rostigen Golf.",
+   "liefert_info": "Status-Kontrast.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:24",
+   "satz": "Dein Chef fährt den Benz, den du ihm bezahlst.",
+   "liefert_info": "Ungerechtigkeit im System.",
+   "oeffnet_frage": "Wie entkomme ich?"
+  },
+  {
+   "t": "0:40",
+   "satz": "Keiner von diesen Pennern hat jemals ein eigenes Business aufgebaut.",
+   "liefert_info": "Entlarvung der Inkompetenz.",
+   "oeffnet_frage": ""
+  },
+  {
+   "t": "0:48",
+   "satz": "Bau dir was Eigenes, lern online Geld zu machen.",
+   "liefert_info": "Lösungsweg.",
+   "beantwortet_frage_von": "0:24"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Warum soll ich Autoritäten hassen?",
+   "aufgeloest": "0:44"
+  },
+  {
+   "geoeffnet": "0:32",
+   "frage": "Gibt es einen Ausweg aus der 'Dankbarkeit'?",
+   "aufgeloest": "0:48"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:11",
+   "mittel": "Zahl",
+   "beschreibung": "Konkrete 2000 Netto vs. rostiger Golf."
+  },
+  {
+   "t": "0:24",
+   "mittel": "Wendung",
+   "beschreibung": "Vom Lehrer zum 'fetten Bastard' Chef."
+  },
+  {
+   "t": "0:40",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Fokuswechsel auf Eigenverantwortung."
+  },
+  {
+   "t": "0:55",
+   "mittel": "Witz",
+   "beschreibung": "Bettelnder Chef als finale Genugtuung."
+  }
+ ],
+ "payoff": {
+  "wann": "0:51",
+  "was": "Machtumkehr: Der ehemalige Chef bettelt den Zuschauer um einen Job an."
+ },
+ "techniken": [
+  "Du-Ansprache 0:00 (Konstante direkte Involvierung)",
+  "Kontrast 0:12 (Status-Diskrepanz)",
+  "Feindbild-Etablierung 0:24 (Wir gegen Die)",
+  "Escalation 0:00-0:30 (Steigerung der Beleidigungen)"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "Markier einen Bruder.",
+  "pointe": "Chef bettelt um Job."
+ },
+ "ton": "Aggressiv, provokant, motivierend",
+ "zielgruppe_vermutet": "Junge Männer, Arbeiter, Schüler/Studenten",
+ "laenge_s": 58,
+ "woerter_pro_satz_mittel": 9,
+ "uebernehmen": [
+  "Polarisierende Hooks durch Tabubruch.",
+  "Status-Kontraste (Geld/Auto) zur Argumentation nutzen.",
+  "Emotionale Machtumkehr (Rache-Szenario) als Payoff.",
+  "Minimalistische, schnell wechselnde Grafiken."
+ ],
+ "vermeiden": [
+  "Fäkalsprache (Gefahr von Shadowbans).",
+  "Zu plumpe Feindbilder ohne konstruktive Lösung."
+ ],
+ "passt_zu_kanaelen": [
+  "geschaeftsmodelle",
+  "wahre-storys",
+  "psychotricks"
+ ],
+ "_modell": "gemini-3-flash-preview",
+ "_quelle": "517099eb-v26044gc0000dcfel8fog65kojam8s8g.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-15"
+}
