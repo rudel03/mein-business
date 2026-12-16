@@ -6,14 +6,12 @@
   "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
   "ton": "frech, schockend, direkt (Wut-Motivation wie Referenz 07): Tabubruch-Hook, Vorwurf an den Zuschauer, Befehle, Machtumkehr; 1 derbes Füllwort pro Satzgruppe ok, nie gegen Personen/Gruppen; kein Kalenderspruch-Kitsch",
   "aufbau": [
-    "Hook: Anapher-Schock 3× (‚Scheiß auf …‘), Tabubruch",
-    "offene Frage → 2 Figuren mit konkreten Zahlen (Status-Kontrast)",
-    "Vorwurf an den Zuschauer (‚Und du?‘)",
-    "Wende ‚Jetzt hör mir zu‘ (Muster-Bruch im Bild: Blitz/Schockwelle)",
-    "Einsicht + Beweis aus dem Alltag",
-    "Lösung als Befehle in Dreierreihe",
-    "Payoff: Machtumkehr mit Rückbezug auf den Hook",
-    "Teilen-Aufruf mit konkretem Empfänger (‚Schick das dem einen Freund, der …‘)"
+    "Hook: Widerspruch/Mythos-Bruch oder Tabubruch in ≤ 2 Sätzen (frech)",
+    "Beleg: konkrete Zahl/Studie, im Bild als Spielstand (Zähler, Kurve)",
+    "Umdeutung: was das für DICH heißt (Vorwurf → Entlastung)",
+    "Mehrwert: 3 anwendbare Regeln/Schritte mit Beispiel (je Regel eine Einstellung, Nummer im Bild)",
+    "Merksatz als Antithese (≤ 12 Wörter)",
+    "Ende: Speichern (mit Grund) + Kommentar-Frage"
   ],
   "laenge_s": [
     55,
@@ -56,5 +54,10 @@
   "ki_label": true,
   "text_oben_unten": false,
   "akzent_check": true,
-  "musik": null
+  "musik": null,
+  "mehrwert_pflicht": "Inhaber 16.12.2026: Zuschauer müssen einen DICKEN MEHRWERT mitnehmen. Jedes Video liefert etwas Anwendbares (Methode, Regel, Schritt-Liste, belegte Zahl), nicht nur Gefühl/Sprüche. Faustregel: nach dem Video kann man heute etwas anders machen. Zahlen/Studien mit Quelle in skript.md, keine Heil-/Einkommensversprechen.",
+  "cta_pflicht": {
+    "regel": "Inhaber 16.12.2026: am Ende IMMER zum Speichern UND Kommentieren animieren (Engagement). Speichern mit konkretem Grund ('Speicher dir das für Tag 22'), Kommentar mit leichter, persönlicher Frage ('welche Gewohnheit startest du heute?'). Beides im Bild zeigen (Lesezeichen füllt sich, Kommentar-Blase). Die Frage zusätzlich in Beschreibung + angepinntem Kommentar.",
+    "optional": "Teilen-Aufruf mit konkretem Empfänger nur, wenn er natürlich passt; nicht mehr als 2 Aufforderungen am Ende."
+  }
 }

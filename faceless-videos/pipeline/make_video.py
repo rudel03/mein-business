@@ -186,6 +186,8 @@ def main(cfg_path):
             same = sil_dur >= sum(x["dur"] for x in shots) - 0.5
         except Exception:
             same = False
+    if os.environ.get("PLAN_ONLY"):  # nur Plan schreiben (für Standbild-Vorschau mit render3d.mjs --stills)
+        json.dump(plan, open(plan_path, "w")); print("Plan:", plan_path); return
     if same:
         print("3D-Aufnahme unverändert -> wird wiederverwendet")
     else:
