@@ -74,7 +74,7 @@ export const shots = {
       c.one = txt('1 %', { color: '#ffc23a', h: 1.9 }); c.one.position.set(0, 1.15, 0.05); s.add(c.one); },
     update(t, d, cam, c) { breathe(c.p, t); const p = t / d;
       pop(c.no, p * 6); c.strike.scale.x = Math.max(0.001, c01((p - 0.18) * 6) * 3.4); c.strike.visible = p > 0.18;
-      const k = c01((p - 0.5) * 5); c.no.visible = k < 0.99; c.strike.visible = c.strike.visible && k < 0.99; fadeIn(c.no, 1 - k);
+      const k = c01((p - 0.5) * 5); c.no.visible = k < 0.99; c.strike.visible = c.strike.visible && k < 0.05; fadeIn(c.no, 1 - k);
       pop(c.one, (p - 0.52) * 4); c.p.userData.head.rotation.x = -0.3 * k;
       cam0(cam, 10.5, 9, 0, 0, p); },
   },
@@ -95,7 +95,7 @@ export const shots = {
       c.page = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.9, 0.02), mat(GOLD)); c.page.geometry.translate(0.35, 0, 0); c.book.add(c.page); c.book.position.set(0, 1.9, 0); s.add(c.book);
       c.p1 = txt('+1 SEITE', { color: '#ffc23a', h: 0.45 }); c.p1.position.set(0, 0.95, 0.05); s.add(c.p1);
       c.p = stick(); s.add(c.p);
-      c.p2 = txt('+1 LIEGESTÜTZ', { color: '#ffc23a', h: 0.45 }); c.p2.position.set(0, -2.0, 0.05); s.add(c.p2); },
+      c.p2 = txt('+1 LIEGESTÜTZE', { color: '#ffc23a', h: 0.45 }); c.p2.position.set(0, -1.72, 0.05); s.add(c.p2); },
     update(t, d, cam, c) { const p = t / d; c.book.visible = true;
       c.page.rotation.y = -Math.PI * ease(c01((p - 0.1) * 3)); pop(c.p1, (p - 0.25) * 4);
       rest(c.p); const u = c.p.userData; const ph = p > 0.5 ? (1 - Math.cos((p - 0.5) / 0.45 * Math.PI * 2)) / 2 : 0; // eine Wiederholung, Füße bleiben am Boden
@@ -146,7 +146,7 @@ export const shots = {
   },
   // 7 „Und andersrum? Jeden Tag 1 Prozent schlechter. Nach einem Jahr bleibt fast nichts übrig. 0,03.“
   runter: {
-    setup(s, c) { const X0 = -2.3, X1 = 2.3, Y0 = -2.0, Y1 = 1.6; const pts = [];
+    setup(s, c) { const X0 = -1.9, X1 = 2.3, Y0 = -2.0, Y1 = 1.6; const pts = [];
       for (let i = 0; i <= 120; i++) { const d = i / 120 * 365; pts.push(new THREE.Vector3(lerp(X0, X1, i / 120), Y0 + Math.pow(0.99, d) * (Y1 - Y0), 0)); }
       c.curve = polyline(pts, 0x9a9a9a, 0.04); s.add(c.curve); c.pts = pts; ground(s, 4.8, Y0);
       c.cnt = counter(s, v => `× ${v.toFixed(2).replace('.', ',')}`, { color: '#f2f2f2', h: 0.8 }, [0.6, 2.6, 0.05]);
@@ -161,9 +161,9 @@ export const shots = {
       const bar = (y, col) => { const m = new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.3, 0.02), mat(col)); m.geometry.translate(1.8, 0, 0); m.position.set(-1.8, y, 0); s.add(m); return m; };
       c.ba = bar(1.45, GOLD); c.bb = bar(1.0, 0x9a9a9a);
       c.la = txt('1,01', { color: '#ffc23a', h: 0.32 }); c.la.position.set(-1.45, 1.85, 0.05); c.lb = txt('0,99', { color: '#9a9a9a', h: 0.32 }); c.lb.position.set(-1.45, 0.6, 0.05); s.add(c.la, c.lb);
-      c.t = txt('TAG 1', { h: 0.6 }); c.t.position.set(0, 2.55, 0.05); s.add(c.t); c.d = txt('2 % – UNSICHTBAR', { color: '#ffc23a', h: 0.36 }); c.d.position.set(0, -2.1, 0.05); s.add(c.d); },
+      c.t = txt('TAG 1', { h: 0.6 }); c.t.position.set(0, 2.55, 0.05); s.add(c.t); c.d = txt('2 % – UNSICHTBAR', { color: '#ffc23a', h: 0.36 }); c.d.position.set(0, -1.75, 0.05); s.add(c.d); },
     update(t, d, cam, c) { const p = t / d; breathe(c.a, t); breathe(c.b, t + 0.7); const k = ease(c01(p * 2.2));
-      c.ba.scale.x = Math.max(0.001, k * 1.0); c.bb.scale.x = Math.max(0.001, k * 0.98); pop(c.la, p * 4 - 0.3); pop(c.lb, p * 4 - 0.5);
+      c.ba.scale.x = Math.max(0.001, k * 1.0); c.bb.scale.x = Math.max(0.001, k * 0.98); c.ba.visible = c.bb.visible = k > 0.03; pop(c.la, p * 4 - 0.3); pop(c.lb, p * 4 - 0.5);
       pop(c.t, p * 5); pop(c.d, (p - 0.45) * 4); cam0(cam, 9.0, 8.6, 0.2, 0.1, p); },
   },
   // 9 „Nach einem Jahr sind es zwei völlig verschiedene Menschen.“
@@ -191,11 +191,13 @@ export const shots = {
   // 10b „Und denken, es bringt nichts.“
   aufhoeren: {
     setup(s, c) { ground(s, 6, -1.5); c.p = stick(); c.p.position.set(0, -1.5, 0); s.add(c.p);
-      c.t = txt('BRINGT NICHTS?', { color: '#8a8a8a', h: 0.5 }); c.t.position.set(0, 1.9, 0.05); s.add(c.t); },
+      c.t = txt('BRINGT NICHTS?', { color: '#8a8a8a', h: 0.5 }); c.t.position.set(0, 1.9, 0.05); s.add(c.t);
+      const bench = new THREE.Group(); const top = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.05, 0.05), mat(GREY)); top.position.y = 0.45; bench.add(top);
+      for (const x of [-0.45, 0.45]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.45, 0.05), mat(GREY)); l.position.set(x, 0.225, 0); bench.add(l); } bench.position.set(0, -1.5, -0.05); s.add(bench); c.bench = bench; },
     update(t, d, cam, c) { const p = t / d; const k = ease(c01((p - 0.1) * 2.5)); rest(c.p); const u = c.p.userData;
       u.body.position.y = 0.92 - 0.42 * k; u.lL.rotation.z = -1.4 * k; u.lR.rotation.z = -1.4 * k; u.sL.rotation.z = 1.6 * k; u.sR.rotation.z = 1.6 * k; // setzt sich hin
       u.head.rotation.x = 0.0; u.body.rotation.z = 0.0; u.head.position.y = 0.95 - 0.12 * k; u.aL.rotation.z = -0.15; u.aR.rotation.z = 0.15;
-      c.p.userData.color; const g = 1 - 0.55 * k; c.p.traverse(o => o.material && o.material.color.setScalar(0.95 * g)); pop(c.t, (p - 0.35) * 4);
+      c.p.userData.color; const g = 1 - 0.55 * k; c.p.traverse(o => o.material && o.material.color.setHex(WHITE).multiplyScalar(g)); pop(c.t, (p - 0.35) * 4);
       cam0(cam, 8.5, 7.8, 0, -0.3, p); },
   },
   // 11a „Wie beim Training. Ein Tag macht keinen Unterschied.“
@@ -214,8 +216,8 @@ export const shots = {
   treppe: {
     setup(s, c) { const pts = []; let x = -2.2, y = -2.2; pts.push(new THREE.Vector3(x, y, 0)); for (let i = 0; i < 26; i++) { x += 0.35; pts.push(new THREE.Vector3(x, y, 0)); y += 0.3; pts.push(new THREE.Vector3(x, y, 0)); }
       c.st = polyline(pts, WHITE, 0.03); s.add(c.st); c.pts = pts;
-      c.sun = new THREE.Mesh(new THREE.CircleGeometry(0.9, 48), mat(GOLD)); c.sun.position.set(7.2, 5.9, -0.5); s.add(c.sun);
-      c.halo = new THREE.Mesh(new THREE.CircleGeometry(1.7, 48), mat(GOLD, 0.18)); c.halo.position.set(7.2, 5.9, -0.6); s.add(c.halo);
+      c.sun = new THREE.Mesh(new THREE.CircleGeometry(0.6, 48), mat(GOLD)); c.sun.position.set(4.4, 6.1, -0.5); s.add(c.sun);
+      c.halo = new THREE.Mesh(new THREE.CircleGeometry(1.1, 48), mat(GOLD, 0.18)); c.halo.position.set(4.4, 6.1, -0.6); s.add(c.halo);
       c.p = stick(); c.p.scale.setScalar(0.55); s.add(c.p);
       c.t1 = txt('NICHT GEWINNEN.', { color: '#8a8a8a', h: 0.38 }); c.t2 = txt('NICHT AUFHÖREN.', { color: '#ffc23a', h: 0.46 }); s.add(c.t1, c.t2); },
     update(t, d, cam, c) { const p = t / d; c.st.userData.draw(1); const steps = 1 + p * 14, i = Math.floor(steps), f = steps - i;
@@ -228,8 +230,8 @@ export const shots = {
   // 13 „Was ist dein 1 Prozent für heute? Schreib's in die Kommentare.“
   cta: {
     setup(s, c) { ground(s, 4, -1.7); c.p = stick(); c.p.position.set(0, -1.7, 0); s.add(c.p);
-      c.t = txt('DEIN 1 %', { color: '#ffc23a', h: 0.9 }); c.t.position.set(0, 2.0, 0.05); c.t2 = txt('FÜR HEUTE?', { h: 0.55 }); c.t2.position.set(0, 1.15, 0.05); s.add(c.t, c.t2);
-      c.k = txt('↓ KOMMENTIER', { color: '#ffc23a', h: 0.4 }); c.k.position.set(0, -2.35, 0.05); s.add(c.k); },
+      c.t = txt('DEIN 1 %', { color: '#ffc23a', h: 0.9 }); c.t.position.set(0, 2.7, 0.05); c.t2 = txt('FÜR HEUTE?', { h: 0.55 }); c.t2.position.set(0, 1.85, 0.05); s.add(c.t, c.t2);
+      c.k = txt('↓ KOMMENTIER', { color: '#ffc23a', h: 0.4 }); c.k.position.set(0, 1.2, 0.05); s.add(c.k); },
     update(t, d, cam, c) { const p = t / d; breathe(c.p, t); const u = c.p.userData; const k = ease(c01(p * 3));
       u.aR.rotation.set(-1.45 * k, 0, 0.35 - 0.15 * k); u.fR.rotation.z = 0; // zeigt in die Kamera
       pop(c.t, p * 5); pop(c.t2, p * 5 - 0.4); pop(c.k, (p - 0.45) * 4); cam0(cam, 9.0, 8.4, 0, 0, p); },
