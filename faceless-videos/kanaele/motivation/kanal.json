@@ -1,7 +1,7 @@
 {
  "id": "motivation",
  "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
- "status": "Profil angelegt – Referenzen + Probevideo offen",
+ "status": "Probevideo m001 „1 Prozent“ fertig (16.12.2026), wartet auf Freigabe",
  "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
  "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
  "ton": "ruhig, warm, eindringlich, direkte Du-Ansprache, kurze Sätze mit Pausen; kein Kalenderspruch-Kitsch, keine Hustle-Bro-Übertreibung, keine Kraftausdrücke",
@@ -25,10 +25,10 @@
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "(Test offen – tief, ruhig, warm, z. B. Gideon oder Sterling)",
-  "voice_id": null,
+  "name": "Gideon (Probevideo m001, Freigabe offen)",
+  "voice_id": "1ad38ba4-9cc4-4f2f-9fde-b0fefdf67ae5",
   "tempo": 1.0,
-  "tight": false
+  "tight": 0.3
  },
  "quellen_pflicht": "Geschichten und Fakten belegt; Zitate nur mit geprüfter Quelle (viele Motivationszitate sind falsch zugeordnet)",
  "recht": "Keine Heil-/Therapie-/Erfolgsversprechen; bei Themen wie Depression/Suizid keine Ratschläge, ggf. Hinweis auf Hilfsangebote (TelefonSeelsorge 0800 111 0 111); keine fremden Reden/Filmmusik (Urheberrecht, Content-ID).",

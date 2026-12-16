@@ -5,7 +5,7 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - ☐ 5:40 Uhr – der Moment, in dem alle anderen schlafen
 - ☐ Der chinesische Bambus (erst Fakt prüfen – teils Mythos!)
 - ☐ Der Marathonläufer, der als Letzter ankam und trotzdem gefeiert wurde (wahre Geschichte suchen + belegen)
-- ☐ 1 % besser jeden Tag – die Rechnung (1,01^365)
+- ✅ (m001) 1 % besser jeden Tag – die Rechnung (1,01^365)
 - ☐ Warum Disziplin Motivation schlägt
 - ☐ Der Bergsteiger, der kurz vor dem Gipfel umkehrte
 - ☐ Du gegen dein altes Ich
