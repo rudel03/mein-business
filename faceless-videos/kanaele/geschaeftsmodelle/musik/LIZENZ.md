@@ -31,11 +31,11 @@ Jedes neue Video bekommt ein Lied aus dieser Liste, **nicht dasselbe wie in den 
 | quirky-dog.mp3 | Quirky Dog | 018 v3 |
 | carefree.mp3 | Carefree | 019 v3 |
 | hep-cats.mp3 | Hep Cats | 020 v3 |
-| scheming-weasel-faster.mp3 | Scheming Weasel (faster) | – |
-| life-of-riley.mp3 | Life of Riley | – |
-| run-amok.mp3 | Run Amok | – |
+| scheming-weasel-faster.mp3 | Scheming Weasel (faster) | 021 Abschleppdienst |
+| life-of-riley.mp3 | Life of Riley | 022 Kaugummi |
+| run-amok.mp3 | Run Amok | 023 Autoaufbereitung |
 | local-forecast-elevator.mp3 | Local Forecast – Elevator | – |
-| funkorama.mp3 | Funkorama | – |
+| funkorama.mp3 | Funkorama | 024 Reifenwechsel |
 | pixel-peeker-polka-faster.mp3 | Pixel Peeker Polka (faster) | – |
 | sneaky-snitch.mp3 | Sneaky Snitch | 017 v1/v2 |
 | monkeys-spinning-monkeys.mp3 | Monkeys Spinning Monkeys | 018 v1/v2 |

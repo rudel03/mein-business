@@ -6,15 +6,15 @@ Weitere Ideen (unterschätzt, viele Details, Plotwist-Potenzial):
 - ✅ Schlüsseldienst (017, 15.12.2026) (Anfahrt, Nachtzuschlag, warum manche 400 € nehmen)
 - ☐ Tatortreiniger / Leichenfundortreinigung (heikel → respektvoll)
 - ☐ Fahrradkurier / Lieferdienst-Subunternehmer
-- ☐ Autoaufbereitung / Smart Repair
-- ☐ Kaugummi-/Graffitientfernung für Städte
+- ✅ Autoaufbereitung (023) / ☐ Smart Repair
+- ✅ Kaugummientfernung für Städte (022) / ☐ Graffiti
 - ☐ Automatenaufsteller (Snack-/Kaffeeautomaten)
 - ☐ Waschsalon
-- ☐ Abschleppdienst (Privatparkplätze)
+- ✅ Abschleppdienst (Privatparkplätze) (021)
 - ☐ Hausmeisterservice · Winterdienst ✅ 019
 - ☐ Bestatter
 - ☐ Gerüstbauer
-- ☐ Mobile Reifenwechsel
+- ✅ Reifenwechsel + Reifenhotel (024) / ☐ mobil
 - ☐ Pfandsammel-/Leergut-Logistik
 - ☐ Hochzeits-DJ / Fotobox-Vermietung
 - ☐ Haushaltsauflösung vs. Entrümpelung (Folge 2)
@@ -31,7 +31,7 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 
 ### Weitere
 - ☐ **Taubenabwehr** (Spikes, Netze, pro Meter) · Plotwist: Die Tauben gründen eine Gegenfirma – Menschenabwehr-Spikes auf Parkbänken.
-- ☐ **Kaugummi-Entfernung für Städte** (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
+- ✅ **Kaugummi-Entfernung für Städte** (022) (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
 - ☐ **Weihnachtsbaum-Verkauf** (4 Wochen Saison, Einkauf vs. Verkauf pro Meter) · Plotwist: Im Januar kauft er die alten Bäume zurück, klebt Nadeln dran und verkauft sie im Dezember wieder.
 - ☐ **Ringfinder mit Metalldetektor** (Leute zahlen Finderlohn/Pauschale für verlorene Eheringe am Strand) · Plotwist: Er findet so viele Ringe, dass er alle Leute am Strand gleichzeitig neu verheiratet.
 - ☐ **Hühner vermieten** (Rent-a-Huhn: Stall + Hühner für ein paar Wochen) · Plotwist: Die Hühner legen so viele Eier, dass der Kunde einen Eierstand aufmacht und den Vermieter pleitemacht.

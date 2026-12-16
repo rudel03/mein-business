@@ -1,0 +1,130 @@
+{
+  "scene": "kaugummientfernung",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "shot": [
+        "hook",
+        "stadt"
+      ],
+      "audio": "audio/01.mp3",
+      "text": "Die Stadt zahlt diesen Typen dafür, dass du Kaugummi ausspuckst. Mit deinen scheiß Steuern."
+    },
+    {
+      "shot": "name",
+      "audio": "audio/02.mp3",
+      "text": "Kaugummi-Entferner. Klingt nach dem ödesten Job der Welt. Ist aber ein verficktes Dauer-Geschäft."
+    },
+    {
+      "shot": [
+        "spucken",
+        "fleck"
+      ],
+      "audio": "audio/03.mp3",
+      "text": "Du spuckst ihn aufs Pflaster. Zwei Tage später ist er platt und grau. Und klebt da für immer, wie so ein scheiß Fleck."
+    },
+    {
+      "shot": "preis",
+      "audio": "audio/04.mp3",
+      "text": "In Wien zahlen Läden für so ne Reinigung drei bis zwanzig Euro. Pro Quadratmeter. Für verfickte alte Kaugummis."
+    },
+    {
+      "shot": [
+        "platz",
+        "summe"
+      ],
+      "audio": "audio/05.mp3",
+      "text": "Hochgerechnet: Ein Platz mit 500 Quadratmetern, sagen wir zehn Euro pro Quadratmeter. Macht 5.000 Euro. Für einen einzigen scheiß Platz."
+    },
+    {
+      "shot": [
+        "kosten",
+        "chef"
+      ],
+      "audio": "audio/06.mp3",
+      "text": "Klar, die Maschine ist sauteuer. Dazu Strom, Wasser, Transporter. Und die Jungs schrubben nachts für mindestens 13,90 die Stunde. Der Rest wandert zum Chef."
+    },
+    {
+      "shot": "hanau",
+      "audio": "audio/07.mp3",
+      "text": "Und das Krasseste: Hanau zahlt laut Stadt rund 17.000 Euro im Jahr. Nur für Kaugummis auf einem einzigen verfickten Platz."
+    },
+    {
+      "shot": "dampf",
+      "audio": "audio/08.mp3",
+      "text": "Seine Waffe: heißer Dampf, rund 150 Grad. Der Kaugummi wird weich, ne Bürste fegt ihn weg, und ein Sauger schluckt den Scheiß."
+    },
+    {
+      "shot": [
+        "neu",
+        "ewig"
+      ],
+      "audio": "audio/09.mp3",
+      "text": "Und das Geschäftsgeheimnis: Am nächsten Tag spucken die Leute einfach neu. Der Platz wird nie fertig. Kunde für immer, verfickt geil."
+    },
+    {
+      "shot": "tipp",
+      "audio": "audio/10.mp3",
+      "text": "Bußgeld-Warnung: Wer ausspuckt, zahlt je nach Stadt richtig Kohle. In Baden-Württemberg bis zu 250 Euro. Für nen scheiß Kaugummi."
+    },
+    {
+      "shot": "kugel",
+      "audio": "audio/11.mp3",
+      "text": "Irgendwann hat er so viel Kaugummi gesammelt, dass er ihn zu einer riesigen Kugel rollt. Drei verfickte Meter hoch."
+    },
+    {
+      "shot": "automat",
+      "audio": "audio/12.mp3",
+      "text": "Und verkauft sie an den Kaugummiautomaten-Typen. Als Nachfüllpack, Meister."
+    }
+  ],
+  "highlight": [
+    "verfickt",
+    "verfickte",
+    "verfickten",
+    "verficktes",
+    "verfickter",
+    "verfickter",
+    "scheiß",
+    "Scheiß",
+    "geil",
+    "sauteuer",
+    "Kohle",
+    "extra",
+    "Euro",
+    "Chef",
+    "17.000",
+    "150",
+    "5.000",
+    "250",
+    "Quadratmeter",
+    "Kaugummi",
+    "Meister",
+    "Hanau",
+    "Wien",
+    "Dampf"
+  ],
+  "out": "../../ausgabe/022-kaugummi-ohne-musik.mp4",
+  "sound": {
+    "whoosh": "sound/whoosh_soft.mp3",
+    "pop": "sound/pop.mp3",
+    "kaching": "sound/kaching.mp3",
+    "boom": "sound/boom.mp3",
+    "ambience": "sound/atmo.mp3",
+    "ambience_start": 5
+  },
+  "sound_ids": {
+    "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+    "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+    "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+    "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+    "ambience": "epidemic_sound:ce785ddc-3004-4436-b195-dcf5b3ddb879"
+  },
+  "db": {
+    "whoosh": -17
+  }
+}
