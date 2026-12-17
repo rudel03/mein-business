@@ -61,10 +61,10 @@ function karaoke(s, c) {
   c.aud = []; const r = rnd(5); for (let i = 0; i < 9; i++) { const p = grey(DIM); p.position.set(-2.4 + (i % 5) * 1.2 + (r() - 0.5) * 0.3, 0, -0.3 + Math.floor(i / 5) * 1.1); p.rotation.y = Math.PI; p.userData.d = r(); s.add(p); c.aud.push(p); }
 }
 function stormWorld(s, c) {
-  c.bg = new THREE.Color(0x0b0d14); s.background = c.bg; s.fog = new THREE.Fog(0x0b0d14, 6, 22); c._fog = s.fog; amb(s, 0.22, 0x8090b0); c.gr = ground(s, 0x1a1c22, 0.85);
+  c.bg = new THREE.Color(0x0b0d14); s.background = c.bg; s.fog = new THREE.Fog(0x0b0d14, 6, 22); c._fog = s.fog; amb(s, 0.22, 0x8090b0); c.gr = ground(s, 0x2c3040, 0.8);
   c.key = dirLight(s, 0x9fb0d0, 1.6, [2, 6, 5], [0, 1, 0], true, 5); c.sunL = dirLight(s, 0xffc070, 0, [-6, 5, -3], [0, 1, 0], false);
   c.wind = streaks(s, { n: 520, box: [[-6, 6], [0, 5], [-4, 3]], len: 0.9, th: 0.01, vel: [-18, -1.2, 0], color: 0xb4c0d8, op: 0.4 });
-  c.ang = txt('ANGST', { h: 1.3, color: RED, glow: 20 }); c.ang.position.set(1.5, 1.6, -6); s.add(c.ang);
+  c.ang = txt('ANGST', { h: 1.3, color: RED, glow: 20 }); c.ang.position.set(0.9, 1.6, -6); s.add(c.ang);
   c.p = hero(); c.p.rotation.y = Math.PI / 2; s.add(c.p); c.fl = flashPlane(s, 0xdfe6ff); c.bolt = dirLight(s, 0xdfe6ff, 0, [-3, 10, 4], [0, 0, 0]);
 }
 
@@ -142,10 +142,10 @@ export const shots = {
       for (let i = 0; i < 20; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 1.0), glowM(0xe8e0c0, 0.8)); m.rotation.x = -Math.PI / 2; m.position.set(0, 0.01, -i * 3); s.add(m); }
       c.sun = sunDisc(s, [0, 2, -40], 3); dirLight(s, 0xffb070, 2.2, [0, 4, -10], [0, 1, 0], true, 4); dirLight(s, 0x8080c0, 0.8, [2, 3, 6]);
       const post = add(s, box(0.08, 2.3, 0.08, S(0x4a4a50, 0.5)), 0.75, 1.15, -1.2); c.sg = labelCard('NEU →', { th: 0.2, h: 0.48, color: YEL, frame: YEL }); c.sg.position.set(0.75, 1.95, -1.15); s.add(c.sg);
-      c.p = hero(); c.p.rotation.y = Math.PI; s.add(c.p); c.case = box(0.45, 0.35, 0.16, S(0x8a4a2a, 0.6)); c.case.position.set(0.32, 0.38, 0); c.p.add(c.case); },
+      c.p = hero(); c.p.rotation.y = Math.PI; s.add(c.p); c.case = box(0.42, 0.32, 0.14, S(0x8a4a2a, 0.6)); c.case.add(add(new THREE.Group(), box(0.14, 0.05, 0.03, S(0x2a1a12, 0.5)), 0, 0.18, 0)); s.add(c.case); },
     update(t, d, camera, c) { c.sun.userData.tick(t); const tN = A(c, ['neu'], 0.1), tA = A(c, ['anfangen'], d * 0.5); P(c.sg, t, tN, 6);
       const walk = t > tN + 0.15 && t < tA + 0.25; if (walk) walkPose(c.p, t, 1.6, 0.8); else { R0(c.p); idle(c.p, t); if (t > tA) slump(c.p, 0.6 * out3((t - tA - 0.25) * 3)); }
-      c.p.position.z = -0.6 * c01((Math.min(t, tA + 0.25) - tN - 0.15) / 0.8);
+      c.p.position.z = -0.6 * c01((Math.min(t, tA + 0.25) - tN - 0.15) / 0.8); c.case.position.set(c.p.position.x - 0.3, 0.6 + (walk ? Math.abs(Math.sin(t * 10)) * 0.02 : 0), c.p.position.z);
       camLerp(camera, ease(t / d), [-1.1, 1.0, 3.2], [-0.8, 1.1, 2.6], [0.3, 1.7, -2], [0.3, 1.75, -2]); },
   },
   // 3a „Du machst dich kleiner. Leiser. Unsichtbar.“ – schrumpfen, Lautstärke runter, durchsichtig werden
@@ -311,7 +311,7 @@ export const shots = {
     setup(s, c) { doorWorld(s, c); c.fl = flashPlane(s, 0xffe6b0); },
     update(t, d, camera, c) { const tR = A(c, ['rein'], d * 0.5); const k = out3(c01((t - tR + 0.15) / 0.35)); c.door.rotation.y = -1.7 * k; c.dl.intensity = 1.6 + 3 * k; c.spill.material.opacity = 0.22 + 0.5 * k; c.spill.scale.y = 1 + k;
       if (t > tR + 0.1) { walkPose(c.p, t, 1.8, 1.1); c.p.position.z = -0.85 - (t - tR - 0.1) * 1.2; } else { R0(c.p); idle(c.p, t); const u = c.p.userData; u.aR.rotation.x = -1.15; }
-      camLerp(camera, ease(t / d), [0.5, 1.55, 2.6], [0.2, 1.45, 1.2], [0, 1.45, -2], [0, 1.4, -3]); c.fl.userData.set(camera, 0.35 * c01((t - tR) / 0.2) * c01(1 - (t - tR - 0.2) / 0.5)); },
+      camLerp(camera, ease(t / d), [0.5, 1.55, 3.2], [0.3, 1.5, 2.4], [0, 1.45, -2], [0, 1.4, -3]); c.fl.userData.set(camera, 0.35 * c01((t - tR) / 0.2) * c01(1 - (t - tR - 0.2) / 0.5)); },
   },
   // 9b „Drück auf Posten.“ – riesiger Knopf, die Hand haut drauf, Herzen schießen hoch
   w_press: {
@@ -350,8 +350,8 @@ export const shots = {
   // 10a „Mutig sein heißt nicht, keine Angst zu haben.“ – gegen den Sturm laufen, rote ANGST im Hintergrund
   w_storm: {
     setup(s, c) { stormWorld(s, c); },
-    update(t, d, camera, c) { const tA = A(c, ['angst'], d - 0.8); c.wind.tick(t); walkPose(c.p, t, 1.1, 0.7); const u = c.p.userData; u.body.rotation.x = 0.45; u.head.rotation.x = 0.3; c.p.position.set(-0.5 + t * 0.35, 0, 0);
-      P(c.ang, t, 0.1, 4); c.ang.position.x = 1.5 + Math.sin(t * 31) * 0.04 * (t > tA ? 2 : 1); const f = flick(t - tA); c.bolt.intensity = 6 * f;
+    update(t, d, camera, c) { const tA = A(c, ['angst'], d - 0.8); c.wind.tick(t); walkPose(c.p, t, 1.1, 0.7); const u = c.p.userData; u.body.rotation.x = 0.22; u.head.rotation.x = 0.2; c.p.position.set(-0.5 + t * 0.35, 0, 0);
+      P(c.ang, t, 0.1, 4); c.ang.position.x = 0.9 + Math.sin(t * 31) * 0.04 * (t > tA ? 2 : 1); const f = flick(t - tA); c.bolt.intensity = 6 * f;
       camLerp(camera, ease(t / d), [2.6, 1.2, 4.4], [2.3, 1.25, 4.0], [0.6, 1.75, -2], [0.8, 1.75, -2]); c.fl.userData.set(camera, t - tA < 0.32 ? 0.3 * f : 0); shake(camera, t, tA, 0.05, 0.4); },
   },
   // 10b „Es heißt, trotzdem zu gehen.“ – der Sturm bricht auf, warmes Licht, TROTZDEM
@@ -359,8 +359,8 @@ export const shots = {
     setup(s, c) { stormWorld(s, c); c.ang.visible = true; c.tz = labelCard('TROTZDEM', { th: 0.22, h: 0.58, color: YEL, frame: YEL }); c.tz.position.set(0.3, 0.35, -0.6); s.add(c.tz); },
     update(t, d, camera, c) { const tT = A(c, ['trotzdem'], d * 0.4), tG = A(c, ['gehen'], d - 0.5); const k = c01((t - tT + 0.1) / 0.8); c.wind.tick(t, 1 - k);
       c.bg.setRGB(lerp(0.043, 0.55, k), lerp(0.05, 0.32, k), lerp(0.08, 0.16, k)); c._fog.color.copy(c.bg); c.sunL.intensity = 3 * k; c.key.intensity = 1.6 * (1 - k * 0.5);
-      if (t < tG) { walkPose(c.p, t, lerp(1.1, 1.8, k), lerp(0.7, 1.2, k)); c.p.userData.body.rotation.x = lerp(0.45, 0.05, k); } else run(c.p, t, 2.6, 1.4); c.p.position.set(-0.3 + t * lerp(0.35, 1.2, k), 0, 0);
-      c.ang.scale.setScalar(lerp(1, 0.35, k)); c.ang.position.set(1.5, lerp(1.6, 0.8, k), -6); P(c.tz, t, tT, 6); c.tz.position.x = c.p.position.x + 0.3;
+      if (t < tG) { walkPose(c.p, t, lerp(1.1, 1.8, k), lerp(0.7, 1.2, k)); c.p.userData.body.rotation.x = lerp(0.22, 0.05, k); } else run(c.p, t, 2.6, 1.4); c.p.position.set(-0.3 + t * lerp(0.35, 1.2, k), 0, 0);
+      c.ang.scale.setScalar(lerp(1, 0.35, k)); c.ang.position.set(0.9, lerp(1.6, 0.8, k), -6); P(c.tz, t, tT, 6); c.tz.position.set(1.5, 1.0, -0.4);
       camLerp(camera, ease(t / d), [2.4, 1.3, 4.2], [2.8, 1.4, 4.6], [0.8, 1.75, -2], [1.6, 1.7, -2]); },
   },
   // 11 „Lass sie gucken.“ – Dach über der Stadt, alle Augen sind wieder da; sie reißt die Arme hoch, die Augen werden zu goldenen Funken
