@@ -166,7 +166,7 @@ def main(cfg_path):
         if b.get("cut_at") and b.get("wt"):  # Schnitt genau vor einem Wort (statt gleichmäßig), z. B. "cut_at": ["du?"]
             ws, j0, starts = b["text"].split(), 0, [b["start"]]
             for cw in b["cut_at"]:
-                j0 = next(j for j in range(j0 + 1, len(ws)) if norm(ws[j]) == norm(cw))
+                j0 = cw if isinstance(cw, int) else next(j for j in range(j0 + 1, len(ws)) if norm(ws[j]) == norm(cw))  # Zahl = Wort-Index (bei doppelten Wörtern)
                 starts.append(max(starts[-1] + 0.3, b["wt"][j0] - 0.12))
             starts.append(b["start"] + b["dur"])
             for k, n in enumerate(names):

@@ -1,21 +1,22 @@
 {
  "id": "motivation",
  "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
- "status": "m002 v2 „Scheiß auf Montag“ fertig (16.12.2026), wartet auf Freigabe",
+ "status": "17.12.2026: Neuausrichtung „Motivation 2.0“ (Inhaber: zu statisch, Hook langweilig, zu wissenschaftlich) – Regeln stil.md oben",
  "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
  "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
- "ton": "frech, schockend, direkt (Wut-Motivation wie Referenz 07): Tabubruch-Hook, Vorwurf an den Zuschauer, Befehle, Machtumkehr; 1 derbes Füllwort pro Satzgruppe ok, nie gegen Personen/Gruppen; kein Kalenderspruch-Kitsch",
+ "ton": "emotional, packend, motivierend wie eine Rede kurz vor dem Spiel: Rätsel-Hook, Zuschauer fühlt sich ertappt, Sehnsucht, Wende, Befehl, Gänsehaut-Satz; frech erlaubt (1 derbes Wort), nie gegen Personen/Gruppen; KEIN Studien-Vortrag, kein Kalenderspruch-Kitsch",
  "aufbau": [
-  "Hook: Widerspruch/Mythos-Bruch oder Tabubruch in ≤ 2 Sätzen (frech)",
-  "Beleg: konkrete Zahl/Studie, im Bild als Spielstand (Zähler, Kurve)",
-  "Umdeutung: was das für DICH heißt (Vorwurf → Entlastung)",
-  "Mehrwert: 3 anwendbare Regeln/Schritte mit Beispiel (je Regel eine Einstellung, Nummer im Bild)",
-  "Merksatz als Antithese (≤ 12 Wörter)",
+  "Hook (≤ 12 Wörter): Rätsel oder emotionaler Schlag, der eine Frage öffnet („was meint die damit?“) – spektakuläres Bild dazu",
+  "Ertappt: den Schmerz des Zuschauers konkret spiegeln (Alltagsbilder: Handy, ‚morgen‘, liegen bleiben)",
+  "Sehnsucht/Fallhöhe: zeigen, was möglich wäre und was es kostet (große Bilder)",
+  "Wende: ‚Aber hör mir zu‘ – Ursache aufdecken, Entlastung; höchstens EIN Beleg als Nebensatz",
+  "Befehl: eine kleine Handlung für heute (Mehrwert)",
+  "Gänsehaut-Satz ≤ 6 Wörter auf dem Höhepunkt",
   "Ende: Speichern (mit Grund) + Kommentar-Frage"
  ],
  "laenge_s": [
-  55,
-  75
+  58,
+  72
  ],
  "look": {
   "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
@@ -61,5 +62,5 @@
   "optional": "Teilen-Aufruf mit konkretem Empfänger nur, wenn er natürlich passt; nicht mehr als 2 Aufforderungen am Ende."
  },
  "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
-  "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md."
+ "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md."
 }
