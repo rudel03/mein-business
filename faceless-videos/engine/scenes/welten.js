@@ -74,10 +74,10 @@ export function feedTex(seed = 4) { const r = rnd(seed); const t = canvasTex(512
     g.fillStyle = '#ff5d73'; g.font = '700 40px sans-serif'; g.fillText('♥', 20, y + 470); g.fillStyle = '#8d90a0'; g.fillRect(80, y + 448, 120, 12); g.fillRect(230, y + 448, 70, 12); } });
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, 0.42); return t; }
 // Handy-Karte für den Tunnel (Rahmen + Inhalt), optional mit rotem „NICHT JETZT“-Stempel
-export function cardTex(stamp = false, seed = 9) { const r = rnd(seed); return canvasTex(256, 460, (g, w, h) => { g.fillStyle = '#0c0d12'; g.fillRect(0, 0, w, h); g.strokeStyle = '#d8dae4'; g.lineWidth = 8; g.strokeRect(6, 6, w - 12, h - 12);
+export function cardTex(stamp = false, seed = 9, words = ['NICHT', 'JETZT']) { const r = rnd(seed); return canvasTex(256, 460, (g, w, h) => { g.fillStyle = '#0c0d12'; g.fillRect(0, 0, w, h); g.strokeStyle = '#d8dae4'; g.lineWidth = 8; g.strokeRect(6, 6, w - 12, h - 12);
   g.fillStyle = HUES[Math.floor(r() * HUES.length)]; g.fillRect(22, 60, w - 44, 220); g.fillStyle = '#6a6d7c'; g.fillRect(22, 300, 150, 14); g.fillRect(22, 326, 100, 12); g.fillStyle = '#c9cbd6'; g.beginPath(); g.arc(36, 36, 13, 0, 7); g.fill();
   if (stamp) { g.save(); g.translate(w / 2, h / 2); g.rotate(-0.35); g.strokeStyle = '#ff4d5e'; g.lineWidth = 9; g.strokeRect(-112, -42, 224, 84); g.fillStyle = '#ff4d5e'; g.font = '900 42px Inter, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('NICHT', 0, -16); g.fillText('JETZT', 0, 22); g.restore(); } }); }
+    g.fillText(words[0], 0, -16); g.fillText(words[1], 0, 22); g.restore(); } }); }
 export function calTex(day, month = 'DEZ') { return canvasTex(256, 300, (g, w, h) => { g.fillStyle = '#f3f1ec'; g.fillRect(0, 0, w, h); g.fillStyle = '#d63a48'; g.fillRect(0, 0, w, 70);
   g.fillStyle = '#ffffff'; g.font = '800 40px Inter, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(month, w / 2, 37);
   g.fillStyle = '#1c1c22'; g.font = '900 150px Inter, sans-serif'; g.fillText(String(day), w / 2, 185); }); }

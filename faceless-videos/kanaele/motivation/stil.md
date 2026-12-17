@@ -2,6 +2,13 @@
 
 Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + Kontaktbögen). Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache, Untertitel, Tempo, Ton übernehmen – **nie** Inhalte, Texte, Figuren, Logos, Musik oder Stimme der Vorlage kopieren.
 
+## 🇬🇧 SPRACHE ENGLISCH (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch. erstelle die videos neu“)
+- Alle neuen Motivations-Videos auf **Englisch** (Nummern `me0xx`). Erste: **me007 „Go catch up“** (= m007) und **me008 „Let them watch“** (= m008).
+- `video.json` → `"lang": "en"` (Whisper-Sprache, QA-Korrekturlesen + CTA-Regex englisch). Szenen mit englischen Schildern als eigene Datei `<szene>_en.js` (Wort-Schlüssel in `A(c, [...])` = englische Wörter!).
+- Hooks nicht wörtlich übersetzen: eine **englische** Gemini-Gruppe (10 Zuschauer US/UK 16–30) wertet 4–8 Kandidaten. Beispiel: „Be honest: if nobody was watching…“ 6,5/10 → „You're living a smaller life so three people won't laugh.“ 9,5/10.
+- Englisch ist kürzer: gleiche Texte ≈ 10 % weniger Rohlänge → Tempo 1.05, Pausen 0,28 s für 60–72 s.
+- Englische Schilder sind oft länger („WHAT DO THEY THINK?“) → Standbilder prüfen, Schrift kleiner oder Schild weglassen.
+
 ## ⭐ MOTIVATION 2.0 (seit 17.12.2026, gilt vor allen älteren Regeln unten)
 **✅ m007 „Sie wartet“ FREIGEGEBEN = Haupt-Referenz des Kanals** (Inhaber 17.12.2026: „das ist perfekt“). Welten-Look + Gefühls-Hook + Stimme genau so beibehalten.
 Inhaber zu m006: „Die Bühne ist immer gleich … es soll dynamisch sein, Szenenwechsel, spektakulär … die Hook soll richtig krass sein … zu wissenschaftlich … du musst motivieren, mit den Gefühlen spielen.“ Erstes Video: **m007 „Sie wartet“**.

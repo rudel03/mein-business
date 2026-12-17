@@ -115,6 +115,7 @@ def main(cfg_path):
         return fx + (",silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                      "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
 
+    os.environ["VIDEO_LANG"] = cfg.get("lang", "de")  # Sprache für Whisper (de/en)
     beats, t = [], 0.0
     if cfg.get("audio_full"):
         # GANZER Text in EINEM Stück gesprochen (natürlicher Fluss) -> per Whisper an den Beat-Grenzen schneiden

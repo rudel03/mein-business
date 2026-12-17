@@ -1,0 +1,178 @@
+{
+ "scene": "siewartet_en",
+ "kanal": "motivation",
+ "lang": "en",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.05,
+  "tight": 0.28
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield), ENGLISCH, Regie-Tags in EINEM Auftrag. Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "w_phone",
+    "w_void"
+   ],
+   "text": "You know that thing you should be doing right now? Yeah. That one.",
+   "cut_at": [
+    "Yeah."
+   ]
+  },
+  {
+   "shot": [
+    "w_paper",
+    "w_gym",
+    "w_msg"
+   ],
+   "text": "The essay. The workout. The text you haven't sent in days.",
+   "cut_at": [
+    2,
+    4
+   ]
+  },
+  {
+   "shot": [
+    "w_tunnel",
+    "w_nie"
+   ],
+   "text": "Every swipe is a tiny “not now.” And “not now” slowly turns into “never.”",
+   "cut_at": [
+    "And"
+   ]
+  },
+  {
+   "shot": [
+    "w_night",
+    "w_loop"
+   ],
+   "text": "It's 11 PM, your thumb is burning, and you feel empty. And tomorrow? Same thing all over again.",
+   "cut_at": [
+    11
+   ]
+  },
+  {
+   "shot": [
+    "w_wake",
+    "w_faul",
+    "w_shadow"
+   ],
+   "text": "But listen to me. You're not lazy. You're just scared it's going to be hard.",
+   "cut_at": [
+    "You're",
+    "You're"
+   ]
+  },
+  {
+   "shot": [
+    "w_cliff",
+    "w_timer"
+   ],
+   "text": "And you know what? It will be hard. For exactly two minutes.",
+   "cut_at": [
+    "For"
+   ]
+  },
+  {
+   "shot": [
+    "w_summit",
+    "w_lust"
+   ],
+   "text": "Then you're in. Motivation doesn't come first. It comes from doing.",
+   "cut_at": [
+    "Motivation"
+   ]
+  },
+  {
+   "shot": [
+    "w_shoes",
+    "w_laptop",
+    "w_line"
+   ],
+   "text": "So: shoes on. Laptop open. First line. Nobody's asking for more.",
+   "cut_at": [
+    "Laptop",
+    "First"
+   ]
+  },
+  {
+   "shot": [
+    "w_rain",
+    "w_sun"
+   ],
+   "text": "And if you blew it yesterday? Doesn't matter. Today counts.",
+   "cut_at": [
+    "Doesn't"
+   ]
+  },
+  {
+   "shot": "w_bridge",
+   "text": "Somewhere, the version of you who just started is waiting."
+  },
+  {
+   "shot": "w_go",
+   "text": "Go catch up."
+  },
+  {
+   "shot": [
+    "w_save",
+    "w_comment",
+    "w_off"
+   ],
+   "text": "Save this for the next night on the couch. Tell me what you're starting. And then: phone down.",
+   "cut_at": [
+    "Tell",
+    "And"
+   ]
+  }
+ ],
+ "highlight": [
+  "doing",
+  "shoes",
+  "Laptop",
+  "line",
+  "Today",
+  "counts",
+  "catch",
+  "up",
+  "Save",
+  "starting",
+  "two",
+  "minutes",
+  "version",
+  "started"
+ ],
+ "highlight_red": [
+  "one",
+  "never",
+  "empty",
+  "again",
+  "lazy",
+  "scared",
+  "hard",
+  "blew"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/me007-go-catch-up.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   4,
+   10
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}
