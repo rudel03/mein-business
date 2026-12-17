@@ -28,6 +28,10 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - `skript_check.py` prüft Perspektive + Aufruf schon vor der Vertonung (rot, wenn es fehlt).
 - **021–024 bleiben unverändert wie in Postiz geplant** (Inhaber 16.12.: „so lassen … merk dir das ab jetzt für die Zukunft“). Neue Regeln gelten **ab Video 025**. Die verbesserte Abschlepp-Animation liegt im Code, 021 wird nicht neu gerendert.
 
+## 🔊 Musik-Lautstärke (17.12.2026, Inhaber: „musik lauter machen“ / „man hört die musik nicht“)
+- **Fallstrick:** `"db"` muss INNERHALB von `"sound"` stehen (`sound_mix.build` liest nur `cfg["sound"]["db"]`). Das `"db": {"whoosh": -17}` auf oberster Ebene in 017–024 wurde nie angewendet (Whoosh lief mit −12).
+- Vorher: Musik ≈ 14 LU unter der Stimme + starkes Ducking → auf Handy unhörbar. Test 019 v4: `"sound": {"db": {"music": -5}, "duck_ratio": 2}` → Musik-Bett −18 LUFS, nach Ducking ≈ 10 LU unter der Stimme. Wartet auf Inhaber-OK, dann Standard ab 025 + 019–024 (YouTube) und 017–024 (Instagram) neu mischen und in Postiz ersetzen.
+
 ## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
 - **Musik = nur freie Kult-Beats** (Inhaber-Entscheidung): Kevin MacLeod, CC BY 4.0, aus `kanaele/geschaeftsmodelle/musik/` (+ `LIZENZ.md`). **Namensnennung in jeder Post-Beschreibung Pflicht.** Keine geschützten Trend-Songs fest einbauen (YouTube Content ID, TikTok-Business nur kommerzielle Bibliothek). Keinen Beat per KI generieren (Inhaber: nein).
 - Soundeffekte: Epidemic Sound über Higgsfield (`search_sound_effects` / `download_sound_effect`, **je Video neu herunterladen**, Dateien in `skripte/<nr>/sound/` = .gitignore, IDs in `video.json` → `sound_ids`). Standard-Set: Whoosh **a1aeab5c (mild, seit 15.12. abends; alter 93505bfe zu nervig)**, Pop b359f164, Kasse 6caad476, Boom 2f0a40ab + Atmo zum Thema.

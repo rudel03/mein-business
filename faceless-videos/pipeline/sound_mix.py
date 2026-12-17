@@ -104,7 +104,7 @@ def build(cfg, P, tmp, total, cut_times, words, narr, beat_starts=()):
     raw = ["-f", "f32le", "-ar", str(SR), "-ac", "2", "-i"]
     subprocess.run(["ffmpeg", "-y", "-v", "error", *raw, paths["bed"], "-i", narr, *raw, paths["sfx"], "-filter_complex",
                     "[1:a]aformat=sample_rates=48000:channel_layouts=stereo[sc];"
-                    "[0:a][sc]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=350:makeup=1[d];"
+                    f"[0:a][sc]sidechaincompress=threshold=0.02:ratio={cfg.get('duck_ratio', 4)}:attack=30:release=350:makeup=1[d];"
                     "[d][2:a]amix=inputs=2:normalize=0[o]", "-map", "[o]", out], check=True)
     print(f"Sounds: {len(cut_times) - 1} Whoosh, {len(kaching_t)} Kasse, Beat/Atmo: "
           f"{'ja' if cfg.get('music') else 'nein'}/{'ja' if cfg.get('ambience') else 'nein'}")
