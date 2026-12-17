@@ -1,148 +1,139 @@
 # Skript-Check
 
-Datei: `skripte/R01-pizza-cola/video.json` · 8 Beats · ≈ 31 s
+Datei: `skripte/R01-pizza-cola/video.json` · 8 Beats · ≈ 47 s
 
 ## Regeln (COPYWRITING.md)
 🟢 Erster Satz 5 Wörter: „Die meisten rechnen hier falsch.“ (Ziel ≤ 12)
-🟢 Geschätzte Länge 31 s bei 175 Wörtern/min (Soll 30–55 s)
+🟢 Geschätzte Länge 47 s bei 175 Wörtern/min (Soll 30–55 s)
 🟢 0 Sätze über 16 Wörter
-🟢 6 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
+🟢 3 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
 🟢 Verbotene Muster: keine
 🟢 2 Fragen im Skript (Rückfrage+Antwort max. 2–3)
 🟢 0 Sätze mit mehr als 2 Zahlen
-🟢 Du-Ansprache 2× (Zuschauer reinziehen, Ziel ≥ 2)
-🟢 Längste Strecke ohne Re-Hook ≈ 9 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
+🟢 Du-Ansprache 5× (Zuschauer reinziehen, Ziel ≥ 2)
+🟡 Längste Strecke ohne Re-Hook ≈ 20 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
 🟢 Aufruf am Ende (Kommentar-Frage + Folgen) vorhanden
 
-## 🎯 Hook-Note der 3 Testzuschauer: Ø 3.0/10 (3, 3, 3)
+## 🎯 Hook-Note der 3 Testzuschauer: Ø 4.0/10 (4, 4, 4)
 
-## Testzuschauer: ein 16-jähriger Schüler (gemini-flash-lite-latest)
-Alter, ganz ehrlich? Langweiliger Standard-Müll. Zehn mal am Tag im Feed. Direkt weg nach zwei Sekunden. 
-
-Hier ist mein Urteil:
-
-### 1. Hook-Note: 3/10
-**Warum:** „Die meisten rechnen hier falsch“ ist so dermaßen ausgelutscht, das sagt echt jeder Typ mit Bildschirmaufnahme. Pizza und Cola? Hab ich schon tausendmal gesehen. Ich bleibe absolut null Sekunde länger als nötig.
+## Testzuschauer: ein 16-jähriger Schüler (gemini-flash-latest)
+### 1. Hook-Note: 4/10
+**Warum:** Klingt wie mein Mathelehrer, der versucht, auf TikTok cool zu sein. „Die meisten rechnen hier falsch“ ist komplett ausgelutscht und erzeugt bei mir null Spannung. Bis überhaupt das Rätsel startet, vergehen gefühlt Ewigkeiten.  
+**Würde ich nach Satz 1 bleiben?** Wahrscheinlich nicht. Nach 2 Sekunden bin ich weg, wenn nicht sofort die konkrete Challenge droppt.
 
 ---
 
-### 2. Satz für Satz durchgescrollt
-* **Satz 1:** [0s] ❌ *Schon wieder dieses Mathe-Ding mit Fastfood. Voll cringe.*
-* **Satz 2:** [4s] ❌ *Ja, klassisches Logik-Rätsel. Tschüss.*
-* **Satz 3:** [9s] ⚠️ *Viel zu langsam. Bis du fertig bist, bin ich schon drei Videos weiter.*
-* **Satz 4:** [11s] ❌ *Denkpause? In einem TikTok? Niemals, ich will Action.*
-* **Satz 5:** [14s] ❌ *Junge, ich habs eh schon weggeknackt oder längst weggewischt.*
-* **Satz 6:** [17s] ❌ *Brauch ich nicht, ich kann Mathe.*
-* **Satz 7:** [20s] ❌ *Öde.*
-* **Satz 8:** [24s] ❌ *Bettel nicht nach Follows, wenn das Video langweilig ist.*
+### 2. Satz-für-Satz-Bewertung
 
----
-
-### 3. Wahrscheinliche Abbruchstelle
-* **Sekunde 2.** 
-* **Warum:** Der Einstieg ist viel zu langsam gesprochen und thematisch komplett ausgelutscht. Kein Mensch wartet bis Sekunde 4, wenn die visuelle Hook nicht sofort kickt.
-
----
-
-### 4. 3 bessere Hooks (max. 12 Wörter)
-1. **Selbst Mathe-Genies scheitern an diesem simplen Cola-Rätsel. Du auch?**
-2. **Was kostet die Cola? Wer unter 10 Sekunden draufkommt, ist krass.**
-3. **Dein Gehirn verarscht dich bei dieser einfachen Pizza-Aufgabe komplett.**
-
----
-
-### 5. Die 3 wichtigsten Änderungen für meine Aufmerksamkeitsspanne
-1. **Tempo hoch:** Sprich doppelt so schnell, schneid jede Millisekunde Pause am Satzanfang raus. Keine langen Erklärungen.
-2. **Visueller Druck:** Zeig das Rätsel als fettes, blinkendes Text-Overlay direkt in der ersten Sekunde, lass den Sprecher gar nicht erst labern, sondern direkt die Challenge droppen.
-3. **Kein Betteln:** Lass das „Folg für das nächste Rätsel“ am Ende weg. Wenn’s gut war, folge ich von allein. So nervt es nur.
-
-## Testzuschauer: eine 24-jährige Studentin (gemini-flash-lite-latest)
-Uff, ganz ehrlich? Langweilig. Ich sitze hier in der Bahn, der Akku ist bei 34 % und ich will unterhalten werden oder was lernen, aber das ist einfach nur der Mathe-Test aus der 7. Klasse, den ich schon auf fünf anderen Kanälen gesehen habe. Clickbait-Vibe deluxe mit „Die meisten rechnen hier falsch“. Netter Versuch, aber ich bin nach einer Sekunde weg.
-
-Hier ist meine ehrliche Analyse als genervte Studentin:
-
-### 1. Hook-Note & Warum
-**Note: 3/10**
-Warum so schlecht? Der Satz „Die meisten rechnen hier falsch“ ist der billigste und ausgelüschteste Clickbait, den es gibt. Ich sehe den sofortigen Mathe-Fokus und denke mir: *Nein, lass mich in Ruhe mit Bruchrechnung oder Scherzfragen, ich will abschalten.* Nach Satz 1 würde ich **nicht** bleiben, sondern sofort weiterwischen.
-
----
-
-### 2. Satz für Satz
-* **Satz 1** (0s): ❌ *„Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen 11 Euro.“*
-  Grund: Nerviger Clickbait-Standard, null originell.
-* **Satz 2** (4s): ⚠️ *„Die Pizza kostet 10 Euro mehr als die Cola. Was kostet die Cola?“*
-  Grund: Klassisches Uralt-Rätsel, das kennt man schon.
-* **Satz 3** (9s): ❌ *„Fünf Sekunden. Schreib deine Zahl in die Kommentare.“*
-  Grund: Viel zu früh für einen Call-to-Action, ich habs ja noch gar nicht kapiert oder Bock drauf.
-* **Satz 4** (11s): ❌ *(DENKPAUSE)*
-  Grund: Warum sollte ich pausieren für ein Rätsel, das mich null packt?
-* **Satz 5** (14s): ⚠️ *„Zeit um. Dein Kopf sagt sofort: 1 Euro.“*
-  Grund: Ganz okay, dass mein intuitiver Fehler benannt wird, aber bis hierhin habe ich längst weggewischt.
-* **Satz 6** (17s): ✅ *„Dann kostet die Pizza aber 11. Zusammen 12. Falsch.“*
-  Grund: Schnelle, logische Erklärung, das mag ich.
-* **Satz 7** (20s): ✅ *„Richtig sind 50 Cent. Pizza 10,50, Cola 50 Cent. Genau 11 Euro.“*
-  Grund: Kurz und schmerzlos aufgelöst, kein unnötiges Gerede.
-* **Satz 8** (24s): ❌ *„Hattest du's sofort? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel.“*
-  Grund: Das übliche Betteln um Kommentare und Follows am Ende. Nervt.
+* **Satz 1 [0s]:** ⚠️ *Wird langweilig.* Zu viel Vorgeplänkel. Sag mir direkt, worum es geht, statt „Du bestellst Pizza…“.
+* **Satz 2 [5s]:** ✅ *Bleibe.* Guter Klassiker. Mein Gehirn sagt sofort „1 Euro“, da will man kurz wissen, ob man recht hat.
+* **Satz 3 [11s]:** ❌ *Hier wische ich weg.* Viel zu viel Gelaber! Warum dauert das bis Sekunde 15, bis endlich der Timer startet? „Nicht weiterscrollen“ triggert mich nur dazu, genau das zu tun.
+* **Satz 4 [15s]:** ✅ *Bleibe.* Timer ist gut zum Mitdenken, kommt im Video aber viel zu spät.
+* **Satz 5 [19s]:** ⚠️ *Wird langweilig.* „Aber rechne mal ganz in Ruhe nach“ zieht das Video künstlich in die Länge. Komm auf den Punkt.
+* **Satz 6 [25s]:** ✅ *Bleibe.* Schnelle Auflösung, warum der eigene Impuls falsch war.
+* **Satz 7 [31s]:** ⚠️ *Wird langweilig.* Die Erklärung ist zu langatmig. Sag einfach: „50 Cent Cola + 10,50 € Pizza = 11 Euro.“ Fertig.
+* **Satz 8 [39s]:** ✅ *Bleibe.* Kurzer, solider Call-to-Action.
 
 ---
 
 ### 3. Wahrscheinliche Abbruchstelle
-* **Sekunde:** **Sekunde 1** (direkt beim ersten Satz).
-* **Warum:** Weil der Einstieg nach ausgenudelter Mathe-Lehrer-Masche klingt. Wenn du mich in der Bahn fesseln willst, darfst du nicht klingen wie ein Arbeitsblatt aus dem Nachhilfeunterricht.
+**Sekunde 11–12 (Satz 3).**  
+Niemand wartet 15 Sekunden auf einen 5-Sekunden-Timer. Du verlierst mich genau in dem Moment, wo du mich belehren willst („Nicht weiterscrollen, erst nachdenken“). 
 
 ---
 
-### 4. 3 bessere Hooks (max. 12 Wörter)
-* *Dein Gehirn betrügt dich: Was kostet die Cola wirklich?*
-* *99 % tippen bei diesem simplen Pizza-Rätsel sofort falsch.*
-* *Falle im Kopf: Pizza plus Cola für 11 Euro.*
+### 4. Drei bessere Hooks (max. 12 Wörter)
+1. **„Du hast 5 Sekunden: Pizza kostet zehn Euro mehr als Cola. Zusammen elf!“** (12 Wörter)
+2. **„Wette, deine erste Antwort ist falsch: Pizza und Cola kosten elf Euro.“** (11 Wörter)
+3. **„Pizza plus Cola gleich elf Euro. Pizza zehn Euro mehr. Cola-Preis?“** (10 Wörter)
 
 ---
 
 ### 5. Die 3 wichtigsten Änderungen
-1. ** Weg mit dem Standard-Clickbait:** Ersetze „Die meisten rechnen hier falsch“ durch eine echte kognitive Dissonanz oder zeige das Rätsel visuell in Sekunde 0, ohne vorher zu reden.
-2. **Tempo anziehen:** Das Video zieht sich. Die Erklärung (Satz 5–7) muss knackiger und schneller kommen, damit man den Aha-Effekt sofort feiert.
-3. **Mehr „Playfulness“:** Mach mich neugierig auf *mich selbst* (z.B. „Dein Gehirn will 1 Euro sagen, aber das ist eine Falle“), statt mir direkt zu befehlen, in die Kommentare zu schreiben.
+1. **Tempo extrem anziehen (Countdown ab Sekunde 5):** Hook und Zahlen in 4 Sekunden droppen, sofort Kommentar-Call („Schreib’s rein“) und ab Sekunde 5/6 muss der Countdown laufen.
+2. **Füllsätze komplett streichen:** Weg mit „Kein Trick, kein Trinkgeld“, „Nicht weiterscrollen“ und „Rechne mal in Ruhe nach“. Das bremst nur den Flow.
+3. **Erklärung visualisieren statt totlabern:** Sag bei Sekunde 20 direkt „1 Euro ist falsch!“, zeig kurz den Rechenweg im Bild (50 Cent + 10,50 €) und beende das Video nach maximal 25 bis 28 Sekunden. 40 Sekunden sind für dieses Mini-Rätsel viel zu lang.
 
-## Testzuschauer: ein 34-jähriger Handwerker (gemini-3-flash-preview)
-Hör mal zu, ich hab nur 15 Minuten Pause und mein Leberkäsweggle isst sich nicht von alleine. Wenn du mich mit so 08/15-Sprüchen langweilst, bin ich schneller weg, als ein Azubi beim Feierabendbier.
-
-### 1. Hook-Note: 3/10
-**Würde ich bleiben?** Wahrscheinlich nicht. 
-**Warum:** "Die meisten rechnen hier falsch" ist der älteste Hut im Internet. Das riecht nach Klick-Köder. Als Handwerker rechne ich den ganzen Tag Maße und Material aus – erzähl mir nicht, dass ich zu blöd für 'ne Pizza-Rechnung bin, bevor ich überhaupt die Zahlen kenne.
+## Testzuschauer: eine 24-jährige Studentin (gemini-flash-latest)
+### 1. Hook-Note: 4/10
+**Warum:** Satz 1 klingt wie die typische, billige TikTok-Floskel („Die meisten rechnen hier falsch…“ gähn). Ich sitze in der Bahn, habe genau 1,5 Sekunden Geduld und will nicht erst ein Intro ertragen, bevor überhaupt das Problem genannt wird. Der Satz ist außerdem viel zu lang.  
+**Würde ich nach Satz 1 bleiben?** Nein. Ich wäre schon bei Sekunde 2 weitergewischt, weil es nach lahmarschigem Standard-Content riecht.
 
 ---
 
 ### 2. Satz für Satz
 
-1. [0s] „Die meisten rechnen hier falsch...“ ⚠️ **Grund:** Gähn. Den Spruch hab ich schon tausendmal gehört. 
-2. [4s] „Die Pizza kostet 10 Euro mehr als die Cola...“ ✅ **Grund:** Endlich Butter bei die Fische. Hier fängt das Rätsel erst an. Aber 4 Sekunden für das Vorgeplänkel waren eigentlich schon zu lang.
-3. [9s] „Fünf Sekunden. Schreib deine Zahl in die Kommentare.“ ⚠️ **Grund:** Du hast 5 Sekunden gesagt, aber das Video läuft schon 9. Du klaust mir Zeit.
-4. [11s] (DENKPAUSE 5 s – Countdown) ❌ **Grund:** Hier bin ich weg. 5 Sekunden Stille im Feed? Ich denk, mein WLAN ist abgekackt oder das Video ist hängengeblieben. *Wisch und weg.*
-5. [14s] „Zeit um. Dein Kopf sagt sofort: 1 Euro.“ ❌ **Grund:** Zu spät, ich bin schon beim nächsten Video, wo einer eine Wand einreißt.
-6. [17s] „Dann kostet die Pizza aber 11...“ ❌ **Grund:** Zu viel Gelaber für eine einfache Logik.
-7. [20s] „Richtig sind 50 Cent...“ ❌ **Grund:** Die Auflösung dauert eine Ewigkeit.
-8. [24s] „Hattest du's sofort?...“ ❌ **Grund:** Klassisches Gebettel nach Interaktion. Nervt.
+* **1. [0s]** ⚠️ **Wird langweilig.** Der Einstieg ist zäh wie Kaugummi. Sag mir nicht, *dass* ich falsch rechne, gib mir einfach direkt die Aufgabe!
+* **2. [5s]** ✅ **Bleibe.** Der Rätsel-Klassiker ist stark. Wenn ich bis hierhin durchhalte, packt mich mein Ehrgeiz. Aber warum dauert es 10 Sekunden bis zur eigentlichen Frage?!
+* **3. [11s]** ❌ **Hier wische ich weg.** *„Nicht weiterscrollen“* ist absolutes Gift. Das klingt verzweifelt und bettelnd – mein Daumen reagiert darauf sofort mit Weiterswipen. 
+* **4. [15s]** ✅ **Bleibe.** 5 Sekunden Countdown mit Ticken funktioniert bei mir im Kopf psychologisch super, da will ich die Lösung wissen.
+* **5. [19s]** ⚠️ **Wird langweilig.** Zu viel Gelaber vor der Auflösung. *„Aber rechne mal ganz in Ruhe nach“* killt komplett das Tempo.
+* **6. [25s]** ✅ **Bleibe.** Gut, knapp und logisch erklärt, warum 1 € falsch ist. 
+* **7. [31s]** ✅ **Bleibe.** Der Hinweis auf die mentale Abkürzung (Kahneman lässt grüßen) gibt mir den Aha-Moment, den ich bei Kurzvideos suche.
+* **8. [39s]** ⚠️ **Wird langweilig.** Typisches Standard-Outro. „Folg für das nächste Rätsel“ überhöre ich eh, aber der Call-to-Action mit „ja oder nein“ ist immerhin niedrigschwellig.
 
 ---
 
 ### 3. Wahrscheinliche Abbruchstelle
-**Sekunde 11.**
-Sobald die "Denkpause" anfängt und nichts passiert, verlierst du mich. In Shorts zählt jede Zehntelsekunde. Stille ist der Tod für die Aufmerksamkeit, wenn man sowieso schon skeptisch ist.
+**Sekunde 11–12 (bei Satz 3).**  
+Bis zur Denkpause vergehen über 10 Sekunden für ein Rätsel, das man in 4 Sekunden erzählen kann. Die Phrase *„Nicht weiterscrollen, erst nachdenken“* triggert pure Reaktanz. Da bin ich weg.
 
 ---
 
-### 4. 3 bessere Hooks
-1. "Pizza und Cola kosten 11 Euro. Die Pizza 10 Euro mehr. Preis?"
-2. "Dein Instinkt sagt 1 Euro, aber dein Kopf liegt damit falsch."
-3. "Kurzes Kopfrechnen: Pizza 10€ teurer als Cola. Gesamt 11€. Wie viel Cola?"
+### 4. 3 bessere Hooks (ohne Fake-Zahlen, fordernd, max. 12 Wörter)
+
+* **Hook 1:** *Pizza und Cola kosten 11 Euro. Die Pizza 10 mehr. Preis Cola?* (11 Wörter)
+* **Hook 2:** *Schaffst du das? Pizza plus Cola: 11 Euro. Pizza 10 Euro mehr. Cola?* (11 Wörter)
+* **Hook 3:** *Wette, du fällst rein: Pizza und Cola kosten 11 Euro. Pizza 10 mehr!* (11 Wörter)
 
 ---
 
 ### 5. Die 3 wichtigsten Änderungen
-1. **Tempo massiv anziehen:** Streich das "Die meisten rechnen falsch". Fang direkt bei Sekunde 0 mit dem Rätsel an: "Pizza und Cola kosten 11 Euro..."
-2. **Keine Funkstille:** Die 5 Sekunden Pause dürfen nicht leer sein. Blende die Zahlen groß ein, mach ein Ticken rein und sag vielleicht kurz: "Nicht schummeln, was kam zuerst?"
-3. **Visuelle Beweisführung:** Zeig die falsche Rechnung (11+1=12) und die richtige (10,50+0,50=11) gleichzeitig als Text auf dem Screen, während du es erklärst. Ich will das sehen, nicht nur hören.
 
-**Ergebnis:** 0 rot, 0 gelb → ✅ bereit für die Stimme
+1. **Streich das Betteln und Füllwörter vor der Pause:** Schmeiß *„Nicht weiterscrollen“* und *„erst nachdenken“* komplett raus. Sag einfach nur: *„Du hast 5 Sekunden. Schreib deine Antwort!“* – zack, Pause.
+2. **Tempo nach der Pause verdoppeln:** Geh nach dem „Zeit um“ sofort mit maximalem Punch rein: *„Zeit um! 1 Euro? Falsch!“* (Buzzer). Kein *„Dein Kopf sagt sofort...“*, kein *„Rechne mal in Ruhe nach“*.
+3. **Komplette Aufgabenstellung schon bei Sekunde 3 fertig haben:** Das Rätsel muss in den ersten 3 bis 4 Sekunden komplett serviert sein (Text unbedingt groß ins Bild). Wenn ich bis Sekunde 10 warten muss, um überhaupt die Matheaufgabe zu verstehen, bin ich längst im nächsten Reel.
+
+## Testzuschauer: ein 34-jähriger Handwerker (gemini-flash-latest)
+Hier ist meine ehrliche Meinung aus der Frühstückspause auf der Baustelle:
+
+### 1. Hook-Note: 4/10
+**Warum:** „Die meisten rechnen hier falsch“ ist ausgelutschter Standard-Klickköder. Das klingt wie eine Mathestunde aus der 6. Klasse, nicht wie eine spannende Challenge. 
+**Würde ich bleiben?** Eher nein. Es dauert viel zu lange, bis überhaupt klar wird, worum es geht. Wenn ich nach 3 Sekunden keine klare Aufgabe habe, bin ich weg.
+
+---
+
+### 2. Satz für Satz
+
+* **1. [ 0s]** ⚠️ *Wird langweilig.* Zu viel Vorgeplänkel. Du brauchst drei Sätze, um überhaupt das Problem zu nennen. Komm direkt zur Sache.
+* **2. [ 5s]** ✅ *Bleibe.* Gute, klare Ansage. Das Rätsel ist ein Klassiker, der immer noch funktioniert.
+* **3. [11s]** ❌ *Hier wische ich weg.* „Nicht weiterscrollen“? Sag mir nicht, was ich tun soll! Wer das sagt, weiß meistens selbst, dass sein Video langweilig ist. Da wische ich aus Prinzip weiter.
+* **4. [15s]** ✅ *Bleibe.* Pause geht klar, Ticken baut Druck auf.
+* **5. [19s]** ⚠️ *Wird langweilig.* „Rechne mal ganz in Ruhe nach“ – wir sind auf Shorts, Kollege, hier hat keiner die Ruhe weg. Mach voran.
+* **6. [25s]** ✅ *Bleibe.* Perfekt. Schnörkellos gezeigt, warum man auf die Schnauze gefallen ist.
+* **7. [31s]** ✅ *Bleibe.* Sauber erklärt, logisch, kurz. Genau so muss das sein.
+* **8. [39s]** ⚠️ *Wird langweilig.* Der Call-to-Action zieht sich zu lang. Das „folgen“ überhöre ich, da scrolle ich eh schon zum nächsten Clip.
+
+---
+
+### 3. Wahrscheinliche Abbruchstelle: Sekunde 11
+Genau bei **„Nicht weiterscrollen, erst nachdenken.“** 
+Das triggert mich negativ. Es wirkt belehrend und verzweifelt. Bis zu dieser Sekunde ist fast ein Viertel der Zeit rum und ich habe noch nicht mal mit dem Raten angefangen.
+
+---
+
+### 4. 3 bessere Hooks (kurz, fordernd, unter 10–12 Wörtern)
+
+1. **„Wette, du rechnest falsch: Was kostet die Cola wirklich?“** *(9 Wörter)*
+2. **„Pizza und Cola kosten 11 Euro. Schaffst du die Mathe-Falle?“** *(9 Wörter)*
+3. **„Fast jeder scheitert hier: Was kostet die Cola?“** *(8 Wörter)*
+
+---
+
+### 5. Die 3 wichtigsten Änderungen, damit ich bis zum Ende schaue
+
+1. **Streich das Betteln („Nicht weiterscrollen“):** Sag stattdessen einfach fordernd: *„Du hast 5 Sekunden. Schreib deine Antwort!“* Das wirkt selbstbewusst und respektiert meine Zeit.
+2. **Komm sofort zur Aufgabe (Zeit halbieren bis zur Pause):** Pack Satz 1 und 2 zusammen. *„Pizza und Cola kosten 11 Euro. Die Pizza 10 mehr als die Cola. Was kostet die Cola?“* Das muss in maximal 4 bis 5 Sekunden abgefrühstückt sein, nicht erst in Sekunde 10.
+3. **Mehr Druck nach der Denkpause:** Verliere nach Sekunde 19 keine Zeit mit Phrasen. Sag direkt: *„Zeit um! Dein Kopf sagt 1 Euro? Falsch!“ [Buzzer]*. Zack,Treffer – dann sofort die Auflösung.
+
+**Ergebnis:** 0 rot, 1 gelb → ✅ bereit für die Stimme

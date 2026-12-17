@@ -1,174 +1,154 @@
 # Skript-Check
 
-Datei: `skripte/R02-drei-schalter/video.json` · 9 Beats · ≈ 42 s
+Datei: `skripte/R02-drei-schalter/video.json` · 9 Beats · ≈ 55 s
 
 ## Regeln (COPYWRITING.md)
-🟢 Erster Satz 2 Wörter: „Drei Schalter.“ (Ziel ≤ 12)
-🟢 Geschätzte Länge 42 s bei 175 Wörtern/min (Soll 30–55 s)
+🟢 Erster Satz 4 Wörter: „Drei Schalter, eine Lampe.“ (Ziel ≤ 12)
+🟡 Geschätzte Länge 55 s bei 175 Wörtern/min (Soll 61–75 s)
 🟢 0 Sätze über 16 Wörter
-🟢 9 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
+🟢 3 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
 🟢 Verbotene Muster: keine
 🟢 3 Fragen im Skript (Rückfrage+Antwort max. 2–3)
 🟢 0 Sätze mit mehr als 2 Zahlen
-🟢 Du-Ansprache 4× (Zuschauer reinziehen, Ziel ≥ 2)
-🟢 Längste Strecke ohne Re-Hook ≈ 10 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
+🟢 Du-Ansprache 5× (Zuschauer reinziehen, Ziel ≥ 2)
+🟡 Längste Strecke ohne Re-Hook ≈ 21 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
 🟢 Aufruf am Ende (Kommentar-Frage + Folgen) vorhanden
 
-## 🎯 Hook-Note der 3 Testzuschauer: Ø 3.5/10 (3, 4)
+## 🎯 Hook-Note der 3 Testzuschauer: Ø 4.0/10 (3, 4, 5)
 
-## Testzuschauer: ein 16-jähriger Schüler (gemini-flash-lite-latest)
-Alter, bruder, ich war schon bei Sekunde 2 im nächsten Video. Wer labert denn so langsam? Aber gut, ich hab mir das Skript jetzt reingezogen, weil du mich gefragt hast. Hier ist mein Urteil als ungeduldiger TikToker.
-
-***
-
+## Testzuschauer: ein 16-jähriger Schüler (gemini-flash-latest)
 ### 1. Hook-Note: 3/10
-**Warum?** 
-Alter, das ist das klassischste Boomer-Rätsel überhaupt. Das kenne ich schon von meinem Opa. Es ist Null visuell, es klingt wie ein alter Physik-Test und die Stimme klingt so, als würde sie mir gleich erklären, wie man Steuern macht. Ich bleibe nach Satz 1 absolut *nicht*. Null Hype, null visueller Reiz.
+**Warum:** Klingt wie eine verstaubte Denksportaufgabe von meinem Physiklehrer. Null Dringlichkeit, kein Reiz, keine Challenge. 
+**Würde ich nach Satz 1 bleiben?** Wahrscheinlich nicht. Wenn in den ersten 1,5 Sekunden kein visueller Knaller kommt, bin ich direkt weg.
 
 ---
 
-### 2. Satz-für-Satz-Analyse
+### 2. Satz für Satz
 
-*   **Satz 1:** [0s] „Drei Schalter. Eine Lampe. Und du darfst nur einmal nachsehen.“
-    *   ❌ **Wisch weg.** Klingt nach Schlaftablette und Standard-Rätsel.
-*   **Satz 2:** [3s] „Die Schalter sind im Keller. Die alte Glühbirne hängt auf dem Dachboden. Hoch gehst du nur ein Mal.“
-    *   ❌ **Wisch weg.** Viel zu viel Text, kein Bild im Kopf, das mich fesselt.
-*   **Satz 3:** [10s] „Welcher Schalter ist es? Sechs Sekunden. Schreib deinen Plan in die Kommentare.“
-    *   ⚠️ **Wird langweilig.** Nach 10 Sekunden bin ich schon längst weg, aber selbst wenn ich noch da wäre: Welcher Plan? Ich check das Rätsel null.
-*   **Satz 4:** [14s] (DENKPAUSE 6 s – Countdown im Bild, keine Stimme)
-    *   ❌ **Wisch weg.** 6 Sekunden starren? Auf was? Auf gar nix. Tschüss.
-*   **Satz 5:** [17s] „Zeit um. Nur an und aus? Falsch. Das sind zwei Möglichkeiten für drei Schalter.“
-    *   ❌ **Wisch weg.** Zu spät, längst im nächsten TikTok.
-*   **Satz 6:** [22s] „Richtig ist der Wärme-Trick. Schalter eins an. Zehn Minuten warten. Wieder aus.“
-    *   ❌ **Wisch weg.** Zehn Minuten warten? Digga, das Video ist 30 Sekunden lang, erklär mir das nicht zu kompliziert.
-*   **Satz 7:** [26s] „Dann Schalter zwei an. Und jetzt hoch.“
-    *   ❌ **Wisch weg.** Langatmig.
-*   **Satz 8:** [28s] „Lampe brennt: Schalter zwei. Aus, aber warm: Schalter eins. Aus und kalt: Schalter drei.“
-    *   ✅ **Bleibe.** (Wenn ich hypothetisch noch da wäre): Jetzt wird’s kurz logisch und man schnallt, wie genial der Trick eigentlich ist.
-*   **Satz 9:** [33s] „Mit LED klappt das übrigens nicht. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir.“
-    *   ⚠️ **Wird langweilig.** Standard-Abspann-Betteln.
+* **1. [0s]** ⚠️ *Klingt nach Schulbuch-Rätsel, catcht mich kaum.*
+* **2. [4s]** ❌ *Viel zu langatmig! Du wiederholst einfach nochmal „nur ein einziges Mal“ und laberst über Keller und Dachboden. Hier swipe ich weg.*
+* **3. [12s]** ⚠️ *Challenge („Sechs Sekunden“) ist ganz nice, kommt aber viel zu spät – da bin ich längst auf einem anderen Video.*
+* **4. [16s]** ✅ *Denkpause mit Sound/Ticken ist gut, falls ich es bis hier geschafft habe.*
+* **5. [19s]** ✅ *„Falsch“ mit Buzzer ist gut, weckt mich wieder auf.*
+* **6. [25s]** ⚠️ *Erklärbär-Modus. „Zehn Minuten warten“ zieht das Pacing komplett runter.*
+* **7. [32s]** ⚠️ *Immer noch Gelaber über Schalter 2 und 3, mach schneller.*
+* **8. [36s]** ✅ *Gute, klare Auflösung auf den Punkt.*
+* **9. [43s]** ⚠️ *Der LED-Fakt ist unnötig und die Standard-Floskel „folg mir“ ignoriere ich sowieso.*
 
 ---
 
-### 3. Wahrscheinliche Abbruchstelle
-*   **Abbruch bei:** Sekunde **2 bis 3** (bei Satz 1/2).
-*   **Warum?** Weil absolut nichts passiert. Kein fetter visueller Hook, keine Bewegung, keine Action. Die ersten drei Sekunden bestimmen alles – und da passiert gefühlt gar nix.
+### 3. Wahrscheinliche Abbruchstelle: Sekunde 4–6 (Satz 2)
+**Warum:** Du verschwendest wertvolle Sekunden, um Dinge zu erklären, die man in einer halben Sekunde im Video sehen könnte (Keller/Dachboden). Du wiederholst dich, bevor das Rätsel überhaupt richtig angefangen hat. Mein Daumen zuckt hier sofort nach oben.
 
 ---
 
-### 4. 3 bessere Hooks (max. 12 Wörter)
-*   *Option 1:* Du darfst nur einmal in den Raum. Welcher Schalter ist es?
-*   *Option 2:* Die meisten scheitern an diesem Schalter-Rätsel. Schaffst du es in 5 Sekunden?
-*   *Option 3:* 3 Schalter, 1 Lampe, 1 Versuch. Wie machst du das?
+### 4. Drei bessere Hooks (je max. 10–12 Wörter)
 
----
-
-### 5. Die 3 wichtigsten Änderungen für die Watchtime
-1. **Sofort ins Bild hauen:** Zeig direkt in Sekunde 0 eine Animation oder ein echtes 3D-Modell von den drei Schaltern und der Lampe, statt sie nur öde anzusagen. Das Auge muss sofort was zu tun haben.
-2. **Tempo hoch, Text kürzen:** Sag nicht „Die Schalter sind im Keller und die Glühbirne auf dem Dachboden“, sondern mach es knackiger. Reduziere die Sprechgeschwindigkeit und das Wording auf maximal die Hälfte, damit keine Sekunde Leerlauf entsteht.
-3. **Denkpause verkürzen / Interaktion früher:** 6 Sekunden stumme Denkpause killen die Watchtime komplett. Mach maximal 3 Sekunden Countdown mit extrem lautem Tick-Sound und mach den Text im Bild so, dass man direkt mitdenken *muss*, ohne den ganzen Roman vorher zu hören.
-
-## Testzuschauer: eine 24-jährige Studentin (gemini-flash-lite-latest)
-Uff, Alter. Ich sitze hier in der Bahn, der Wlan-Empfang ruckelt, und ich will einfach nur kurz abschalten, während ich auf meinen Halt warte. Und was kriege ich? Das gefühlt tausendste Mal dieses alte Schalter-Rätsel. Ganz ehrlich? Langweilig. 
-
-Hier ist meine ehrliche, ungeschminkte Meinung dazu:
-
-### 1. Hook-Note & Verbleib-Entscheidung
-**Note: 4/10**
-**Würde ich bleiben?** Eher nicht. Satz 1 klingt nach drögem Physikunterricht oder einem Boomer-Rätsel aus der Apotheken-Umschau. Wenn da nicht zufällig gerade mein Gehirn auf Sparflamme laufen würde, hätte ich nach Sekunde 1 weggewischt. Der Nostalgie-Faktor rettet es knapp, aber es haut mich null um.
-
----
-
-### 2. Satz-für-Satz-Analyse
-
-1. [0s] Drei Schalter. Eine Lampe. Und du darfst nur einmal nachsehen.
-   👉 **⚠️ (Wird langweilig)** – Klassisches Rätsel, aber extrem ausgelutscht.
-2. [3s] Die Schalter sind im Keller. Die alte Glühbirne hängt auf dem Dachboden. Hoch gehst du nur ein Mal.
-   👉 **❌ (Hier wische ich weg)** – Ziemlich lahm erklärt, zieht sich unnötig in die Länge, bevor überhaupt die Challenge kommt.
-3. [10s] Welcher Schalter ist es? Sechs Sekunden. Schreib deinen Plan in die Kommentare.
-   👉 **✅ (Bleibe)** – Endlich die Challenge, aber 6 Sekunden Denkpause sind in der Bahn viel zu lang, da verliere ich den Fokus.
-4. [14s] (DENKPAUSE 6 s – Countdown im Bild, keine Stimme)
-   👉 **❌ (Hier wische ich weg)** – Stille im Video? Da scrolle ich sofort weiter zu TikToks mit Musik.
-5. [17s] Zeit um. Nur an und aus? Falsch. Das sind zwei Möglichkeiten für drei Schalter.
-   👉 **⚠️ (Wird langweilig)** – Klingt ein bisschen von oben herab.
-6. [22s] Richtig ist der Wärme-Trick. Schalter eins an. Zehn Minuten warten. Wieder aus.
-   👉 **✅ (Bleibe)** – Okay, jetzt wird's kurz interessant, weil ich wissen will, ob ich recht hatte.
-7. [26s] Dann Schalter zwei an. Und jetzt hoch.
-   👉 **✅ (Bleibe)** – Tempo zieht an, gut.
-8. [28s] Lampe brennt: Schalter zwei. Aus, aber warm: Schalter eins. Aus und kalt: Schalter drei.
-   👉 **✅ (Bleibe)** – Logisch, schnell, kapiert.
-9. [33s] Mit LED klappt das übrigens nicht. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir.
-   👉 **⚠️ (Wird langweilig)** – Der LED-Fakt am Ende ist tatsächlich neu und cool! Aber das „Folg mir“-Gebettel am Ende nervt mich wie immer.
-
----
-
-### 3. Wahrscheinliche Abbruchstelle
-* **Bei Sekunde 10 bis 14.** 
-* **Warum?** Die 6 Sekunden Stille mit dem Countdown sind der sichere Tod für die Retention in der Bahn. Wenn nichts passiert und ich nur auf einen Timer starre, bin ich weg. 
-
----
-
-### 4. 3 bessere Hooks (max. 12 Wörter)
-* *Ein Blick auf die Lampe verrät dir drei Schalter. Wie?*
-* *Die meisten scheitern an diesem simplen Logik-Rätsel aus dem Vorstellungsgespräch.*
-* *Du darfst nur einmal in den Raum. Welcher Schalter ist es?*
-
----
-
-### 5. Die 3 wichtigsten Änderungen für mein Abo
-1. **Raus mit der Toten Zeit:** Kürze die Denkpause drastisch. Max. 3 Sekunden Countdown, und leg währenddessen einen fetten Tick-Sound oder treibende Beats drunter, damit ich nicht wegscrolle.
-2. **Kick den Beziehungs-Kram am Anfang:** Geh sofort in medias res. Sag nicht erst, wo Schalter und Lampe stehen, sondern schmeiß mir die Challenge direkt vor die Füße.
-3. **Den coolen Fakt nach vorne ziehen:** Dass das mit modernen LEDs gar nicht mehr funktioniert, ist das Spannendste am ganzen Video! Pack diesen Twist als Teaser an den Anfang oder direkt in die Auflösung, das gibt dem alten Rätsel einen modernen Kick.
-
-## Testzuschauer: ein 34-jähriger Handwerker (gemini-flash-latest)
-Hier ist meine ehrliche Abreibung aus der Bauwagen-Perspektive:
-
-### 1. Hook-Note: 4/10
-**Warum?** Das Rätsel hat mir mein Geselle schon im ersten Lehrjahr 2008 erzählt. Du servierst es staubtrocken wie ein Schulbuch. Da fehlt der Biss, der mich provoziert.
-**Würde ich nach Satz 1 bleiben?** Eher nein. Wenn ich in der 15-Minuten-Pause beim Mettbrötchen scrolle, brauche ich 'ne Ansage und kein Kaffeekränzchen.
-
----
-
-### 2. Satz-für-Satz-Kritik
-
-* **1. [0s] Drei Schalter. Eine Lampe. Und du darfst nur einmal nachsehen.**  
-  ⚠️ *Kenne ich gefühlt seit der Grundschule. Zu lahm serviert, null Reiz.*
-* **2. [3s] Die Schalter sind im Keller. Die alte Glühbirne hängt auf dem Dachboden. Hoch gehst du nur ein Mal.**  
-  ❌ *Viel zu zäh! Du brauchst 7 Sekunden, um zu sagen, dass Birne und Schalter getrennt sind? Hier wische ich weg.*
-* **3. [10s] Welcher Schalter ist es? Sechs Sekunden. Schreib deinen Plan in die Kommentare.**  
-  ✅ *Guter Befehlston, knackig. Da bin ich kurz wieder wach.*
-* **4. [14s] (DENKPAUSE 6 s – Countdown im Bild, keine Stimme)**  
-  ✅ *Muss sein. Wenn der Ticker gut klingt, bleibt man die paar Sekunden kleben.*
-* **5. [17s] Zeit um. Nur an und aus? Falsch. Das sind zwei Möglichkeiten für drei Schalter.**  
-  ⚠️ *Klingt wie der belehrende Meister auf der Baustelle. Komm direkt zum Punkt.*
-* **6. [22s] Richtig ist der Wärme-Trick. Schalter eins an. Zehn Minuten warten. Wieder aus.**  
-  ✅ *Handwerklich sauber erklärt, logisch und bildhaft.*
-* **7. [26s] Dann Schalter zwei an. Und jetzt hoch.**  
-  ✅ *Schön kurz, treibt das Tempo an.*
-* **8. [28s] Lampe brennt: Schalter zwei. Aus, aber warm: Schalter eins. Aus und kalt: Schalter drei.**  
-  ✅ *Top Auflösung, kein langes Gelaber, alles drin.*
-* **9. [33s] Mit LED klappt das übrigens nicht. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir.**  
-  ❌ *Der LED-Satz ist geil, aber das "Schreib's und folg mir" am Ende ist typisches, billiges Algorithmus-Gebettel. Da bin ich sofort raus.*
-
----
-
-### 3. Wahrscheinliche Abbruchstelle: Sekunde 5–7
-Mitten in Satz 2. Du verlierst wertvolle Sekunden mit Details ("alte Glühbirne", "Dachboden"), die für das Problem erstmal zweitrangig sind. Das zieht sich wie Kaugummi auf dem Asphalt.
-
----
-
-### 4. Drei bessere Hooks (max. 12 Wörter)
-
-1. **Fast jeder liegt falsch: Welcher Schalter macht das Licht an? Fünf Sekunden!** *(11 Wörter)*
-2. **Elektriker-Rätsel: Drei Schalter, aber du darfst nur einmal nachsehen. Schaffst du das?** *(11 Wörter)*
-3. **90 % scheitern hier: 3 Schalter, 1 Lampe – wie findest du es raus?** *(12 Wörter)*
+1. **„Drei Schalter, eine Lampe, nur ein Versuch. Schaffst du das?“** (10 Wörter)
+2. **„Drei Schalter, Dachboden-Lampe: Du darfst nur einmal hoch. Welcher passt?“** (10 Wörter)
+3. **„Drei Schalter, eine Glühbirne, ein Versuch: Kennst du den Trick?“** (10 Wörter)
 
 ---
 
 ### 5. Die 3 wichtigsten Änderungen
 
-1. **Satz 2 radikal eindampfen:** Sag einfach: *"Schalter unten, Lampe oben. Du gehst nur einmal hoch."* Braucht 2 Sekunden statt 7. Tempo ist alles.
-2. **Pflicht-Herausforderung direkt in Sekunde 0 ballern:** Pack die Ansage (*"Die meisten liegen hier falsch"*) direkt vor die 3 Schalter. Ich muss das Gefühl haben, schlauer sein zu müssen als die anderen Deppen.
-3. **Ende auf Loop drehen statt Betteln:** Schmeiß das *"Folg mir"* raus. Mach aus dem LED-Fakt die verlangte Bonusfrage/Loop: *"Und wie machst du das bei 'ner LED? Die Lösung gibt’s in..."* – zack, fängt das Video von vorne an.
+1. **Satz 2 komplett streichen (Pacing verdreifachen):** Pack Keller und Dachboden als Grafik/Animation ins Bild, sprich es nicht aus. Geh von Hook (0s) direkt zur Zeitansage (3s), damit die Denkpause spätestens bei Sekunde 5 startet.
+2. **Erklärung halbieren (Sekunde 25–36 straffen):** Nicht Satz für Satz jeden Schalter durchkauen. Sag einfach direkt: *„Schalter 1 anlassen, bis die Birne heiß wird, dann ausmachen und Schalter 2 an. Warm = 1, An = 2, Kalt = 3.“* Fertig.
+3. **Fokus auf das physikalische Aha-Moment:** Mach visuell sofort klar, dass es um *Wärme* geht (z. B. Wärmebild-Effekt oder zischender Sound), sobald das Wort fällt. Das hält die Attention bei der Auflösung.
 
-**Ergebnis:** 0 rot, 0 gelb → ✅ bereit für die Stimme
+## Testzuschauer: eine 24-jährige Studentin (gemini-flash-latest)
+### 1. Hook-Note: 4/10
+**Warum:** Das ist das uralte Glühbirnen-Rätsel, das jeder seit der Mittelstufe oder aus Boomer-Kettenbriefen kennt. Satz 1 klingt wie eine dröge Mathe-Textaufgabe. 
+**Würde ich nach Satz 1 bleiben?** Wahrscheinlich nicht. Es triggert absolut keine Neugier, sondern eher ein „Gott, nicht das schon wieder“. Nur wenn die Grafik ultra-catchy ist, gebe ich dir noch 2 Sekunden Gnadenfrist.
+
+---
+
+### 2. Satz für Satz
+
+* **1. [0s] Drei Schalter, eine Lampe...** ⚠️ *Klingt trocken wie eine Klausuraufgabe. Null moderner Challenge-Vibe.*
+* **2. [4s] Die Schalter sind unten im Keller...** ❌ *Viel zu viel Gelaber! Du wiederholst „nur ein einziges Mal“ aus Satz 1. Keller, Dachboden, alte Birne – wen juckt das Setting? Zeig das als Grafik, sprich es nicht aus. Dauert 8 Sekunden für nichts.*
+* **3. [12s] Welcher Schalter gehört zur Lampe?...** ⚠️ *Erst bei Sekunde 12 kommt die eigentliche Frage?! Viel zu spät. Aber immerhin forderst du mich jetzt heraus.*
+* **4. [16s] (DENKPAUSE 6 s)** ⚠️ *6 Sekunden Stille fühlen sich auf Social Media an wie eine Ewigkeit. Wenn mich die Frage bis hierhin nicht gepackt hat, wische ich spätestens bei Sekunde 2 der Pause weg.*
+* **5. [19s] Zeit um. Nur an und aus schalten?...** ✅ *Gut! Den Standard-Gedanken („Ich schalte einfach zwei an“) direkt als falsch zu entlarven, hält mich kurz wach.*
+* **6. [25s] Richtig ist der Wärme-Trick...** ⚠️ *Zieht sich. „Zehn Minuten warten“ klingt lahm. Sag einfach direkt, dass die Birne warm wird.*
+* **7. [32s] Jetzt Schalter zwei an...** ⚠️ *Zu kleinteilig vorgetragen. Ich will das Ergebnis sehen, kein Handbuch vorgelesen bekommen.*
+* **8. [36s] Brennt die Lampe, ist es Nummer zwei...** ✅ *Endlich die saubere, logische Auflösung. Kurz, knackig, verständlich.*
+* **9. [43s] Mit einer LED klappt das übrigens nicht...** ✅ *Der LED-Fakt ist super, weil ich da tatsächlich was Neues lerne! Das rettet den Content-Wert. Die Standard-Call-to-Action am Ende überhöre ich eh.*
+
+---
+
+### 3. Wahrscheinliche Abbruchstelle: Sekunde 5–7 (in Satz 2)
+**Warum:** Satz 2 tritt komplett auf der Stelle. Du erzählst mir langatmig von Keller und Dachboden und wiederholst die Regel („nur ein einziges Mal“) wortgleich. Mein Gehirn meldet: *„Langweilig, kenne ich schon, Zeitverschwendung“* – und der Daumen wischt weiter.
+
+---
+
+### 4. Drei bessere Hooks (max. 10–12 Wörter, fordernd & direkt)
+
+1. **Drei Schalter, eine Lampe: Findest du die Lösung mit einem Versuch?** *(10 Wörter)*
+2. **Nur Genies lösen diesen Klassiker beim ersten Versuch: Welcher Schalter brennt?** *(10 Wörter)*
+3. **Drei Schalter, aber nur ein Versuch: Welcher schaltet das Licht an?** *(10 Wörter)*
+
+---
+
+### 5. Die 3 wichtigsten Änderungen
+
+1. **Satz 2 komplett streichen / ins Bild verlagern:** Verschwende keine 8 Sekunden für die Story (Keller/Dachboden). Sag in Sekunde 0 die Hook, zeig Keller/Dachboden als Icon und starte direkt bei Sekunde 4 mit der Zeitansage („Du hast 5 Sekunden“).
+2. **Lösungsweg massiv komprimieren (Satz 6–8):** Die Erklärung dauert von Sekunde 25 bis 43 (18 Sekunden!). Das ist viel zu lang für einen simplen Trick. Mach daraus 2 kurze Sätze: *„Einen Schalter anmachen, warm werden lassen, ausschalten, zweiten an. Dann hochgehen.“*
+3. **Den LED-Twist nach vorne holen:** Dass moderne LEDs das Rätsel ruinieren, ist der einzig frische Aspekt für Leute unter 30. Baue das vielleicht sogar schon bei der Auflösung als schnellen Aha-Moment ein, statt es als Randnotiz ans Videoende zu klatschen.
+
+## Testzuschauer: ein 34-jähriger Handwerker (gemini-flash-latest)
+Hier ist meine ehrliche Rückmeldung aus der Frühstückspause auf der Baustelle:
+
+### 1. Hook-Note: 5 / 10
+**Warum?** 
+Das Rätsel ist ein uralter Hut, den kennt jeder Elektriker-Azubi im ersten Lehrjahr. Satz 1 klingt trocken wie ein Physik-Lehrbuch aus den 90ern. Da fehlt komplett der Biss. 
+**Würde ich nach Satz 1 bleiben?** Wahrscheinlich nicht. Nur, wenn mein Brötchen gerade zu sehr krümelt, um den Daumen zu bewegen.
+
+---
+
+### 2. Satz für Satz
+
+* **1. [0s] Drei Schalter, eine Lampe. Und du darfst nur ein einziges Mal nachsehen.**  
+  ⚠️ *Grund:* Klingt nach verstaubter Denksportaufgabe, kein Druck dahinter.
+* **2. [4s] Die Schalter sind unten im Keller. Die alte Glühbirne hängt ganz oben auf dem Dachboden. Hoch gehst du nur ein einziges Mal.**  
+  ❌ *Grund:* Hier bin ich weg. Du laberst! Du hast „ein einziges Mal“ gerade schon gesagt. Keller und Dachboden sehe ich im Video, das musst du mir nicht vorlesen.
+* **3. [12s] Welcher Schalter gehört zur Lampe? Sechs Sekunden. Schreib deinen Plan in die Kommentare.**  
+  ⚠️ *Grund:* Es ist Sekunde 12 und es ist immer noch nichts passiert. Viel zu spät für die Herausforderung.
+* **4. [16s] (DENKPAUSE 6 s – Countdown im Bild, keine Stimme)**  
+  ✅ *Grund:* Regelkonform, hält die Spannung – wenn man bis hierher durchgehalten hat.
+* **5. [19s] Zeit um. Nur an und aus schalten? Falsch. Damit unterscheidest du zwei Schalter, aber nicht drei.**  
+  ✅ *Grund:* Gut. Direkt auf die naheliegende Dummheit eingegangen, das holt mich kurz zurück.
+* **6. [25s] Richtig ist der Wärme-Trick. Schalter eins an und zehn Minuten warten. Die Birne wird heiß. Dann Schalter eins wieder aus.**  
+  ⚠️ *Grund:* Dauert zu lange. Zehn Minuten warten auf'm Bau? Komm auf den Punkt!
+* **7. [32s] Jetzt Schalter zwei an. Schalter drei bleibt aus. Und dann ab nach oben.**  
+  ⚠️ *Grund:* Schläfst du beim Reden ein? Das gehört in einen halben Satz.
+* **8. [36s] Brennt die Lampe, ist es Nummer zwei. Ist sie aus, aber warm, ist es Nummer eins. Aus und kalt: Nummer drei.**  
+  ✅ *Grund:* Knackig, logisch, sauber auf den Punkt gelöst.
+* **9. [43s] Mit einer LED klappt das übrigens nicht, die wird kaum warm. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir für das nächste Rätsel.**  
+  ⚠️ *Grund:* Der LED-Fakt ist fachlich stark! Aber der CTA danach leiert wieder so typisch Social-Media-mäßig aus.
+
+---
+
+### 3. Wahrscheinliche Abbruchstelle: ca. Sekunde 5–6
+Mitten in Satz 2. Du wiederholst dich („nur ein einziges Mal“) und erklärst Details (Keller, Dachboden), die jede Grafik in einer halben Sekunde ohne Worte zeigt. Wenn ich nach 5 Sekunden merke, dass der Typ nicht zur Sache kommt, wischt mein Daumen gnadenlos weiter.
+
+---
+
+### 4. Drei bessere Hooks (je max. 12 Wörter)
+
+1. **Drei Schalter, eine Lampe: Welcher passt? Du hast 5 Sekunden!** *(10 Wörter)*
+2. **Nur einmal nachsehen: Welcher Schalter macht Licht? 90 % scheitern daran!** *(11 Wörter)*
+3. **Drei Schalter, oben brennt Licht. Welcher war’s? Knack das Rätsel!** *(10 Wörter)*
+
+---
+
+### 5. Die 3 wichtigsten Änderungen
+
+1. **Satz 2 komplett streichen (Zeit halbieren):**  
+   Schmeiß das Gelaber über Keller und Dachboden raus. Blende einfach kurz „Keller“ und „Dachboden“ als Text/Grafik ein. Die Denkpause muss spätestens bei **Sekunde 5 oder 6** starten, nicht erst bei Sekunde 16!
+2. **Lösung von 15 Sekunden auf 6 Sekunden eindampfen:**  
+   Zieh Satz 6, 7 und 8 zusammen: *„Richtig: Nummer eins anwärmen, Nummer zwei anlassen. Brennt sie: zwei. Warm: eins. Kalt: drei.“* Zack, zack, fertig. Niemand will eine Schritt-für-Schritt-Gebrauchsanweisung hören.
+3. **Den LED-Satz als Pointe nutzen, nicht als Nachgedanke:**  
+   Dass das mit LED nicht geht, ist der beste Praxistipp im ganzen Video. Mach daraus die Abschlussfrage für den Loop: *„Geht aber nur bei alten Birnen – warum wohl? Schreib’s rein und folg für mehr.“*
+
+**Ergebnis:** 0 rot, 2 gelb → ✅ bereit für die Stimme
