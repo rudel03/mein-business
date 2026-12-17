@@ -2,6 +2,17 @@
 
 Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + Kontaktbögen). Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache, Untertitel, Tempo, Ton übernehmen – **nie** Inhalte, Texte, Figuren, Logos, Musik oder Stimme der Vorlage kopieren.
 
+## ⭐ MOTIVATION 2.0 (seit 17.12.2026, gilt vor allen älteren Regeln unten)
+Inhaber zu m006: „Die Bühne ist immer gleich … es soll dynamisch sein, Szenenwechsel, spektakulär … die Hook soll richtig krass sein … zu wissenschaftlich … du musst motivieren, mit den Gefühlen spielen.“ Erstes Video: **m007 „Sie wartet“**.
+- **Hook (≤ 12 Wörter):** Rätsel oder Ertappt-Moment, der eine offene Frage im Kopf lässt („Du scrollst gerade vor etwas weg. Und du weißt genau, wovor.“). Keine Studie, keine Definition, kein „Forscher sagen“. Vor dem Vertonen 6–8 Hook-Kandidaten von einer Gemini-Gruppe (10 Zuschauer 16–30) werten lassen (Neugier, Bleiben, Cringe).
+- **Gefühlsbogen statt Vortrag:** Ertappt (konkrete Alltagsszene: 23 Uhr, Daumen glüht) → Fallhöhe (was es kostet) → Wende „Aber hör mir jetzt zu“ → Umdeutung → **ein** kleiner Befehl (Schuhe an, Laptop auf) → Trost („Gestern verkackt? Egal.“) → Gänsehaut-Satz ≤ 6 Wörter → Speichern + Kommentar.
+- **Wissenschaft höchstens ein Halbsatz**, nie als Lektion. Keine Zahlenbehauptung ohne Quelle (UWG).
+- **Bild: jede Einstellung eine eigene Welt** (eigener Himmel, eigenes Licht, Wetter, Ort), Wechsel alle 1,2–4 s, **harte Schnitte** mit Zoom-Kick + Wisch (`fx.noCut: false`), Kamera immer in Bewegung (Kran, Crash-Zoom, Flug, Orbit). Metaphern groß machen: Monolithen im Blitz, Tunnel aus Handys, NIE schlägt ein, riesiger Schatten, Felswand im Sturm, Wolkendurchbruch, Lichtbrücke zur goldenen Version.
+- **Baukasten:** `engine/scenes/welten.js` (Hintergründe, Blitz-Fläche, Regen/Wind/Speed-Linien, Sterne, Wolken, Sonne, Handy mit Feed, Couch, Akku, Laptop, Kalender, Stadt, Lichtkegel, Posen liegen/sitzen/knien/klettern/rennen, Gold-Figur). Pro Video eigene Welten-Folge, Welten nicht 1:1 im nächsten Video wiederholen.
+- **Stimme:** Sloane, Tags nach Gefühl je Satz ([whispers] Hook, [sad, quiet] Tiefpunkt, [confident, commanding] Wende, [intense, shouting] Gänsehaut-Satz). Tempo so wählen, dass 60–72 s herauskommen (m007: 1.08).
+- **Untertitel-Zone** (obere 40 %) frei halten, Beschriftungen in der Bildmitte/unten.
+- **Sound:** Boom auf die Wende und auf den Gänsehaut-Satz (eigener Beat dafür), Whoosh an jedem Schnitt.
+
 ## Referenzen
 | Nr | Datei/Kanal der Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
