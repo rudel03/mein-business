@@ -7,8 +7,7 @@ Video: `ausgabe/m006-aufschieben.mp4`
 - ✅ Länge 63.2 s (Soll 60–75 s)
 
 ## 2. Rechtschreibung + Grammatik (gemini-flash-lite-latest)
-* Sprechtext, Satz 4 – verziehen hat → verzeihen hat (oder vergeben hat) – Falsches Verb genutzt („verziehen“ bedeutet Grimassen schneiden oder wegziehen, gemeint ist „verzeihen“).
-* Untertitel – VERZIEHEN HAT → VERZEIHEN HAT – Entsprechend dem Fehler im Sprechtext.
+* Satz 4 (Sprechtext) / Textstelle 4 (Untertitel) – verziehen → verzeihen → Falsches Verb genutzt („verziehen“ bedeutet weglaufen oder das Gesicht verziehen, gemeint ist aber „verzeihen“).
 
 ## 3. Sprache (Whisper, Übereinstimmung 94%)
 -  12.5 s – soll „es“ · gehört „das“
@@ -27,9 +26,9 @@ Unsichere Wörter (Akzent/Betonung prüfen):  25.5 s „erste“ (0.35),  28.7 s
 `skripte/m006-aufschieben/qa_kontaktbogen.jpg` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?
 
 ## 6. Animation + Logik (gemini-flash-lite-latest)
-Gerne! Als Qualitätsprüfer habe ich mir das Video genau angesehen. Hier ist die Liste der gefundenen Fehler:
+Hier ist die Liste der gefundenen Animations- und Logikfehler:
 
-* 00:20 – Die Zahl „119“ über dem Diagramm springt kurz zu „116“, bevor sie wieder korrekt wird – *Zahlen-Glitch im Overlay beheben.*
-* 00:43 – Die gelben Schuhe poppen abrupt an den Charakter (keine Animation) – *Einblend-Animation für die Schuhe hinzufügen.*
+* 00:23 – Figur wechselt plötzlich Aussehen (von weißer Figur im Anzug zu Person in Winterjacke und Mütze) – Kontinuität sicherstellen oder Figur beibehalten.
+* 00:46 – Charakter springt unphysikalisch auf die Box/Sitzgelegenheit und steht abrupt in der Luft – Sprunganimation glätten und korrekte Kollisionen einstellen.
 
-KEINE WEITEREN FEHLER.
+KEINE FEHLER bei den übrigen Szenen.
