@@ -2,8 +2,8 @@
  "scene": "r01_pizza",
  "kanal": "raetsel",
  "voice": {
-  "tempo": 1.12,
-  "tight": true
+  "tempo": 1.0,
+  "tight": false
  },
  "beats": [
   {
@@ -12,20 +12,20 @@
     "bon"
    ],
    "audio": "audio/01.mp3",
-   "text": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen 11 Euro.",
-   "say": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen elf Euro."
+   "text": "Die meisten rechnen hier falsch. Du bestellst Pizza und Cola. Zusammen kostet das genau elf Euro.",
+   "say": "Die meisten rechnen hier falsch. Du bestellst Pizza und Cola. Zusammen kostet das genau elf Euro."
   },
   {
    "shot": "mehr",
    "audio": "audio/02.mp3",
-   "text": "Die Pizza kostet 10 Euro mehr als die Cola. Was kostet die Cola?",
-   "say": "Die Pizza kostet zehn Euro mehr als die Cola. Was kostet die Cola?"
+   "text": "Die Pizza kostet zehn Euro mehr als die Cola. Kein Trick, kein Trinkgeld. Was kostet die Cola?",
+   "say": "Die Pizza kostet zehn Euro mehr als die Cola. Kein Trick, kein Trinkgeld. Was kostet die Cola?"
   },
   {
    "shot": "zeit",
    "audio": "audio/03.mp3",
-   "text": "Fünf Sekunden. Deine Antwort in die Kommentare.",
-   "say": "Fünf Sekunden. Deine Antwort in die Kommentare."
+   "text": "Fünf Sekunden. Nicht weiterscrollen, erst nachdenken. Schreib deine Antwort in die Kommentare.",
+   "say": "Fünf Sekunden. Nicht weiterscrollen, erst nachdenken. Schreib deine Antwort in die Kommentare."
   },
   {
    "shot": "denk",
@@ -36,14 +36,14 @@
   {
    "shot": "einEuro",
    "audio": "audio/04.mp3",
-   "text": "Zeit um. Dein Kopf sagt sofort: 1 Euro.",
-   "say": "Zeit um. Dein Kopf sagt sofort: ein Euro."
+   "text": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das. Aber rechne mal ganz in Ruhe nach.",
+   "say": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das. Aber rechne mal ganz in Ruhe nach."
   },
   {
    "shot": "zwoelf",
    "audio": "audio/05.mp3",
-   "text": "Dann kostet die Pizza aber 11. Zusammen 12. Falsch.",
-   "say": "Dann kostet die Pizza aber elf. Zusammen zwölf. Falsch."
+   "text": "Cola ein Euro, dann kostet die Pizza elf. Zusammen sind das zwölf Euro. Ein Euro zu viel. Falsch.",
+   "say": "Cola ein Euro, dann kostet die Pizza elf. Zusammen sind das zwölf Euro. Ein Euro zu viel. Falsch."
   },
   {
    "shot": [
@@ -51,8 +51,8 @@
     "probe"
    ],
    "audio": "audio/06.mp3",
-   "text": "Richtig sind 50 Cent. Pizza 10,50, Cola 50 Cent. Genau 11 Euro.",
-   "say": "Richtig sind fünfzig Cent. Pizza zehn fünfzig, Cola fünfzig Cent. Genau elf Euro."
+   "text": "Dein Kopf nimmt die Abkürzung: elf minus zehn. Richtig sind fünfzig Cent. Die Pizza kostet zehn Euro fünfzig. Zusammen genau elf Euro.",
+   "say": "Dein Kopf nimmt die Abkürzung: elf minus zehn. Richtig sind fünfzig Cent. Die Pizza kostet zehn Euro fünfzig. Zusammen genau elf Euro."
   },
   {
    "shot": [
@@ -60,8 +60,8 @@
     "loop"
    ],
    "audio": "audio/07.mp3",
-   "text": "Hattest du's sofort? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel.",
-   "say": "Hattest du's sofort? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel."
+   "text": "Hattest du's sofort, oder bist du auch reingefallen? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel.",
+   "say": "Hattest du's sofort, oder bist du auch reingefallen? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel."
   }
  ],
  "highlight": [

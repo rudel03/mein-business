@@ -1,7 +1,7 @@
 {
  "id": "raetsel",
  "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
- "status": "Probevideos R01–R03 fertig (17.12.2026), warten auf Freigabe",
+ "status": "R01–R03 werden mit Sterling neu vertont und auf ≥ 61 s verlängert (17.12.2026); Max vom Inhaber abgelehnt ('Stimme katastrophal')",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
  "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
  "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
@@ -15,8 +15,8 @@
   "Kommentar-Frage + Folgen, letztes Bild = erstes Bild (Loop)"
  ],
  "laenge_s": [
-  30,
-  55
+  61,
+  75
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
@@ -36,10 +36,11 @@
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "Max",
-  "voice_id": "6b528d43-c056-4a2f-9d82-1591a7ba13b0",
-  "tempo": 1.12,
-  "tight": true
+  "name": "Sterling",
+  "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
+  "tempo": 1.0,
+  "tight": false,
+  "einstellung": "tempo 1.0, tight false (natürliches Tempo, wie in der Hörprobe vom Inhaber gewählt, 17.12.2026)"
  },
  "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
  "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",

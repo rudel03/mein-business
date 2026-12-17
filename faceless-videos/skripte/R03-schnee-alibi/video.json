@@ -2,8 +2,8 @@
  "scene": "r03_alibi",
  "kanal": "raetsel",
  "voice": {
-  "tempo": 1.12,
-  "tight": true
+  "tempo": 1.0,
+  "tight": false
  },
  "beats": [
   {
@@ -18,8 +18,8 @@
   {
    "shot": "schnee",
    "audio": "audio/02.mp3",
-   "text": "Der Hinweis: Bis 22 Uhr hat es geschneit.",
-   "say": "Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit."
+   "text": "Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit. Danach war die Nacht klar und eiskalt.",
+   "say": "Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit. Danach war die Nacht klar und eiskalt."
   },
   {
    "shot": "anna",
