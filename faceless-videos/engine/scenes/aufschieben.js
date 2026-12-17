@@ -73,21 +73,21 @@ export const shots = {
       c.e1 = labelCard('PRÜFUNG 1', { th: 0.14, h: 0.42 }); c.e1.position.set(-0.6, -1.8, 0.5); s.add(c.e1); c.e2 = labelCard('PRÜFUNG 2', { th: 0.14, h: 0.42 }); c.e2.position.set(0.6, -1.8, 0.5); s.add(c.e2); },
     update(t, d, camera, c) { c.st.tick(t); const tN = A(c, ['119'], 0.6), tSt = A(c, ['studierende'], tN + 0.6), tZ = A(c, ['zwei'], tSt + 0.5), tPr = A(c, ['prüfungen', 'prufungen'], tZ + 0.3);
       const n = Math.round(119 * ease(c01((t - tN + 0.1) / Math.max(0.5, tSt - tN + 0.5)))); c.dots.forEach((m, i) => (m.visible = i < n));
-      P(c.h, t, tN); c.h.userData.set(n); P(c.e1, t, tZ); P(c.e2, t, tPr);
+      P(c.h, t, 0.05); c.h.userData.set(n); c.dots.forEach((m, i) => { if (i < 14 && t > 0.05) m.visible = true; }); P(c.e1, t, tZ); P(c.e2, t, tPr);
       c.st.aim(0); stdCam(camera, t, d, -0.55); },
   },
   // 4b „Wer sich verziehen hat, dass er für die erste aufgeschoben hat, hat für die zweite weniger aufgeschoben.“
   a_verzeih: {
-    setup(s, c) { c.st = stage(s); c.p = fig(WHITE, 'student'); c.p.position.set(-1.05, FY, 0.1); c.p.userData.fig.rotation.y = 0.4; s.add(c.p);
-      c.halo = ring(0.32, YEL, 0.03); c.halo.rotation.x = -Math.PI / 2; s.add(c.halo); c.vt = title('VERZIEHEN', 0.11, YEL); c.vt.position.set(-1.05, -0.3, 0.4); s.add(c.vt);
+    setup(s, c) { c.st = stage(s); c.p = fig(WHITE, 'student'); c.p.position.set(-0.8, FY, 0.1); c.p.userData.fig.rotation.y = 0.4; s.add(c.p);
+      c.halo = ring(0.32, YEL, 0.03); c.halo.rotation.x = -Math.PI / 2; s.add(c.halo); c.vt = title('VERZIEHEN', 0.11, YEL); c.vt.position.set(-0.8, -0.3, 0.4); s.add(c.vt);
       const col = (x, color) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.6, 1, 0.45), new THREE.MeshStandardMaterial({ color, roughness: 0.45, emissive: color, emissiveIntensity: color === YEL ? 0.25 : 0 })); m.castShadow = true; m.position.set(x, FY, 0); s.add(m); return m; };
-      c.a = col(0.2, 0x8a8a92); c.b = col(1.0, YEL); c.ta = title('PRÜFUNG 1', 0.09, GREY); s.add(c.ta); c.tb = title('PRÜFUNG 2', 0.09, YEL); s.add(c.tb);
+      c.a = col(0.3, 0x8a8a92); c.b = col(1.05, YEL); c.ta = title('PRÜFUNG 1', 0.09, GREY); s.add(c.ta); c.tb = title('PRÜFUNG 2', 0.09, YEL); s.add(c.tb);
       c.aft = title('AUFGESCHOBEN', 0.12, WHITE); c.aft.position.set(0.6, 0.8, 0.4); s.add(c.aft); },
     update(t, d, camera, c) { c.st.tick(t); const tV = A(c, ['verziehen'], 0.5), tE = A(c, ['erste'], tV + 0.8), tAu = A(c, ['aufgeschoben'], tE + 0.4), tZw = A(c, ['zweite'], tAu + 0.6), tW = A(c, ['weniger'], d - 1.0);
-      P(c.p, t, 0.0); reset(c.p); idle(c.p, t); P(c.halo, t, tV, 6); c.halo.position.set(-1.05, FY + 0.02, 0.1); P(c.vt, t, tV); if (t > tV) c.p.userData.aL.rotation.z = -0.1, c.p.userData.aR.rotation.z = lerp(0.1, 0.5, out3((t - tV) * 3));
+      P(c.p, t, 0.0); reset(c.p); idle(c.p, t); P(c.halo, t, tV, 6); c.halo.position.set(-0.8, FY + 0.02, 0.1); P(c.vt, t, tV); if (t > tV) c.p.userData.aL.rotation.z = -0.1, c.p.userData.aR.rotation.z = lerp(0.1, 0.5, out3((t - tV) * 3));
       const ha = 1.6 * out3((t - tE) * 2.5), hb = t < tZw ? 0 : 1.6 * out3((t - tZw) * 3) - 0.85 * out3((t - tW) * 2.5);
       c.a.visible = t > tE; c.b.visible = t > tZw; c.a.scale.y = Math.max(0.001, ha); c.a.position.y = FY + ha / 2; c.b.scale.y = Math.max(0.001, hb); c.b.position.y = FY + hb / 2;
-      P(c.ta, t, tE); c.ta.position.set(0.2, FY + ha + 0.2, 0.3); P(c.tb, t, tZw); c.tb.position.set(1.0, FY + Math.max(0, hb) + 0.2, 0.3); P(c.aft, t, tAu);
+      P(c.ta, t, tE); c.ta.position.set(0.3, FY + ha + 0.2, 0.3); P(c.tb, t, tZw); c.tb.position.set(1.05, FY + Math.max(0, hb) + 0.2, 0.3); P(c.aft, t, tAu);
       if (t > tW) cheer(c.p, c01((t - tW) * 4) * 0.6, t);
       c.st.aim(0); stdCam(camera, t, d, -0.5); },
   },
