@@ -1,6 +1,6 @@
 {
  "id": "motivation",
- "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
+ "name": "Rise Again Club (@riseagainclub, Inhaber 17.12.2026; Slogan „Fall. Rise. Repeat.“)",
  "status": "17.12.2026: Kanal auf ENGLISCH umgestellt (me007/me008 = Neufassungen von m007/m008). Motivation 2.0 – Regeln stil.md oben",
  "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
  "zielgruppe": "16–35, englischsprachig (US/UK); Schüler/Studenten/Gym/Selbstständige; abends + früh morgens",
@@ -64,5 +64,6 @@
  "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
  "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md.",
  "referenz": "m007 „Sie wartet“ (freigegeben 17.12.2026: „das ist perfekt“)",
- "sprache": "en (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch“; video.json \"lang\": \"en\")"
+ "sprache": "en (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch“; video.json \"lang\": \"en\")",
+ "musik_youtube": "„Dreamer“ – Kevin MacLeod (incompetech.com), CC BY 4.0, −31 LUFS + Ducking unter der Stimme; Namensnennung in jeder Beschreibung. TikTok/IG: Fassung ohne Musik, Sound in der App."
 }

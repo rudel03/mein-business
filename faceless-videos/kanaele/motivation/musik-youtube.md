@@ -14,4 +14,4 @@ Download (mp3s nicht im Repo, Ordner `musik_dl/` ist in .gitignore):
 4. Dreamy Flashback – verträumt, nostalgisch (am nächsten an TV Girl)
 Weitere geladene Kandidaten: Meditation Impromptu 02, Heartbreaking (viele Pausen), Touching Moments Two – Higher, At Rest, Bittersweet, Peaceful Desolation, Frost Waltz.
 
-Entscheidung Inhaber: offen.
+**Entscheidung Inhaber 17.12.2026: Nr. 2 „Dreamer“** („benutz 2 einfach“). YouTube-Fassung: `ausgabe/<nr>-youtube.mp4` = fertiges Video + Dreamer (loudnorm −31 LUFS, Ein-/Ausblenden, sidechaincompress unter der Stimme, gesamt −14 LUFS; ffmpeg-Befehl im Sitzungsverlauf, gleich wie Hörprobe). Beschreibung: `Music: "Dreamer" – Kevin MacLeod (incompetech.com), licensed under CC BY 4.0`.
