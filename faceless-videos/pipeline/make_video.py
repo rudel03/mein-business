@@ -139,7 +139,10 @@ def main(cfg_path):
                             "-ar", "44100", wav], check=True)
             d = cuts[i] - cuts[i - 1]
             idx = [j for j, o in enumerate(owner) if o == i - 1]
-            beats.append({**b, "wav": wav, "start": t, "dur": d, "wt": [times[j][0] for j in idx]})
+            # Wortzeiten pro Zeile neu erkennen (genauer als im langen Gesamtstück, wo Whisper Wörter verlieren kann; m006 17.12.2026)
+            loc = word_times(wm0, wav, b["text"])
+            wt = [cuts[i - 1] + s0 for s0, _ in loc] if len(loc) == len(idx) else [times[j][0] for j in idx]
+            beats.append({**b, "wav": wav, "start": t, "dur": d, "wt": wt})
             t += d
     else:
         for i, b in enumerate(cfg["beats"], 1):

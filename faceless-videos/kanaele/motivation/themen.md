@@ -13,3 +13,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - ☐ Ablehnung: wie oft berühmte Bücher abgelehnt wurden (belegen)
 - ☐ Neuanfang mit 30/40/50 – wahre Beispiele
 - Scheiß auf Montag (Aufschieben, „ab Montag“) ✅ m002 (16.12.2026)
+- Aufschieben = Gefühlsproblem (Selbstvergebung, 2-Minuten-Start) ✅ m006 (17.12.2026)

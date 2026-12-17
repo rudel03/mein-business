@@ -1,0 +1,116 @@
+{
+ "scene": "aufschieben",
+ "kanal": "motivation",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.22,
+  "tight": 0.18
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield) mit Regie-Tags in EINEM Auftrag, Pipeline-Tempo 1.22, Pausen 0,18 s (Rezept m003–m005). Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": "a_hook",
+   "text": "Aufschieben ist kein Zeitproblem. Es ist ein Gefühlsproblem."
+  },
+  {
+   "shot": "a_mood",
+   "text": "Forscher erklären es so: Du schiebst auf, um ein mieses Gefühl loszuwerden. Langeweile. Angst. Überforderung. Fünf Minuten am Handy, und es geht dir besser."
+  },
+  {
+   "shot": "a_danach",
+   "text": "Und danach? Schlechter als vorher. Die Aufgabe ist immer noch da. Nur größer. Und das Gefühl auch."
+  },
+  {
+   "shot": [
+    "a_119",
+    "a_verzeih"
+   ],
+   "text": "Forscher haben 119 Studierende vor zwei Prüfungen begleitet. Wer sich verziehen hat, dass er für die erste aufgeschoben hat, hat für die zweite weniger aufgeschoben.",
+   "cut_at": [
+    "Wer"
+   ]
+  },
+  {
+   "shot": "a_selbsthass",
+   "text": "Selbsthass macht es nicht besser. Er macht es schlimmer. Also: drei Regeln."
+  },
+  {
+   "shot": "a_r1",
+   "text": "1: Verzeih dir das letzte Mal. Sag dir: Okay, war Mist. Heute fang ich neu an."
+  },
+  {
+   "shot": "a_r2",
+   "text": "2: Nur der erste Schritt. Laptop aufklappen. Schuhe anziehen. Zwei Minuten. Anfangen ist der schwerste Teil."
+  },
+  {
+   "shot": "a_r3",
+   "text": "3: Die Belohnung kommt danach, nicht davor. Erst die Mail, dann die Serie."
+  },
+  {
+   "shot": "a_merksatz",
+   "text": "Du musst keine Lust haben, um anzufangen. Die Lust kommt beim Machen."
+  },
+  {
+   "shot": [
+    "a_save",
+    "a_comment"
+   ],
+   "text": "Speicher dir das für den nächsten Moment, in dem du's wieder wegschiebst. Und schreib in die Kommentare: Was schiebst du gerade vor dir her?",
+   "cut_at": [
+    "Und"
+   ]
+  }
+ ],
+ "highlight": [
+  "Gefühlsproblem",
+  "besser",
+  "verziehen",
+  "weniger",
+  "Regeln",
+  "Verzeih",
+  "neu",
+  "Schritt",
+  "Zwei",
+  "Minuten",
+  "Anfangen",
+  "danach",
+  "Belohnung",
+  "Machen",
+  "Speicher",
+  "Kommentare",
+  "her"
+ ],
+ "highlight_red": [
+  "Zeitproblem",
+  "mieses",
+  "Angst",
+  "Schlechter",
+  "größer",
+  "Selbsthass",
+  "schlimmer",
+  "Mist",
+  "davor"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m006-aufschieben.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   8
+  ],
+  "db": {
+   "whoosh": -21
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

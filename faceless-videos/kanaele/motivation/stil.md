@@ -65,7 +65,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
   - `color` – einfarbiges Studio mit blassen Ringen an der Rückwand; Farbe wählbar, z. B. `setLook('color', { color: 0x0f3d44, ring: 0x2c6a72 })` (Petrol) oder `{ color: 0x3a1420, ring: 0x6a2c3c }` (Weinrot)
   - Vorschau aller Looks: `kanaele/motivation/buehnen-looks.jpg` (Testszene `engine/scenes/_buehnen_test.js`, Name `look__einstellung`).
   - Neue Looks gern ergänzen (z. B. Dach bei Nacht, Nebel-Wald, Kreidetafel), immer mit dunklem/ruhigem Hintergrund hinter den Anzeigen, damit Text lesbar bleibt.
-  - Reihenfolge bisher: m003 spot · m004 spot · m005 spot → **nächstes Video nicht spot**.
+  - Reihenfolge bisher: m003 spot · m004 spot · m005 spot · m006 window → **nächstes Video nicht window** (z. B. dusk oder color).
 
 - **🧸 Figuren abwechseln (Inhaber 17.12.2026: „versuch die figürchen auch bisschen zu ändern manchmal“):** Rig und Posen bleiben gleich (alle Posen funktionieren mit jeder Figur), nur der Körper wechselt. In der Szene oben `setFigure('…')` aus `spielstand.js`, frei kombinierbar mit jeder Bühne:
   - `bean` – weiche weiße Bohne (m003–m005)
@@ -76,7 +76,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
   - Graue/dunkle Figuren (Gegenbeispiel, „letzte Woche“) bleiben grau, egal welcher Stil.
   - Vorschau: `kanaele/motivation/figuren-varianten.jpg` (Testszene `_buehnen_test.js`, Name `look~figur__einstellung`).
   - Faustregel: Bühne **und** Figur nie beide gleich wie im Video davor; Figur mindestens jedes 2. Video wechseln.
-  - Reihenfolge bisher: m003 bean · m004 bean · m005 bean → **nächstes Video `person`** (Typ zum Thema).
+  - Reihenfolge bisher: m003 bean · m004 bean · m005 bean · m006 person/buero (+ student) → nächstes Video anderer Typ (z. B. sport/laeufer) oder andere Farben.
 
 - Weiche, gesichtslose, matt-weiße 3D-Figuren (Spielzeug-Look) statt Strichmännchen; Requisiten genauso schlicht.
 - Monochrom, Stimmung nur über Licht: Spotlight von oben, Rest dunkel, spiegelnder Boden, schwebender Staub, Vignette.
