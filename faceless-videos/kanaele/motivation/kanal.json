@@ -62,5 +62,6 @@
   "optional": "Teilen-Aufruf mit konkretem Empfänger nur, wenn er natürlich passt; nicht mehr als 2 Aufforderungen am Ende."
  },
  "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
- "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md."
+ "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md.",
+ "referenz": "m007 „Sie wartet“ (freigegeben 17.12.2026: „das ist perfekt“)"
 }
