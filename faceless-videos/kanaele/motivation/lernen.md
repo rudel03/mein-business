@@ -77,3 +77,12 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - ⚠️ vermeiden: Zu lange Einzelsätze (Schnittmenge fast 30 Wörter pro Satz verlangt extrem hohe Konzentration).
 - ⚠️ vermeiden: Monotone Sprachmelodie ohne Dynamiksprünge in der Audio-Spur.
 - ⚠️ vermeiden: Komplettes Fehlen eines CTAs oder interaktiven Elements am Ende.
+
+### Aus Referenz `kanaele/motivation/referenzen/09` (2026-12-17)
+- Komplexe psychologische Prinzipien durch klare Zwei-Wege-Vergleiche (Person A vs. Person B) greifbar machen
+- Hochwertige, minimalistische Schwarz-Weiß-Animationen zur visuellen Untermauerung jeder Aussage nutzen
+- Starke Kontraste und harte Realitätschecks ('Uncomfortable truth') als Hook einsetzen
+- Visuelle Zähler und Zeitleisten verwenden, um Zeitverläufe und Durststrecken fühlbar zu machen
+- ⚠️ vermeiden: Zu schnelle Schnitte ohne inhaltliche Progression
+- ⚠️ vermeiden: Platitüden ohne psychologische Tiefe oder greifbare Beispiele (wie Code schreiben oder Videos machen)
+- ⚠️ vermeiden: Ungefilterte Positivität – stattdessen ehrliche Härte ('the first years usually pay nothing') zeigen
