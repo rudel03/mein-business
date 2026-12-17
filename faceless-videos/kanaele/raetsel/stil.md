@@ -20,3 +20,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 
 ## Umsetzung in unserer Engine
 (welche Einstellungen in kanal.json / make_video.py / index.html dafür gesetzt werden)
+
+
+## Referenz 01 (18.12.2026) – Stil vom Inhaber freigegeben („gefällt mir“)
+Sticker-Strichmännchen mit weißer Kontur in einfachen 3D-Räumen, Kamera nie still (Push-In, Wischer, Iris-Blende, ≤ 2 s pro Einstellung), Lösung wird live mit Marker/Rotstift/Kreide gezeichnet, trockene junge Stimme, leiser Lo-Fi-Puls, Stift-/Whoosh-Geräusche. Siehe `referenzen/01/ZUSAMMENFASSUNG.md`. **Gilt als Grundstil für alle Rätsel-Videos.**
