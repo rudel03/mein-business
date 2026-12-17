@@ -1,0 +1,143 @@
+{
+ "scene": "abschleppdienst",
+ "kanal": "geschaeftsmodelle",
+ "voice": {
+  "tempo": 1.15,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "schein"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Dein Auto wird ganz legal entführt. Und das Lösegeld: fast 600 Euro. Kein verfickter Witz."
+  },
+  {
+   "shot": "name",
+   "audio": "audio/02.mp3",
+   "text": "Dieser Typ schleppt Falschparker von Privatparkplätzen ab. Und du zahlst sein scheiß Taxi zum Abschlepphof."
+  },
+  {
+   "shot": [
+    "doener",
+    "weg"
+   ],
+   "audio": "audio/03.mp3",
+   "text": "So läuft's: Supermarkt-Parkplatz, du holst nur schnell nen Döner. Kommst zurück. Und dein scheiß Auto ist weg."
+  },
+  {
+   "shot": [
+    "haken",
+    "preis"
+   ],
+   "audio": "audio/04.mp3",
+   "text": "Fürs Abschleppen allein zahlst du oft 100 bis 150 Euro. Dazu Zuschläge für Nacht und Sonntag. Und Standgeld für jeden verfickten Tag auf dem Hof."
+  },
+  {
+   "shot": [
+    "samstag",
+    "summe"
+   ],
+   "audio": "audio/05.mp3",
+   "text": "Kopfrechnen: Sechs Autos an einem Samstag, sagen wir je 250 Euro. Macht 1.500 Euro. An einem einzigen scheiß Samstag."
+  },
+  {
+   "shot": [
+    "kosten",
+    "chef"
+   ],
+   "audio": "audio/06.mp3",
+   "text": "Klar, so ein Abschleppwagen kostet ein Vermögen. Dazu Sprit, Versicherung, der Hof. Den Rest kassiert der Chef."
+  },
+  {
+   "shot": [
+    "hof",
+    "pfand"
+   ],
+   "audio": "audio/07.mp3",
+   "text": "Und das Krasseste: Er darf deine Karre behalten, bis du zahlst. Hat der Bundesgerichtshof abgesegnet. Dein Auto ist sein verficktes Pfand."
+  },
+  {
+   "shot": "sofort",
+   "audio": "audio/08.mp3",
+   "text": "Gnadenfrist? Gibt's nicht. Parkschein abgelaufen, Haken dran, scheiß Pech gehabt."
+  },
+  {
+   "shot": "extras",
+   "audio": "audio/09.mp3",
+   "text": "Dann kommen die Aufschläge. Nachts mehr. Sonntags mehr. Und manche wollen sogar Kohle dafür, dass sie rausfinden, wem die verfickte Karre gehört."
+  },
+  {
+   "shot": "tipp",
+   "audio": "audio/10.mp3",
+   "text": "Wichtig für dich: Zahlen musst du nur, was ortsüblich ist. Also Schild und Rechnung fotografieren. Und nicht jeden scheiß Posten schlucken."
+  },
+  {
+   "shot": [
+    "voll",
+    "selbst"
+   ],
+   "audio": "audio/11.mp3",
+   "text": "Irgendwann ist sein Hof so verfickt voll, dass er seinen eigenen Abschleppwagen falsch parken muss."
+  },
+  {
+   "shot": "rechnung",
+   "audio": "audio/12.mp3",
+   "text": "Also schleppt er sich selbst ab. Und schickt sich ne Rechnung. Fast 600 Euro, Kumpel."
+  }
+ ],
+ "highlight": [
+  "verfickt",
+  "verfickte",
+  "verfickten",
+  "verficktes",
+  "verfickter",
+  "verfickter",
+  "scheiß",
+  "Scheiß",
+  "geil",
+  "sauteuer",
+  "Kohle",
+  "extra",
+  "Euro",
+  "Chef",
+  "600",
+  "250",
+  "1.500",
+  "Bundesgerichtshof",
+  "Pfand",
+  "ortsüblich",
+  "Kumpel",
+  "Parkschein",
+  "Abschlepphof",
+  "Lösegeld",
+  "Pech"
+ ],
+ "out": "../../ausgabe/021-abschleppdienst-yt.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "kaching": "sound/kaching.mp3",
+  "boom": "sound/boom.mp3",
+  "music": "../../kanaele/geschaeftsmodelle/musik/hot-swing.mp3",
+  "ambience": "sound/atmo.mp3",
+  "ambience_start": 5,
+  "db": {
+   "music": -5
+  },
+  "duck_ratio": 2
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+  "music": "\"Hot Swing\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "ambience": "epidemic_sound:d2813161-8f9f-40ca-9118-e2b5b9a53dc1"
+ },
+ "db": {
+  "whoosh": -17
+ }
+}

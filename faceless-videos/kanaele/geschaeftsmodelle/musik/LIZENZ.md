@@ -22,7 +22,13 @@ v3-Titel (15.12. spät, Inhaber: „die hörprobe ist gut“; Ersatz für den Wu
 Hinweis: Bekannte Trend-Songs (TikTok-Charts, Phonk-Hits) sind geschützt → nicht fest ins Video (Inhaber-Entscheidung 15.12.2026: nur freie Kult-Beats).
 Soundeffekte (Whoosh, Pop, Kasse, Boom, Atmo): Epidemic Sound über Higgsfield, Lizenz pro Video (je Video neu herunterladen, Dateien nicht committen; IDs in `video.json` → `sound_ids`).
 
-## Feste Rotation Business Bruder (Inhaber 16.12.2026: „ja top benutz solche sounds“)
+## ⭐ Seit 17.12.2026: YouTube immer „Hot Swing“ (Inhaber: „für YouTube nutze das letzte Lied, bei TikTok und Insta weg lassen“)
+- **YouTube:** jedes Video mit `hot-swing.mp3` („Hot Swing“, Kevin MacLeod), Pegel `"sound": {"db": {"music": -5}, "duck_ratio": 2}`. Datei `video_yt.json` → `ausgabe/<nr>-<thema>-yt.mp4`. Beschreibung: `Musik: „Hot Swing“ – Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/`
+- **TikTok + Instagram:** immer die Fassung **ohne Musik** (`video_ohne_musik.json`), keine Musik-Zeile im Text. Songs fügt der Inhaber in der App hinzu.
+- Neu laden: `curl -o hot-swing.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hot%20Swing.mp3"`
+- Die Rotation unten gilt damit vorerst nicht mehr (nur noch Archiv / falls der Inhaber Abwechslung will).
+
+## Feste Rotation Business Bruder (ARCHIV) (Inhaber 16.12.2026: „ja top benutz solche sounds“)
 Jedes neue Video bekommt ein Lied aus dieser Liste, **nicht dasselbe wie in den letzten 4 Videos**. Stil: Cartoon-Comedy, verschmitzt, Fagott/Pizzicato/Polka/Funk.
 
 | Datei | Titel | zuletzt genutzt |

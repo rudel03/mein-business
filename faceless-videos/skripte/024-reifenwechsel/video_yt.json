@@ -1,0 +1,138 @@
+{
+ "scene": "reifenwechsel",
+ "kanal": "geschaeftsmodelle",
+ "voice": {
+  "tempo": 1.15,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "raeder"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Dieser Typ hält deine Reifen als Geisel. Und du zahlst ihm jedes Jahr Miete dafür."
+  },
+  {
+   "shot": "name",
+   "audio": "audio/02.mp3",
+   "text": "Reifenwechsel-Werkstatt. Von O bis O, also Oktober bis Ostern. Und jedes verfickte Mal klingelt seine Kasse."
+  },
+  {
+   "shot": [
+    "schnee",
+    "schlange"
+   ],
+   "audio": "audio/03.mp3",
+   "text": "Kennst du: Erster Schnee, alle kriegen Panik. Und plötzlich steht die halbe Stadt bei ihm in der scheiß Schlange."
+  },
+  {
+   "shot": "preis",
+   "audio": "audio/04.mp3",
+   "text": "Nur Räder tauschen kostet laut ADAC oft 100 Euro und mehr. Für vier verfickte Räder."
+  },
+  {
+   "shot": [
+    "tag",
+    "summe"
+   ],
+   "audio": "audio/05.mp3",
+   "text": "Kurze Rechnung: Dreißig Autos am Tag, sagen wir je 60 Euro. Macht 1.800 Euro. An einem einzigen scheiß Tag."
+  },
+  {
+   "shot": [
+    "kosten",
+    "chef"
+   ],
+   "audio": "audio/06.mp3",
+   "text": "Kehrseite: Hebebühne, Wuchtmaschine, Halle, Strom. Und in der Saison schuften die Jungs bis abends für mindestens 13,90 die Stunde. Der Rest gehört dem Chef."
+  },
+  {
+   "shot": [
+    "hotel",
+    "lager"
+   ],
+   "audio": "audio/07.mp3",
+   "text": "Und jetzt die Geisel: das Reifenhotel. Er lagert deine Räder ein. 40 bis 80 Euro im Jahr. Fürs verfickte Rumliegen."
+  },
+  {
+   "shot": "zurueck",
+   "audio": "audio/08.mp3",
+   "text": "Und wer bei ihm lagert, kommt jedes halbe Jahr wieder. Er hat deine Räder. Also hat er dich. Verfickt clever."
+  },
+  {
+   "shot": "extras",
+   "audio": "audio/09.mp3",
+   "text": "Dann die Aufpreisliste. Auswuchten kostet. Ventile kosten. Reifendrucksensoren anlernen laut ADAC 20 bis 50 Euro. Jeder scheiß Handgriff."
+  },
+  {
+   "shot": "tipp",
+   "audio": "audio/10.mp3",
+   "text": "Merk dir das: Nicht erst beim ersten Schnee anrufen. Mit Sommerreifen bei Glätte kostet dich das 60 Euro und nen verfickten Punkt."
+  },
+  {
+   "shot": "stapel",
+   "audio": "audio/11.mp3",
+   "text": "Irgendwann stapeln sich bei ihm so viele Räder, dass der Turm bis über die verfickten Wolken geht."
+  },
+  {
+   "shot": "santa",
+   "audio": "audio/12.mp3",
+   "text": "Und ganz oben lässt jetzt der Weihnachtsmann seinen Schlitten umrüsten. Termin erst im Juli, Freundchen."
+  }
+ ],
+ "highlight": [
+  "verfickt",
+  "verfickte",
+  "verfickten",
+  "verficktes",
+  "verfickter",
+  "verfickter",
+  "scheiß",
+  "Scheiß",
+  "geil",
+  "sauteuer",
+  "Kohle",
+  "extra",
+  "Euro",
+  "Chef",
+  "100",
+  "1.800",
+  "60",
+  "80",
+  "50",
+  "Reifenhotel",
+  "Juli",
+  "Freundchen",
+  "Punkt",
+  "ADAC",
+  "Geisel",
+  "Ostern"
+ ],
+ "out": "../../ausgabe/024-reifenwechsel-yt.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "kaching": "sound/kaching.mp3",
+  "boom": "sound/boom.mp3",
+  "music": "../../kanaele/geschaeftsmodelle/musik/hot-swing.mp3",
+  "ambience": "sound/atmo.mp3",
+  "ambience_start": 5,
+  "db": {
+   "music": -5
+  },
+  "duck_ratio": 2
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+  "music": "\"Hot Swing\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "ambience": "epidemic_sound:b06235b6-c264-43e6-bd5e-f966d4fb5c2b"
+ },
+ "db": {
+  "whoosh": -17
+ }
+}

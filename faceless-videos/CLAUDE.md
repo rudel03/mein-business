@@ -30,7 +30,9 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 
 ## 🔊 Musik-Lautstärke (17.12.2026, Inhaber: „musik lauter machen“ / „man hört die musik nicht“)
 - **Fallstrick:** `"db"` muss INNERHALB von `"sound"` stehen (`sound_mix.build` liest nur `cfg["sound"]["db"]`). Das `"db": {"whoosh": -17}` auf oberster Ebene in 017–024 wurde nie angewendet (Whoosh lief mit −12).
-- Vorher: Musik ≈ 14 LU unter der Stimme + starkes Ducking → auf Handy unhörbar. Test 019 v4: `"sound": {"db": {"music": -5}, "duck_ratio": 2}` → Musik-Bett −18 LUFS, nach Ducking ≈ 10 LU unter der Stimme. Wartet auf Inhaber-OK, dann Standard ab 025 + 019–024 (YouTube) und 017–024 (Instagram) neu mischen und in Postiz ersetzen.
+- Vorher: Musik ≈ 14 LU unter der Stimme + starkes Ducking → auf Handy unhörbar. Test 019 v4: `"sound": {"db": {"music": -5}, "duck_ratio": 2}` → Musik-Bett −18 LUFS, nach Ducking ≈ 10 LU unter der Stimme. Inhaber: „besser“ → Standard.
+- **17.12.2026 Inhaber: „für YouTube nutze das letzte Lied, bei TikTok und Insta weg lassen.“** → YouTube **immer „Hot Swing“** (Kevin MacLeod) mit `db.music −5`, `duck_ratio 2` (`video_yt.json` → `ausgabe/<nr>-yt.mp4`); TikTok + Instagram **immer ohne Musik**, ohne Musik-Zeile im Text. Rotation in `LIZENZ.md` = Archiv.
+- **Umgesetzt 17.12. nachts:** YouTube 019–024 (18.–23.12.) mit Hot-Swing-Fassung neu in Postiz, Instagram 017–024 (19.–26.12.) mit Ohne-Musik-Fassung neu, alte Posts gelöscht. TikTok-Entwürfe waren schon ohne Musik.
 
 ## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
 - **Musik = nur freie Kult-Beats** (Inhaber-Entscheidung): Kevin MacLeod, CC BY 4.0, aus `kanaele/geschaeftsmodelle/musik/` (+ `LIZENZ.md`). **Namensnennung in jeder Post-Beschreibung Pflicht.** Keine geschützten Trend-Songs fest einbauen (YouTube Content ID, TikTok-Business nur kommerzielle Bibliothek). Keinen Beat per KI generieren (Inhaber: nein).
