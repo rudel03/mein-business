@@ -15,3 +15,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Scheiß auf Montag (Aufschieben, „ab Montag“) ✅ m002 (16.12.2026)
 - Aufschieben = Gefühlsproblem (Selbstvergebung, 2-Minuten-Start) ✅ m006 (17.12.2026)
 - Scrollen vor etwas weg / die Version von dir, die angefangen hat (Motivation 2.0, Gefühl statt Studie) ✅ m007 (17.12.2026)
+- Angst davor, was andere denken / „Wenn keiner zuschauen würde …“ (Motivation 2.0, Augen-Leitbild) ✅ m008 (17.12.2026)
