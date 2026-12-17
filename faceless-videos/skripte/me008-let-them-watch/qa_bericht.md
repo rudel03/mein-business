@@ -20,20 +20,12 @@ Unsichere Wörter (Akzent/Betonung prüfen):  28.9 s „A“ (0.15)
 ## 5. Kontaktbogen (4 Bilder je Einstellung, Zeilen = 2 Einstellungen)
 `skripte/me008-let-them-watch/qa_kontaktbogen.jpg` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?
 
-## 6. Animation + Logik (gemini-flash-latest)
-Hier ist die Liste der erkannten Animations- und Logikfehler im Video:
+## 6. Animation + Logik (gemini-3-flash-preview)
+Hier ist die Liste der Animations- und Logikfehler für das Kurzvideo:
 
-* **00:10 – Schwebende Objekte:** Die beiden Hanteln schweben regungslos frei in der Luft neben der Figur, anstatt von ihr gehalten zu werden oder auf einer Ablage/dem Boden zu liegen.  
-  *Vorschlag:* Hanteln direkt in die Hände der Figur riggen oder auf einer Hantelbank/Boden platzieren.
-
-* **00:20–00:24 & 00:47 – Figur schwebt in der Luft:** Die Figur steht nicht auf einem Fußboden, sondern schwebt frei im Nichts vor der beleuchteten Türöffnung.  
-  *Vorschlag:* Einen durchgehenden Boden unter der Figur modellieren und die Z-Höhe der Figur so anpassen, dass die Füße festen Bodenkontakt haben.
-
-* **00:35–00:37 – UI/Text-Clipping:** Die Gedankenblasen („MY VOICE“, „MY STOMACH“, „AM I WEIRD?“) überlappen sich stark und clippen ineinander, wodurch der Text verdeckt und unleserlich wird.  
-  *Vorschlag:* Die Sprechblasen mit genügend vertikalem und horizontalem Abstand zueinander anordnen.
-
-* **00:50–00:51 – Unnatürliche Arm-Animation:** Beim Karaoke schlagen die Arme der Figur wie steife, ungelenkige Holzbretter horizontal nach oben und unten, wodurch die Pose kaputt und unphysikalisch wirkt.  
-  *Vorschlag:* Die Arm-Bones mit natürlichen Gelenk-Beugungen (Ellenbogen beugen, Micro-Movements) animieren.
-
-* **00:52–00:53 – UI-Clipping / Verdeckter Text:** Der weiße Füllbalken schiebt sich direkt durch den Text „AWKWARD“, wodurch der Text unschön zerschnitten und halb verdeckt wird.  
-  *Vorschlag:* Die Textebene auf der Z-Achse vor den Füllbalken legen (Layering anpassen) oder die Beschriftung außerhalb des Balkens platzieren.
+* **00:11 – Clipping** – Der Finger geht beim Drücken auf „POST“ durch die Schaltfläche/das Smartphone-Modell hindurch. – **Vorschlag:** Finger-Animation vor der Kollision stoppen oder Druck-Animation der Schaltfläche früher starten.
+* **00:20 – Schweben** – Die Figur schwebt während der gesamten Szene an der Tür deutlich über dem leuchtenden Bodenstreifen (kein Bodenkontakt). – **Vorschlag:** Das Charaktermodell auf der Z-Achse nach unten korrigieren, bis die Füße auf dem Boden aufstehen.
+* **00:40 – Unphysikalische Bewegung** – Die Figur „schlittert“ über den Fußballrasen (Moonwalk-Effekt); die Schrittgeschwindigkeit passt nicht zur Vorwärtsbewegung. – **Vorschlag:** Die Geh-Animation beschleunigen oder die Geschwindigkeit der Vorwärtsbewegung verringern, um das Rutschen zu verhindern.
+* **00:51 – Unphysikalische Bewegung** – Erneutes starkes Rutschen der Füße („Foot Sliding“) während der Geh-Animation neben der Statusleiste. – **Vorschlag:** Die Keyframes der Geh-Animation exakt auf die zurückgelegte Distanz am Boden abstimmen.
+* **00:55 – Clipping** – Die Figur läuft während der Vorwärtsbewegung durch die Buchstaben des Wortes „FEAR“. – **Vorschlag:** Die Buchstaben zur Seite wegfliegen lassen oder die Figur davor/dahinter positionieren.
+* **01:05 – Logikfehler/Text** – Im Auswahlmenü am Ende erscheint die Option „HIT THE GYM“, während das Voiceover von etwas anderem spricht. – **Vorschlag:** Die Textboxen synchron zum gesprochenen Fazit oder als statische Zusammenfassung aller genannten Punkte klarer gliedern.
