@@ -244,11 +244,11 @@ export const shots = {
       crowd(s, c, { n: 40, zr: [-0.5, -9], seed: 9 }); c.scr = c.crowd.map((p) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 0.18), glowM(0xa9c4ff)); m.position.set(0, 1.2, 0.3); m.rotation.x = -0.8; p.add(m); p.userData.ph = m; return m; });
       c.p = hero(); c.p.position.set(0, 0, -3.0); s.add(c.p); c.me = ring(0.45, YEL, 0.02); c.me.rotation.x = Math.PI / 2; c.me.position.set(0, 0.03, -3.0); s.add(c.me);
       const txts = ['MY HAIR', 'MY VOICE', 'AM I WEIRD?', 'MY STOMACH']; const r = rnd(2);
-      c.bb = txts.map((tx, i) => { const p = c.crowd[(i * 7 + 3) % c.crowd.length]; const b = labelCard(tx, { th: 0.15, h: 0.38 }); b.position.set(lerp(-0.75, 0.75, i / 3), 1.8 + (i % 2) * 0.38, -4.2 - (i % 2) * 0.6); s.add(b); return b; }); },
+      c.bb = txts.map((tx, i) => { const p = c.crowd[(i * 7 + 3) % c.crowd.length]; const b = labelCard(tx, { th: 0.15, h: 0.3 }); b.position.set(i % 2 ? 0.6 : -0.6, 1.8 + (i >> 1) * 0.45, -4.4); s.add(b); return b; }); },
     update(t, d, camera, c) { const tD = A(c, ['thinking'], 0.25), tN = A(c, ['not'], d * 0.55);
       c.crowd.forEach((p, i) => { R0(p); idle(p, t + i); p.rotation.y = Math.atan2(-p.position.x, -3 - p.position.z) * 0 + p.userData.d * 6; p.userData.head.rotation.x = 0.55; const u = p.userData; u.aL.rotation.x = u.aR.rotation.x = -1.0; u.aL.rotation.z = 0.35; u.aR.rotation.z = -0.35; });
       c.bb.forEach((b, i) => { P(b, t, tD + 0.15 + i * 0.22, 6); b.lookAt(camera.position); }); R0(c.p); idle(c.p, t); P(c.me, t, tN, 5); c.me.scale.multiplyScalar(1 + 0.08 * Math.sin(t * 6));
-      if (t < tN) camLerp(camera, ease(t / tN), [0.4, 3.0, 3.6], [0.2, 3.1, 3.0], [0, 1.9, -3.5], [0, 1.9, -3.5]); else camLerp(camera, out3((t - tN) / (d - tN)), [0.2, 3.1, 3.0], [0.1, 2.4, 0.3], [0, 1.9, -3.5], [0, 1.5, -3]); },
+      if (t < tN) camLerp(camera, ease(t / tN), [0.4, 3.0, 3.6], [0.2, 3.1, 3.0], [0, 1.9, -3.5], [0, 1.9, -3.5]); else camLerp(camera, out3((t - tN) / (d - tN)), [0.2, 3.1, 3.0], [0.1, 2.4, 0.3], [0, 1.9, -3.5], [0, 1.85, -3]); },
   },
   // 7a „Und die drei, die lachen?“ – die drei Riesen lachen, HA HA
   w_laugh: {
