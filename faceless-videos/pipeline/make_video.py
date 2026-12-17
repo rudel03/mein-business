@@ -86,6 +86,12 @@ def main(cfg_path):
     else:
         for i, b in enumerate(cfg["beats"], 1):
             wav = os.path.join(tmp, f"beat{i}.wav")
+            if b.get("pause"):  # Denkpause/Countdown ohne Stimme (Rätsel-Kanal): Stille von "pause" Sekunden
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
+                                "-t", f"{b['pause']:.3f}", wav], check=True)
+                beats.append({**b, "text": b.get("text", ""), "wav": wav, "start": t, "dur": float(b["pause"])})
+                t += float(b["pause"])
+                continue
             if b.get("audio"):  # fertige Sprachdatei pro Zeile (z. B. ElevenLabs über Higgsfield)
                 src = b["audio"] if os.path.isabs(b["audio"]) else P(b["audio"])
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", voice_fx(), "-ar", "44100", wav], check=True)
@@ -140,7 +146,23 @@ def main(cfg_path):
     hl = {norm(w) for w in cfg.get("highlight", [])}
     ev = []
     wt = []  # (Zeit, Wort, hervorgehoben) für die Soundeffekte
+    countdowns = []  # (Start, Sekunden) für Tick-Sound + "Zeit um"-Ding
     for bi, b in enumerate(beats, 1):
+        if b.get("pause"):
+            n = int(round(b["pause"])); s0 = b["start"]
+            if b.get("countdown", True):
+                countdowns.append((s0, n))
+                for k in range(n):  # großer Countdown-Kreis in der Bildmitte, Zahl poppt jede Sekunde
+                    num, a, e = n - k, s0 + k, s0 + k + 1
+                    col = "&H003C3CFF&" if num <= 3 else "&H0000D8FF&"
+                    cy = b.get("countdown_y", 1180)
+                    ev.append(f"Dialogue: 4,{ts(a)},{ts(e)},Ring,,0,0,0,,{{\\an5\\pos(540,{cy})\\3c{col}\\fscx85\\fscy85\\t(0,120,\\fscx100\\fscy100)\\p1}}"
+                              "m 150 0 b 233 0 300 67 300 150 b 300 233 233 300 150 300 b 67 300 0 233 0 150 b 0 67 67 0 150 0{\\p0}")  # Koordinaten ≥ 0, sonst verschiebt libass den Kreis
+                    ev.append(f"Dialogue: 5,{ts(a)},{ts(e)},Count,,0,0,0,,{{\\an5\\pos(540,{cy})\\c{col}\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{num}")
+            if b.get("overlay"):  # Rätselfrage groß während der Denkpause
+                ev.append(f"Dialogue: 3,{ts(s0)},{ts(s0 + b['dur'])},Pill,,0,0,0,,"
+                          f"{{\\pos(540,{b.get('overlay_y', 760)})\\fs84\\fscx60\\fscy60\\t(0,120,\\fscx100\\fscy100)}}{esc(b['overlay'])}")
+            continue
         words = b["text"].split()
         times = word_times(wm, b["wav"], b["text"])
         for i, (w, (s, e)) in enumerate(zip(words, times)):
@@ -174,6 +196,8 @@ WrapStyle: 2
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Word,{FONT},110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,9,4,2,40,40,{cfg.get('caption_margin', 540)},1
 Style: Pill,{FONT},54,&H00101010,&H00FFFFFF,&H0000D8FF,&H00000000,-1,0,0,0,100,100,1,0,3,16,0,5,40,40,0,1
+Style: Ring,{FONT},20,&H78000000,&H00FFFFFF,&H0000D8FF,&H00000000,0,0,0,0,100,100,0,0,1,14,0,5,0,0,0,1
+Style: Count,{FONT},230,&H0000D8FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,10,0,5,0,0,0,1
 Style: Head,Inter Display SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,0,2,7,60,60,150,1
 Style: Src,Inter Display SemiBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,70,1
 
@@ -186,7 +210,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     afilter, ainputs = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]", []
     if cfg.get("sound"):
         import sound_mix
-        mix = sound_mix.build(cfg["sound"], P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats])
+        mix = sound_mix.build(cfg["sound"], P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats], countdowns)
         ainputs = ["-i", mix]
         afilter = "[1:a][2:a]amix=inputs=2:normalize=0[m];[m]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
 

@@ -2,6 +2,13 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+## 🧩 Rätsel-Kanal (17.12.2026, Inhaber: „Shorts für Rätsel erstellen … Copywriting, fesselnde Hook, Engagement“)
+- **Fertig, warten auf Freigabe:** R01 Pizza & Cola (Denkfalle, ≈ 37 s), R02 Drei Schalter (Logik, ≈ 47 s), R03 Schnee-Alibi (Detektiv, eigenes Rätsel, ≈ 52 s). Ausgabe `ausgabe/R0x-*.mp4` (nicht im Repo), Skripte/Quellen `skripte/R0x-*/skript.md`, Szenen `engine/scenes/r01_pizza.js`, `r02_schalter.js` (Puppenhaus-Schnitt Keller→Dachboden), `r03_alibi.js`.
+- **Stil + Recherche:** `kanaele/raetsel/stil.md` (Hook ≤ 10 Wörter mit Herausforderung → Regeln → Zeitansage + Kommentar-Aufruf → Denkpause mit Countdown → falsche Antwort zuerst → Lösung → Kommentar-Frage + Loop). Post-Texte `kanaele/raetsel/posts-R01-R03.md`. Musik `kanaele/raetsel/musik/LIZENZ.md` (Kevin MacLeod, mp3s .gitignore). Stimme **Max** (`6b528d43-…`, tempo 1.12, tight), keine Kraftausdrücke.
+- **Pipeline neu:** Beat `{"shot": "denk", "pause": 5, "overlay": "FRAGE?"}` = Stille + Countdown-Ring/Zahl (ASS, y 1180) + Frage-Pill (y 760); `sound`: `tick` (Denkpause), `ding` (Zeit um), `wrong`/`right` auf `wrong_words`/`right_words`. `skript_check.py`/`qa_check.py`/`check_voice.py` kennen Pause-Beats und lesen `laenge_s` aus `kanal.json`.
+- Fallstricke: ASS-Zeichnungen nur mit Koordinaten ≥ 0 (sonst sitzt der Ring schief). In der Denkpause Rätselbild unten, Regeln oben, Mitte frei. 3D-Etiketten nicht ins untere Drittel (Untertitel). `W.M` cached Materialien → nie `.material.color` ändern, neues `W.M(...)` zuweisen. Decken brauchen Öffnungen, wo Figuren Treppen steigen.
+- Offen: Kanalname + Konten (YouTube/TikTok/Instagram) für Rätsel, Freigabe der 3 Videos, danach Postiz.
+
 ## ⭐⭐ HAUPT-REFERENZ SEIT 15.12.2026: `ausgabe/016-weihnachtsbaum.mp4`
 Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … transkript tempo editing sinn frechheit alles so beibehalten.“ Muster Satz für Satz: **`FORMAT.md` Kasten ganz oben**. Postiz 016: **YouTube geplant 15.12., 17:00 Uhr** (cmxorya9c03tppa07xb1knjkq); TikTok + Instagram als Entwürfe (16.12., 17:00 Uhr). Instagram-Verbindung heißt jetzt „Business Bruder“.
 

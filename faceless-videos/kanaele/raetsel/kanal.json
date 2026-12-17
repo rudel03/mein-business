@@ -1,21 +1,22 @@
 {
  "id": "raetsel",
  "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
- "status": "Profil angelegt – Probevideo offen",
+ "status": "Probevideos R01–R03 fertig (17.12.2026), warten auf Freigabe",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
  "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
  "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
  "aufbau": [
-  "Hook: Rätsel sofort zeigen + Herausforderung ('Die meisten liegen hier falsch')",
-  "Rätsel klar erklärt (Bild + Text)",
-  "Countdown 5–10 s mit Tick-Sound (Zuschauer pausieren/kommentieren)",
-  "Aufforderung: 'Schreib deine Antwort in die Kommentare'",
-  "Auflösung mit Animation (warum, Schritt für Schritt)",
-  "Bonus-Frage oder 'Teil 2' als Loop"
+  "Hook ≤ 10 Wörter: Rätsel sofort + Herausforderung (kein Intro)",
+  "Regeln knapp, alles Nötige im Bild",
+  "Zeitansage + Kommentar-Aufruf VOR der Denkpause",
+  "Denkpause 5–6 s: Ring-Countdown + Frage-Pill + Ticken, keine Stimme (Beat 'pause')",
+  "'Zeit um' + Ding → häufigste falsche Antwort zuerst ('Falsch' + Buzzer)",
+  "Richtige Lösung ('Richtig' + Glocke) + kurzes Warum/Probe",
+  "Kommentar-Frage + Folgen, letztes Bild = erstes Bild (Loop)"
  ],
  "laenge_s": [
-  25,
-  45
+  30,
+  55
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
@@ -35,8 +36,8 @@
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "(Test offen – lebhaft, z. B. Max oder Zoe)",
-  "voice_id": null,
+  "name": "Max",
+  "voice_id": "6b528d43-c056-4a2f-9d82-1591a7ba13b0",
   "tempo": 1.12,
   "tight": true
  },
@@ -59,7 +60,7 @@
  ],
  "videos_pro_woche": 4,
  "ki_label": true,
- "untertitel": "unteres Drittel; Rätseltext zusätzlich groß in der Bildmitte",
+ "untertitel": "unteres Drittel; in der Denkpause Frage-Pill (y 760) + Countdown-Ring (y 1180), keine Untertitel",
  "text_oben_unten": false,
  "akzent_check": true
 }

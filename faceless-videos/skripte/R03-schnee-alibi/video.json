@@ -1,0 +1,131 @@
+{
+ "scene": "r03_alibi",
+ "kanal": "raetsel",
+ "voice": {
+  "tempo": 1.12,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "drei"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt. Den Beweis siehst du im Bild.",
+   "say": "Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt. Den Beweis siehst du im Bild."
+  },
+  {
+   "shot": "schnee",
+   "audio": "audio/02.mp3",
+   "text": "Der Hinweis: Bis 22 Uhr hat es geschneit.",
+   "say": "Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit."
+  },
+  {
+   "shot": "anna",
+   "audio": "audio/03.mp3",
+   "text": "Anna: Ich hab den ganzen Abend Serien geschaut.",
+   "say": "Anna: Ich hab den ganzen Abend Serien geschaut."
+  },
+  {
+   "shot": "ben",
+   "audio": "audio/04.mp3",
+   "text": "Ben: Ich war um 21 Uhr joggen, dann im Bett.",
+   "say": "Ben: Ich war um einundzwanzig Uhr joggen, dann im Bett."
+  },
+  {
+   "shot": "carl",
+   "audio": "audio/05.mp3",
+   "text": "Carl: Ich bin seit 20 Uhr zu Hause. Keinen Schritt raus.",
+   "say": "Carl: Ich bin seit zwanzig Uhr zu Hause. Keinen Schritt raus."
+  },
+  {
+   "shot": "frage",
+   "audio": "audio/06.mp3",
+   "text": "Wer lügt? Du hast fünf Sekunden. Schreib den Namen in die Kommentare.",
+   "say": "Wer lügt? Du hast fünf Sekunden. Schreib den Namen in die Kommentare."
+  },
+  {
+   "shot": "denk",
+   "pause": 5,
+   "text": "",
+   "overlay": "WER LÜGT?"
+  },
+  {
+   "shot": "benspur",
+   "audio": "audio/07.mp3",
+   "text": "Zeit um. Ben? Falsch. Um 21 Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit.",
+   "say": "Zeit um. Ben? Falsch. Um einundzwanzig Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit."
+  },
+  {
+   "shot": [
+    "auto",
+    "reifen"
+   ],
+   "audio": "audio/08.mp3",
+   "text": "Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren.",
+   "say": "Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren."
+  },
+  {
+   "shot": [
+    "vergleich",
+    "carl2"
+   ],
+   "audio": "audio/09.mp3",
+   "text": "Wer seit 20 Uhr zu Hause war, hat ein verschneites Auto. Richtig: Carl lügt.",
+   "say": "Wer seit zwanzig Uhr zu Hause war, hat ein verschneites Auto. Richtig: Carl lügt."
+  },
+  {
+   "shot": [
+    "cta",
+    "loop"
+   ],
+   "audio": "audio/10.mp3",
+   "text": "Hast du's beim ersten Hinsehen erkannt? Schreib's in die Kommentare. Und folg für den nächsten Fall.",
+   "say": "Hast du's beim ersten Hinsehen erkannt? Schreib's in die Kommentare. Und folg für den nächsten Fall."
+  }
+ ],
+ "highlight": [
+  "Anna",
+  "Ben",
+  "Carl",
+  "Juwelier",
+  "Schnee",
+  "Kommentare",
+  "falsch",
+  "Richtig",
+  "Reifenspuren",
+  "verschneites",
+  "folg"
+ ],
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "tick": "sound/tick.mp3",
+  "ding": "sound/ding.mp3",
+  "wrong": "sound/wrong.mp3",
+  "right": "sound/right.mp3",
+  "db": {
+   "whoosh": -17,
+   "music": -20,
+   "tick": -13,
+   "pop": -22
+  },
+  "music": "../../kanaele/raetsel/musik/spy-glass.mp3",
+  "right_words": [
+   "richtig"
+  ],
+  "wrong_words": [
+   "falsch"
+  ]
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "tick": "epidemic_sound:a68267f3-d344-42a9-a31c-620eb4f11a22",
+  "ding": "epidemic_sound:06dbcd9d-b37e-4cca-bb9f-a959463fc220",
+  "wrong": "epidemic_sound:15fb5184-c52e-4dbf-ab44-b99879eb60ba",
+  "right": "epidemic_sound:c57e0ffa-5c60-4588-9792-5f8c8a58877f"
+ },
+ "out": "../../ausgabe/R03-schnee-alibi.mp4"
+}

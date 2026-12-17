@@ -14,6 +14,7 @@ cfg_path = sys.argv[1]; base = os.path.dirname(os.path.abspath(cfg_path)); cfg =
 wm = WhisperModel("small", device="cpu", compute_type="int8")
 bad = []
 for i, b in enumerate(cfg["beats"], 1):
+    if not b.get("audio"): continue  # Denkpause (Rätsel-Countdown) hat keine Stimme
     segs, _ = wm.transcribe(load(os.path.join(base, b["audio"])), language="de", word_timestamps=True, initial_prompt=b["text"][:0])
     segs = list(segs); heard = " ".join(s.text for s in segs).strip()
     ws = [w for s in segs for w in s.words]

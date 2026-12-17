@@ -1,0 +1,106 @@
+{
+ "scene": "r01_pizza",
+ "kanal": "raetsel",
+ "voice": {
+  "tempo": 1.12,
+  "tight": true
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "bon"
+   ],
+   "audio": "audio/01.mp3",
+   "text": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen 11 Euro.",
+   "say": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen elf Euro."
+  },
+  {
+   "shot": "mehr",
+   "audio": "audio/02.mp3",
+   "text": "Die Pizza kostet 10 Euro mehr als die Cola. Was kostet die Cola?",
+   "say": "Die Pizza kostet zehn Euro mehr als die Cola. Was kostet die Cola?"
+  },
+  {
+   "shot": "zeit",
+   "audio": "audio/03.mp3",
+   "text": "Fünf Sekunden. Deine Antwort in die Kommentare.",
+   "say": "Fünf Sekunden. Deine Antwort in die Kommentare."
+  },
+  {
+   "shot": "denk",
+   "pause": 5,
+   "text": "",
+   "overlay": "WAS KOSTET DIE COLA?"
+  },
+  {
+   "shot": "einEuro",
+   "audio": "audio/04.mp3",
+   "text": "Zeit um. Dein Kopf sagt sofort: 1 Euro.",
+   "say": "Zeit um. Dein Kopf sagt sofort: ein Euro."
+  },
+  {
+   "shot": "zwoelf",
+   "audio": "audio/05.mp3",
+   "text": "Dann kostet die Pizza aber 11. Zusammen 12. Falsch.",
+   "say": "Dann kostet die Pizza aber elf. Zusammen zwölf. Falsch."
+  },
+  {
+   "shot": [
+    "richtig",
+    "probe"
+   ],
+   "audio": "audio/06.mp3",
+   "text": "Richtig sind 50 Cent. Pizza 10,50, Cola 50 Cent. Genau 11 Euro.",
+   "say": "Richtig sind fünfzig Cent. Pizza zehn fünfzig, Cola fünfzig Cent. Genau elf Euro."
+  },
+  {
+   "shot": [
+    "cta",
+    "loop"
+   ],
+   "audio": "audio/07.mp3",
+   "text": "Hattest du's sofort? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel.",
+   "say": "Hattest du's sofort? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel."
+  }
+ ],
+ "highlight": [
+  "Pizza",
+  "Cola",
+  "Euro",
+  "Cent",
+  "Kommentare",
+  "Falsch",
+  "Richtig",
+  "folg"
+ ],
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "tick": "sound/tick.mp3",
+  "ding": "sound/ding.mp3",
+  "wrong": "sound/wrong.mp3",
+  "right": "sound/right.mp3",
+  "db": {
+   "whoosh": -17,
+   "music": -20,
+   "tick": -13
+  },
+  "music": "../../kanaele/raetsel/musik/lobby-time.mp3",
+  "right_words": [
+   "richtig"
+  ],
+  "wrong_words": [
+   "falsch"
+  ]
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "tick": "epidemic_sound:a68267f3-d344-42a9-a31c-620eb4f11a22",
+  "ding": "epidemic_sound:06dbcd9d-b37e-4cca-bb9f-a959463fc220",
+  "wrong": "epidemic_sound:15fb5184-c52e-4dbf-ab44-b99879eb60ba",
+  "right": "epidemic_sound:c57e0ffa-5c60-4588-9792-5f8c8a58877f"
+ },
+ "out": "../../ausgabe/R01-pizza-cola.mp4"
+}
