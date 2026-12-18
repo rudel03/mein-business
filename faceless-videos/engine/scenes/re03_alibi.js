@@ -63,7 +63,7 @@ function street(scene, ctx, { people = true, snow = 0 } = {}) {
     ctx.b = S.stickman({ hair: 'bald', acc: { type: 'beanie', color: 0x2e7d32 }, face: 'neutral' });
     ctx.c = S.stickman({ hair: 'spiky', acc: { type: 'cap', color: 0xc62828 }, face: 'smirk' });
     for (const [p, n] of [[ctx.a, 'anna'], [ctx.b, 'ben'], [ctx.c, 'carl']]) { p.position.set(...PP(n)); scene.add(p); }
-    ctx.names = ['anna', 'ben', 'carl'].map((n) => { const m = S.note(n[0].toUpperCase() + n.slice(1), { size: 0.12, bgc: '#ffffff' }); m.position.set(PP(n)[0], 2.35, PP(n)[2]); scene.add(m); m.visible = false; return m; });
+    ctx.names = ['anna', 'ben', 'carl'].map((n) => { const m = S.note(n[0].toUpperCase() + n.slice(1), { size: 0.22, bgc: '#ffffff' }); m.position.set(PP(n)[0], 2.45, PP(n)[2]); scene.add(m); m.visible = false; return m; });
   }
 }
 function updSnow(ctx, t, k) { const p = ctx.snow.geometry.attributes.position; const b = ctx.snowBase;
@@ -142,7 +142,7 @@ export const shots = {
     notes: [quote('carl', '"Home since 8.\nNever left."', 'home', 'Never left')] }),
   // 8 drei Autos
   b8: st({ cam0: [-0.8, 4.4, 13.5], cam1: [0, 3.9, 12.2], look0: [0, 0.9, 1], look1: [0, 0.9, 1], ppl: {}, hide: ['a', 'b', 'c'],
-    notes: ['anna', 'ben', 'carl'].map((n, i) => ({ text: n[0].toUpperCase() + n.slice(1) + "'s car", pos: [HX[n], 1.9, CZ + 1.3], o: { size: 0.24, bgc: '#ffffff' }, at: 0.5 + i * 0.4 })) }),
+    notes: ['anna', 'ben', 'carl'].map((n, i) => ({ text: n[0].toUpperCase() + n.slice(1) + "'s car", pos: [HX[n], 1.9, CZ + 1.3], o: { size: 0.34, bgc: '#ffffff' }, at: 0.5 + i * 0.4 })) }),
   // 9 Wer lügt? 5 Sekunden
   b9: st({ cam0: [0, 2.3, 10.5], cam1: [0, 2.1, 9.0], look0: [0, 1.4, 1.5], look1: [0, 1.4, 1.5], names: true, ppl: { a: [[0, 'think']], b: [[0, 'chin']], c: [[0, 'think']] }, faces: { a: 'o', b: 'o', c: 'o' },
     notes: [{ text: '5 seconds', pos: [0, 3.0, 2.6], o: { size: 0.4, hl: '5 seconds' }, word: 'five' }, { text: 'comment the name!', pos: [0, 0.8, 4.0], o: { size: 0.3, bgc: '#ffffff' }, word: 'write' }] }),
@@ -158,7 +158,7 @@ export const shots = {
   b13: boardShot(TL, 'b13', { camA: [[0, 2.15, 2.6], [0, 2.2, BOARD.z]] }),
   // 14 Annas Auto voller Schnee
   b14: st({ cam0: carCam('anna')[0], cam1: carCam('anna')[1], look0: carCam('anna')[2], look1: carCam('anna')[2], hide: ['a'],
-    notes: [{ text: 'buried in snow', pos: [HX.anna, 1.75, CZ + 0.6], o: { size: 0.1, color: '#1565c0', bgc: '#ffffff' }, word: 'buried' }, { text: 'not moved since\nbefore 10 pm', pos: [HX.anna + 0.2, 1.45, CZ + 1.4], o: { size: 0.075, bgc: '#ffffff' }, word: 'moved' }] }),
+    notes: [{ text: 'buried in snow', pos: [HX.anna, 1.75, CZ + 0.6], o: { size: 0.1, color: '#1565c0', bgc: '#ffffff' }, word: 'buried' }, { text: 'not moved since\nbefore 10 pm', pos: [HX.anna + 0.35, 0.45, CZ + 1.7], o: { size: 0.075, bgc: '#ffffff' }, word: 'moved' }] }),
   // 15 „Now look at Carl's car“ – Push-In
   b15: st({ cam0: [HX.carl - 1.5, 3.4, CZ + 6.5], cam1: [HX.carl + 0.6, 2.2, CZ + 3.0], look0: [HX.carl, 1.0, CZ], look1: [HX.carl, 0.7, CZ], hide: ['c'],
     notes: [{ text: '?', pos: [HX.carl + 0.2, 1.8, CZ + 0.3], o: { size: 0.3, color: '#c62828' }, word: 'car' }] }),

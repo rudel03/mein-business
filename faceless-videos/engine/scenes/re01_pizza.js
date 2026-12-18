@@ -85,8 +85,8 @@ export const shots = {
   b4: shopShot({ you: 'chin', face: 'o', cs: 'pointL', cam0: [0.7, 1.9, 3.2], cam1: [0.5, 1.75, 2.6], look0: [0.3, 1.45, 0], look1: [0.35, 1.4, 0],
     notes: [{ text: 'SODA = ?', pos: [0.45, 1.95, 0.25], o: { size: 0.189, color: '#c62828' }, word: 'soda' }] }),
   // 5 Zeitansage + Kommentar-Aufruf
-  b5: shopShot({ you: [[0, 'think']], face: 'o', cam0: [-0.5, 1.6, 2.6], cam1: [-0.55, 1.55, 2.2], look0: [-0.55, 1.5, 1.0], look1: [-0.55, 1.5, 1.0],
-    notes: [{ text: '5 seconds', pos: [-0.55, 2.02, 1.3], o: { size: 0.1, hl: '5 seconds' }, word: 'five' }, { text: 'comment\nyour answer!', pos: [-0.62, 1.05, 1.4], o: { size: 0.071 }, word: 'write' }] }),
+  b5: shopShot({ you: [[0, 'chin']], face: 'o', cam0: [-0.5, 1.6, 2.9], cam1: [-0.55, 1.55, 2.55], look0: [-0.55, 1.5, 1.0], look1: [-0.55, 1.5, 1.0],
+    notes: [{ text: '5 seconds', pos: [-0.55, 1.92, 1.35], o: { size: 0.1, hl: '5 seconds' }, word: 'five' }, { text: 'comment\nyour answer!', pos: [-0.55, 1.18, 1.45], o: { size: 0.071 }, word: 'write' }] }),
   // 6 Denkpause: Bon von oben (Regeln oben, Mitte frei für Countdown)
   denk: { setup(scene, ctx) { shop(scene, ctx); fill(ctx.rc, RCPT, 'b4', ctx); ctx.rc.userData.board.items.forEach((i) => { i.t0 = -99; }); },
     update(t, d, cam, ctx) { S.draw(ctx.rc, t); ctx.pen.position.set(RC.x + 0.4, RC.y + 0.02, RC.z + 0.25); camMove(cam, [RC.x, 2.3, RC.z + 0.46], [RC.x, 2.26, RC.z + 0.44], [RC.x, RC.y, RC.z - 0.02], [RC.x, RC.y, RC.z - 0.02], t / d); S.face(ctx.scene, cam); } },
@@ -95,7 +95,7 @@ export const shots = {
     notes: [{ text: '$1 !', pos: [-0.05, 2.2, 1.15], o: { size: 0.21 }, word: 'one' }] }),
   // 8 Wechsel ins Klassenzimmer: „Let's check it.“
   b8: { setup(scene, ctx) { classroom(scene, ctx); ctx.tc = S.stickman({ hair: 'cap', acc: { type: 'glasses', color: 0xf2b705 }, face: 'smirk' }); ctx.tc.position.set(0.7, 0, -1.6); scene.add(ctx.tc);
-      ctx.n = S.note('Sounds right?', { size: 0.14 }); ctx.n.position.set(-0.6, 3.1, -1.5); scene.add(ctx.n); },
+      ctx.n = S.note('Sounds right?', { size: 0.3 }); ctx.n.position.set(-0.05, 3.15, -1.5); scene.add(ctx.n); },
     update(t, d, cam, ctx) { S.draw(ctx.board, t); ctx.chalk.position.set(1.25, 0.9, -2.75); S.animate(ctx.tc, t, [[0, 'shrug'], [ctx.at('check', d * 0.6), 'wave']]); S.pop(ctx.n, (t - 0.2) * 3);
       camMove(cam, camWide[0], [0.4, 1.8, 4.2], camWide[1], [0.2, 1.7, -2], t / d); S.face(ctx.scene, cam); } },
   b9: boardShot(BA, 'b9'),
@@ -112,9 +112,9 @@ export const shots = {
   b18: rcShot('b18'),
   b19: rcShot('b19'),
   // 20 Schnelles Denken: Facepalm
-  b20: shopShot({ you: [[0, 'stand'], [1.2, 'facepalm']], face: 'sad', cam0: [-0.5, 1.55, 2.7], cam1: [-0.55, 1.5, 2.1], look0: [-0.55, 1.45, 1.0], look1: [-0.55, 1.45, 1.0],
-    notes: [{ text: 'fast answer\n≠ right answer', pos: [-0.5, 2.3, 1.2], o: { size: 0.084, hl: 'right answer' }, word: 'quick' }] }),
+  b20: shopShot({ you: [[0, 'stand'], [1.2, 'facepalm']], face: 'sad', cam0: [-0.5, 1.6, 2.9], cam1: [-0.55, 1.6, 2.65], look0: [-0.55, 1.55, 1.0], look1: [-0.55, 1.55, 1.0],
+    notes: [{ text: 'fast answer\n≠ right answer', pos: [-0.55, 2.0, 1.35], o: { size: 0.07, hl: 'right answer' }, word: 'quick' }] }),
   // 21 CTA + Loop zurück zum Anfangsbild
   cta: shopShot({ you: [[0, 'wave']], face: 'happy', cs: 'wave', cam0: [-0.3, 1.75, 2.8], cam1: [0.1, 2.3, 6.5], look0: [-0.5, 1.5, 1.0], look1: [0, 1.4, 0],
-    notes: [{ text: '50¢ ?', pos: [-0.05, 2.25, 1.1], o: { size: 0.151, hl: '50¢' }, word: 'fifty' }, { text: 'comment below!', pos: [-0.3, 1.1, 1.3], o: { size: 0.084 }, word: 'tell' }] }),
+    notes: [{ text: '50¢ ?', pos: [-0.05, 2.25, 1.1], o: { size: 0.151, hl: '50¢' }, word: 'fifty' }, { text: 'comment below!', pos: [-0.3, 1.1, 1.3], o: { size: 0.12 }, word: 'tell' }] }),
 };

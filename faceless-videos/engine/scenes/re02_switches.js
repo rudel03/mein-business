@@ -89,7 +89,7 @@ function hs({ cam0, cam1, look0, look1, man = {}, sw = [0, 0, 0], bl = 'off', ho
   setup(scene, ctx) { house(scene, ctx); heat(scene, ctx); mkNotes(scene, ctx, notes); if (man.face) S.setFace(ctx.you, man.face); if (man.hide) ctx.you.visible = false; if (extra && extra.setup) extra.setup(scene, ctx); },
   update(t, d, cam, ctx) {
     const s = typeof sw === 'function' ? sw(t, ctx, d) : sw; ctx.sw.forEach((x, i) => setSwitch(x, !!s[i]));
-    const b = typeof bl === 'function' ? bl(t, ctx, d) : [bl, 1]; bulb(ctx.b, b[0], b[1]);
+    const b = typeof bl === 'function' ? bl(t, ctx, d) : Array.isArray(bl) ? bl : [bl, 1]; bulb(ctx.b, b[0], b[1]);
     updHeat(ctx, t, typeof hot === 'function' ? hot(t, ctx, d) : hot);
     const pos = typeof man.pos === 'function' ? man.pos(t, d, ctx) : man.pos; if (pos) ctx.you.position.set(...pos);
     if (man.walk && man.walk(t, d, ctx)) S.setPose(ctx.you, S.walkPose(t * 1.6)); else S.animate(ctx.you, t, typeof man.keys === 'function' ? man.keys(ctx, d) : (man.keys || [[0, 'stand']]));
@@ -122,6 +122,7 @@ function boardShot(list, key, { camA = camBoard, camB = null, keys = null } = {}
 const WIDE0 = [0.3, 4.6, 17.5], WIDE1 = [0, 4.3, 12.8], WL = [0, 4.2, 0];
 const BASE0 = [-0.1, 1.55, 4.6], BASE1 = [-0.3, 1.5, 3.8], BL = [-0.35, 1.3, -1.2];
 const SWC0 = [0.1, 1.45, 1.45], SWC1 = [0, 1.42, 1.05], SWL = [0, 1.38, -1.38];
+const ATTW0 = [0.15, 6.5, 4.0], ATTW1 = [0.1, 6.55, 3.4], ATWL = [0.05, 6.55, -0.3];
 const ATT0 = [0.5, 6.75, 2.4], ATT1 = [0.42, 6.85, 1.7], ATL = [0.4, 6.9, -0.3];
 const at = (w, fb) => (ctx) => ctx.at(w, fb);
 const after = (w, fb) => (t, ctx) => t > ctx.at(w, fb);
@@ -189,12 +190,12 @@ export const shots = {
     sw: (t, ctx) => [0, t > ctx.at('two', 0.6) + 0.2 ? 1 : 0, 0], bl: (t, ctx) => [t > ctx.at('two', 0.6) + 0.2 ? 'on' : 'off', 1],
     notes: [{ text: 'switch 2: ON', pos: [-0.3, 2.1, 0.5], o: { size: 0.25, bgc: '#ffd54f' }, word: 'two' }] }),
   // 20–22 die drei Fälle am Dachboden
-  b20: hs({ cam0: ATT0, cam1: ATT1, look0: ATL, look1: ATL, man: { pos: [-0.55, 5.52, 0.25], keys: [[0, 'point']], face: 'happy' }, bl: ['on', 1],
-    notes: [{ text: 'ON = switch 2', pos: [0.4, 6.3, 0.3], o: { size: 0.1, bgc: '#ffd54f' }, word: 'two' }] }),
-  b21: hs({ cam0: ATT0, cam1: ATT1, look0: ATL, look1: ATL, man: { pos: [-0.55, 5.52, 0.25], keys: [[0, 'think'], [1.4, 'pointUp']], face: 'o' }, bl: ['warm', 1], hot: 0.8,
-    notes: [{ text: 'OFF + WARM\n= switch 1', pos: [0.4, 6.3, 0.3], o: { size: 0.095, bgc: '#ffab91' }, word: 'one' }] }),
-  b22: hs({ cam0: ATT0, cam1: ATT1, look0: ATL, look1: ATL, man: { pos: [-0.55, 5.52, 0.25], keys: [[0, 'chin'], [1.6, 'cheer']], face: 'smile' }, bl: ['cold', 1],
-    notes: [{ text: 'OFF + COLD\n= switch 3', pos: [0.4, 6.3, 0.3], o: { size: 0.095, bgc: '#90caf9' }, word: 'three' }] }),
+  b20: hs({ cam0: ATTW0, cam1: ATTW1, look0: ATWL, look1: ATWL, man: { pos: [-0.45, 5.52, 0.35], keys: [[0, 'point']], face: 'happy' }, bl: ['on', 1],
+    notes: [{ text: 'ON = switch 2', pos: [0.45, 6.05, 0.4], o: { size: 0.13, bgc: '#ffd54f' }, word: 'two' }] }),
+  b21: hs({ cam0: ATTW0, cam1: ATTW1, look0: ATWL, look1: ATWL, man: { pos: [-0.45, 5.52, 0.35], keys: [[0, 'think'], [1.4, 'pointUp']], face: 'o' }, bl: ['warm', 1], hot: 0.8,
+    notes: [{ text: 'OFF + WARM\n= switch 1', pos: [0.45, 6.05, 0.4], o: { size: 0.12, bgc: '#ffab91' }, word: 'one' }] }),
+  b22: hs({ cam0: ATTW0, cam1: ATTW1, look0: ATWL, look1: ATWL, man: { pos: [-0.45, 5.52, 0.35], keys: [[0, 'chin'], [1.6, 'cheer']], face: 'smile' }, bl: ['cold', 1],
+    notes: [{ text: 'OFF + COLD\n= switch 3', pos: [0.45, 6.05, 0.4], o: { size: 0.12, bgc: '#90caf9' }, word: 'three' }] }),
   // 23 Haken: LED wird kaum warm
   b23: hs({ cam0: ATT1, cam1: [0.4, 6.9, 1.4], look0: ATL, look1: ATL, man: { hide: true }, bl: (t, ctx) => [t < ctx.at('led', 2.4) ? 'on' : 'led', 1], hot: (t, ctx) => (t < ctx.at('led', 2.4) ? 1 : 0.05),
     notes: [{ text: 'old-school bulb', pos: [0.4, 6.45, 0.1], o: { size: 0.09 }, word: 'old' }, { text: 'LED = barely warm', pos: [0.4, 6.3, 0.15], o: { size: 0.075, color: '#c62828' }, word: 'barely' }],

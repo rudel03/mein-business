@@ -23,9 +23,9 @@ Animated with AI-assisted tools.
 **Pinned comment:** Did you think of the heat trick, or did you get stuck at on/off?
 
 ## RE03 Snow Alibi
-**Title:** One of them is lying. Can you spot who? ❄️🔍
+**Title:** One of them is lying. Can you spot the liar? ❄️🔍
 **Description:**
-A break-in at midnight. The snow stopped at 10 p.m. Anna, Ben and Carl all have an alibi – but one of them is lying.
+A break-in at midnight. The snow stopped at 10 p.m. Anna, Ben and Carl all have alibis – but one of them is lying.
 Write the name in the comments 👇
 #detective #mystery #riddle #brainteaser #shorts
 Music: "Spy Glass" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
