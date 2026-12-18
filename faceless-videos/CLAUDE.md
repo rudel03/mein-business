@@ -34,6 +34,11 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **17.12.2026 Inhaber: „für YouTube nutze das letzte Lied, bei TikTok und Insta weg lassen.“** → YouTube **immer „Hot Swing“** (Kevin MacLeod) mit `db.music −5`, `duck_ratio 2` (`video_yt.json` → `ausgabe/<nr>-yt.mp4`); TikTok + Instagram **immer ohne Musik**, ohne Musik-Zeile im Text. Rotation in `LIZENZ.md` = Archiv.
 - **Umgesetzt 17.12. nachts:** YouTube 019–024 (18.–23.12.) mit Hot-Swing-Fassung neu in Postiz, Instagram 017–024 (19.–26.12.) mit Ohne-Musik-Fassung neu, alte Posts gelöscht. TikTok-Entwürfe waren schon ohne Musik.
 
+## 📅 YouTube 2× pro Tag (Test ab 18.12.2026, Inhaber: „plane es so ab heute“)
+- BusinessBruder-YouTube: 12:00 + 17:00 Uhr Berlin (11:00 + 16:00 UTC). 18.12. 020 + 019, 19.12. 021 + 022, 20.12. 023 + 024 → **ab 21.12. keine Videos mehr in der Warteschlange: 025+ dringend produzieren** (2 pro Tag nötig).
+- Nach 1 Woche Aufrufe pro Video mit der Woche davor vergleichen; deutlich weniger pro Video → zurück auf 1/Tag. Instagram + TikTok unverändert 1/Tag.
+- TikTok über Postiz scheitert seit 17.12. („sent but couldn't confirm“, auch nach neuer Anmeldung) → Inhaber postet TikTok von Hand, Dateien per Datei-Karte.
+
 ## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
 - **Musik = nur freie Kult-Beats** (Inhaber-Entscheidung): Kevin MacLeod, CC BY 4.0, aus `kanaele/geschaeftsmodelle/musik/` (+ `LIZENZ.md`). **Namensnennung in jeder Post-Beschreibung Pflicht.** Keine geschützten Trend-Songs fest einbauen (YouTube Content ID, TikTok-Business nur kommerzielle Bibliothek). Keinen Beat per KI generieren (Inhaber: nein).
 - Soundeffekte: Epidemic Sound über Higgsfield (`search_sound_effects` / `download_sound_effect`, **je Video neu herunterladen**, Dateien in `skripte/<nr>/sound/` = .gitignore, IDs in `video.json` → `sound_ids`). Standard-Set: Whoosh **a1aeab5c (mild, seit 15.12. abends; alter 93505bfe zu nervig)**, Pop b359f164, Kasse 6caad476, Boom 2f0a40ab + Atmo zum Thema.
