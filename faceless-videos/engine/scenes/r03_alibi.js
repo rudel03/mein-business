@@ -121,8 +121,8 @@ export const shots = {
   // B2 Denkpause Bonus: Regeln oben, Autos + Spuren unten, Mitte frei
   bonusDenk: {
     setup(scene, ctx) { strasse(scene, ctx); ['ANNA', 'BEN', 'CARL'].forEach((n, i) => tag(ctx, scene, 'n' + i, n, 'white', 0.45, [[HX.anna, HX.ben, HX.carl][i] + 1.7, 2.3, 1.4]));
-      tag(ctx, scene, 't', 'CARL ZURÜCK?', 'white', 0.55, [7.0, 9.2, 2.0]); tag(ctx, scene, 'e', 'VOR ODER NACH 22 UHR?', 'yellow', 0.55, [7.0, 8.5, 2.0]); },
-    update(t, d, cam, ctx) { const p = t / d; [0, 1, 2].forEach((i) => W.popIn(ctx['n' + i], 1)); W.popIn(ctx.t, 1); W.popIn(ctx.e, 1); camMove(cam, [13.6, 8.2, 15.4], [13.2, 8.0, 14.8], [5.0, 4.0, 0], [5.0, 4.0, 0], p); },
+      tag(ctx, scene, 't', 'CARL ZURÜCK?', 'white', 0.55, [7.0, 9.2, 2.0]); },
+    update(t, d, cam, ctx) { const p = t / d; [0, 1, 2].forEach((i) => W.popIn(ctx['n' + i], 1)); W.popIn(ctx.t, 1); camMove(cam, [13.6, 8.2, 15.4], [13.2, 8.0, 14.8], [5.0, 4.0, 0], [5.0, 4.0, 0], p); },
   },
   // B3 Bonus-Lösung: nach 22 Uhr – sonst wären die Reifenspuren zugeschneit
   bonusLsg: {

@@ -4,16 +4,17 @@ Video: `ausgabe/R01-pizza-cola.mp4`
 ## 1. Format-Regeln
 - ✅ Perspektive: Kanal raetsel – Unternehmer-Regel gilt nur für Business Bruder
 - ✅ Aufruf am Ende vorhanden
-- ✅ Länge 37.3 s (Soll 30–55 s)
+- ✅ Länge 68.3 s (Soll 61–80 s)
 
 ## 2. Rechtschreibung + Grammatik (gemini-flash-lite-latest)
-* Untertitel – fehlt („Zeit um.“) → Zeit um → Im gesprochenen Text steht „Zeit um.“, in den Untertiteln fehlt der Punkt nach „ZEIT UM“ (bzw. das Wort geht direkt in die Zahlen über).
-* Untertitel – „folgs“ / „folg“ → folg → Im Sprechtext und Post-Text heißt es „folg“ (was umgangssprachlich gewollt ist), allerdings ist im Untertitel das Wort „FOLG“ komplett verschwunden bzw. durch den Countdown ersetzt/abgeschnitten („... UND FOLG FÜR DAS NÄCHSTE RÄTSEL“ fehlt im Untertitel-Block völlig).
+KEINE FEHLER
 
-## 3. Sprache (Whisper, Übereinstimmung 95%)
--  31.9 s – soll „dus“ · gehört „du es“
+## 3. Sprache (Whisper, Übereinstimmung 79%)
+-  11.1 s – soll „schreib deine“ · gehört „schreibt eine“
+-  34.6 s – soll „fünfzig“ · gehört „“
+-  67.3 s – soll „rätsel“ · gehört „rätse“
 
-Unsichere Wörter (Akzent/Betonung prüfen):   2.1 s „Pizza“ (0.06),  28.4 s „Cola,“ (0.00)
+Unsichere Wörter (Akzent/Betonung prüfen):   2.3 s „Pizza“ (0.08),  20.3 s „1“ (0.30),  60.8 s „0,“ (0.14)
 
 ## 4. Animation automatisch
 - Schwarze Bilder: ✅ keine
@@ -23,10 +24,6 @@ Unsichere Wörter (Akzent/Betonung prüfen):   2.1 s „Pizza“ (0.06),  28.4 s
 `skripte/R01-pizza-cola/qa_kontaktbogen.jpg` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?
 
 ## 6. Animation + Logik (gemini-flash-lite-latest)
-Gerne, hier ist die Liste der gefundenen Fehler aus dem Video:
+Hier ist die Qualitätsprüfung:
 
-* 00:03 – Die Kasse ploppt plötzlich auf der Theke auf (Pop-In) – Sanfter einblenden oder hochfahren lassen.
-* 00:10 – Der blaue Charakter taucht abrupt im Bild auf, ohne zu laufen oder eingeflogen zu werden – Charakter von der Seite ins Bild laufen lassen.
-* 00:18 – Der blaue Charakter wechselt abrupt die Position – Flüssigeren Kameraschnitt oder Übergang wählen.
-
-KEINE WEITEREN FEHLER.
+- KEINE FEHLER
