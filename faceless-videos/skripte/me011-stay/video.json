@@ -1,0 +1,130 @@
+{
+ "scene": "stay_en",
+ "kanal": "motivation",
+ "lang": "en",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.08,
+  "tight": 0.28
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield), ENGLISCH, Regie-Tags in EINEM Auftrag. Prompt in skript.md. Rohlänge 75,2 s → Tempo 1.08.",
+ "caption_style": "build",
+ "highlight": [],
+ "highlight_red": [],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "beats": [
+  {
+   "shot": [
+    "s_day1",
+    "s_day43"
+   ],
+   "text": "Nobody quits on day one. They quit on day forty-three.",
+   "cut_at": [
+    "They"
+   ]
+  },
+  {
+   "shot": [
+    "s_start",
+    "s_claps"
+   ],
+   "text": "The start is exciting. New plan. New playlist. Day one. Everyone claps.",
+   "cut_at": [
+    "Everyone"
+   ]
+  },
+  {
+   "shot": "s_end",
+   "text": "The end is exciting too. The result. The \"how did you do it?\""
+  },
+  {
+   "shot": [
+    "s_line",
+    "s_desk",
+    "s_mirror"
+   ],
+   "text": "But in between, there's a long, boring stretch where nothing happens. Same work. Same mirror. Nothing new.",
+   "cut_at": [
+    11,
+    13
+   ]
+  },
+  {
+   "shot": "s_two",
+   "text": "Picture two people starting on the same day."
+  },
+  {
+   "shot": [
+    "s_needs",
+    "s_restart"
+   ],
+   "text": "One needs to see progress. No results? They quit, start something new, and hit the same wall a month later.",
+   "cut_at": [
+    "They"
+   ]
+  },
+  {
+   "shot": [
+    "s_streak",
+    "s_tuesday"
+   ],
+   "text": "The other just keeps the streak. Not because it's fun. Because it's Tuesday.",
+   "cut_at": [
+    10
+   ]
+  },
+  {
+   "shot": [
+    "s_chart",
+    "s_real"
+   ],
+   "text": "Here's what nobody draws on the chart: progress isn't a line. It's a long, flat stretch. Then a jump.",
+   "cut_at": [
+    11
+   ]
+  },
+  {
+   "shot": "s_built",
+   "text": "The flat part isn't failure. It's where the jump gets built."
+  },
+  {
+   "shot": "s_here",
+   "text": "So if your middle feels boring, good. You're exactly where everyone else quits."
+  },
+  {
+   "shot": "s_stay",
+   "text": "Stay."
+  },
+  {
+   "shot": [
+    "s_save",
+    "s_comment"
+   ],
+   "text": "Save this for the day you want to quit. And tell me: what are you in the middle of right now?",
+   "cut_at": [
+    "And"
+   ]
+  }
+ ],
+ "out": "../../ausgabe/me011-stay.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   7,
+   10
+  ],
+  "db": {
+   "whoosh": -22
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (TikTok/IG Sound in der App; YouTube-Fassung mit Dreamer)"
+}

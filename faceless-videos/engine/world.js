@@ -37,7 +37,8 @@ export function setupWorld(scene, renderer, { sky = 'sunset' } = {}) {
   scene.userData.renderer = renderer;
   const cv = document.createElement('canvas'); cv.width = 4; cv.height = 256;
   const g = cv.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 256);
-  if (sky === 'indoor') { gr.addColorStop(0, '#d9dde3'); gr.addColorStop(1, '#f2efe8'); }
+  if (sky === 'black') { gr.addColorStop(0, '#000000'); gr.addColorStop(1, '#050505'); }
+  else if (sky === 'indoor') { gr.addColorStop(0, '#d9dde3'); gr.addColorStop(1, '#f2efe8'); }
   else if (sky === 'underwater') { gr.addColorStop(0, '#2fa6c9'); gr.addColorStop(1, '#0b3a52'); }
   else if (sky === 'night') { gr.addColorStop(0, '#0b1030'); gr.addColorStop(1, '#2a3570'); }
   else if (sky === 'day') { gr.addColorStop(0, '#4f7fc4'); gr.addColorStop(0.6, '#a9c6e6'); gr.addColorStop(1, '#e9eef0'); }
@@ -45,6 +46,10 @@ export function setupWorld(scene, renderer, { sky = 'sunset' } = {}) {
   g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
   scene.background = tex;
+  if (sky === 'black') { // Motivations-Look: schwarz, weiße Linien, kein Nebel/Himmel-Deko
+    g.fillStyle = gr; g.fillRect(0, 0, 4, 256); const tb = new THREE.CanvasTexture(cv); tb.colorSpace = THREE.SRGBColorSpace; scene.background = tb;
+    scene.add(new THREE.AmbientLight(0xffffff, 1.0)); scene.userData.tickers = []; return {};
+  }
   const fogCol = { underwater: 0x1d6f8c, indoor: 0xe8e6e0, night: 0x2a3570, day: 0xdfe7ee }[sky] || 0xf0b892;
   scene.fog = sky === 'underwater' ? new THREE.Fog(fogCol, 4, 26) : new THREE.Fog(fogCol, 45, sky === 'indoor' ? 190 : 230);
   scene.add(sky === 'night' ? new THREE.HemisphereLight(0x7f8fd6, 0x2a2a3a, 1.3) : new THREE.HemisphereLight(0xfff1dc, 0x6a7a5a, sky === 'indoor' ? 2.2 : 1.9));

@@ -1,0 +1,114 @@
+{
+ "scene": "willenskraft",
+ "kanal": "motivation",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.22,
+  "tight": 0.18
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield) mit Regie-Tags in EINEM Auftrag, Tempo 1.25, Pausen weich auf 0,18 s (Rezept m002 v3). Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "w_hook1",
+    "w_hook2"
+   ],
+   "text": "Disziplinierte Menschen haben nicht mehr Willenskraft als du. Sie brauchen sie nur viel seltener.",
+   "cut_at": [
+    "Sie"
+   ]
+  },
+  {
+   "shot": "w_studie",
+   "text": "Forscher haben 205 Leute eine Woche lang mehrmals am Tag per Handy gefragt: Was willst du gerade? Und widerstehst du?"
+  },
+  {
+   "shot": "w_ergebnis",
+   "text": "Das Ergebnis: Die mit der meisten Selbstkontrolle hatten weniger Versuchungen. Und mussten seltener kämpfen."
+  },
+  {
+   "shot": [
+    "w_akku",
+    "w_labore"
+   ],
+   "text": "Und der Willenskraft-Akku, der angeblich leer wird? 23 Labore haben es mit über 2000 Leuten getestet. Der Effekt in ihrem Test: praktisch null.",
+   "cut_at": [
+    "23"
+   ]
+  },
+  {
+   "shot": "w_bauen",
+   "text": "Also hör auf zu kämpfen. Bau dir dein Umfeld. Drei Regeln."
+  },
+  {
+   "shot": "w_r1",
+   "text": "1: Was du nicht siehst, musst du nicht besiegen. Handy in ein anderes Zimmer. Chips in den obersten Schrank."
+  },
+  {
+   "shot": "w_r2",
+   "text": "2: Mach das Gute griffbereit. Sporttasche abends an die Tür. Buch aufs Kopfkissen."
+  },
+  {
+   "shot": "w_r3",
+   "text": "3: Entscheide nicht jeden Tag neu. Gleiche Uhrzeit, gleicher Ort. Dann fragt dein Kopf irgendwann nicht mehr."
+  },
+  {
+   "shot": "w_merksatz",
+   "text": "Disziplin ist kein Kampf. Disziplin ist ein gut gebautes Zimmer."
+  },
+  {
+   "shot": [
+    "w_save",
+    "w_comment"
+   ],
+   "text": "Speicher dir das für den nächsten schwachen Moment. Und schreib in die Kommentare: Was räumst du heute aus dem Weg?",
+   "cut_at": [
+    "Und"
+   ]
+  }
+ ],
+ "highlight": [
+  "seltener",
+  "Umfeld",
+  "Regeln",
+  "griffbereit",
+  "Uhrzeit",
+  "Ort",
+  "Zimmer",
+  "Speicher",
+  "Kommentare",
+  "heute",
+  "Labore",
+  "Selbstkontrolle",
+  "weniger"
+ ],
+ "highlight_red": [
+  "null",
+  "kämpfen",
+  "Kampf",
+  "leer",
+  "besiegen"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m004-willenskraft.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   8
+  ],
+  "db": {
+   "whoosh": -21
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

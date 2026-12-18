@@ -1,0 +1,203 @@
+{
+ "scene": "beatyesterday_en",
+ "kanal": "motivation",
+ "lang": "en",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.05,
+  "tight": 0.28
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield), ENGLISCH, Regie-Tags in EINEM Auftrag. Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "y_phone",
+    "y_ghost"
+   ],
+   "text": "The person you were last year is watching you right now.",
+   "cut_at": [
+    "is"
+   ]
+  },
+  {
+   "shot": [
+    "y_app",
+    "y_rich",
+    "y_fit",
+    "y_win"
+   ],
+   "text": "You open the app, and everyone's suddenly richer, fitter, winning.",
+   "cut_at": [
+    "and",
+    "fitter,",
+    "winning."
+   ]
+  },
+  {
+   "shot": [
+    "y_scroll",
+    "y_compare",
+    "y_shrink"
+   ],
+   "text": "You scroll. You compare. You feel smaller with every swipe.",
+   "cut_at": [
+    2,
+    4
+   ]
+  },
+  {
+   "shot": [
+    "y_race",
+    "y_nosign"
+   ],
+   "text": "Like you're losing a race you never even signed up for.",
+   "cut_at": [
+    5
+   ]
+  },
+  {
+   "shot": [
+    "y_lane",
+    "y_notyours"
+   ],
+   "text": "But you're watching the wrong lane. That's not your race.",
+   "cut_at": [
+    "That's"
+   ]
+  },
+  {
+   "shot": [
+    "y_one",
+    "y_mirror"
+   ],
+   "text": "There's only one person you have to beat. The person you were last year.",
+   "cut_at": [
+    "The"
+   ]
+  },
+  {
+   "shot": [
+    "y_remember",
+    "y_scared",
+    "y_monday"
+   ],
+   "text": "Remember them? Scared to speak up. Promising Monday, every Monday.",
+   "cut_at": [
+    "Scared",
+    "Promising"
+   ]
+  },
+  {
+   "shot": [
+    "y_now",
+    "y_slow",
+    "y_notthem"
+   ],
+   "text": "Look at you now. Maybe slower than you wanted. But you're not them anymore.",
+   "cut_at": [
+    "Maybe",
+    "But"
+   ]
+  },
+  {
+   "shot": [
+    "y_page",
+    "y_rep",
+    "y_skip",
+    "y_ahead"
+   ],
+   "text": "Every page you read. Every rep. Every distraction you skipped. That's you pulling ahead.",
+   "cut_at": [
+    4,
+    6,
+    10
+   ]
+  },
+  {
+   "shot": [
+    "y_empty",
+    "y_crowd",
+    "y_nofinish"
+   ],
+   "text": "Nobody's clapping for this race. No crowd. No finish line.",
+   "cut_at": [
+    5,
+    7
+   ]
+  },
+  {
+   "shot": [
+    "y_lookback",
+    "y_small"
+   ],
+   "text": "But one day you'll look back, and the old you will look so small.",
+   "cut_at": [
+    "and"
+   ]
+  },
+  {
+   "shot": "y_finale",
+   "text": "Beat yesterday."
+  },
+  {
+   "shot": [
+    "y_save",
+    "y_comment"
+   ],
+   "text": "Save this for the next time you compare. And tell me: what can you do now that you couldn't last year?",
+   "cut_at": [
+    "And"
+   ]
+  }
+ ],
+ "highlight": [
+  "now",
+  "winning",
+  "lane",
+  "beat",
+  "now.",
+  "pulling",
+  "ahead",
+  "back",
+  "Beat",
+  "yesterday",
+  "Save",
+  "year?"
+ ],
+ "highlight_red": [
+  "watching",
+  "richer",
+  "fitter",
+  "smaller",
+  "losing",
+  "wrong",
+  "Scared",
+  "Monday",
+  "slower",
+  "Nobody's",
+  "small"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/me009-beat-yesterday.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   4,
+   11
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (TikTok/IG Sound in der App; YouTube-Fassung mit Dreamer)"
+}
