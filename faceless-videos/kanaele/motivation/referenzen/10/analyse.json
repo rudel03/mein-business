@@ -1,0 +1,1255 @@
+{
+ "datei": "90aac738-v26044gc0000dbtigp7og65rjqqgis90.mp4",
+ "dauer": 86.633333,
+ "breite": 1024,
+ "hoehe": 576,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 0,
+ "schnitte_pro_minute": 0.0,
+ "einstellung_mittel_s": 86.63,
+ "einstellung_min_s": 86.63,
+ "einstellung_max_s": 86.63,
+ "schnitt_zeiten": [],
+ "sprache": "en",
+ "woerter": 244,
+ "woerter_pro_minute": 169,
+ "sprechanteil": 0.86,
+ "lange_pausen": [
+  0.36,
+  0.48,
+  0.48,
+  0.38,
+  0.4,
+  0.38,
+  0.38,
+  0.62,
+  0.42,
+  0.5
+ ],
+ "hook_erste_3s": "If you want to be rich, you have to be obsessed with something",
+ "lautheit_lufs": -11.2,
+ "transkript": "If you want to be rich, you have to be obsessed with something other than money. The uncomfortable truth about building wealth is that the first years usually pay nothing. Whatever you start, there's a long stretch where you give full effort for zero results. And what you're obsessed with decides whether you survive that stretch. Imagine someone who only wants the money. Every unpaid month feels like proof that it isn't working because the only reward he cares about isn't showing up and motivation that never gets rewarded eventually runs out. Now imagine someone who's obsessed with the thing itself with making videos, writing code or improving a product. He gets his reward every single day because the work itself is the reward and the absence of money barely affects him. Five years later, one of them has quit ten times and the other has become exceptional at something and money always finds the people who became exceptional. This happens because obsession produces the two things wealth actually requires which are unreasonable amounts of practice and attention to details nobody pays you to care about. Money as a goal can't produce either of them. It can only make you impatient. Of course, you still have to sell your work and an obsession nobody needs stays a hobby. But if you remember one thing, remember this. Money is a reward for creating value and nobody creates real value with something they secretly find boring.",
+ "wort_zeiten": [
+  {
+   "w": "If",
+   "s": 0.0,
+   "e": 0.18
+  },
+  {
+   "w": "you",
+   "s": 0.18,
+   "e": 0.32
+  },
+  {
+   "w": "want",
+   "s": 0.32,
+   "e": 0.52
+  },
+  {
+   "w": "to",
+   "s": 0.52,
+   "e": 0.64
+  },
+  {
+   "w": "be",
+   "s": 0.64,
+   "e": 0.76
+  },
+  {
+   "w": "rich,",
+   "s": 0.76,
+   "e": 1.12
+  },
+  {
+   "w": "you",
+   "s": 1.48,
+   "e": 1.66
+  },
+  {
+   "w": "have",
+   "s": 1.66,
+   "e": 1.94
+  },
+  {
+   "w": "to",
+   "s": 1.94,
+   "e": 2.08
+  },
+  {
+   "w": "be",
+   "s": 2.08,
+   "e": 2.22
+  },
+  {
+   "w": "obsessed",
+   "s": 2.22,
+   "e": 2.6
+  },
+  {
+   "w": "with",
+   "s": 2.6,
+   "e": 2.94
+  },
+  {
+   "w": "something",
+   "s": 2.94,
+   "e": 3.28
+  },
+  {
+   "w": "other",
+   "s": 3.28,
+   "e": 3.68
+  },
+  {
+   "w": "than",
+   "s": 3.68,
+   "e": 3.94
+  },
+  {
+   "w": "money.",
+   "s": 3.94,
+   "e": 4.22
+  },
+  {
+   "w": "The",
+   "s": 4.54,
+   "e": 4.66
+  },
+  {
+   "w": "uncomfortable",
+   "s": 4.66,
+   "e": 5.1
+  },
+  {
+   "w": "truth",
+   "s": 5.1,
+   "e": 5.54
+  },
+  {
+   "w": "about",
+   "s": 5.54,
+   "e": 5.84
+  },
+  {
+   "w": "building",
+   "s": 5.84,
+   "e": 6.2
+  },
+  {
+   "w": "wealth",
+   "s": 6.2,
+   "e": 6.58
+  },
+  {
+   "w": "is",
+   "s": 6.58,
+   "e": 6.88
+  },
+  {
+   "w": "that",
+   "s": 6.88,
+   "e": 7.04
+  },
+  {
+   "w": "the",
+   "s": 7.04,
+   "e": 7.18
+  },
+  {
+   "w": "first",
+   "s": 7.18,
+   "e": 7.42
+  },
+  {
+   "w": "years",
+   "s": 7.42,
+   "e": 7.76
+  },
+  {
+   "w": "usually",
+   "s": 7.76,
+   "e": 8.24
+  },
+  {
+   "w": "pay",
+   "s": 8.24,
+   "e": 8.58
+  },
+  {
+   "w": "nothing.",
+   "s": 8.58,
+   "e": 8.98
+  },
+  {
+   "w": "Whatever",
+   "s": 9.46,
+   "e": 9.68
+  },
+  {
+   "w": "you",
+   "s": 9.68,
+   "e": 9.92
+  },
+  {
+   "w": "start,",
+   "s": 9.92,
+   "e": 10.26
+  },
+  {
+   "w": "there's",
+   "s": 10.54,
+   "e": 10.68
+  },
+  {
+   "w": "a",
+   "s": 10.68,
+   "e": 10.78
+  },
+  {
+   "w": "long",
+   "s": 10.78,
+   "e": 11.08
+  },
+  {
+   "w": "stretch",
+   "s": 11.08,
+   "e": 11.48
+  },
+  {
+   "w": "where",
+   "s": 11.48,
+   "e": 11.72
+  },
+  {
+   "w": "you",
+   "s": 11.72,
+   "e": 11.84
+  },
+  {
+   "w": "give",
+   "s": 11.84,
+   "e": 12.04
+  },
+  {
+   "w": "full",
+   "s": 12.04,
+   "e": 12.38
+  },
+  {
+   "w": "effort",
+   "s": 12.38,
+   "e": 12.78
+  },
+  {
+   "w": "for",
+   "s": 12.78,
+   "e": 13.0
+  },
+  {
+   "w": "zero",
+   "s": 13.0,
+   "e": 13.38
+  },
+  {
+   "w": "results.",
+   "s": 13.38,
+   "e": 13.92
+  },
+  {
+   "w": "And",
+   "s": 14.24,
+   "e": 14.42
+  },
+  {
+   "w": "what",
+   "s": 14.42,
+   "e": 14.56
+  },
+  {
+   "w": "you're",
+   "s": 14.56,
+   "e": 14.74
+  },
+  {
+   "w": "obsessed",
+   "s": 14.74,
+   "e": 15.06
+  },
+  {
+   "w": "with",
+   "s": 15.06,
+   "e": 15.38
+  },
+  {
+   "w": "decides",
+   "s": 15.38,
+   "e": 15.8
+  },
+  {
+   "w": "whether",
+   "s": 15.8,
+   "e": 16.12
+  },
+  {
+   "w": "you",
+   "s": 16.12,
+   "e": 16.32
+  },
+  {
+   "w": "survive",
+   "s": 16.32,
+   "e": 16.66
+  },
+  {
+   "w": "that",
+   "s": 16.66,
+   "e": 17.02
+  },
+  {
+   "w": "stretch.",
+   "s": 17.02,
+   "e": 17.38
+  },
+  {
+   "w": "Imagine",
+   "s": 17.86,
+   "e": 18.14
+  },
+  {
+   "w": "someone",
+   "s": 18.14,
+   "e": 18.56
+  },
+  {
+   "w": "who",
+   "s": 18.56,
+   "e": 18.78
+  },
+  {
+   "w": "only",
+   "s": 18.78,
+   "e": 19.12
+  },
+  {
+   "w": "wants",
+   "s": 19.12,
+   "e": 19.44
+  },
+  {
+   "w": "the",
+   "s": 19.44,
+   "e": 19.6
+  },
+  {
+   "w": "money.",
+   "s": 19.6,
+   "e": 19.82
+  },
+  {
+   "w": "Every",
+   "s": 20.2,
+   "e": 20.48
+  },
+  {
+   "w": "unpaid",
+   "s": 20.48,
+   "e": 20.96
+  },
+  {
+   "w": "month",
+   "s": 20.96,
+   "e": 21.26
+  },
+  {
+   "w": "feels",
+   "s": 21.26,
+   "e": 21.56
+  },
+  {
+   "w": "like",
+   "s": 21.56,
+   "e": 21.82
+  },
+  {
+   "w": "proof",
+   "s": 21.82,
+   "e": 22.16
+  },
+  {
+   "w": "that",
+   "s": 22.16,
+   "e": 22.42
+  },
+  {
+   "w": "it",
+   "s": 22.42,
+   "e": 22.52
+  },
+  {
+   "w": "isn't",
+   "s": 22.52,
+   "e": 22.88
+  },
+  {
+   "w": "working",
+   "s": 22.88,
+   "e": 23.22
+  },
+  {
+   "w": "because",
+   "s": 23.22,
+   "e": 23.74
+  },
+  {
+   "w": "the",
+   "s": 23.74,
+   "e": 23.9
+  },
+  {
+   "w": "only",
+   "s": 23.9,
+   "e": 24.14
+  },
+  {
+   "w": "reward",
+   "s": 24.14,
+   "e": 24.5
+  },
+  {
+   "w": "he",
+   "s": 24.5,
+   "e": 24.68
+  },
+  {
+   "w": "cares",
+   "s": 24.68,
+   "e": 24.94
+  },
+  {
+   "w": "about",
+   "s": 24.94,
+   "e": 25.28
+  },
+  {
+   "w": "isn't",
+   "s": 25.28,
+   "e": 25.68
+  },
+  {
+   "w": "showing",
+   "s": 25.68,
+   "e": 25.94
+  },
+  {
+   "w": "up",
+   "s": 25.94,
+   "e": 26.28
+  },
+  {
+   "w": "and",
+   "s": 26.28,
+   "e": 26.72
+  },
+  {
+   "w": "motivation",
+   "s": 26.72,
+   "e": 27.04
+  },
+  {
+   "w": "that",
+   "s": 27.04,
+   "e": 27.42
+  },
+  {
+   "w": "never",
+   "s": 27.42,
+   "e": 27.7
+  },
+  {
+   "w": "gets",
+   "s": 27.7,
+   "e": 27.94
+  },
+  {
+   "w": "rewarded",
+   "s": 27.94,
+   "e": 28.4
+  },
+  {
+   "w": "eventually",
+   "s": 28.4,
+   "e": 29.12
+  },
+  {
+   "w": "runs",
+   "s": 29.12,
+   "e": 29.52
+  },
+  {
+   "w": "out.",
+   "s": 29.52,
+   "e": 29.86
+  },
+  {
+   "w": "Now",
+   "s": 30.26,
+   "e": 30.42
+  },
+  {
+   "w": "imagine",
+   "s": 30.42,
+   "e": 30.82
+  },
+  {
+   "w": "someone",
+   "s": 30.82,
+   "e": 31.2
+  },
+  {
+   "w": "who's",
+   "s": 31.2,
+   "e": 31.48
+  },
+  {
+   "w": "obsessed",
+   "s": 31.48,
+   "e": 31.86
+  },
+  {
+   "w": "with",
+   "s": 31.86,
+   "e": 32.12
+  },
+  {
+   "w": "the",
+   "s": 32.12,
+   "e": 32.24
+  },
+  {
+   "w": "thing",
+   "s": 32.24,
+   "e": 32.46
+  },
+  {
+   "w": "itself",
+   "s": 32.46,
+   "e": 32.9
+  },
+  {
+   "w": "with",
+   "s": 32.9,
+   "e": 33.44
+  },
+  {
+   "w": "making",
+   "s": 33.44,
+   "e": 33.68
+  },
+  {
+   "w": "videos,",
+   "s": 33.68,
+   "e": 34.2
+  },
+  {
+   "w": "writing",
+   "s": 34.48,
+   "e": 34.66
+  },
+  {
+   "w": "code",
+   "s": 34.66,
+   "e": 35.12
+  },
+  {
+   "w": "or",
+   "s": 35.12,
+   "e": 35.38
+  },
+  {
+   "w": "improving",
+   "s": 35.38,
+   "e": 35.82
+  },
+  {
+   "w": "a",
+   "s": 35.82,
+   "e": 35.98
+  },
+  {
+   "w": "product.",
+   "s": 35.98,
+   "e": 36.44
+  },
+  {
+   "w": "He",
+   "s": 36.62,
+   "e": 36.96
+  },
+  {
+   "w": "gets",
+   "s": 36.96,
+   "e": 37.18
+  },
+  {
+   "w": "his",
+   "s": 37.18,
+   "e": 37.34
+  },
+  {
+   "w": "reward",
+   "s": 37.34,
+   "e": 37.72
+  },
+  {
+   "w": "every",
+   "s": 37.72,
+   "e": 38.22
+  },
+  {
+   "w": "single",
+   "s": 38.22,
+   "e": 38.58
+  },
+  {
+   "w": "day",
+   "s": 38.58,
+   "e": 38.96
+  },
+  {
+   "w": "because",
+   "s": 38.96,
+   "e": 39.4
+  },
+  {
+   "w": "the",
+   "s": 39.4,
+   "e": 39.58
+  },
+  {
+   "w": "work",
+   "s": 39.58,
+   "e": 39.8
+  },
+  {
+   "w": "itself",
+   "s": 39.8,
+   "e": 40.22
+  },
+  {
+   "w": "is",
+   "s": 40.22,
+   "e": 40.56
+  },
+  {
+   "w": "the",
+   "s": 40.56,
+   "e": 40.68
+  },
+  {
+   "w": "reward",
+   "s": 40.68,
+   "e": 41.04
+  },
+  {
+   "w": "and",
+   "s": 41.04,
+   "e": 41.5
+  },
+  {
+   "w": "the",
+   "s": 41.5,
+   "e": 41.6
+  },
+  {
+   "w": "absence",
+   "s": 41.6,
+   "e": 41.88
+  },
+  {
+   "w": "of",
+   "s": 41.88,
+   "e": 42.14
+  },
+  {
+   "w": "money",
+   "s": 42.14,
+   "e": 42.4
+  },
+  {
+   "w": "barely",
+   "s": 42.4,
+   "e": 42.8
+  },
+  {
+   "w": "affects",
+   "s": 42.8,
+   "e": 43.14
+  },
+  {
+   "w": "him.",
+   "s": 43.14,
+   "e": 43.48
+  },
+  {
+   "w": "Five",
+   "s": 43.86,
+   "e": 44.06
+  },
+  {
+   "w": "years",
+   "s": 44.06,
+   "e": 44.28
+  },
+  {
+   "w": "later,",
+   "s": 44.28,
+   "e": 44.62
+  },
+  {
+   "w": "one",
+   "s": 44.8,
+   "e": 45.06
+  },
+  {
+   "w": "of",
+   "s": 45.06,
+   "e": 45.16
+  },
+  {
+   "w": "them",
+   "s": 45.16,
+   "e": 45.3
+  },
+  {
+   "w": "has",
+   "s": 45.3,
+   "e": 45.46
+  },
+  {
+   "w": "quit",
+   "s": 45.46,
+   "e": 45.7
+  },
+  {
+   "w": "ten",
+   "s": 45.7,
+   "e": 46.04
+  },
+  {
+   "w": "times",
+   "s": 46.04,
+   "e": 46.54
+  },
+  {
+   "w": "and",
+   "s": 46.54,
+   "e": 46.84
+  },
+  {
+   "w": "the",
+   "s": 46.84,
+   "e": 46.96
+  },
+  {
+   "w": "other",
+   "s": 46.96,
+   "e": 47.2
+  },
+  {
+   "w": "has",
+   "s": 47.2,
+   "e": 47.44
+  },
+  {
+   "w": "become",
+   "s": 47.44,
+   "e": 47.78
+  },
+  {
+   "w": "exceptional",
+   "s": 47.78,
+   "e": 48.42
+  },
+  {
+   "w": "at",
+   "s": 48.42,
+   "e": 48.66
+  },
+  {
+   "w": "something",
+   "s": 48.66,
+   "e": 48.98
+  },
+  {
+   "w": "and",
+   "s": 48.98,
+   "e": 49.52
+  },
+  {
+   "w": "money",
+   "s": 49.52,
+   "e": 49.8
+  },
+  {
+   "w": "always",
+   "s": 49.8,
+   "e": 50.3
+  },
+  {
+   "w": "finds",
+   "s": 50.3,
+   "e": 50.68
+  },
+  {
+   "w": "the",
+   "s": 50.68,
+   "e": 50.88
+  },
+  {
+   "w": "people",
+   "s": 50.88,
+   "e": 51.16
+  },
+  {
+   "w": "who",
+   "s": 51.16,
+   "e": 51.38
+  },
+  {
+   "w": "became",
+   "s": 51.38,
+   "e": 51.78
+  },
+  {
+   "w": "exceptional.",
+   "s": 51.78,
+   "e": 52.4
+  },
+  {
+   "w": "This",
+   "s": 52.4,
+   "e": 53.0
+  },
+  {
+   "w": "happens",
+   "s": 53.0,
+   "e": 53.42
+  },
+  {
+   "w": "because",
+   "s": 53.42,
+   "e": 53.74
+  },
+  {
+   "w": "obsession",
+   "s": 53.74,
+   "e": 54.2
+  },
+  {
+   "w": "produces",
+   "s": 54.2,
+   "e": 54.74
+  },
+  {
+   "w": "the",
+   "s": 54.74,
+   "e": 55.0
+  },
+  {
+   "w": "two",
+   "s": 55.0,
+   "e": 55.26
+  },
+  {
+   "w": "things",
+   "s": 55.26,
+   "e": 55.58
+  },
+  {
+   "w": "wealth",
+   "s": 55.58,
+   "e": 55.9
+  },
+  {
+   "w": "actually",
+   "s": 55.9,
+   "e": 56.46
+  },
+  {
+   "w": "requires",
+   "s": 56.46,
+   "e": 57.08
+  },
+  {
+   "w": "which",
+   "s": 57.08,
+   "e": 57.56
+  },
+  {
+   "w": "are",
+   "s": 57.56,
+   "e": 57.76
+  },
+  {
+   "w": "unreasonable",
+   "s": 57.76,
+   "e": 58.24
+  },
+  {
+   "w": "amounts",
+   "s": 58.24,
+   "e": 58.66
+  },
+  {
+   "w": "of",
+   "s": 58.66,
+   "e": 58.9
+  },
+  {
+   "w": "practice",
+   "s": 58.9,
+   "e": 59.3
+  },
+  {
+   "w": "and",
+   "s": 59.3,
+   "e": 59.72
+  },
+  {
+   "w": "attention",
+   "s": 59.72,
+   "e": 60.1
+  },
+  {
+   "w": "to",
+   "s": 60.1,
+   "e": 60.34
+  },
+  {
+   "w": "details",
+   "s": 60.34,
+   "e": 60.66
+  },
+  {
+   "w": "nobody",
+   "s": 60.66,
+   "e": 61.2
+  },
+  {
+   "w": "pays",
+   "s": 61.2,
+   "e": 61.66
+  },
+  {
+   "w": "you",
+   "s": 61.66,
+   "e": 61.86
+  },
+  {
+   "w": "to",
+   "s": 61.86,
+   "e": 61.96
+  },
+  {
+   "w": "care",
+   "s": 61.96,
+   "e": 62.16
+  },
+  {
+   "w": "about.",
+   "s": 62.16,
+   "e": 62.52
+  },
+  {
+   "w": "Money",
+   "s": 62.9,
+   "e": 63.06
+  },
+  {
+   "w": "as",
+   "s": 63.06,
+   "e": 63.28
+  },
+  {
+   "w": "a",
+   "s": 63.28,
+   "e": 63.38
+  },
+  {
+   "w": "goal",
+   "s": 63.38,
+   "e": 63.66
+  },
+  {
+   "w": "can't",
+   "s": 63.66,
+   "e": 64.12
+  },
+  {
+   "w": "produce",
+   "s": 64.12,
+   "e": 64.3
+  },
+  {
+   "w": "either",
+   "s": 64.3,
+   "e": 64.68
+  },
+  {
+   "w": "of",
+   "s": 64.68,
+   "e": 64.9
+  },
+  {
+   "w": "them.",
+   "s": 64.9,
+   "e": 65.08
+  },
+  {
+   "w": "It",
+   "s": 65.38,
+   "e": 65.48
+  },
+  {
+   "w": "can",
+   "s": 65.48,
+   "e": 65.56
+  },
+  {
+   "w": "only",
+   "s": 65.56,
+   "e": 65.88
+  },
+  {
+   "w": "make",
+   "s": 65.88,
+   "e": 66.14
+  },
+  {
+   "w": "you",
+   "s": 66.14,
+   "e": 66.28
+  },
+  {
+   "w": "impatient.",
+   "s": 66.28,
+   "e": 66.62
+  },
+  {
+   "w": "Of",
+   "s": 67.24,
+   "e": 67.38
+  },
+  {
+   "w": "course,",
+   "s": 67.38,
+   "e": 67.58
+  },
+  {
+   "w": "you",
+   "s": 67.7,
+   "e": 67.82
+  },
+  {
+   "w": "still",
+   "s": 67.82,
+   "e": 68.04
+  },
+  {
+   "w": "have",
+   "s": 68.04,
+   "e": 68.2
+  },
+  {
+   "w": "to",
+   "s": 68.2,
+   "e": 68.32
+  },
+  {
+   "w": "sell",
+   "s": 68.32,
+   "e": 68.58
+  },
+  {
+   "w": "your",
+   "s": 68.58,
+   "e": 68.78
+  },
+  {
+   "w": "work",
+   "s": 68.78,
+   "e": 69.1
+  },
+  {
+   "w": "and",
+   "s": 69.1,
+   "e": 69.48
+  },
+  {
+   "w": "an",
+   "s": 69.48,
+   "e": 69.64
+  },
+  {
+   "w": "obsession",
+   "s": 69.64,
+   "e": 69.92
+  },
+  {
+   "w": "nobody",
+   "s": 69.92,
+   "e": 70.32
+  },
+  {
+   "w": "needs",
+   "s": 70.32,
+   "e": 70.86
+  },
+  {
+   "w": "stays",
+   "s": 70.86,
+   "e": 71.18
+  },
+  {
+   "w": "a",
+   "s": 71.18,
+   "e": 71.4
+  },
+  {
+   "w": "hobby.",
+   "s": 71.4,
+   "e": 71.66
+  },
+  {
+   "w": "But",
+   "s": 72.0,
+   "e": 72.14
+  },
+  {
+   "w": "if",
+   "s": 72.14,
+   "e": 72.28
+  },
+  {
+   "w": "you",
+   "s": 72.28,
+   "e": 72.4
+  },
+  {
+   "w": "remember",
+   "s": 72.4,
+   "e": 72.7
+  },
+  {
+   "w": "one",
+   "s": 72.7,
+   "e": 73.12
+  },
+  {
+   "w": "thing,",
+   "s": 73.12,
+   "e": 73.46
+  },
+  {
+   "w": "remember",
+   "s": 73.88,
+   "e": 74.14
+  },
+  {
+   "w": "this.",
+   "s": 74.14,
+   "e": 74.62
+  },
+  {
+   "w": "Money",
+   "s": 75.12,
+   "e": 75.28
+  },
+  {
+   "w": "is",
+   "s": 75.28,
+   "e": 75.58
+  },
+  {
+   "w": "a",
+   "s": 75.58,
+   "e": 75.68
+  },
+  {
+   "w": "reward",
+   "s": 75.68,
+   "e": 76.1
+  },
+  {
+   "w": "for",
+   "s": 76.1,
+   "e": 76.38
+  },
+  {
+   "w": "creating",
+   "s": 76.38,
+   "e": 76.84
+  },
+  {
+   "w": "value",
+   "s": 76.84,
+   "e": 77.38
+  },
+  {
+   "w": "and",
+   "s": 77.38,
+   "e": 77.9
+  },
+  {
+   "w": "nobody",
+   "s": 77.9,
+   "e": 78.26
+  },
+  {
+   "w": "creates",
+   "s": 78.26,
+   "e": 78.74
+  },
+  {
+   "w": "real",
+   "s": 78.74,
+   "e": 79.1
+  },
+  {
+   "w": "value",
+   "s": 79.1,
+   "e": 79.56
+  },
+  {
+   "w": "with",
+   "s": 79.56,
+   "e": 79.78
+  },
+  {
+   "w": "something",
+   "s": 79.78,
+   "e": 80.04
+  },
+  {
+   "w": "they",
+   "s": 80.04,
+   "e": 80.3
+  },
+  {
+   "w": "secretly",
+   "s": 80.3,
+   "e": 80.72
+  },
+  {
+   "w": "find",
+   "s": 80.72,
+   "e": 81.16
+  },
+  {
+   "w": "boring.",
+   "s": 81.16,
+   "e": 81.54
+  }
+ ]
+}

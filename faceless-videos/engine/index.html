@@ -91,8 +91,10 @@ window.frame = (t) => {
   const baseFov = plan.fov || 55; const kick = 1 - Math.pow(Math.min(lt / 0.45, 1), 2) * (3 - 2 * Math.min(lt / 0.45, 1));
   const noCut = mod.fx && mod.fx.noCut; // Motivations-Look: keine Schnitt-Effekte, weiche Überblendung über Schwarz
   cam.fov = baseFov * (1 + (noCut ? 0 : 0.12) * (i > 0 ? kick : 0)); cam.updateProjectionMatrix();
-  cam.rotateY(Math.sin(t * 0.9) * 0.006 + Math.sin(t * 2.3) * 0.002); cam.rotateX(Math.sin(t * 1.1 + 1) * 0.004); cam.rotateZ(Math.sin(t * 0.7) * 0.006);
-  if (grade && noCut) { grade.uniforms.blur.value = 0; const din = i > 0 ? lt : 9, dout = i < plan.shots.length - 1 ? s.dur - lt : 9; grade.uniforms.fade.value = Math.min(1, din / 0.2, dout / 0.2); }
+  const calm = mod.fx && mod.fx.calm; // 2D-Look: keine Handkamera, keine Überblendung, harte saubere Schnitte (Szenen gehen nahtlos ineinander über)
+  if (!calm) { cam.rotateY(Math.sin(t * 0.9) * 0.006 + Math.sin(t * 2.3) * 0.002); cam.rotateX(Math.sin(t * 1.1 + 1) * 0.004); cam.rotateZ(Math.sin(t * 0.7) * 0.006); }
+  if (grade && calm) { grade.uniforms.blur.value = 0; grade.uniforms.fade.value = 1; if (mod.fx.warm !== undefined) grade.uniforms.warm.value = mod.fx.warm; }
+  else if (grade && noCut) { grade.uniforms.blur.value = 0; const din = i > 0 ? lt : 9, dout = i < plan.shots.length - 1 ? s.dur - lt : 9; grade.uniforms.fade.value = Math.min(1, din / 0.2, dout / 0.2); }
   else if (grade) { const W8 = 0.13; const din = i > 0 ? lt : 9, dout = i < plan.shots.length - 1 ? s.dur - lt : 9; const d = Math.min(din, dout);
     grade.uniforms.blur.value = Math.max(0, 1 - d / W8) ** 1.5; const sgn = (din < dout ? i : i + 1) % 2 ? 1 : -1; grade.uniforms.dir.value.set(sgn, 0);
     if (d < W8) cam.rotateY(sgn * (1 - d / W8) * 0.12 * (din < dout ? -1 : 1)); }

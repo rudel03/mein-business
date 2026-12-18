@@ -9,6 +9,7 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - ✅ Warum Disziplin Motivation schlägt → me010 „Show up anyway“ (18.12.2026)
 - ☐ Der Bergsteiger, der kurz vor dem Gipfel umkehrte
 - ✅ Du gegen dein altes Ich / Vergleich mit anderen → me009 „Beat yesterday“ (18.12.2026)
+- ✅ Aufgeben in der langweiligen Mitte (Plateau) → me011 „Stay“ (18.12.2026, 2D-Look)
 - ☐ Die 2-Minuten-Regel gegen Aufschieben
 - ☐ Ablehnung: wie oft berühmte Bücher abgelehnt wurden (belegen)
 - ☐ Neuanfang mit 30/40/50 – wahre Beispiele

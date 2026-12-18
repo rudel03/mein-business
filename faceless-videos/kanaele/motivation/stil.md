@@ -2,6 +2,14 @@
 
 Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + Kontaktbögen). Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache, Untertitel, Tempo, Ton übernehmen – **nie** Inhalte, Texte, Figuren, Logos, Musik oder Stimme der Vorlage kopieren.
 
+## 🆕 2D-FLACH-LOOK (seit 18.12.2026, Referenz 10, Inhaber: „ich will 2d animation sehen genau wie in diesem referenz video“)
+- Baukasten **`engine/scenes/flach.js`**: `room()` (schwarz, Punkt-Raster, Lichtkegel, gestrichelter Boden), `figure()` (flache weiße Figur, Posen `stand/walk/sag/hop/clap/type`, `setArm`), Linien-Grafik (`panel`, `outline`, `monitor`+`editorUI`, `desk`, `windowF`, `phoneF`, `tile`, `checkF`, `crossF`, `path` mit `draw(k)`/`tip(k)`), Zähler `stat()`, `confetti`, `glowSpot`, `cone`.
+- `fx = { bloom: [0.3, 0.45, 0.8], calm: true, warm: 0 }` → keine Handkamera, keine Überblendung, neutrales Weiß. Kamera nur `drift` (sanft heran) oder Seitwärtsfahrt.
+- Bild: Boden bei y = −3, Kamera-Mitte y = 0,1, Abstand ≈ 8,6 → Inhalt zwischen Boden und y ≈ 1,0; darüber stehen die Untertitel. Breite ±2,4.
+- Szenen gehen ineinander über: gleicher Raum, Figur bleibt an ihrem Platz, Grafiken poppen auf/zählen/zeichnen sich. Zwei-Figuren-Vergleich (A gibt auf, B bleibt) + Zähler im Bild.
+- Fallstrick: `seg()` setzt selbst die Position → nie in `at(seg(…), 0, 0, z)` packen (sonst Linie in die Mitte verschoben).
+- Erstes Video: **me011 „Stay“** (`engine/scenes/stay_en.js`).
+
 ## 🇬🇧 SPRACHE ENGLISCH (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch. erstelle die videos neu“)
 - Alle neuen Motivations-Videos auf **Englisch** (Nummern `me0xx`). Erste: **me007 „Go catch up“** (= m007) und **me008 „Let them watch“** (= m008) – ✅ **freigegeben** (Inhaber 17.12.2026: „perfekt so geht's weiter“) = Vorlage.
 - `video.json` → `"lang": "en"` (Whisper-Sprache, QA-Korrekturlesen + CTA-Regex englisch). Szenen mit englischen Schildern als eigene Datei `<szene>_en.js` (Wort-Schlüssel in `A(c, [...])` = englische Wörter!).
@@ -35,6 +43,7 @@ Inhaber zu m006: „Die Bühne ist immer gleich … es soll dynamisch sein, Szen
 | 07 | TikTok, deutsch, Wut-Motivation („Fick deinen Chef“) | „diese art von transcript auch interessant“ | `referenzen/07/ZUSAMMENFASSUNG.md` |
 | 08 | TikTok, englisch, viral, weiche weiße 3D-Figuren im Spotlight + Spielstand-Zähler | „besonders die Art der Animation und der Gestaltung“ | `referenzen/08/ZUSAMMENFASSUNG.md` |
 | 09 | TikTok, englisch, gleicher Stil wie 08 (eine Welt, Stationen, Simulation je Satz, Live-Zähler) | „das Setting, die Animation, einfach alles … diese Eigenschaften aneignen“ | `referenzen/09/ZUSAMMENFASSUNG.md` |
+| 10 | TikTok, englisch, **2D-Flach-Look** (weiße flache Figuren, Punkt-Raster, Lichtkegel, Linien-Grafik, durchlaufend ohne Schnitte) | „ich will 2d animation sehen genau wie in diesem referenz video … so schön animiert“ | `referenzen/10/ZUSAMMENFASSUNG.md` |
 
 ## Abgeleiteter Stil (aus 6 Referenzen, 15.12.2026)
 - **Länge / Tempo:** 30–70 s, ruhiger als unsere Erklärkanäle: 155–178 Wörter/min, bewusste Pausen (6–14 pro Video) vor der Kernaussage.
