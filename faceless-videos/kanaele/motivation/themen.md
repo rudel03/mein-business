@@ -6,9 +6,9 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - ☐ Der chinesische Bambus (erst Fakt prüfen – teils Mythos!)
 - ☐ Der Marathonläufer, der als Letzter ankam und trotzdem gefeiert wurde (wahre Geschichte suchen + belegen)
 - ✅ (m001) 1 % besser jeden Tag – die Rechnung (1,01^365)
-- ☐ Warum Disziplin Motivation schlägt
+- ✅ Warum Disziplin Motivation schlägt → me010 „Show up anyway“ (18.12.2026)
 - ☐ Der Bergsteiger, der kurz vor dem Gipfel umkehrte
-- ☐ Du gegen dein altes Ich
+- ✅ Du gegen dein altes Ich / Vergleich mit anderen → me009 „Beat yesterday“ (18.12.2026)
 - ☐ Die 2-Minuten-Regel gegen Aufschieben
 - ☐ Ablehnung: wie oft berühmte Bücher abgelehnt wurden (belegen)
 - ☐ Neuanfang mit 30/40/50 – wahre Beispiele
