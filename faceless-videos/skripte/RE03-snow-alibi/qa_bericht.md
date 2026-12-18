@@ -7,9 +7,7 @@ Video: `ausgabe/RE03-snow-alibi.mp4`
 - ✅ Länge 87.1 s (Soll 61–100 s)
 
 ## 2. Rechtschreibung + Grammatik (gemini-3-flash-preview)
-*   Post-Text Title – spot who → spot who it is / spot the liar – reason: Unnatural or non-native phrasing (the verb "spot" requires a direct object or a complete noun clause).
-*   Untertitel – MIDNIGHT ONE → MIDNIGHT: ONE – reason: Punctuation error (missing separator like a colon or period between two distinct sentences/thoughts).
-*   Post-Text Description – an alibi → alibis – reason: Wrong singular/plural (three separate people have three distinct alibis, not one shared alibi).
+KEINE FEHLER.
 
 ## 3. Sprache (Whisper, Übereinstimmung 93%)
 -   2.6 s – soll „neighbors“ · gehört „neighbours“
@@ -32,11 +30,16 @@ Unsichere Wörter (Akzent/Betonung prüfen):  14.7 s „I“ (0.33),  31.2 s „
 `skripte/RE03-snow-alibi/qa_kontaktbogen.jpg` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?
 
 ## 6. Animation + Logik (gemini-flash-lite-latest)
-Hier ist die Liste der gefundenen Animations- und Logikfehler:
+Hier sind die gefundenen Animations- und Logikfehler im Video:
 
-* 00:02 – Der Text auf dem Schild über Annas Haus ist leer/weiß – Textinhalt „Anna“ hinzufügen.
-* 00:26 – Die Schilder über den Autos („Anna’s car“, „Ben’s car“, „Carl’s car“) springen beim Einblenden hart ohne Übergang in die Szene – Einblendung animieren (z.B. Fade-in).
-* 00:30 – Das Schild über Bens Haus zeigt nur „Ben“ statt „Ben’s car“ – Text anpassen für Konsistenz.
-* 00:53 – Textbox „not moved since before 10 pm“ überlappt sich mit der oberen Textbox „buried in snow“ – Vertikaler Abstand zwischen den Textboxen vergrößern.
+- 00:02 – Annas Label „Anna“ wird von ihrem linken Arm/Hand verdeckt – Das Etikett so platzieren, dass es immer frei sichtbar ist.
+- 00:03 – Das Banner „WHO IS LYING?“ schneidet unten in den Zaun – Das Banner weiter nach oben oder vorne setzen, um Clipping zu vermeiden.
+- 00:07 – Der Text „snowing all evening“ schwebt unnatürlich über dem Haus – Den Text direkt über die Figur oder das Dach verankern.
+- 00:15 – Annas Hand geht beim Gestikulieren leicht durch das Autodach – Die Animationskurven der Arme anpassen, damit sie das Auto nicht durchdringen.
+- 00:27 – Carls Label „Carl“ fehlt komplett (nur Bens und Annas Label sind sichtbar) – Carls Label im 3D-Raum einfügen.
+- 00:32 – Der untere Banner-Text „comment the name!“ schneidet in Bens Arm/Körper – Das UI-Element höher positionieren.
+- 00:41 – Das Label „BEN?“ flackert leicht über dem Dach – Die Z-Position des Labels korrigieren, um Flackern (Z-Fighting) zu verhindern.
+- 00:52 – Das Label „buried in snow“ ragt teilweise aus dem Bildrand / über das Dach hinaus – Den Text besser im sichtbaren Bereich zentrieren.
+- 01:23 – Anas Label ist verschwunden und nur noch Bens und Carls Label sind zu sehen – Alle drei Labels dauerhaft im entsprechenden Frame anzeigen.
 
-KEINE WEITEREN FEHLER GEFUNDEN. Das Video ist ansonsten sauber animiert.
+KEINE WEITEREN FEHLER GEFUNDEN.
