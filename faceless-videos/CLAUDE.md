@@ -20,6 +20,11 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - Postiz-Media-URLs (Musik-Fassung): 017 3aAzMKdftT, 018 eSmFdpf0kc, 019 daPWnjH8As, 020 LOlAS0I7FK, 021 giTGJ6HlRF, 022 fb4iAgH2as, 023 TzwdPfaHy3, 024 5z6lDnMEGN (je `https://uploads.postiz.com/<id>.mp4`).
 - Postiz kann Termine nicht verschieben → neu anlegen, dann alten löschen.
 
+## 📅 Postiz-Plan Rise Again Club (Motivation EN, Stand 18.12.2026, 17:00 Uhr = 16:00 UTC)
+- Postiz-Verbindung **RiseAgainClub** (YouTube) `cmxs8g8ju0i3gmm074zypadct`. TikTok/Instagram noch nicht verbunden.
+- **YouTube (Fassung mit „Dreamer“, öffentlich, made_with_ai true, Musik-Namensnennung):** me007 18.12. (cmxs9405h0bbxo307nne2ep3a, Media p4nkFOVWIs), me008 19.12. (cmxs9407f0bbyo307asyp321b, Media JEVW9HNq9q). → Nächstes YouTube-Video ab **20.12.**
+- **Upload-Weg ohne Postiz-Key:** Higgsfield `media_upload` → `curl -X PUT` → `media_confirm` → öffentliche cloudfront-URL → Postiz `uploadFromUrlTool` → `integrationSchedulePostTool`.
+
 ## 🔴 PFLICHT-REGELN SEIT 16.12.2026 (Inhaber: „mach es als Regel, damit ich mich nicht wiederholen muss“)
 1. **Endkontrolle jedes Videos auf jede Art Fehler** (Sprachfehler, Rechtschreibung, Animation): `pipeline/qa_check.py <video.json>` → `qa_bericht.md` + `qa_kontaktbogen.jpg` (selbst ansehen). Funde beheben, neu rendern, erneut prüfen. Ohne ✅ kein Upload.
 2. **Du = Unternehmer:** Der Zuschauer macht das Geschäft selbst, nicht „dieser Typ macht's und du zahlst“. Beispielsätze in `FORMAT.md` (Kasten ganz oben). UWG: weiterhin Beispielrechnung + ehrliche Kosten, kein Einkommensversprechen.
