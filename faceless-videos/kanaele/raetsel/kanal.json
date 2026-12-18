@@ -1,23 +1,22 @@
 {
  "id": "raetsel",
  "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
- "status": "R01–R03 mit Sterling neu vertont, Level 2 (Bonus-Rätsel) ergänzt, 66–72 s (18.12.2026); warten auf Freigabe",
+ "status": "Englisch seit 18.12.2026: RE01–RE03 im Sticker-Stil (Referenz 01), Stimme Andre, 80–100 s; warten auf Freigabe. Deutsche R01–R03 (Sterling) überholt.",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
- "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
- "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
+ "zielgruppe": "breit 12–45, englischsprachig (USA/UK/weltweit); Kommentare + Wiederholungen + Teilen als Hauptsignal",
+ "ton": "dry, playful, clear; erklärt jeden Schritt so, dass man ihn versteht (Inhaber 18.12.: „ausführlicher, man muss alles verstehen“); familientauglich, keine Kraftausdrücke",
  "aufbau": [
-  "Hook ≤ 10 Wörter: Rätsel sofort + Herausforderung, 3D-Etikett 'LEVEL 1/2'",
-  "Regeln knapp, alles Nötige im Bild",
-  "Zeitansage + Kommentar-Aufruf VOR der Denkpause (Denkpause spätestens ≈ 15 s)",
-  "Denkpause 5–6 s: Ring-Countdown + Frage-Pill + Ticken",
-  "'Zeit um' + Ding → häufigste falsche Antwort zuerst ('Falsch' + Buzzer)",
-  "Richtige Lösung ('Richtig' + Glocke) + kurze Probe",
-  "'Jetzt Level zwei': Bonus-Rätsel zum selben Thema, Etikett 'LEVEL 2/2', Denkpause 3–4 s, Lösung",
-  "Kommentar-Frage ('Wie viele hattest du richtig?') + Folgen, letztes Bild = erstes Bild (Loop)"
+  "Hook ≤ 12 Wörter + Hook-Kacheln oben links (Anton, Schlüsselwort gelb)",
+  "Regeln Satz für Satz, jede Regel live aufs Wort ins Bild geschrieben",
+  "Zeitansage + Kommentar-Aufruf, Denkpause 5–6 s (Ring-Countdown + Frage-Pill + Ticken)",
+  "'Time's up' → häufigste falsche Antwort → live an der Tafel durchrechnen, warum sie falsch ist",
+  "Saubere Lösung Schritt für Schritt (Tafel/Blatt, Kreide/Stift schreibt mit)",
+  "Probe (beide Regeln prüfen) + Warum fällt man drauf rein",
+  "Kommentar-Frage + Folgen, letzte Einstellung fährt zum ersten Bild zurück (Loop)"
  ],
  "laenge_s": [
   61,
-  80
+  100
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
@@ -29,19 +28,20 @@
   "Licht/Schalter-, Waage-, Hut-Rätsel"
  ],
  "look": {
-  "engine": "3D-Low-Poly",
-  "himmel": "indoor/Spielshow-Studio oder Detektivbüro",
-  "farben": "kräftig, Spielshow-Licht, Countdown-Ring groß in der Mitte",
-  "etiketten": true,
-  "extra": "Countdown-Ring, Tick-Sound, rot/grün für falsch/richtig, Lupen-Zoom auf Hinweise"
+  "engine": "Three.js + engine/sticker.js",
+  "stil": "Sticker-Strichmännchen (schwarze Linien, weiße Kontur), flache Illustrations-Räume, Kreidetafel/Papier wird live beschrieben, Kamera nie still (Push-ins), kinetische Handschrift-Notizen",
+  "szenen": "engine/scenes/re0x_*.js, gemeinsame Bausteine engine/scenes/_raetsel.js",
+  "etiketten": false,
+  "untertitel": false
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "Sterling",
-  "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
+  "name": "Andre",
+  "voice_id": "f1e8226e-2248-4d5f-b43c-0a79e9949dbf",
   "tempo": 1.0,
-  "tight": false,
-  "einstellung": "tempo 1.0, tight false (natürliches Tempo, wie in der Hörprobe vom Inhaber gewählt, 17.12.2026)"
+  "tight": 0.4,
+  "gap": 0.4,
+  "einstellung": "Inhaber 18.12.2026: Stimme 6 = Andre. Natürliches Tempo, Pausen gleichmäßig: nach jeder Zeile genau 0,4 s, Pausen innerhalb einer Zeile auf höchstens 0,4 s gekürzt (vorher: mal keine, mal lange Lücken)."
  },
  "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
  "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",
@@ -62,7 +62,8 @@
  ],
  "videos_pro_woche": 4,
  "ki_label": true,
- "untertitel": "unteres Drittel; in der Denkpause Frage-Pill (y 760) + Countdown-Ring (y 1180), keine Untertitel",
+ "untertitel": "keine Wort-Untertitel (Referenz 01); Text erscheint als Handschrift/Tafel im Bild. Denkpause: Frage-Pill (y 760) + Countdown-Ring (y 1180)",
  "text_oben_unten": false,
- "akzent_check": true
+ "akzent_check": true,
+ "sprache": "en"
 }

@@ -1,3 +1,20 @@
+# ⭐ AKTUELLER STIL seit 18.12.2026 (Inhaber: Referenz 01 umsetzen, Englisch, Stimme 6 Andre)
+Referenz: `referenzen/01/` (Zusammenfassung + Gemini-Analyse). Was wir übernehmen (Rhythmus + Bildsprache, keine Inhalte):
+- **Sticker-Strichmännchen:** schwarze Linien mit dicker weißer Kontur, flach, wie Gliederpuppen animiert (`engine/sticker.js`: `stickman`, `POSES`, `animate`, Gesichter, Blinzeln, Atmen), in einfachen illustrierten 3D-Räumen (flache Farben + Tusche-Kanten `S.ink`).
+- **Kamera nie still:** jede Einstellung ein Push-in/Schwenk, Schnitt spätestens alle ≈ 2–4 s.
+- **Live-Schreiben aufs Wort:** Kreide/Stift schreibt Regeln, Rechnungen, Zeitstrahlen genau dann, wenn der Sprecher das Wort sagt (`ctx.at('wort')`, Wortzeiten aus Whisper). Tafel/Blatt wächst Beat für Beat weiter (`_raetsel.js` → `fill`).
+- **Kinetische Handschrift-Notizen** (`S.note`) neben Figuren/Objekten statt Untertiteln; Schlüsselwort gelb markiert.
+- **Hook-Kacheln** oben links (Anton, schwarze Schrift auf weißen Kästen, Schlüsselwort gelb) nur im ersten Beat (`"tiles"`).
+- **Keine Wort-Untertitel** (`"captions": false`).
+- **Ausführlich erklären** (Inhaber: „man muss alles verstehen“): jede Regel ein eigener Satz, falsche Antwort wird vorgerechnet, Lösung Schritt für Schritt, Probe, Warum fällt man drauf rein. Länge dadurch 80–100 s.
+- **Gleichmäßige Pausen:** `voice: {tempo: 1.0, tight: 0.4, gap: 0.4}` → nach jeder Zeile genau 0,4 s Pause, Pausen innerhalb einer Zeile höchstens 0,4 s.
+- Stimme **Andre** (`f1e8226e-2248-4d5f-b43c-0a79e9949dbf`), Englisch, natürliches Tempo. Zahlen im Sprechtext ausschreiben. Mehrdeutiges meiden („switch two“ → Whisper hört „switched to“ → „switch number two“).
+- Sound wie bisher (Whoosh, Ticken, Ding, Buzzer/Glocke) + Kevin-MacLeod-Musik −22 dB.
+- Ablauf: Hook → Regeln → Zeitansage + „comment your answer“ → Denkpause 5–6 s → „Time's up“ → häufige falsche Antwort prüfen → richtige Lösung → Probe/Warum → Kommentar-Frage + Folgen → Loop zum ersten Bild.
+
+---
+(Alter Stand bis 17.12., deutsche Fassung, überholt:)
+
 # Stil – raetsel (Stand 17.12.2026, erste Fassung aus Recherche; Referenzvideos des Inhabers folgen)
 
 Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache übernehmen – **nie** Inhalte, Texte, Figuren, Musik oder Rätsel anderer Kanäle 1:1 kopieren.

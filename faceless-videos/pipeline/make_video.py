@@ -58,6 +58,8 @@ def main(cfg_path):
         return fx + (",silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                      "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
 
+    os.environ["VIDEO_LANG"] = cfg.get("lang", "de")  # Sprache für Whisper (de/en)
+    gap = float(v.get("gap", GAP))  # feste Pause zwischen Zeilen (Rätsel 18.12.: gleichmäßiges Tempo statt mal 0,06 s, mal 0,7 s)
     beats, t = [], 0.0
     if cfg.get("audio_full"):
         # GANZER Text in EINEM Stück gesprochen (natürlicher Fluss) -> per Whisper an den Beat-Grenzen schneiden
@@ -97,25 +99,45 @@ def main(cfg_path):
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", voice_fx(), "-ar", "44100", wav], check=True)
             else:
                 tts(b.get("say", b["text"]), model, speed, wav)
-            d = dur(wav) + GAP
+            d = dur(wav) + (b.get("gap", gap) if i < len(cfg["beats"]) else 0)
             beats.append({**b, "wav": wav, "start": t, "dur": d})
             t += d
     total = t + 0.4
     beats[-1]["dur"] += 0.4
     print(f"Sprecher: {total:.1f} s, {len(beats)} Zeilen")
 
+    # 1b) Wortzeiten je Zeile (für Szenen: ctx.at('wort') und für Untertitel/Sounds)
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("small", device="cpu", compute_type="int8")
+    for b in beats:
+        if not b.get("pause") and b.get("text"):
+            b["times"] = word_times(wm, b["wav"], b["text"])
+            b["wt"] = [b["start"] + s0 for s0, _ in b["times"]]
+
     # 2) 3D-Aufnahme
     shots = []
     for b in beats:  # "shot" darf auch eine Liste sein -> Zeile wird gleichmäßig auf mehrere Einstellungen verteilt
         names = b["shot"] if isinstance(b["shot"], list) else [b["shot"]]
+        if b.get("cut_at") and b.get("wt"):  # Schnitt genau vor einem Wort, z. B. "cut_at": ["Check"]
+            ws, j0, starts = b["text"].split(), 0, [b["start"]]
+            for cw in b["cut_at"]:
+                j0 = cw if isinstance(cw, int) else next(j for j in range(j0 + 1, len(ws)) if norm(ws[j]) == norm(cw))
+                starts.append(max(starts[-1] + 0.3, b["wt"][j0] - 0.12))
+            starts.append(b["start"] + b["dur"])
+            for k, n in enumerate(names):
+                shots.append({"name": n, "start": starts[k], "dur": starts[k + 1] - starts[k]})
+            continue
         for k, n in enumerate(names):
             shots.append({"name": n, "start": b["start"] + b["dur"] * k / len(names), "dur": b["dur"] / len(names)})
+    allwt = [(w, at) for b in beats if b.get("wt") for w, at in zip(b["text"].split(), b["wt"])]
+    for sh in shots:  # Wörter mit Zeit relativ zur Einstellung (Szene: ctx.at('wort'))
+        sh["words"] = [[w, round(at - sh["start"], 3)] for w, at in allwt if sh["start"] - 0.05 <= at < sh["start"] + sh["dur"]]
     plan = {"scene": cfg["scene"], "W": W, "H": H, "fps": 30, "shots": shots}
     plan_path = os.path.join(tmp, "plan.json")
     silent = os.path.join(tmp, "silent.mp4")
     scene_file = os.path.join(ENGINE, "scenes", cfg["scene"] + ".js")
     same = (os.path.exists(silent) and os.path.exists(plan_path) and json.load(open(plan_path)) == plan
-            and os.path.getmtime(silent) > max(os.path.getmtime(f) for f in [scene_file] + [os.path.join(ENGINE, x) for x in ("world.js", "detail.js", "index.html")] if os.path.exists(f)))
+            and os.path.getmtime(silent) > max(os.path.getmtime(f) for f in [scene_file] + [os.path.join(ENGINE, x) for x in os.listdir(ENGINE) if x.endswith((".js", ".html"))] + [os.path.join(ENGINE, "scenes", x) for x in os.listdir(os.path.join(ENGINE, "scenes")) if x.startswith("_")] if os.path.exists(f)))
     if same:  # abgebrochene Aufnahme (zu kurz) nie wiederverwenden
         try:
             sil_dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", silent], text=True).strip())
@@ -141,8 +163,6 @@ def main(cfg_path):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, narr], check=True)
 
     # 4) Untertitel (1 Wort) + Etiketten
-    from faster_whisper import WhisperModel
-    wm = WhisperModel("small", device="cpu", compute_type="int8")
     hl = {norm(w) for w in cfg.get("highlight", [])}
     ev = []
     wt = []  # (Zeit, Wort, hervorgehoben) für die Soundeffekte
@@ -164,7 +184,13 @@ def main(cfg_path):
                           f"{{\\pos(540,{b.get('overlay_y', 760)})\\fs84\\fscx60\\fscy60\\t(0,120,\\fscx100\\fscy100)}}{esc(b['overlay'])}")
             continue
         words = b["text"].split()
-        times = word_times(wm, b["wav"], b["text"])
+        times = b["times"]
+        for li, tl in enumerate(b.get("tiles", [])):  # Hook-Kacheln oben links (Referenz Rätsel 01): schwarze Schrift auf weißen Kästen, Schlüsselwort gelb
+            txt, hlt = (tl, False) if isinstance(tl, str) else (tl["text"], tl.get("hl", False))
+            a = b["start"] + (times[min(len(times) - 1, tl.get("at", 0))][0] if isinstance(tl, dict) and "at" in tl else li * 0.18)
+            e = b["start"] + b.get("tiles_dur", b["dur"])
+            box = "&H0000D4FF&" if hlt else "&H00FFFFFF&"
+            ev.append(f"Dialogue: 6,{ts(a)},{ts(e)},Tile,,0,0,0,,{{\\an7\\pos(70,{150 + li * 118})\\3c{box}\\fscx70\\fscy70\\t(0,110,\\fscx100\\fscy100)}}{esc(txt.upper())}")
         for i, (w, (s, e)) in enumerate(zip(words, times)):
             st = b["start"] + s
             en = b["start"] + (times[i + 1][0] if i + 1 < len(times) else e + 0.15)
@@ -173,6 +199,8 @@ def main(cfg_path):
             col = "&H0000D8FF&" if norm(w) in hl or re.search(r"\d", w) else "&H00FFFFFF&"
             sc = min(100, int(100 * 12 / max(12, len(disp))))  # lange Wörter verkleinern
             wt.append((st, w, col != "&H00FFFFFF&"))
+            if cfg.get("captions", True) is False:
+                continue
             ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},Word,,0,0,0,,{{\\c{col}\\fscx{int(sc*0.8)}\\fscy{int(sc*0.8)}\\t(0,80,\\fscx{sc}\\fscy{sc})}}{disp}")
         for lab in b.get("labels", []):
             idx = next((i for i, w in enumerate(words) if norm(w) == norm(lab["word"])), 0)
@@ -198,6 +226,7 @@ Style: Word,{FONT},110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,
 Style: Pill,{FONT},54,&H00101010,&H00FFFFFF,&H0000D8FF,&H00000000,-1,0,0,0,100,100,1,0,3,16,0,5,40,40,0,1
 Style: Ring,{FONT},20,&H78000000,&H00FFFFFF,&H0000D8FF,&H00000000,0,0,0,0,100,100,0,0,1,14,0,5,0,0,0,1
 Style: Count,{FONT},230,&H0000D8FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,10,0,5,0,0,0,1
+Style: Tile,Anton,92,&H00111111,&H00FFFFFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,1,0,3,18,0,7,40,40,0,1
 Style: Head,Inter Display SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,0,2,7,60,60,150,1
 Style: Src,Inter Display SemiBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,70,1
 
@@ -217,7 +246,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # 5) Zusammensetzen
     out = P(cfg.get("out", "final.mp4"))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", narr, *ainputs, "-filter_complex",
-                    f"[0:v]ass='{ass}'[v];{afilter}", "-map", "[v]", "-map", "[a]",
+                    f"[0:v]ass='{ass}':fontsdir='{os.path.join(ENGINE, 'fonts')}'[v];{afilter}", "-map", "[v]", "-map", "[a]",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
                     "-shortest", "-movflags", "+faststart", out], check=True)
     print(f"fertig: {out} ({dur(out):.1f} s)")

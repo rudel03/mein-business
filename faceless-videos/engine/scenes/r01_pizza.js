@@ -9,13 +9,13 @@ const { pose, pose2, camMove, clamp01, ease, lerp } = W;
 export const sky = new Proxy({}, { get: () => 'indoor' });
 
 const PZ = [-0.38, 1.18, 0.15], CO = [0.42, 1.18, 0.15];
-function pizza() { const g = new THREE.Group(); const brd = W.cyl(0.36, 0.36, 0.03, 0x8d6e4a, 20); brd.position.y = 0.015; g.add(brd);
+export function pizza() { const g = new THREE.Group(); const brd = W.cyl(0.36, 0.36, 0.03, 0x8d6e4a, 20); brd.position.y = 0.015; g.add(brd);
   const dough = W.cyl(0.32, 0.33, 0.05, 0xe0a84f, 22); dough.position.y = 0.055; g.add(dough); const sauce = W.cyl(0.28, 0.28, 0.02, 0xc0392b, 22); sauce.position.y = 0.085; g.add(sauce);
   const ch = W.cyl(0.26, 0.26, 0.02, 0xf6d365, 22); ch.position.y = 0.095; g.add(ch);
   for (let i = 0; i < 8; i++) { const a = i * 2.4, r = 0.08 + (i % 3) * 0.06; const s = W.cyl(0.045, 0.045, 0.015, 0xa93226, 10); s.position.set(Math.cos(a) * r, 0.11, Math.sin(a) * r); g.add(s); }
   for (let i = 0; i < 5; i++) { const b = W.ball(0.025, 0x2e7d32, 0); b.scale.y = 0.4; b.position.set(Math.cos(i * 1.3 + 0.5) * 0.17, 0.115, Math.sin(i * 1.3 + 0.5) * 0.17); g.add(b); }
   return g; }
-function cola() { const g = new THREE.Group(); const glass = { transparent: true, opacity: 0.92 };
+export function cola() { const g = new THREE.Group(); const glass = { transparent: true, opacity: 0.92 };
   const b = W.cyl(0.085, 0.09, 0.32, 0x2a120a, 14, glass); b.position.y = 0.16; g.add(b); const sh = W.cyl(0.085, 0.085, 0.06, 0x2a120a, 14, glass); sh.position.y = 0.33; sh.scale.set(0.75, 1, 0.75); g.add(sh);
   const nk = W.cyl(0.035, 0.06, 0.14, 0x2a120a, 12, glass); nk.position.y = 0.42; g.add(nk); const cap = W.cyl(0.04, 0.04, 0.03, 0xd32f2f, 10); cap.position.y = 0.505; g.add(cap);
   const lb = W.cyl(0.092, 0.092, 0.11, 0xd32f2f, 14); lb.position.y = 0.17; g.add(lb); const st = W.cyl(0.093, 0.093, 0.025, 0xffffff, 14); st.position.y = 0.17; g.add(st);
@@ -25,12 +25,12 @@ function pizzaiolo() { const p = W.person({ shirt: 0xf5f5f5, pants: 0x37474f, ha
 function gast() { return W.person({ shirt: 0x1e88e5, pants: 0x37474f, hat: 'hair', hair: 0x6d4c41 }); }
 function bon() { const g = new THREE.Group(); const paper = W.box(0.24, 1, 0.01, 0xdedbd2); paper.position.y = 0.5; g.add(paper);
   for (let i = 0; i < 7; i++) { const l = W.box(i === 5 ? 0.3 : 0.24, 0.012, 0.005, i === 5 ? 0x222222 : 0x9e9e9e); l.position.set(i === 5 ? 0 : -0.03, 0.9 - i * 0.11, 0.008); g.add(l); } return g; }
-function kasse() { const g = new THREE.Group(); g.add(Object.assign(W.box(0.6, 0.25, 0.5, 0x37474f))); g.children[0].position.y = 0.125;
+export function kasse() { const g = new THREE.Group(); g.add(Object.assign(W.box(0.6, 0.25, 0.5, 0x37474f))); g.children[0].position.y = 0.125;
   const sc = W.box(0.36, 0.22, 0.04, 0x80deea, { emissive: 0x4dd0e1, emissiveIntensity: 0.6 }); sc.position.set(0, 0.42, -0.1); sc.rotation.x = -0.3; g.add(sc);
   for (let i = 0; i < 9; i++) { const k = W.box(0.08, 0.03, 0.08, 0xeceff1); k.position.set(-0.12 + (i % 3) * 0.12, 0.27, 0.05 + Math.floor(i / 3) * 0.1 - 0.1); g.add(k); } return g; }
 
 // Pizzeria: Ziegelwand, Holzofen mit Glut, Tafel, Hängelampen, Theke
-function pizzeria(scene, ctx, { food = true, chef = true } = {}) {
+export function pizzeria(scene, ctx, { food = true, chef = true } = {}) {
   const fl = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), D.mat(0x8d6e63, D.TX.wood([8, 8]))); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; scene.add(fl);
   const wall = D.tbox(14, 4.2, 0.3, 0xffffff, D.TX.brick([5, 2])); wall.position.set(0, 2.1, -2.8); scene.add(wall);
   for (const x of [-7, 7]) { const s = D.tbox(0.3, 4.2, 10, 0xf3e5d0, D.TX.plaster([3, 2])); s.position.set(x, 2.1, 1.5); scene.add(s); }
