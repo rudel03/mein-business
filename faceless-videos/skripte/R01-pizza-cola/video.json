@@ -1,0 +1,125 @@
+{
+ "scene": "r01_pizza",
+ "kanal": "raetsel",
+ "voice": {
+  "tempo": 1.0,
+  "tight": false
+ },
+ "beats": [
+  {
+   "shot": [
+    "hook",
+    "bon"
+   ],
+   "audio": "audio/s01.mp3",
+   "text": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen elf Euro.",
+   "say": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen elf Euro."
+  },
+  {
+   "shot": "mehr",
+   "audio": "audio/s02.mp3",
+   "text": "Die Pizza kostet zehn Euro mehr als die Cola. Was kostet die Cola?",
+   "say": "Die Pizza kostet zehn Euro mehr als die Cola. Was kostet die Cola?"
+  },
+  {
+   "shot": "zeit",
+   "audio": "audio/s03.mp3",
+   "text": "Fünf Sekunden. Schreib deine Antwort in die Kommentare.",
+   "say": "Fünf Sekunden. Schreib deine Antwort in die Kommentare."
+  },
+  {
+   "shot": "denk",
+   "pause": 5,
+   "text": "",
+   "overlay": "WAS KOSTET DIE COLA?"
+  },
+  {
+   "shot": "einEuro",
+   "audio": "audio/s04.mp3",
+   "text": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das.",
+   "say": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das."
+  },
+  {
+   "shot": "zwoelf",
+   "audio": "audio/s05.mp3",
+   "text": "Dann kostet die Pizza aber elf. Zusammen zwölf Euro. Falsch.",
+   "say": "Dann kostet die Pizza aber elf. Zusammen zwölf Euro. Falsch."
+  },
+  {
+   "shot": [
+    "richtig",
+    "probe"
+   ],
+   "audio": "audio/s06.mp3",
+   "text": "Richtig sind fünfzig Cent. Pizza zehn Euro fünfzig, Cola fünfzig Cent. Zusammen genau elf Euro.",
+   "say": "Richtig sind fünfzig Cent. Pizza zehn Euro fünfzig, Cola fünfzig Cent. Zusammen genau elf Euro."
+  },
+  {
+   "shot": "bonus",
+   "audio": "audio/s07.mp3",
+   "text": "Jetzt Level zwei. Fünf Bäcker backen fünf Pizzen in fünf Minuten. Wie lange brauchen hundert Bäcker für hundert Pizzen?",
+   "say": "Jetzt Level zwei. Fünf Bäcker backen fünf Pizzen in fünf Minuten. Wie lange brauchen hundert Bäcker für hundert Pizzen?"
+  },
+  {
+   "shot": "bonusDenk",
+   "pause": 4,
+   "text": "",
+   "overlay": "WIE LANGE?"
+  },
+  {
+   "shot": "bonusLsg",
+   "audio": "audio/s08.mp3",
+   "text": "Zeit um. Nicht hundert Minuten. Jeder Bäcker backt eine Pizza in fünf Minuten. Also auch hier: fünf Minuten.",
+   "say": "Zeit um. Nicht hundert Minuten. Jeder Bäcker backt eine Pizza in fünf Minuten. Also auch hier: fünf Minuten."
+  },
+  {
+   "shot": [
+    "cta",
+    "loop"
+   ],
+   "audio": "audio/s09.mp3",
+   "text": "Wie viele hattest du richtig, null, eins oder zwei? Schreib's in die Kommentare. Und folg für das nächste Rätsel.",
+   "say": "Wie viele hattest du richtig, null, eins oder zwei? Schreib's in die Kommentare. Und folg für das nächste Rätsel."
+  }
+ ],
+ "highlight": [
+  "Cent",
+  "Cola",
+  "Euro",
+  "Falsch",
+  "Kommentare",
+  "Pizza",
+  "Richtig",
+  "folg",
+  "Level"
+ ],
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "tick": "sound/tick.mp3",
+  "ding": "sound/ding.mp3",
+  "wrong": "sound/wrong.mp3",
+  "right": "sound/right.mp3",
+  "db": {
+   "whoosh": -17,
+   "music": -20,
+   "tick": -13
+  },
+  "music": "../../kanaele/raetsel/musik/lobby-time.mp3",
+  "right_words": [
+   "richtig"
+  ],
+  "wrong_words": [
+   "falsch"
+  ]
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "tick": "epidemic_sound:a68267f3-d344-42a9-a31c-620eb4f11a22",
+  "ding": "epidemic_sound:06dbcd9d-b37e-4cca-bb9f-a959463fc220",
+  "wrong": "epidemic_sound:15fb5184-c52e-4dbf-ab44-b99879eb60ba",
+  "right": "epidemic_sound:c57e0ffa-5c60-4588-9792-5f8c8a58877f"
+ },
+ "out": "../../ausgabe/R01-pizza-cola.mp4"
+}

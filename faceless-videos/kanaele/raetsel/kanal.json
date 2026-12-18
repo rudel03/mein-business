@@ -1,21 +1,22 @@
 {
  "id": "raetsel",
  "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
- "status": "Profil angelegt – Probevideo offen",
+ "status": "RE01–RE03 (Englisch, Sticker-Stil, Andre) am 18.12.2026 vom Inhaber freigegeben = Vorlage. Posten wartet auf Kanalname + Konten.",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
- "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
- "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
+ "zielgruppe": "breit 12–45, englischsprachig (USA/UK/weltweit); Kommentare + Wiederholungen + Teilen als Hauptsignal",
+ "ton": "dry, playful, clear; erklärt jeden Schritt so, dass man ihn versteht (Inhaber 18.12.: „ausführlicher, man muss alles verstehen“); familientauglich, keine Kraftausdrücke",
  "aufbau": [
-  "Hook: Rätsel sofort zeigen + Herausforderung ('Die meisten liegen hier falsch')",
-  "Rätsel klar erklärt (Bild + Text)",
-  "Countdown 5–10 s mit Tick-Sound (Zuschauer pausieren/kommentieren)",
-  "Aufforderung: 'Schreib deine Antwort in die Kommentare'",
-  "Auflösung mit Animation (warum, Schritt für Schritt)",
-  "Bonus-Frage oder 'Teil 2' als Loop"
+  "Hook ≤ 12 Wörter + Hook-Kacheln oben links (Anton, Schlüsselwort gelb)",
+  "Regeln Satz für Satz, jede Regel live aufs Wort ins Bild geschrieben",
+  "Zeitansage + Kommentar-Aufruf, Denkpause 5–6 s (Ring-Countdown + Frage-Pill + Ticken)",
+  "'Time's up' → häufigste falsche Antwort → live an der Tafel durchrechnen, warum sie falsch ist",
+  "Saubere Lösung Schritt für Schritt (Tafel/Blatt, Kreide/Stift schreibt mit)",
+  "Probe (beide Regeln prüfen) + Warum fällt man drauf rein",
+  "Kommentar-Frage + Folgen, letzte Einstellung fährt zum ersten Bild zurück (Loop)"
  ],
  "laenge_s": [
-  25,
-  45
+  61,
+  100
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
@@ -27,18 +28,20 @@
   "Licht/Schalter-, Waage-, Hut-Rätsel"
  ],
  "look": {
-  "engine": "3D-Low-Poly",
-  "himmel": "indoor/Spielshow-Studio oder Detektivbüro",
-  "farben": "kräftig, Spielshow-Licht, Countdown-Ring groß in der Mitte",
-  "etiketten": true,
-  "extra": "Countdown-Ring, Tick-Sound, rot/grün für falsch/richtig, Lupen-Zoom auf Hinweise"
+  "engine": "Three.js + engine/sticker.js",
+  "stil": "Sticker-Strichmännchen (schwarze Linien, weiße Kontur), flache Illustrations-Räume, Kreidetafel/Papier wird live beschrieben, Kamera nie still (Push-ins), kinetische Handschrift-Notizen",
+  "szenen": "engine/scenes/re0x_*.js, gemeinsame Bausteine engine/scenes/_raetsel.js",
+  "etiketten": false,
+  "untertitel": false
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "(Test offen – lebhaft, z. B. Max oder Zoe)",
-  "voice_id": null,
-  "tempo": 1.12,
-  "tight": true
+  "name": "Andre",
+  "voice_id": "f1e8226e-2248-4d5f-b43c-0a79e9949dbf",
+  "tempo": 1.0,
+  "tight": 0.4,
+  "gap": 0.4,
+  "einstellung": "Inhaber 18.12.2026: Stimme 6 = Andre. Natürliches Tempo, Pausen gleichmäßig: nach jeder Zeile genau 0,4 s, Pausen innerhalb einer Zeile auf höchstens 0,4 s gekürzt (vorher: mal keine, mal lange Lücken)."
  },
  "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
  "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",
@@ -59,7 +62,8 @@
  ],
  "videos_pro_woche": 4,
  "ki_label": true,
- "untertitel": "unteres Drittel; Rätseltext zusätzlich groß in der Bildmitte",
+ "untertitel": "keine Wort-Untertitel (Referenz 01); Text erscheint als Handschrift/Tafel im Bild. Denkpause: Frage-Pill (y 760) + Countdown-Ring (y 1180)",
  "text_oben_unten": false,
- "akzent_check": true
+ "akzent_check": true,
+ "sprache": "en"
 }

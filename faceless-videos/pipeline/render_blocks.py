@@ -44,14 +44,14 @@ def load16k(p):
 
 
 def norm(w):
-    return re.sub(r"[^\wäöüß]", "", w.lower())
+    return re.sub(r"[^\wäöüß]", "", w.lower().replace("’", "").replace("'", ""))
 
 
 def word_times(model, voice, text):
     """Zeiten pro Anzeige-Wort: Whisper-Wörter per difflib auf den Skripttext abbilden."""
     PAD = 0.5  # stiller Vorlauf, damit Whisper das erste Wort nicht überhört
     audio = np.concatenate([np.zeros(int(16000 * PAD), np.float32), load16k(voice)])
-    segs, _ = model.transcribe(audio, language="de", word_timestamps=True)
+    segs, _ = model.transcribe(audio, language=os.environ.get("VIDEO_LANG", "de"), word_timestamps=True)  # video.json "lang"
     ww = [(w.word.strip(), max(0.0, w.start - PAD), max(0.0, w.end - PAD)) for s in segs for w in s.words]
     disp = text.split()
     a, b = [norm(x) for x in disp], [norm(x[0]) for x in ww]

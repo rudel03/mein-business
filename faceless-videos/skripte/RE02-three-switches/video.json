@@ -1,0 +1,196 @@
+{
+ "scene": "re02_switches",
+ "kanal": "raetsel",
+ "lang": "en",
+ "captions": false,
+ "voice": {
+  "tempo": 1.0,
+  "tight": 0.4,
+  "gap": 0.4
+ },
+ "highlight": [],
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "tick": "sound/tick.mp3",
+  "ding": "sound/ding.mp3",
+  "wrong": "sound/wrong.mp3",
+  "right": "sound/right.mp3",
+  "db": {
+   "whoosh": -17,
+   "music": -22,
+   "tick": -13
+  },
+  "music": "../../kanaele/raetsel/musik/marty-gots-a-plan.mp3",
+  "right_words": [
+   "heat"
+  ],
+  "wrong_words": []
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "tick": "epidemic_sound:a68267f3-d344-42a9-a31c-620eb4f11a22",
+  "ding": "epidemic_sound:06dbcd9d-b37e-4cca-bb9f-a959463fc220",
+  "wrong": "epidemic_sound:15fb5184-c52e-4dbf-ab44-b99879eb60ba",
+  "right": "epidemic_sound:c57e0ffa-5c60-4588-9792-5f8c8a58877f"
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "audio": "audio/s01.mp3",
+   "text": "Three switches, one light bulb, and you're only allowed to check once.",
+   "say": "Three switches, one light bulb, and you're only allowed to check once.",
+   "tiles": [
+    "3 SWITCHES",
+    "1 BULB",
+    {
+     "text": "CHECK ONLY ONCE",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "shot": "b2",
+   "audio": "audio/s02.mp3",
+   "text": "You're standing in the basement, in front of three light switches.",
+   "say": "You're standing in the basement, in front of three light switches."
+  },
+  {
+   "shot": "b3",
+   "audio": "audio/s03.mp3",
+   "text": "All three are switched off.",
+   "say": "All three are switched off."
+  },
+  {
+   "shot": "b4",
+   "audio": "audio/s04.mp3",
+   "text": "Exactly one of them turns on a light bulb, up in the attic.",
+   "say": "Exactly one of them turns on a light bulb, up in the attic."
+  },
+  {
+   "shot": "b5",
+   "audio": "audio/s05.mp3",
+   "text": "The other two switches do nothing at all.",
+   "say": "The other two switches do nothing at all."
+  },
+  {
+   "shot": "b6",
+   "audio": "audio/s06.mp3",
+   "text": "From the basement, you can't see the attic.",
+   "say": "From the basement, you can't see the attic."
+  },
+  {
+   "shot": "b7",
+   "audio": "audio/s07.mp3",
+   "text": "You can flip the switches as often as you want.",
+   "say": "You can flip the switches as often as you want."
+  },
+  {
+   "shot": "b8",
+   "audio": "audio/s08.mp3",
+   "text": "But you may only walk up to the attic once.",
+   "say": "But you may only walk up to the attic once."
+  },
+  {
+   "shot": "b9",
+   "audio": "audio/s09.mp3",
+   "text": "How do you find out which switch belongs to the bulb?",
+   "say": "How do you find out which switch belongs to the bulb?"
+  },
+  {
+   "shot": "b10",
+   "audio": "audio/s10.mp3",
+   "text": "Six seconds. Write your plan in the comments.",
+   "say": "Six seconds. Write your plan in the comments."
+  },
+  {
+   "shot": "denk",
+   "pause": 6,
+   "text": "",
+   "overlay": "WHICH SWITCH IS IT?"
+  },
+  {
+   "shot": "b12",
+   "audio": "audio/s12.mp3",
+   "text": "Time's up. The first idea is usually: flip one switch and go look.",
+   "say": "Time's up. The first idea is usually: flip one switch and go look."
+  },
+  {
+   "shot": "b13",
+   "audio": "audio/s13.mp3",
+   "text": "But a bulb can only tell you two things: on, or off.",
+   "say": "But a bulb can only tell you two things: on, or off."
+  },
+  {
+   "shot": "b14",
+   "audio": "audio/s14.mp3",
+   "text": "With three switches, two answers aren't enough. You need a third clue.",
+   "say": "With three switches, two answers aren't enough. You need a third clue."
+  },
+  {
+   "shot": "b15",
+   "audio": "audio/s15.mp3",
+   "text": "And that third clue is heat.",
+   "say": "And that third clue is heat."
+  },
+  {
+   "shot": "b16",
+   "audio": "audio/s16.mp3",
+   "text": "Turn switch one on, and leave it on for ten minutes.",
+   "say": "Turn switch one on, and leave it on for ten minutes."
+  },
+  {
+   "shot": "b17",
+   "audio": "audio/s17.mp3",
+   "text": "An old light bulb gets hot while it's burning.",
+   "say": "An old light bulb gets hot while it's burning."
+  },
+  {
+   "shot": "b18",
+   "audio": "audio/s18.mp3",
+   "text": "After ten minutes, turn switch one off again.",
+   "say": "After ten minutes, turn switch one off again."
+  },
+  {
+   "shot": "b19",
+   "audio": "audio/s19.mp3",
+   "text": "Now turn switch two on, and walk straight up to the attic.",
+   "say": "Now turn switch two on, and walk straight up to the attic."
+  },
+  {
+   "shot": "b20",
+   "audio": "audio/s20.mp3",
+   "text": "If the bulb is on, it's switch number two.",
+   "say": "If the bulb is on, it's switch number two."
+  },
+  {
+   "shot": "b21",
+   "audio": "audio/s21.mp3",
+   "text": "If the bulb is off, but warm, it was burning for ten minutes. So it's switch one.",
+   "say": "If the bulb is off, but warm, it was burning for ten minutes. So it's switch one."
+  },
+  {
+   "shot": "b22",
+   "audio": "audio/s22.mp3",
+   "text": "If the bulb is off and cold, it was never on. That's switch three.",
+   "say": "If the bulb is off and cold, it was never on. That's switch three."
+  },
+  {
+   "shot": "b23",
+   "audio": "audio/s23.mp3",
+   "text": "One catch: this only works with an old-school bulb. An LED barely gets warm.",
+   "say": "One catch: this only works with an old-school bulb. An LED barely gets warm."
+  },
+  {
+   "shot": [
+    "sum",
+    "cta"
+   ],
+   "audio": "audio/s24.mp3",
+   "text": "Did you figure it out? Tell me in the comments, and follow for the next riddle.",
+   "say": "Did you figure it out? Tell me in the comments, and follow for the next riddle."
+  }
+ ],
+ "out": "../../ausgabe/RE02-three-switches.mp4"
+}

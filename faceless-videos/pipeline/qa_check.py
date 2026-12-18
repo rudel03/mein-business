@@ -42,20 +42,23 @@ def gemini(inhalt, timeout=600):
 # ---------- 1. Format-Regeln ----------
 DRITTE = re.compile(r"\b(dieser typ|der typ|dieser kerl|diese frau|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", re.I)
 DU_UNTERNEHMER = re.compile(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|dein umsatz|du verlangst|deine firma|du startest)\b", re.I)
-CTA = re.compile(r"(kommentar|kommentier|schreib.{0,30}(rein|unten|kommentar)|folg|abonnier|like|teil das|schick das)", re.I)
+CTA = re.compile(r"(comment|follow|save this|subscribe|tell me|kommentar|kommentier|schreib.{0,30}(rein|unten|kommentar)|folg|abonnier|like|teil das|schick das)", re.I)
 
 
-def format_regeln(beats, dauer):
+def format_regeln(beats, dauer, kanal=None, laenge=(60, 75)):
     out = []
+    beats = [b for b in beats if not b.get("pause")]
     dritte = [(i + 1, m.group(0)) for i, b in enumerate(beats) for m in DRITTE.finditer(b["text"])]
     du = sum(1 for b in beats if DU_UNTERNEHMER.search(b["text"]))
-    if dritte or du < 3:
+    if kanal not in (None, "geschaeftsmodelle"):
+        out.append(f"✅ Perspektive: Kanal {kanal} – Unternehmer-Regel gilt nur für Business Bruder")
+    elif dritte or du < 3:
         out.append(f"❌ Perspektive: Zuschauer muss das Geschäft SELBST machen („Du kaufst…, du kassierst…“). Dritte Person gefunden: {dritte or '–'}; Unternehmer-Du-Zeilen: {du} (mind. 3)")
     else:
         out.append(f"✅ Perspektive: Du = Unternehmer ({du} Zeilen)")
     letzte = " ".join(b["text"] for b in beats[-2:])
     out.append("✅ Aufruf am Ende vorhanden" if CTA.search(letzte) else "❌ Kein Aufruf am Ende (Kommentar-Frage / Folgen) in den letzten 2 Zeilen")
-    out.append(("✅" if 60 <= dauer <= 75 else "❌") + f" Länge {dauer:.1f} s (Soll 60–75 s)")
+    out.append(("✅" if laenge[0] <= dauer <= laenge[1] else "❌") + f" Länge {dauer:.1f} s (Soll {laenge[0]}–{laenge[1]} s)")
     return out
 
 
@@ -78,8 +81,12 @@ def post_text(cfg_path):
 
 def subs_text(tmp):
     p = os.path.join(tmp, "subs.ass")
-    if not os.path.exists(p): return ""
-    return " ".join(re.sub(r"\{[^}]*\}", "", l.split(",", 9)[-1]).strip() for l in open(p, encoding="utf-8") if l.startswith("Dialogue:"))
+    lines = [l for l in open(p, encoding="utf-8") if l.startswith("Dialogue:")]
+    clean = lambda l: re.sub(r"\{[^}]*\}", "", l.split(",", 9)[-1]).replace("\\N", " ").strip()
+    build = [clean(l) for l in lines if l.startswith("Dialogue: 5,") and ",Build," in l]
+    if build:  # caption_style build: jeder Satz steht in vielen Aufbau-Stufen -> nur die vollständige letzte Stufe je Karte
+        return " ".join(t for i, t in enumerate(build) if i + 1 == len(build) or not build[i + 1].startswith(t))
+    return " ".join(clean(l) for l in lines)
 
 
 def rechtschreibung(beats, scene, cfg_path, tmp):
@@ -88,6 +95,13 @@ def rechtschreibung(beats, scene, cfg_path, tmp):
              "Etiketten im Bild (3D, Großbuchstaben gewollt)": "\n".join(bild_texte(scene) + labels),
              "Untertitel (so im Video)": subs_text(tmp)[:4000],
              "Post-Text": post_text(cfg_path)}
+    if os.environ.get("VIDEO_LANG", "de") == "en":
+        prompt = ("You are a proofreader for English short videos. Find EVERY spelling, grammar, punctuation and number error "
+                  "(typos, wrong singular/plural, number in text ≠ number in label, unnatural or non-native phrasing). Casual spoken English "
+                  "and contractions are INTENDED. On-screen labels are intentionally in capitals. Answer as a Markdown list: "
+                  "'area – wrong → right – reason'. If everything is correct, answer exactly: KEINE FEHLER.\n\n"
+                  + "\n\n".join(f"### {k}\n{v}" for k, v in teile.items() if v))
+        return gemini(prompt, 300)
     prompt = ("Du bist Korrektor für deutsche Kurzvideos. Finde JEDEN Rechtschreib-, Grammatik-, Zeichensetzungs- und "
               "Zahlenfehler (falscher Singular/Plural wie „1 AUTOS“, fehlende Umlaute, Tippfehler, falsche Großschreibung, "
               "Zahl im Text ≠ Zahl im Etikett, Euro-Beträge uneinheitlich). Umgangssprache ist GEWOLLT und kein Fehler: "
@@ -99,7 +113,7 @@ def rechtschreibung(beats, scene, cfg_path, tmp):
 
 
 # ---------- 3. Sprache ----------
-def norm(w): return re.sub(r"[^a-zäöüß0-9]", "", w.lower())
+def norm(w): return re.sub(r"[^a-zäöüß0-9]", "", w.lower().replace("’", "").replace("'", ""))
 
 
 ZAHLWORT = {"null": "0", "eins": "1", "ein": "1", "eine": "1", "zwei": "2", "drei": "3", "vier": "4", "fünf": "5", "sechs": "6", "sieben": "7", "acht": "8", "neun": "9",
@@ -117,7 +131,7 @@ def sprache(beats, tmp):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
     audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
     wm = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = wm.transcribe(audio, language="de", word_timestamps=True)
+    segs, _ = wm.transcribe(audio, language=os.environ.get("VIDEO_LANG", "de"), word_timestamps=True)
     ws = [w for s in segs for w in s.words]
     soll = [norm(w) for b in beats for w in re.sub(r"(\d)\.(\d)", r"\1\2", b["text"]).split() if norm(w)]
     ist = [norm(w.word) for w in ws if norm(w.word)]; zeit = [w.start for w in ws if norm(w.word)]
@@ -171,13 +185,20 @@ def animation_gemini(video, beats):
     return gemini([{"type": "text", "text": frage}, {"type": "image_url", "image_url": {"url": "data:video/mp4;base64," + b64}}], 900)
 
 
+def laenge_soll(cfg):
+    kj = os.path.join(ROOT, "kanaele", cfg.get("kanal") or "-", "kanal.json")
+    if cfg.get("kanal") not in (None, "geschaeftsmodelle") and os.path.exists(kj):
+        return tuple(json.load(open(kj)).get("laenge_s", (60, 75)))
+    return (60, 75)
+
+
 def main():
-    cfg_path = os.path.abspath(sys.argv[1]); base = os.path.dirname(cfg_path); cfg = json.load(open(cfg_path))
+    cfg_path = os.path.abspath(sys.argv[1]); base = os.path.dirname(cfg_path); cfg = json.load(open(cfg_path)); os.environ["VIDEO_LANG"] = cfg.get("lang", "de")
     beats = cfg["beats"]; tmp = os.path.join(base, "_tmp"); video = os.path.normpath(os.path.join(base, cfg["out"]))
     plan = json.load(open(os.path.join(tmp, "plan.json"))); mit_gemini = "--ohne-gemini" not in sys.argv
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video], capture_output=True, text=True).stdout)
     rep = [f"# Endkontrolle {os.path.basename(base)}", f"Video: `{os.path.relpath(video, ROOT)}`", ""]
-    rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer)], ""]
+    rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer, cfg.get("kanal"), laenge_soll(cfg))], ""]
     if mit_gemini:
         m, txt = rechtschreibung(beats, cfg["scene"], cfg_path, tmp)
         rep += [f"## 2. Rechtschreibung + Grammatik ({m or 'Gemini nicht erreichbar'})", (txt or "⚠️ nicht geprüft – selbst gegenlesen!").strip(), ""]

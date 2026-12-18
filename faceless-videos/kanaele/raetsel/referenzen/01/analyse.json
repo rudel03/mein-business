@@ -1,0 +1,1034 @@
+{
+ "datei": "c188b374-v26044gc0000dc4rjrvog65o1t3k46l0.MP4",
+ "dauer": 73.119637,
+ "breite": 576,
+ "hoehe": 1024,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 4,
+ "schnitte_pro_minute": 3.3,
+ "einstellung_mittel_s": 14.62,
+ "einstellung_min_s": 0.17,
+ "einstellung_max_s": 39.93,
+ "schnitt_zeiten": [
+  28.43,
+  29.0,
+  29.17,
+  69.1
+ ],
+ "sprache": "de",
+ "woerter": 198,
+ "woerter_pro_minute": 162,
+ "sprechanteil": 0.79,
+ "lange_pausen": [
+  0.44,
+  0.44,
+  0.5,
+  0.48,
+  0.48,
+  0.42,
+  0.38,
+  0.56,
+  0.5,
+  0.48,
+  0.46,
+  0.4,
+  0.52,
+  0.4
+ ],
+ "hook_erste_3s": "Zuhause schaffst du jede Scheißmatteaufgabe. In der Klausur",
+ "lautheit_lufs": -9.6,
+ "transkript": "Zuhause schaffst du jede Scheißmatteaufgabe. In der Klausur keine. Aber ich konnte es doch! Richtig! Auf dem Übungsblatt stand ja exakt was du machen solltest. Rechne mit dem Pythagoras. Also rechnest du 20 mal Pythagoras. Und weil du weißt was kommt, ist es ab der dritten Aufgabe ein Kinderspiel. Aber dann steht er auf einmal, eine Leiter lehnt an einer Wand. Und verdammt noch mal nichts anderes! Davor kam ein Kreis, danach Prozent und alles ist durcheinander. Jetzt solltest du selbst checken, dass das Pythagoras ist. Und genau das hast du nie geübt. Aber eigentlich kannst du rechnen. Wenn es falsch ist, dann fast immer, weil du die falsche Formel nimmst. Deshalb zeige ich dir, was du in der Klausur machst, wenn du keine Ahnung hast, welche Drecksformel dran ist. Und die Lösung ist eigentlich total einfach. Üb ohne Überschrift und misch deine Aufgaben. Ich weiß, was du jetzt denkst. Boah, ich habe echt keine Lust für jedes Thema Aufgaben zusammenzusuchen. Bin auch zu faul dafür. Deswegen lass ich das Zeno machen. Drei Fotos von meinen Hefteinträgen und 30 Sekunden später habe ich die Probeklausur, wo alles gemischt ist und genauso nervige Fragen drinstehen wie in der Klausur.",
+ "wort_zeiten": [
+  {
+   "w": "Zuhause",
+   "s": 0.0,
+   "e": 0.58
+  },
+  {
+   "w": "schaffst",
+   "s": 0.58,
+   "e": 0.86
+  },
+  {
+   "w": "du",
+   "s": 0.86,
+   "e": 0.98
+  },
+  {
+   "w": "jede",
+   "s": 0.98,
+   "e": 1.26
+  },
+  {
+   "w": "Scheißmatteaufgabe.",
+   "s": 1.26,
+   "e": 2.48
+  },
+  {
+   "w": "In",
+   "s": 2.74,
+   "e": 2.82
+  },
+  {
+   "w": "der",
+   "s": 2.82,
+   "e": 2.94
+  },
+  {
+   "w": "Klausur",
+   "s": 2.94,
+   "e": 3.3
+  },
+  {
+   "w": "keine.",
+   "s": 3.3,
+   "e": 3.62
+  },
+  {
+   "w": "Aber",
+   "s": 4.06,
+   "e": 4.32
+  },
+  {
+   "w": "ich",
+   "s": 4.32,
+   "e": 4.5
+  },
+  {
+   "w": "konnte",
+   "s": 4.5,
+   "e": 4.9
+  },
+  {
+   "w": "es",
+   "s": 4.9,
+   "e": 5.2
+  },
+  {
+   "w": "doch!",
+   "s": 5.2,
+   "e": 5.42
+  },
+  {
+   "w": "Richtig!",
+   "s": 5.86,
+   "e": 6.22
+  },
+  {
+   "w": "Auf",
+   "s": 6.72,
+   "e": 6.86
+  },
+  {
+   "w": "dem",
+   "s": 6.86,
+   "e": 7.0
+  },
+  {
+   "w": "Übungsblatt",
+   "s": 7.0,
+   "e": 7.6
+  },
+  {
+   "w": "stand",
+   "s": 7.6,
+   "e": 7.82
+  },
+  {
+   "w": "ja",
+   "s": 7.82,
+   "e": 8.0
+  },
+  {
+   "w": "exakt",
+   "s": 8.0,
+   "e": 8.48
+  },
+  {
+   "w": "was",
+   "s": 8.48,
+   "e": 8.68
+  },
+  {
+   "w": "du",
+   "s": 8.68,
+   "e": 8.82
+  },
+  {
+   "w": "machen",
+   "s": 8.82,
+   "e": 9.0
+  },
+  {
+   "w": "solltest.",
+   "s": 9.0,
+   "e": 9.52
+  },
+  {
+   "w": "Rechne",
+   "s": 9.76,
+   "e": 10.26
+  },
+  {
+   "w": "mit",
+   "s": 10.26,
+   "e": 10.46
+  },
+  {
+   "w": "dem",
+   "s": 10.46,
+   "e": 10.6
+  },
+  {
+   "w": "Pythagoras.",
+   "s": 10.6,
+   "e": 11.2
+  },
+  {
+   "w": "Also",
+   "s": 11.68,
+   "e": 11.96
+  },
+  {
+   "w": "rechnest",
+   "s": 11.96,
+   "e": 12.44
+  },
+  {
+   "w": "du",
+   "s": 12.44,
+   "e": 12.56
+  },
+  {
+   "w": "20",
+   "s": 12.56,
+   "e": 12.96
+  },
+  {
+   "w": "mal",
+   "s": 12.96,
+   "e": 13.2
+  },
+  {
+   "w": "Pythagoras.",
+   "s": 13.2,
+   "e": 13.86
+  },
+  {
+   "w": "Und",
+   "s": 14.2,
+   "e": 14.36
+  },
+  {
+   "w": "weil",
+   "s": 14.36,
+   "e": 14.5
+  },
+  {
+   "w": "du",
+   "s": 14.5,
+   "e": 14.62
+  },
+  {
+   "w": "weißt",
+   "s": 14.62,
+   "e": 14.9
+  },
+  {
+   "w": "was",
+   "s": 14.9,
+   "e": 15.02
+  },
+  {
+   "w": "kommt,",
+   "s": 15.02,
+   "e": 15.4
+  },
+  {
+   "w": "ist",
+   "s": 15.68,
+   "e": 15.78
+  },
+  {
+   "w": "es",
+   "s": 15.78,
+   "e": 15.94
+  },
+  {
+   "w": "ab",
+   "s": 15.94,
+   "e": 16.08
+  },
+  {
+   "w": "der",
+   "s": 16.08,
+   "e": 16.18
+  },
+  {
+   "w": "dritten",
+   "s": 16.18,
+   "e": 16.46
+  },
+  {
+   "w": "Aufgabe",
+   "s": 16.46,
+   "e": 16.96
+  },
+  {
+   "w": "ein",
+   "s": 16.96,
+   "e": 17.18
+  },
+  {
+   "w": "Kinderspiel.",
+   "s": 17.18,
+   "e": 17.78
+  },
+  {
+   "w": "Aber",
+   "s": 18.26,
+   "e": 18.46
+  },
+  {
+   "w": "dann",
+   "s": 18.46,
+   "e": 18.68
+  },
+  {
+   "w": "steht",
+   "s": 18.68,
+   "e": 18.9
+  },
+  {
+   "w": "er",
+   "s": 18.9,
+   "e": 19.06
+  },
+  {
+   "w": "auf",
+   "s": 19.06,
+   "e": 19.2
+  },
+  {
+   "w": "einmal,",
+   "s": 19.2,
+   "e": 19.52
+  },
+  {
+   "w": "eine",
+   "s": 19.94,
+   "e": 20.12
+  },
+  {
+   "w": "Leiter",
+   "s": 20.12,
+   "e": 20.54
+  },
+  {
+   "w": "lehnt",
+   "s": 20.54,
+   "e": 20.88
+  },
+  {
+   "w": "an",
+   "s": 20.88,
+   "e": 21.04
+  },
+  {
+   "w": "einer",
+   "s": 21.04,
+   "e": 21.24
+  },
+  {
+   "w": "Wand.",
+   "s": 21.24,
+   "e": 21.56
+  },
+  {
+   "w": "Und",
+   "s": 21.94,
+   "e": 22.14
+  },
+  {
+   "w": "verdammt",
+   "s": 22.14,
+   "e": 22.76
+  },
+  {
+   "w": "noch",
+   "s": 22.76,
+   "e": 22.88
+  },
+  {
+   "w": "mal",
+   "s": 22.88,
+   "e": 23.14
+  },
+  {
+   "w": "nichts",
+   "s": 23.14,
+   "e": 23.46
+  },
+  {
+   "w": "anderes!",
+   "s": 23.46,
+   "e": 23.98
+  },
+  {
+   "w": "Davor",
+   "s": 24.54,
+   "e": 24.9
+  },
+  {
+   "w": "kam",
+   "s": 24.9,
+   "e": 25.14
+  },
+  {
+   "w": "ein",
+   "s": 25.14,
+   "e": 25.32
+  },
+  {
+   "w": "Kreis,",
+   "s": 25.32,
+   "e": 25.78
+  },
+  {
+   "w": "danach",
+   "s": 26.0,
+   "e": 26.24
+  },
+  {
+   "w": "Prozent",
+   "s": 26.24,
+   "e": 26.7
+  },
+  {
+   "w": "und",
+   "s": 26.7,
+   "e": 27.1
+  },
+  {
+   "w": "alles",
+   "s": 27.1,
+   "e": 27.4
+  },
+  {
+   "w": "ist",
+   "s": 27.4,
+   "e": 27.58
+  },
+  {
+   "w": "durcheinander.",
+   "s": 27.58,
+   "e": 28.1
+  },
+  {
+   "w": "Jetzt",
+   "s": 28.1,
+   "e": 28.66
+  },
+  {
+   "w": "solltest",
+   "s": 28.66,
+   "e": 29.06
+  },
+  {
+   "w": "du",
+   "s": 29.06,
+   "e": 29.18
+  },
+  {
+   "w": "selbst",
+   "s": 29.18,
+   "e": 29.46
+  },
+  {
+   "w": "checken,",
+   "s": 29.46,
+   "e": 29.94
+  },
+  {
+   "w": "dass",
+   "s": 29.98,
+   "e": 30.08
+  },
+  {
+   "w": "das",
+   "s": 30.08,
+   "e": 30.24
+  },
+  {
+   "w": "Pythagoras",
+   "s": 30.24,
+   "e": 30.78
+  },
+  {
+   "w": "ist.",
+   "s": 30.78,
+   "e": 31.16
+  },
+  {
+   "w": "Und",
+   "s": 31.42,
+   "e": 31.6
+  },
+  {
+   "w": "genau",
+   "s": 31.6,
+   "e": 31.94
+  },
+  {
+   "w": "das",
+   "s": 31.94,
+   "e": 32.24
+  },
+  {
+   "w": "hast",
+   "s": 32.24,
+   "e": 32.44
+  },
+  {
+   "w": "du",
+   "s": 32.44,
+   "e": 32.62
+  },
+  {
+   "w": "nie",
+   "s": 32.62,
+   "e": 32.88
+  },
+  {
+   "w": "geübt.",
+   "s": 32.88,
+   "e": 33.28
+  },
+  {
+   "w": "Aber",
+   "s": 33.78,
+   "e": 33.98
+  },
+  {
+   "w": "eigentlich",
+   "s": 33.98,
+   "e": 34.44
+  },
+  {
+   "w": "kannst",
+   "s": 34.44,
+   "e": 34.78
+  },
+  {
+   "w": "du",
+   "s": 34.78,
+   "e": 35.02
+  },
+  {
+   "w": "rechnen.",
+   "s": 35.02,
+   "e": 35.34
+  },
+  {
+   "w": "Wenn",
+   "s": 35.68,
+   "e": 35.84
+  },
+  {
+   "w": "es",
+   "s": 35.84,
+   "e": 35.96
+  },
+  {
+   "w": "falsch",
+   "s": 35.96,
+   "e": 36.2
+  },
+  {
+   "w": "ist,",
+   "s": 36.2,
+   "e": 36.46
+  },
+  {
+   "w": "dann",
+   "s": 36.72,
+   "e": 36.76
+  },
+  {
+   "w": "fast",
+   "s": 36.76,
+   "e": 37.02
+  },
+  {
+   "w": "immer,",
+   "s": 37.02,
+   "e": 37.34
+  },
+  {
+   "w": "weil",
+   "s": 37.64,
+   "e": 37.78
+  },
+  {
+   "w": "du",
+   "s": 37.78,
+   "e": 37.88
+  },
+  {
+   "w": "die",
+   "s": 37.88,
+   "e": 38.02
+  },
+  {
+   "w": "falsche",
+   "s": 38.02,
+   "e": 38.28
+  },
+  {
+   "w": "Formel",
+   "s": 38.28,
+   "e": 38.62
+  },
+  {
+   "w": "nimmst.",
+   "s": 38.62,
+   "e": 38.92
+  },
+  {
+   "w": "Deshalb",
+   "s": 39.22,
+   "e": 39.52
+  },
+  {
+   "w": "zeige",
+   "s": 39.52,
+   "e": 39.86
+  },
+  {
+   "w": "ich",
+   "s": 39.86,
+   "e": 40.04
+  },
+  {
+   "w": "dir,",
+   "s": 40.04,
+   "e": 40.16
+  },
+  {
+   "w": "was",
+   "s": 40.38,
+   "e": 40.46
+  },
+  {
+   "w": "du",
+   "s": 40.46,
+   "e": 40.64
+  },
+  {
+   "w": "in",
+   "s": 40.64,
+   "e": 40.74
+  },
+  {
+   "w": "der",
+   "s": 40.74,
+   "e": 40.84
+  },
+  {
+   "w": "Klausur",
+   "s": 40.84,
+   "e": 41.2
+  },
+  {
+   "w": "machst,",
+   "s": 41.2,
+   "e": 41.48
+  },
+  {
+   "w": "wenn",
+   "s": 41.66,
+   "e": 41.74
+  },
+  {
+   "w": "du",
+   "s": 41.74,
+   "e": 41.86
+  },
+  {
+   "w": "keine",
+   "s": 41.86,
+   "e": 42.1
+  },
+  {
+   "w": "Ahnung",
+   "s": 42.1,
+   "e": 42.48
+  },
+  {
+   "w": "hast,",
+   "s": 42.48,
+   "e": 42.76
+  },
+  {
+   "w": "welche",
+   "s": 42.94,
+   "e": 43.12
+  },
+  {
+   "w": "Drecksformel",
+   "s": 43.12,
+   "e": 44.04
+  },
+  {
+   "w": "dran",
+   "s": 44.04,
+   "e": 44.18
+  },
+  {
+   "w": "ist.",
+   "s": 44.18,
+   "e": 44.44
+  },
+  {
+   "w": "Und",
+   "s": 44.92,
+   "e": 45.04
+  },
+  {
+   "w": "die",
+   "s": 45.04,
+   "e": 45.16
+  },
+  {
+   "w": "Lösung",
+   "s": 45.16,
+   "e": 45.46
+  },
+  {
+   "w": "ist",
+   "s": 45.46,
+   "e": 45.74
+  },
+  {
+   "w": "eigentlich",
+   "s": 45.74,
+   "e": 46.2
+  },
+  {
+   "w": "total",
+   "s": 46.2,
+   "e": 46.48
+  },
+  {
+   "w": "einfach.",
+   "s": 46.48,
+   "e": 47.14
+  },
+  {
+   "w": "Üb",
+   "s": 47.6,
+   "e": 47.86
+  },
+  {
+   "w": "ohne",
+   "s": 47.86,
+   "e": 48.12
+  },
+  {
+   "w": "Überschrift",
+   "s": 48.12,
+   "e": 48.74
+  },
+  {
+   "w": "und",
+   "s": 48.74,
+   "e": 49.02
+  },
+  {
+   "w": "misch",
+   "s": 49.02,
+   "e": 49.34
+  },
+  {
+   "w": "deine",
+   "s": 49.34,
+   "e": 49.52
+  },
+  {
+   "w": "Aufgaben.",
+   "s": 49.52,
+   "e": 50.0
+  },
+  {
+   "w": "Ich",
+   "s": 50.4,
+   "e": 50.58
+  },
+  {
+   "w": "weiß,",
+   "s": 50.58,
+   "e": 50.76
+  },
+  {
+   "w": "was",
+   "s": 50.88,
+   "e": 50.94
+  },
+  {
+   "w": "du",
+   "s": 50.94,
+   "e": 51.08
+  },
+  {
+   "w": "jetzt",
+   "s": 51.08,
+   "e": 51.26
+  },
+  {
+   "w": "denkst.",
+   "s": 51.26,
+   "e": 51.72
+  },
+  {
+   "w": "Boah,",
+   "s": 51.98,
+   "e": 52.4
+  },
+  {
+   "w": "ich",
+   "s": 52.56,
+   "e": 52.72
+  },
+  {
+   "w": "habe",
+   "s": 52.72,
+   "e": 52.84
+  },
+  {
+   "w": "echt",
+   "s": 52.84,
+   "e": 53.06
+  },
+  {
+   "w": "keine",
+   "s": 53.06,
+   "e": 53.38
+  },
+  {
+   "w": "Lust",
+   "s": 53.38,
+   "e": 53.6
+  },
+  {
+   "w": "für",
+   "s": 53.6,
+   "e": 53.78
+  },
+  {
+   "w": "jedes",
+   "s": 53.78,
+   "e": 54.08
+  },
+  {
+   "w": "Thema",
+   "s": 54.08,
+   "e": 54.48
+  },
+  {
+   "w": "Aufgaben",
+   "s": 54.48,
+   "e": 55.04
+  },
+  {
+   "w": "zusammenzusuchen.",
+   "s": 55.04,
+   "e": 55.76
+  },
+  {
+   "w": "Bin",
+   "s": 55.76,
+   "e": 56.48
+  },
+  {
+   "w": "auch",
+   "s": 56.48,
+   "e": 56.6
+  },
+  {
+   "w": "zu",
+   "s": 56.6,
+   "e": 56.74
+  },
+  {
+   "w": "faul",
+   "s": 56.74,
+   "e": 57.04
+  },
+  {
+   "w": "dafür.",
+   "s": 57.04,
+   "e": 57.34
+  },
+  {
+   "w": "Deswegen",
+   "s": 57.86,
+   "e": 58.26
+  },
+  {
+   "w": "lass",
+   "s": 58.26,
+   "e": 58.54
+  },
+  {
+   "w": "ich",
+   "s": 58.54,
+   "e": 58.66
+  },
+  {
+   "w": "das",
+   "s": 58.66,
+   "e": 58.8
+  },
+  {
+   "w": "Zeno",
+   "s": 58.8,
+   "e": 59.18
+  },
+  {
+   "w": "machen.",
+   "s": 59.18,
+   "e": 59.46
+  },
+  {
+   "w": "Drei",
+   "s": 59.86,
+   "e": 60.1
+  },
+  {
+   "w": "Fotos",
+   "s": 60.1,
+   "e": 60.54
+  },
+  {
+   "w": "von",
+   "s": 60.54,
+   "e": 60.64
+  },
+  {
+   "w": "meinen",
+   "s": 60.64,
+   "e": 60.84
+  },
+  {
+   "w": "Hefteinträgen",
+   "s": 60.84,
+   "e": 61.68
+  },
+  {
+   "w": "und",
+   "s": 61.68,
+   "e": 62.0
+  },
+  {
+   "w": "30",
+   "s": 62.0,
+   "e": 62.46
+  },
+  {
+   "w": "Sekunden",
+   "s": 62.46,
+   "e": 62.92
+  },
+  {
+   "w": "später",
+   "s": 62.92,
+   "e": 63.18
+  },
+  {
+   "w": "habe",
+   "s": 63.18,
+   "e": 63.5
+  },
+  {
+   "w": "ich",
+   "s": 63.5,
+   "e": 63.6
+  },
+  {
+   "w": "die",
+   "s": 63.6,
+   "e": 63.72
+  },
+  {
+   "w": "Probeklausur,",
+   "s": 63.72,
+   "e": 64.46
+  },
+  {
+   "w": "wo",
+   "s": 64.64,
+   "e": 64.74
+  },
+  {
+   "w": "alles",
+   "s": 64.74,
+   "e": 65.02
+  },
+  {
+   "w": "gemischt",
+   "s": 65.02,
+   "e": 65.46
+  },
+  {
+   "w": "ist",
+   "s": 65.46,
+   "e": 65.68
+  },
+  {
+   "w": "und",
+   "s": 65.68,
+   "e": 65.9
+  },
+  {
+   "w": "genauso",
+   "s": 65.9,
+   "e": 66.36
+  },
+  {
+   "w": "nervige",
+   "s": 66.36,
+   "e": 66.98
+  },
+  {
+   "w": "Fragen",
+   "s": 66.98,
+   "e": 67.26
+  },
+  {
+   "w": "drinstehen",
+   "s": 67.26,
+   "e": 67.92
+  },
+  {
+   "w": "wie",
+   "s": 67.92,
+   "e": 68.04
+  },
+  {
+   "w": "in",
+   "s": 68.04,
+   "e": 68.16
+  },
+  {
+   "w": "der",
+   "s": 68.16,
+   "e": 68.26
+  },
+  {
+   "w": "Klausur.",
+   "s": 68.26,
+   "e": 68.72
+  }
+ ]
+}
