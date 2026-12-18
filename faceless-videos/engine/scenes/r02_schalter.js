@@ -77,9 +77,9 @@ const WIDE = [[0, 4.3, 12.5], [0, 4.2, 11.4], [0, 4.1, 0], [0, 4.1, 0]];
 export const shots = {
   // 1a Puppenhaus-Schnitt: 3 Schalter unten, 1 Lampe oben
   hook: {
-    setup(scene, ctx) { haus(scene, ctx); ctx.h = held(); ctx.h.position.set(-0.6, 0.05, 0.4); scene.add(ctx.h);
+    setup(scene, ctx) { tag(ctx, scene, 'lv', 'LEVEL 1/2', 'red', 0.45, [0, 8.9, 0.3]); haus(scene, ctx); ctx.h = held(); ctx.h.position.set(-0.6, 0.05, 0.4); scene.add(ctx.h);
       tag(ctx, scene, 'a', '3 SCHALTER UNTEN', 'yellow', 0.6, [0, 3.6, 0.5]); tag(ctx, scene, 'b', '1 LAMPE', 'yellow', 0.6, [BULB[0], 7.75, 0.3]); },
-    update(t, d, cam, ctx) { const p = t / d; pose.reset(ctx.h); W.face(ctx.h, 'neutral'); pose.idle(ctx.h, t); ctx.h.userData.head.rotation.x = -0.35; W.popIn(ctx.a, p * 4 - 0.4); W.popIn(ctx.b, p * 4 - 1.2); camMove(cam, ...WIDE, p); },
+    update(t, d, cam, ctx) { W.popIn(ctx.lv, t * 4); const p = t / d; pose.reset(ctx.h); W.face(ctx.h, 'neutral'); pose.idle(ctx.h, t); ctx.h.userData.head.rotation.x = -0.35; W.popIn(ctx.a, p * 4 - 0.4); W.popIn(ctx.b, p * 4 - 1.2); camMove(cam, ...WIDE, p); },
   },
   // 1b Nahaufnahme Schalter + „nur einmal nachsehen“
   schalter: {
@@ -158,6 +158,22 @@ export const shots = {
   led: {
     setup(scene, ctx) { haus(scene, ctx); ledBirne(ctx.b); birneZustand(ctx.b, 'led'); tag(ctx, scene, 'a', 'LED', 'white', 0.65, [0.3, 7.75, 0.3]); tag(ctx, scene, 'c', 'WIRD KAUM WARM', 'red', 0.6, [0.3, 7.48, 0.3]); },
     update(t, d, cam, ctx) { const p = t / d; birneZustand(ctx.b, 'led'); W.popIn(ctx.a, p * 4 - 0.2); W.popIn(ctx.c, p * 4 - 1.6); camMove(cam, [0.4, 7.0, 2.8], [0.3, 7.0, 2.4], [0.4, 6.85, -0.2], [0.4, 6.85, -0.2], p); },
+  },
+  // B1 Bonus-Frage: ohne Wärme-Trick – wie oft hoch?
+  bonus: {
+    setup(scene, ctx) { haus(scene, ctx); numTags(ctx, scene, 0.4); tag(ctx, scene, 't', 'LEVEL 2/2', 'red', 0.55, [0, 5.3, 0.5]); tag(ctx, scene, 'a', 'OHNE WÄRME-TRICK', 'white', 0.5, [0, 4.8, 0.5]); tag(ctx, scene, 'c', 'WIE OFT HOCH?', 'yellow', 0.65, [0, 4.25, 0.5]); },
+    update(t, d, cam, ctx) { const p = t / d; ctx.nt.forEach((x) => W.popIn(x, 1)); ctx.b.rotation.z = Math.sin(t * 1.5) * 0.04; W.popIn(ctx.t, p * 5 - 0.1); W.popIn(ctx.a, p * 4 - 0.6); W.popIn(ctx.c, p * 3 - 1.3); camMove(cam, ...WIDE, p); },
+  },
+  // B2 Denkpause Bonus (wie denk: Regeln oben, Haus unten, Mitte frei)
+  bonusDenk: {
+    setup(scene, ctx) { haus(scene, ctx); numTags(ctx, scene, 0.4); tag(ctx, scene, 'a', 'OHNE WÄRME-TRICK', 'white', 0.5, [BULB[0], 8.85, 0.3]); tag(ctx, scene, 'c', 'WIE OFT HOCH?', 'yellow', 0.5, [BULB[0], 8.35, 0.3]); },
+    update(t, d, cam, ctx) { const p = t / d; ctx.nt.forEach((x) => W.popIn(x, 1)); W.popIn(ctx.a, 1); W.popIn(ctx.c, 1); ctx.b.rotation.z = Math.sin(t * 1.5) * 0.04; camMove(cam, [0.2, 4.6, 12.4], [-0.2, 4.6, 11.8], [0, 4.6, 0], [0, 4.6, 0], p); },
+  },
+  // B3 Bonus-Lösung: 1. Gang Schalter 1 (brennt nicht) → 2. Gang Schalter 2 → 2× hoch
+  bonusLsg: {
+    setup(scene, ctx) { haus(scene, ctx); numTags(ctx, scene, 0.4); tag(ctx, scene, 'a', '1. GANG: SCHALTER 1', 'white', 0.5, [0, 5.3, 0.5]); tag(ctx, scene, 'c', '2. GANG: SCHALTER 2', 'white', 0.5, [0, 4.8, 0.5]); tag(ctx, scene, 'e', '2× HOCH', 'green', 0.75, [0, 4.2, 0.5]); },
+    update(t, d, cam, ctx) { const p = t / d; const ph2 = p > 0.45; setSwitch(ctx.sw[0], p > 0.08 && !ph2); setSwitch(ctx.sw[1], ph2); birneZustand(ctx.b, ph2 ? 'an' : 'aus'); ctx.nt.forEach((x) => W.popIn(x, 1));
+      W.popIn(ctx.a, p * 5 - 0.2); W.popIn(ctx.c, (p - 0.45) * 5); W.popIn(ctx.e, (p - 0.72) * 5); camMove(cam, [0, 4.3, 12.0], [0, 4.3, 11.2], [0, 4.2, 0], [0, 4.2, 0], p); },
   },
   // 9b Aufruf: Figur auf dem Dachboden winkt
   cta: {

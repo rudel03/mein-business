@@ -11,21 +11,21 @@
     "hook",
     "bon"
    ],
-   "audio": "audio/01.mp3",
-   "text": "Die meisten rechnen hier falsch. Du bestellst Pizza und Cola. Zusammen kostet das genau elf Euro.",
-   "say": "Die meisten rechnen hier falsch. Du bestellst Pizza und Cola. Zusammen kostet das genau elf Euro."
+   "audio": "audio/s01.mp3",
+   "text": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen elf Euro.",
+   "say": "Die meisten rechnen hier falsch. Pizza und Cola kosten zusammen elf Euro."
   },
   {
    "shot": "mehr",
-   "audio": "audio/02.mp3",
-   "text": "Die Pizza kostet zehn Euro mehr als die Cola. Kein Trick, kein Trinkgeld. Was kostet die Cola?",
-   "say": "Die Pizza kostet zehn Euro mehr als die Cola. Kein Trick, kein Trinkgeld. Was kostet die Cola?"
+   "audio": "audio/s02.mp3",
+   "text": "Die Pizza kostet zehn Euro mehr als die Cola. Was kostet die Cola?",
+   "say": "Die Pizza kostet zehn Euro mehr als die Cola. Was kostet die Cola?"
   },
   {
    "shot": "zeit",
-   "audio": "audio/03.mp3",
-   "text": "Fünf Sekunden. Nicht weiterscrollen, erst nachdenken. Schreib deine Antwort in die Kommentare.",
-   "say": "Fünf Sekunden. Nicht weiterscrollen, erst nachdenken. Schreib deine Antwort in die Kommentare."
+   "audio": "audio/s03.mp3",
+   "text": "Fünf Sekunden. Schreib deine Antwort in die Kommentare.",
+   "say": "Fünf Sekunden. Schreib deine Antwort in die Kommentare."
   },
   {
    "shot": "denk",
@@ -35,44 +35,63 @@
   },
   {
    "shot": "einEuro",
-   "audio": "audio/04.mp3",
-   "text": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das. Aber rechne mal ganz in Ruhe nach.",
-   "say": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das. Aber rechne mal ganz in Ruhe nach."
+   "audio": "audio/s04.mp3",
+   "text": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das.",
+   "say": "Zeit um. Dein Kopf sagt sofort: ein Euro. Fast jeder sagt das."
   },
   {
    "shot": "zwoelf",
-   "audio": "audio/05.mp3",
-   "text": "Cola ein Euro, dann kostet die Pizza elf. Zusammen sind das zwölf Euro. Ein Euro zu viel. Falsch.",
-   "say": "Cola ein Euro, dann kostet die Pizza elf. Zusammen sind das zwölf Euro. Ein Euro zu viel. Falsch."
+   "audio": "audio/s05.mp3",
+   "text": "Dann kostet die Pizza aber elf. Zusammen zwölf Euro. Falsch.",
+   "say": "Dann kostet die Pizza aber elf. Zusammen zwölf Euro. Falsch."
   },
   {
    "shot": [
     "richtig",
     "probe"
    ],
-   "audio": "audio/06.mp3",
-   "text": "Dein Kopf nimmt die Abkürzung: elf minus zehn. Richtig sind fünfzig Cent. Die Pizza kostet zehn Euro fünfzig. Zusammen genau elf Euro.",
-   "say": "Dein Kopf nimmt die Abkürzung: elf minus zehn. Richtig sind fünfzig Cent. Die Pizza kostet zehn Euro fünfzig. Zusammen genau elf Euro."
+   "audio": "audio/s06.mp3",
+   "text": "Richtig sind fünfzig Cent. Pizza zehn Euro fünfzig, Cola fünfzig Cent. Zusammen genau elf Euro.",
+   "say": "Richtig sind fünfzig Cent. Pizza zehn Euro fünfzig, Cola fünfzig Cent. Zusammen genau elf Euro."
+  },
+  {
+   "shot": "bonus",
+   "audio": "audio/s07.mp3",
+   "text": "Jetzt Level zwei. Fünf Bäcker backen fünf Pizzen in fünf Minuten. Wie lange brauchen hundert Bäcker für hundert Pizzen?",
+   "say": "Jetzt Level zwei. Fünf Bäcker backen fünf Pizzen in fünf Minuten. Wie lange brauchen hundert Bäcker für hundert Pizzen?"
+  },
+  {
+   "shot": "bonusDenk",
+   "pause": 4,
+   "text": "",
+   "overlay": "WIE LANGE?"
+  },
+  {
+   "shot": "bonusLsg",
+   "audio": "audio/s08.mp3",
+   "text": "Zeit um. Nicht hundert Minuten. Jeder Bäcker backt eine Pizza in fünf Minuten. Also auch hier: fünf Minuten.",
+   "say": "Zeit um. Nicht hundert Minuten. Jeder Bäcker backt eine Pizza in fünf Minuten. Also auch hier: fünf Minuten."
   },
   {
    "shot": [
     "cta",
     "loop"
    ],
-   "audio": "audio/07.mp3",
-   "text": "Hattest du's sofort, oder bist du auch reingefallen? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel.",
-   "say": "Hattest du's sofort, oder bist du auch reingefallen? Schreib ehrlich ja oder nein. Und folg für das nächste Rätsel."
+   "audio": "audio/s09.mp3",
+   "text": "Wie viele hattest du richtig, null, eins oder zwei? Schreib's in die Kommentare. Und folg für das nächste Rätsel.",
+   "say": "Wie viele hattest du richtig, null, eins oder zwei? Schreib's in die Kommentare. Und folg für das nächste Rätsel."
   }
  ],
  "highlight": [
-  "Pizza",
+  "Cent",
   "Cola",
   "Euro",
-  "Cent",
-  "Kommentare",
   "Falsch",
+  "Kommentare",
+  "Pizza",
   "Richtig",
-  "folg"
+  "folg",
+  "Level"
  ],
  "sound": {
   "whoosh": "sound/whoosh.mp3",

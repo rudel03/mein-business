@@ -58,13 +58,21 @@ function pizzeria(scene, ctx, { food = true, chef = true } = {}) {
   if (chef) { ctx.ch = pizzaiolo(); ctx.ch.position.set(-0.95, 0, -1.2); ctx.ch.rotation.y = 0.3; scene.add(ctx.ch); }
 }
 function chefIdle(ctx, t, expr = 'smug') { if (!ctx.ch) return; pose.reset(ctx.ch); W.face(ctx.ch, expr); pose.idle(ctx.ch, t); }
+
+// Bonus-Level: 5 Bäcker hinter der Theke, 5 Pizzen davor
+const BX = [-1.1, -0.55, 0, 0.55, 1.1];
+function baeckerei(scene, ctx) { pizzeria(scene, ctx, { food: false, chef: false });
+  ctx.bk = BX.map((x, i) => { const b = pizzaiolo(); b.position.set(x * 1.15, 0, -1.7); scene.add(b); return b; });
+  ctx.ps = BX.map((x) => { const z = pizza(); z.scale.setScalar(0.62); z.position.set(x, 1.18, 0.2); scene.add(z); return z; }); }
+function baeckerIdle(ctx, t, expr = 'neutral') { ctx.bk.forEach((b, i) => { pose.reset(b); W.face(b, expr); pose.idle(b, t + i * 0.7); }); }
+const BONUS_CAM = [[0, 2.2, 4.9], [0, 2.15, 4.5], [0, 1.7, 0], [0, 1.72, 0]];
 const HOOK_CAM = [[0, 1.95, 3.9], [0, 1.85, 3.1], [0, 1.45, 0], [0, 1.5, 0]];
 
 export const shots = {
   // 1a Totale Pizzeria – Pizza + Cola auf der Theke, „11 €“
   hook: {
-    setup(scene, ctx) { pizzeria(scene, ctx); tag(ctx, scene, 'a', 'PIZZA + COLA', 'white', 0.55, [0, 2.6, 0]); tag(ctx, scene, 'b', '= 11 €', 'yellow', 0.8, [0, 2.25, 0]); },
-    update(t, d, cam, ctx) { const p = t / d; chefIdle(ctx, t); W.popIn(ctx.a, p * 3 - 0.4); W.popIn(ctx.b, p * 3 - 0.9); camMove(cam, ...HOOK_CAM, p); },
+    setup(scene, ctx) { tag(ctx, scene, 'lv', 'LEVEL 1/2', 'red', 0.45, [0, 2.78, 0]); pizzeria(scene, ctx); tag(ctx, scene, 'a', 'PIZZA + COLA', 'white', 0.55, [0, 2.5, 0]); tag(ctx, scene, 'b', '= 11 €', 'yellow', 0.8, [0, 2.17, 0]); },
+    update(t, d, cam, ctx) { W.popIn(ctx.lv, t * 4); const p = t / d; chefIdle(ctx, t); W.popIn(ctx.a, p * 3 - 0.4); W.popIn(ctx.b, p * 3 - 0.9); camMove(cam, HOOK_CAM[0], [0, 1.9, 3.45], HOOK_CAM[2], [0, 1.55, 0], p); },
   },
   // 1b Bon kommt aus der Kasse: ZUSAMMEN 11,00 €
   bon: {
@@ -83,7 +91,7 @@ export const shots = {
   zeit: {
     setup(scene, ctx) { pizzeria(scene, ctx); ctx.g = gast(); ctx.g.position.set(0, 0, 1.2); scene.add(ctx.g);
       tag(ctx, scene, 'a', '5 SEKUNDEN', 'red', 0.8, [0, 3.25, 1.2]); tag(ctx, scene, 'b', 'ANTWORT IN DIE KOMMENTARE', 'white', 0.45, [0, 2.9, 1.2]); },
-    update(t, d, cam, ctx) { const p = t / d; chefIdle(ctx, t); pose.reset(ctx.g); W.face(ctx.g, 'neutral'); const u = ctx.g.userData; pose.handsOnHead(ctx.g, 0.75 + Math.sin(t * 2) * 0.05); u.head.rotation.z = 0.15 + Math.sin(t * 2) * 0.05; u.head.rotation.x = -0.12;
+    update(t, d, cam, ctx) { const p = t / d; chefIdle(ctx, t); pose.reset(ctx.g); W.face(ctx.g, 'neutral'); const u = ctx.g.userData; pose.handsOnHead(ctx.g, 1 + Math.sin(t * 2) * 0.03); u.head.rotation.z = 0.15 + Math.sin(t * 2) * 0.05; u.head.rotation.x = -0.12;
       ctx.u.userData.mh.rotation.z = -t * 3; W.popIn(ctx.a, p * 4 - 0.3); W.popIn(ctx.b, p * 4 - 1.0); camMove(cam, [0.5, 2.1, 5.0], [0.3, 2.1, 4.4], [0, 2.0, 0.8], [0, 2.05, 0.8], p); },
   },
   // 4 Denkpause: Rätselbild unten, Regeln oben, Mitte frei für Frage + Countdown
@@ -118,10 +126,31 @@ export const shots = {
       tag(ctx, scene, 'a', '10,50 € + 0,50 €', 'white', 0.5, [1.25, 2.45, 0]); tag(ctx, scene, 'b', '= 11,00 €', 'green', 0.85, [1.25, 2.2, 0]); },
     update(t, d, cam, ctx) { const p = t / d; chefIdle(ctx, t, 'happy'); W.popIn(ctx.a, p * 4 - 0.2); W.popIn(ctx.b, p * 4 - 1.0); camMove(cam, [1.55, 1.8, 1.7], [1.7, 1.85, 2.0], [1.25, 1.7, 0], [1.25, 1.7, 0], p); },
   },
+  // B1 Bonus-Frage: 5 Bäcker, 5 Pizzen, 5 Minuten → 100 Bäcker, 100 Pizzen = ?
+  bonus: {
+    setup(scene, ctx) { baeckerei(scene, ctx); tag(ctx, scene, 't', 'LEVEL 2/2', 'red', 0.6, [0, 3.45, 0]);
+      tag(ctx, scene, 'a', '5 BÄCKER · 5 PIZZEN · 5 MIN', 'white', 0.5, [0, 3.12, 0]); tag(ctx, scene, 'b', '100 BÄCKER · 100 PIZZEN = ?', 'yellow', 0.5, [0, 2.84, 0]); },
+    update(t, d, cam, ctx) { const p = t / d; baeckerIdle(ctx, t); ctx.ps.forEach((z, i) => { z.rotation.y = t * 0.3 + i; const k = clamp01(p * 6 - 0.3 - i * 0.25); z.visible = k > 0; z.scale.setScalar(0.62 * ease(k)); });
+      W.popIn(ctx.t, p * 5 - 0.1); W.popIn(ctx.a, p * 4 - 0.6); W.popIn(ctx.b, p * 2.2 - 1.2); camMove(cam, ...BONUS_CAM, p); },
+  },
+  // B2 Denkpause Bonus: Regeln oben, Bäcker unten, Mitte frei
+  bonusDenk: {
+    setup(scene, ctx) { baeckerei(scene, ctx); tag(ctx, scene, 'a', '5 · 5 · 5 MIN', 'white', 0.55, [0, 3.55, 0]); tag(ctx, scene, 'b', '100 · 100 · ?', 'yellow', 0.55, [0, 3.27, 0]); },
+    update(t, d, cam, ctx) { const p = t / d; baeckerIdle(ctx, t); ctx.ps.forEach((z, i) => { z.rotation.y = t * 0.2 + i; }); W.popIn(ctx.a, 1); W.popIn(ctx.b, 1);
+      camMove(cam, [0.1, 2.75, 4.6], [-0.1, 2.7, 4.4], [0, 2.35, 0], [0, 2.35, 0], p); },
+  },
+  // B3 Bonus-Lösung: nicht 100 Minuten – jeder Bäcker 1 Pizza in 5 Minuten
+  bonusLsg: {
+    setup(scene, ctx) { baeckerei(scene, ctx); tag(ctx, scene, 'f', 'NICHT 100 MIN', 'red', 0.6, [0, 3.45, 0]);
+      tag(ctx, scene, 'a', '1 BÄCKER = 1 PIZZA = 5 MIN', 'white', 0.5, [0, 3.12, 0]); tag(ctx, scene, 'b', '5 MINUTEN', 'green', 0.8, [0, 2.8, 0]); },
+    update(t, d, cam, ctx) { const p = t / d; baeckerIdle(ctx, t, p > 0.75 ? 'happy' : 'neutral'); if (p > 0.75) ctx.bk.forEach((b, i) => pose.armsUp(b, ease(clamp01((p - 0.75) * 5)), t + i));
+      ctx.ps.forEach((z, i) => { z.rotation.y = t * 0.4 + i; }); W.popIn(ctx.f, p * 5 - 0.2); W.popIn(ctx.a, p * 3 - 0.9); W.popIn(ctx.b, p * 3 - 2.1);
+      camMove(cam, [0, 2.1, 4.3], [0, 2.15, 4.7], [0, 1.72, 0], [0, 1.72, 0], p); },
+  },
   // 8a Aufruf: Gast + Pizzabäcker schauen in die Kamera
   cta: {
     setup(scene, ctx) { pizzeria(scene, ctx); ctx.g = gast(); ctx.g.position.set(0.7, 0, 1.1); ctx.g.rotation.y = -0.15; scene.add(ctx.g);
-      tag(ctx, scene, 'a', "HATTEST DU'S SOFORT?", 'white', 0.5, [0.2, 3.15, 1.0]); tag(ctx, scene, 'b', 'JA ODER NEIN?', 'yellow', 0.75, [0.2, 2.8, 1.0]); },
+      tag(ctx, scene, 'a', 'WIE VIELE RICHTIG?', 'white', 0.5, [0.2, 3.15, 1.0]); tag(ctx, scene, 'b', '0, 1 ODER 2?', 'yellow', 0.75, [0.2, 2.8, 1.0]); },
     update(t, d, cam, ctx) { const p = t / d; chefIdle(ctx, t, 'happy'); pose.reset(ctx.g); W.face(ctx.g, 'happy'); pose.holdUp(ctx.g, 0.6, t); ctx.ch.userData.armR.rotation.z = -2.4 + Math.sin(t * 6) * 0.3;
       W.popIn(ctx.a, p * 4 - 0.2); W.popIn(ctx.b, p * 4 - 0.8); camMove(cam, [0.3, 2.0, 4.6], [0.25, 2.0, 4.1], [0.2, 1.8, 0.5], [0.2, 1.85, 0.5], p); },
   },

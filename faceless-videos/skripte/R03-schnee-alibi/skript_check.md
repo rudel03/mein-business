@@ -1,179 +1,156 @@
 # Skript-Check
 
-Datei: `skripte/R03-schnee-alibi/video.json` · 11 Beats · ≈ 49 s
+Datei: `skripte/R03-schnee-alibi/video.json` · 14 Beats · ≈ 54 s
 
 ## Regeln (COPYWRITING.md)
 🟢 Erster Satz 3 Wörter: „Einbruch um Mitternacht.“ (Ziel ≤ 12)
-🔴 Geschätzte Länge 49 s bei 175 Wörtern/min (Soll 61–75 s)
+🟡 Geschätzte Länge 54 s bei 175 Wörtern/min (Soll 61–80 s)
 🟢 0 Sätze über 16 Wörter
-🟢 8 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
+🟢 10 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
 🟢 Verbotene Muster: keine
-🟢 3 Fragen im Skript (Rückfrage+Antwort max. 2–3)
+🟡 4 Fragen im Skript (Rückfrage+Antwort max. 2–3)
 🟢 0 Sätze mit mehr als 2 Zahlen
-🟢 Du-Ansprache 2× (Zuschauer reinziehen, Ziel ≥ 2)
-🟡 Längste Strecke ohne Re-Hook ≈ 15 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
+🟡 Du-Ansprache 1× (Zuschauer reinziehen, Ziel ≥ 2)
+🟡 Längste Strecke ohne Re-Hook ≈ 23 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
 🟢 Aufruf am Ende (Kommentar-Frage + Folgen) vorhanden
 
 ## 🎯 Hook-Note der 3 Testzuschauer: Ø 3.7/10 (3, 4, 4)
 
 ## Testzuschauer: ein 16-jähriger Schüler (gemini-3-flash-preview)
-Eyy, ganz ehrlich? Ich bin kurz davor, mein Handy wegzupfeffern. Hier ist mein Urteil:
+Boah, Digga, mein Daumen zuckt schon. Hier ist mein Urteil – direkt und ohne Filter:
 
 ### 1. Hook-Note: 3/10
-**Warum:** „Einbruch um Mitternacht“ klingt wie ein Hörspiel für meine kleine Schwester. Viel zu generisch. Der erste Satz ist viel zu lang und erklärt mir Dinge, die ich eh sehe. 
-**Würde ich bleiben?** Nein. Nach Satz 1 bin ich weg. Das sieht aus wie Standard-Content, den ich schon tausendmal gesehen habe. Kein „Kick“.
+**Warum:** „Einbruch um Mitternacht“ klingt wie eine schlechte Vorabendserie von meinen Eltern. Gääähn. Der Satz ist viel zu lahm. Würde ich nach Satz 1 bleiben? **Safe nicht.** Da muss sofort Druck hinter, sonst bin ich weg.
+
+### 2. Satz für Satz:
+1. [0s] Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt. ⚠️ *Viel zu generisch. Klingt nach Mathebuch.*
+2. [3s] Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit. ❌ **Weg.** *Erklärst du mir jetzt das Wetter oder was? Zu viel Info, zu wenig Action.*
+3. [5s] Anna: Ich hab den ganzen Abend Serien geschaut. ⚠️ *Interessiert mich nicht, was Anna guckt.*
+4. [8s] Ben: Ich war um einundzwanzig Uhr joggen, dann im Bett. ❌ *Zzz... weck mich, wenn’s spannend wird.*
+5. [12s] Carl: Ich bin seit zwanzig Uhr zu Hause. Keinen Schritt raus. ❌ *Viel zu viel Gelaber für drei Verdächtige.*
+6. [15s] Wer lügt? Fünf Sekunden. Schreib den Namen in die Kommentare. ✅ *Endlich passiert was. Der Zeitdruck rettet es fast.*
+7. [19s] (DENKPAUSE 5 s) ✅ *Okay, ich guck kurz aufs Bild.*
+8. [22s] Zeit um. Ben? Falsch. Um einundzwanzig Uhr hat es noch geschneit. ⚠️ *Erklärung dauert zu lang.*
+9. [27s] Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. ✅ *Guter visueller Hinweis.*
+10. [32s] Wer seit zwanzig Uhr zu Hause war, hätte Schnee auf dem Dach. Richtig: Carl lügt. ✅ *Logik passt.*
+11. [37s] Bonus-Frage: Kam Carl vor oder nach zweiundzwanzig Uhr nach Hause? ❌ *Dicker, das Video geht schon fast 'ne Minute. Ich bin raus.*
+12. [40s] (DENKPAUSE 3 s) ❌ *Noch eine Pause? Mein Aufmerksamkeitsspanne ist tot.*
+13. [44s] Nach zweiundzwanzig Uhr. Sonst wären seine Reifenspuren zugeschneit... ❌ *Viel zu viel Text am Ende.*
+14. [48s] Hast du beide gelöst? Schreib's in die Kommentare. ❌ *Ciao.*
 
 ---
 
-### 2. Satz-für-Satz-Check
-
-1. [0s] Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt. Den Beweis siehst du im Bild. ⚠️ **Grund:** Zu viel Gelaber. „Einbruch um Mitternacht“ ist unnötiger Kontext.
-2. [5s] Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit. Danach war die Nacht klar und eiskalt. ❌ **Grund:** Weggekickt. Ich will keine Wettervorhersage, ich will ein Rätsel. Das dauert zu lange.
-3. [10s] Anna: Ich hab den ganzen Abend Serien geschaut. ⚠️ **Grund:** Langweilig.
-4. [13s] Ben: Ich war um 21 Uhr joggen, dann im Bett. ⚠️ **Grund:** Füllmaterial.
-5. [16s] Carl: Ich bin seit 20 Uhr zu Hause. Keinen Schritt raus. ⚠️ **Grund:** Wann passiert endlich was?
-6. [20s] Wer lügt? Du hast fünf Sekunden. Schreib den Namen in die Kommentare. ✅ **Grund:** Endlich die Challenge, aber 20 Sekunden bis hierhin sind im Internet eine Ewigkeit.
-7. [24s] (DENKPAUSE 5 s) ✅ **Grund:** Okay, ich rate kurz mit.
-8. [27s] Zeit um. Ben? Falsch. Um 21 Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit. ✅ **Grund:** Gut, dass du erst die falsche Fährte auflöst.
-9. [33s] Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren. ✅ **Grund:** Logisch.
-10. [37s] Wer seit 20 Uhr zu Hause war, hat ein verschneites Auto. Richtig: Carl lügt. ✅ **Grund:** Auflösung ist okay.
-11. [42s] Hast du's beim ersten Hinsehen erkannt? Schreib's in die Kommentare. Und folg für den nächsten Fall. ⚠️ **Grund:** Standard-CTA, etwas lahm.
-
----
-
-### 3. Wahrscheinliche Abbruchstelle: Sekunde 5
-**Warum:** In den ersten 5 Sekunden passiert nichts Spannendes. Du erklärst mir die Regeln der Welt wie ein Lehrer. Wenn ich bis Sekunde 5 nicht weiß, was ich tun soll (außer zuzuhören), bin ich weg. 
+### 3. Wahrscheinliche Abbruchstelle: 4. Sekunde
+Warum? Du laberst über Schnee und Uhrzeiten, bevor ich überhaupt weiß, warum ich aufpassen soll. Wenn der Vibe nicht sofort „Rätsel-Action“ ist, swipe ich weiter zu Memes oder Gameplay-Clips.
 
 ---
 
 ### 4. 3 bessere Hooks (max. 12 Wörter)
-1. **Wer von ihnen lügt? Du hast 5 Sekunden. Finde den Fehler!**
-2. **Das Auto verrät den Täter! Wer lügt? Du hast 5 Sekunden.**
-3. **Finde den Einbrecher in 5 Sekunden oder du hast verloren!**
+1. **Wer lügt? Du hast 5 Sekunden, bevor der Einbrecher entkommt!**
+2. **Nur 1 % sieht den Fehler. Wer von den dreien lügt?**
+3. **Es hat geschneit, aber sein Auto ist trocken. Wer lügt?**
 
 ---
 
 ### 5. Die 3 wichtigsten Änderungen
+1. **Tempo verdoppeln:** Streich die Namen Anna, Ben, Carl im Voiceover. Zeig sie einfach nur im Bild mit dem Text ihrer Aussage. Das spart 10 Sekunden Müll.
+2. **Visueller Fokus:** Die Info mit dem Schnee (bis 22 Uhr) muss als Textbox oben fixiert sein, nicht erst nach 3 Sekunden erzählt werden. Ich muss das Rätsel beim ersten Frame checken können.
+3. **Bonus-Frage löschen:** Das Video ist viel zu lang für ein schnelles Scroll-Erlebnis. Komm nach der ersten Lösung sofort zum Call-to-Action und mach den Loop perfekt. Wer will schon zwei Rätsel in einem Clip? Eins, aber dafür richtig knackig!
 
-1. **Info-Dumping streichen:** Lies den Wetterbericht nicht vor. Pack den Satz „Es hat bis 22 Uhr geschneit“ als kleinen Textsticker oben ins Bild. Wer es wissen will, liest es. Wer schlau ist, sieht es am Schnee.
-2. **Speed-Up bei den Verdächtigen:** Die Aussagen von Anna, Ben und Carl müssen gleichzeitig oder viel schneller (maximal 1-2 Sekunden pro Person) eingeblendet werden. Niemand braucht 10 Sekunden, um drei Sätze zu lesen.
-3. **Direkter Einstieg:** Fang sofort mit der Challenge an. „Wer lügt? 5 Sekunden!“ – während du das sagst, sieht man schon die Verdächtigen und das Bild. Keine Einleitung, kein „Einbruch um Mitternacht“. Wer lügt? Zack, los geht’s.
-
-## Testzuschauer: eine 24-jährige Studentin (gemini-flash-latest)
-### 1. Hook-Note: 4/10
-**Würde ich bleiben?** Wahrscheinlich nicht. 
-**Warum:** Satz 1 hat 14 Wörter – das verstößt sogar gegen eure eigene Format-Regel (≤ 10 Wörter). „Einbruch um Mitternacht“ klingt nach verstaubtem *Tatort* oder *Drei ???*, nicht nach einem schnellen Reel. Es fehlt der Punch, der mich direkt herausfordert.
-
----
-
-### 2. Satz für Satz
-
-1. **[0s] Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt. Den Beweis siehst du im Bild.**  
-   ⚠️ *Grund:* Zu langatmig und hölzern formuliert; erzeugt noch keinen wirklichen Rätsel-Druck.
-2. **[5s] Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit. Danach war die Nacht klar und eiskalt.**  
-   ⚠️ *Grund:* Reine Text-Erklärung – zeig mir das Wetter im Bild, statt es wie eine Mathestunde vorzulesen.
-3. **[10s] Anna: Ich hab den ganzen Abend Serien geschaut.**  
-   ⚠️ *Grund:* 10 Sekunden rum und ich höre immer noch Alibis zu. Anna trägt nicht mal was zur Lösung bei.
-4. **[13s] Ben: Ich war um 21 Uhr joggen, dann im Bett.**  
-   ❌ *Hier wische ich weg.* Drei Leute nacheinander Alibis vorlesen zu lassen, killt jedes Pacing. Das gehört visuell als Text-Pill aufs Bild.
-5. **[16s] Carl: Ich bin seit 20 Uhr zu Hause. Keinen Schritt raus.**  
-   ❌ *Grund:* Viel zu spät für die Fakten. Meine Aufmerksamkeit ist längst weg.
-6. **[20s] Wer lügt? Du hast fünf Sekunden. Schreib den Namen in die Kommentare.**  
-   ✅ *Grund:* Endlich die Aufforderung, aber Sekunde 20 ist für diese Art Minirätsel viel zu spät.
-7. **[24s] (DENKPAUSE 5 s – Countdown im Bild, keine Stimme)**  
-   ✅ *Grund:* Gutes Element, zwingt zum Hinschauen.
-8. **[27s] Zeit um. Ben? Falsch. Um 21 Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit.**  
-   ✅ *Grund:* Gut, dass der typische Denkfehler zuerst entkräftet wird.
-9. **[33s] Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren.**  
-   ✅ *Grund:* Klarer, logischer Beweis ohne Umschweife.
-10. **[37s] Wer seit 20 Uhr zu Hause war, hat ein verschneites Auto. Richtig: Carl lügt.**  
-    ✅ *Grund:* Knackige, nachvollziehbare Auflösung.
-11. **[42s] Hast du's beim ersten Hinsehen erkannt? Schreib's in die Kommentare. Und folg für den nächsten Fall.**  
-    ⚠️ *Grund:* Doppelte CTA („Schreib“ + „Folg“) verwässert den Abschluss. Entscheide dich für eins.
-
----
-
-### 3. Wahrscheinliche Abbruchstelle: ca. Sekunde 13
-Bei Bens Alibi. 
-**Warum:** Ich bin auf Social Media, nicht in einem Hörbuch. Wenn nach über 10 Sekunden immer noch nur Personen vorgestellt und Alibis aufgesagt werden, fühlt sich das nach Zeitverschwendung an. Das Rätsel muss *sofort* starten.
-
----
-
-### 4. Drei bessere Hooks (je max. 10 Wörter für eure Regel)
-1. **Finde den lügenden Nachbarn. Du hast 5 Sekunden!** (8 Wörter)
-2. **Einer lügt. Erkennst du den Einbrecher im Bild?** (8 Wörter)
-3. **Einbruch! Welches Alibi ist gelogen? Such den Fehler!** (8 Wörter)
-
----
-
-### 5. Die 3 wichtigsten Änderungen
-
-1. **Alibis aufs Bild verbannen, nicht vorlesen:**  
-   Blende die Alibis von Anna, Ben und Carl zeitgleich als Text über den Figuren ein. Das spart mindestens 8 bis 10 Sekunden Gelaber und lässt mich sofort im Bild suchen.
-2. **Denkpause drastisch vorverlegen:**  
-   Das gesamte Video muss komprimiert werden. Der Countdown muss spätestens bei **Sekunde 6 bis 8** starten, nicht erst bei Sekunde 24. 
-3. **Ende auf einen Loop trimmen:**  
-   Streich die doppelte Bettel-CTA am Ende. Mach stattdessen: *„Richtig: Carl lügt! Hast du es gesehen?“* und lass das Video nahtlos wieder in die Hook loopen.
-
-## Testzuschauer: ein 34-jähriger Handwerker (gemini-flash-latest)
-Hier ist meine ehrliche Meinung aus der 15-Minuten-Frühstückspause:
+## Testzuschauer: eine 24-jährige Studentin (gemini-3-flash-preview)
+Hier ist meine ehrliche Meinung. Ich sitze in der S-Bahn, hab schlechtes Netz und keine Lust auf Zeitverschwendung.
 
 ### 1. Hook-Note: 4/10
-**Würde ich nach Satz 1 bleiben?** Eher nicht. 
-**Warum:** Klingt wie jedes 08/15-Detektivspiel auf TikTok. Mit 14 Wörtern schon zu lang für die Hook-Regel (≤ 10 Wörter). „Einbruch um Mitternacht“ klingt nach Hörspiel für Zehnjährige, nicht nach einem schnellen Rätsel, das mich herausfordert.
+**Warum:** Gähn. "Einbruch um Mitternacht" klingt wie ein Kinderbuch aus den 90ern. Es ist okay, aber nichts, was mich stoppt, wenn ich gerade im Scroll-Wahn bin. 
+**Würde ich nach Satz 1 bleiben?** Wahrscheinlich nicht. Es fehlt der Biss. "Einer lügt" ist das Standard-Rezept für jedes Billo-Rätsel.
 
 ---
 
 ### 2. Satz-für-Satz-Check
 
-1. **[0s] Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt. Den Beweis siehst du im Bild.**  
-   ⚠️ *Zu viel Gelaber am Start. Sag mir direkt, was ich tun soll, sonst wische ich weiter.*
-2. **[5s] Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit. Danach war die Nacht klar und eiskalt.**  
-   ⚠️ *Wird schon zäh. Fühlt sich an wie Matheunterricht.*
-3. **[10s] Anna: Ich hab den ganzen Abend Serien geschaut.**  
-   ⚠️ *10 Sekunden rum und erst jetzt kommt das erste Alibi? Viel zu lahm.*
-4. **[13s] Ben: Ich war um 21 Uhr joggen, dann im Bett.**  
-   ❌ *Hier bin ich weg. Ich habe keine Lust, drei Leuten beim Alibi-Vorlesen zuzuhören, wenn ich mir mein Mettbrötchen reinziehe.*
-5. **[16s] Carl: Ich bin seit 20 Uhr zu Hause. Keinen Schritt raus.**  
-   ❌ *Immer noch Alibis. Das gehört als Text ins Bild, nicht vorgelesen.*
-6. **[20s] Wer lügt? Du hast fünf Sekunden. Schreib den Namen in die Kommentare.**  
-   ✅ *Endlich geht’s los. Forderung ist gut, aber kommt 10 Sekunden zu spät.*
-7. **[24s] (DENKPAUSE 5 s – Countdown im Bild, keine Stimme)**  
-   ✅ *Passt. Man schaut aufs Bild und sucht den Fehler.*
-8. **[27s] Zeit um. Ben? Falsch. Um 21 Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit.**  
-   ✅ *Gut gelöst mit der falschen Fährte zuerst.*
-9. **[33s] Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren.**  
-   ✅ *Präzise, logisch, kein Bullshit.*
-10. **[37s] Wer seit 20 Uhr zu Hause war, hat ein verschneites Auto. Richtig: Carl lügt.**  
-    ⚠️ *Doppelt gemoppelt. Hast du bei Sekunde 33 schon gesagt. Zieht das Video unnötig in die Länge.*
-11. **[42s] Hast du's beim ersten Hinsehen erkannt? Schreib's in die Kommentare. Und folg für den nächsten Fall.**  
-    ⚠️ *Klassisches Betteln am Ende. Wer bis hierhin schaut, folgt sowieso, wenn das Rätsel gut war.*
+1. [0s] **Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt.** ⚠️ – *Standard-Einstieg, reißt mich nicht vom Hocker.*
+2. [3s] **Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit.** ✅ – *Wichtiger Fakt, jetzt fängt mein Hirn an zu arbeiten.*
+3. [5s] **Anna: Ich hab den ganzen Abend Serien geschaut.** ⚠️ – *Zu langsam. Ein Bild von ihr vor dem TV reicht.*
+4. [8s] **Ben: Ich war um einundzwanzig Uhr joggen, dann im Bett.** ⚠️ – *Warum erzählst du mir das? Zeig mir ein Icon von einem Läufer und die Uhrzeit.*
+5. [12s] **Carl: Ich bin seit zwanzig Uhr zu Hause. Keinen Schritt raus.** ⚠️ – *Das zieht sich wie Kaugummi. Ich will lösen, nicht zuhören.*
+6. [15s] **Wer lügt? Fünf Sekunden. Schreib den Namen in die Kommentare.** ❌ – *Hier bin ich weg. "Schreib in die Kommentare" nervt, bevor ich die Lösung überhaupt kenne. Und 15 Sekunden für den Setup eines 5-Sekunden-Rätsels ist zu viel.*
+7. [19s] **(DENKPAUSE 5 s)** ❌ – *In der Bahn sind 5 Sekunden ohne Input eine Ewigkeit. Wenn da nichts Spannendes passiert, wische ich.*
+8. [22s] **Zeit um. Ben? Falsch. Um einundzwanzig Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit.** ⚠️ – *Okay, logisch, aber warum erklärst du den Falschen so lang?*
+9. [27s] **Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren.** ✅ – *Endlich der Beweis. Das ist der "Aha"-Moment, den ich wollte.*
+10. [32s] **Wer seit zwanzig Uhr zu Hause war, hätte Schnee auf dem Dach. Richtig: Carl lügt.** ✅ – *Gute Auflösung.*
+11. [37s] **Bonus-Frage: Kam Carl vor oder nach zweiundzwanzig Uhr nach Hause?** ❌ – *Viel zu spät. Das Video dauert schon fast 40 Sekunden. Mein Aufmerksamkeits-Budget ist aufgebraucht.*
+12. [40s] **(DENKPAUSE 3 s)** ❌ – *Noch eine Pause? Tschüss.*
+13. [44s] **Nach zweiundzwanzig Uhr. Sonst wären seine Reifenspuren zugeschneit, genau wie Bens Fußspuren.** ⚠️ – *Logisch, aber das Video ist jetzt offiziell zu lang.*
+14. [48s] **Hast du beide gelöst? Schreib's in die Kommentare. Und folg für den nächsten Fall.** ⚠️ – *Standard-Abspann.*
 
 ---
 
-### 3. Wahrscheinliche Abbruchstelle: Sekunde 12–14
-**Warum:** Drei Alibis nacheinander brav vorlesen dauert ewig. Nach 10 Sekunden habe ich noch keine Sekunde gerätselt, sondern nur Text angehört. Da hat mein Daumen längst nach oben gewischt.
+### 3. Wahrscheinliche Abbruchstelle: Sekunde 15
+**Warum:** Bis dahin hast du nur geredet. Die Aufforderung "Schreib in die Kommentare" wirkt wie eine Hausaufgabe. In der Zeit habe ich schon drei andere Reels gesehen, die schneller zum Punkt kommen. Das Verhältnis von "Setup" zu "Action" stimmt nicht.
 
 ---
 
-### 4. 3 bessere Hooks (unter 10–12 Wörtern)
-
-1. **„Einer dieser Nachbarn lügt dreist. Findest du den Fehler?“** *(9 Wörter)*  
-   *(Direkt, fordert heraus, kein Intro-Gelaber.)*
-2. **„Einbruch um Mitternacht: Welches Alibi ist komplett gelogen?“** *(8 Wörter)*  
-   *(Gibt sofort das Ziel vor: Fehler im Alibi finden.)*
-3. **„Drei Nachbarn, ein Täter. Erkennst du die Lüge im Bild?“** *(9 Wörter)*  
-   *(Macht klar: Du musst JETZT hinschauen.)*
+### 4. 3 bessere Hooks (max. 12 Wörter)
+1. "Es hat bis 22 Uhr geschneit. Wer von den dreien lügt?"
+2. "Einbruch um Mitternacht: Welches Alibi schmilzt im Schnee?"
+3. "Nur 5 Sekunden: Wer lügt? Der Schnee verrät den Täter."
 
 ---
 
-### 5. Die 3 wichtigsten Änderungen, damit ich dranbleibe
+### 5. Die 3 wichtigsten Änderungen
 
-1. **Alibis ins Bild klatschen, nicht einzeln vorlesen:**  
-   Die Alibis von Anna, Ben und Carl müssen als Textboxen gleichzeitig im Bild stehen. Der Sprecher sagt nur: *„Bis 22 Uhr hat es geschneit – wer lügt? Du hast 5 Sekunden!“* So bist du bei Sekunde 6 schon in der Denkpause statt bei Sekunde 20.
-2. **Lösungs-Erklärung um die Hälfte kürzen:**  
-   Satz 9 und 10 zusammenfassen: *„Carl lügt! Kein Schnee auf seinem Dach, obwohl er seit 20 Uhr daheim sein will.“* Fertig. Zieht sich sonst wie Kaugummi.
-3. **Optischer Fokus statt Standbild:**  
-   Wenn die Alibis genannt werden, muss das Bild sofort auf die Details zoomen (einmal kurz zu den Reifenspuren/Autodach schwenken), damit mein Auge was zu tun hat und nicht einschläft.
+1. **Tempo verdoppeln:** Streich die langen Sätze. Statt "Anna sagt, sie hat Serien geschaut" sag einfach "Anna: Serien. Ben: Joggen um 21 Uhr. Carl: Seit 20 Uhr daheim." Baller die Infos raus!
+2. **Visuals statt Vorlesen:** Blende die Alibis und die Uhrzeiten groß als Text ein, während du den Hinweis (Schnee bis 22 Uhr) gibst. Ich will das Rätsel mit den Augen lösen, nicht als Hörbuch konsumieren.
+3. **Bonus-Frage streichen:** Das Video ist mit 48 Sekunden viel zu fett für diesen simplen Logik-Check. Komm nach der ersten Auflösung (Carl lügt) sofort zum Ende und mach den Loop. Ein 25-Sekunden-Video, das mich schlau fühlen lässt, teile ich eher als ein 50-Sekunden-Epos.
 
-**Ergebnis:** 1 rot, 1 gelb → ❌ erst überarbeiten
+## Testzuschauer: ein 34-jähriger Handwerker (gemini-3-flash-preview)
+Hör mal zu, ich hab nur 15 Minuten Pause und mein Kaffee wird kalt. Werde schneller. Hier ist mein Urteil:
+
+### 1. Hook-Note: 4/10
+Der Einstieg ist Standard-Brei. „Einbruch um Mitternacht“ – gähn. Hab ich schon tausendmal gesehen. Ich bleibe nach Satz 1 nur hängen, wenn das Bild sofort was zum Rätseln zeigt. Wenn da nur Stock-Fotos kommen, bin ich weg.
+
+### 2. Satz-für-Satz-Check
+
+1. **[0s] Einbruch um Mitternacht. Einer dieser drei Nachbarn lügt.**
+   ✅ Okay, kleine Herausforderung. Ich schau mal kurz hin.
+2. **[3s] Der Hinweis: Bis zweiundzwanzig Uhr hat es geschneit.**
+   ⚠️ Zu viel Gerede. Zeig mir die Uhr und den Schnee, ich kann lesen.
+3. **[5s] Anna: Ich hab den ganzen Abend Serien geschaut.**
+   ⚠️ Langweilig. Was hat das mit dem Schnee zu tun?
+4. **[8s] Ben: Ich war um einundzwanzig Uhr joggen, dann im Bett.**
+   ❌ Abfahrt. Du erzählst mir hier eine Gute-Nacht-Geschichte. Komm zum Punkt.
+5. **[12s] Carl: Ich bin seit zwanzig Uhr zu Hause. Keinen Schritt raus.**
+   ❌ Immer noch beim Vorgeplänkel? Mein Daumen zuckt schon.
+6. **[15s] Wer lügt? Fünf Sekunden. Schreib den Namen in die Kommentare.**
+   ⚠️ Endlich darf ich denken. Aber der Kommentar-Befehl nervt vor der Lösung.
+7. **[19s] (DENKPAUSE 5 s)**
+   ✅ Die einzige Zeit, in der ich wirklich aufs Display starre.
+8. **[22s] Zeit um. Ben? Falsch. Um einundzwanzig Uhr hat es noch geschneit. Seine Spuren sind längst zugeschneit.**
+   ✅ Gute Logik, aber Ben war ja gar nicht der Täter. Warum erklärst du den Falschen so lang?
+9. **[27s] Jetzt schau auf Carls Auto. Kein Schnee auf dem Dach. Und frische Reifenspuren.**
+   ✅ Ah, jetzt wird’s interessant. Das hätte ich früher sehen wollen.
+10. **[32s] Wer seit zwanzig Uhr zu Hause war, hätte Schnee auf dem Dach. Richtig: Carl lügt.**
+    ✅ Logisch. Fall gelöst.
+11. **[37s] Bonus-Frage: Kam Carl vor oder nach zweiundzwanzig Uhr nach Hause?**
+    ❌ Viel zu lang! Ich wollte ein schnelles Rätsel, keine Vorlesung in Kriminalistik.
+12. **[40s] (DENKPAUSE 3 s)**
+    ❌ Ich bin weg. Mein Kaffee ist wichtiger.
+13. **[44s] Nach zweiundzwanzig Uhr. Sonst wären seine Reifenspuren zugeschneit, genau wie Bens Fußspuren.**
+    ⚠️ Zu spät. Die Info hättest du in die Hauptlösung packen müssen.
+14. **[48s] Hast du beide gelöst? Schreib's in die Kommentare. Und folg für den nächsten Fall.**
+    ❌ Standard-Ende. Wisch und weg.
+
+### 3. Wahrscheinliche Abbruchstelle: Sekunde 12
+**Warum?** Du brauchst 15 Sekunden, um mir drei simple Aussagen vorzulesen. In der Zeit hab ich auf dem Bau schon einen Sack Zement geschleppt. Wenn nach 5 Sekunden kein echter „Aha-Moment“ oder ein visuelles Indiz kommt, scrolle ich weiter zum nächsten Video.
+
+### 4. 3 bessere Hooks (max. 12 Wörter)
+1. „Carl lügt. Siehst du am Auto, warum? Du hast 5 Sekunden!“
+2. „Es hat bis 22 Uhr geschneit. Wer von diesen drei lügt?“
+3. „Einbruch-Rätsel: Nur ein Detail entlarvt den Lügner sofort. Findest du es?“
+
+### 5. Die 3 wichtigsten Änderungen
+1. **Tempo verdoppeln:** Die Alibis von Anna, Ben und Carl müssen gleichzeitig als Text im Bild stehen. Lies sie nicht einzeln vor. Sag nur: „Drei Alibis, ein Hinweis: Es schneite bis 22 Uhr.“ – Fertig.
+2. **Visuelle Beweise sofort zeigen:** Blende das Auto ohne Schnee und die Reifenspuren schon bei Sekunde 3 dezent ein. Wer genau hinsieht, wird belohnt. Das hält mich am Video.
+3. **Bonus-Frage streichen:** Das zieht das Video unnötig in die Länge. Pack die Info mit den Reifenspuren direkt in die Hauptauflösung. Ein Short muss knallen und vorbei sein, bevor ich blinzeln kann.
+
+**Ergebnis:** 0 rot, 4 gelb → ✅ bereit für die Stimme

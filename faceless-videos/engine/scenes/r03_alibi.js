@@ -45,8 +45,8 @@ const HOOK_CAM = [[0, 2.3, 10.4], [0, 2.2, 9.6], [0, 1.8, 3.6], [0, 1.85, 3.6]];
 export const shots = {
   // 1a Einbruch um Mitternacht – drei Nachbarn vor ihren Häusern, Blaulicht
   hook: {
-    setup(scene, ctx) { strasse(scene, ctx); trio(scene, ctx); blaulicht(scene, ctx, [0, 2.5, 10]); tag(ctx, scene, 't', 'EINBRUCH · 0:00 UHR', 'white', 0.55, [0, 4.55, 3.6]); tag(ctx, scene, 'e', 'EINER LÜGT', 'red', 0.8, [0, 4.15, 3.6]); },
-    update(t, d, cam, ctx) { const p = t / d; [ctx.a, ctx.b, ctx.c].forEach((x, i) => { pose.reset(x); W.face(x, ['neutral', 'neutral', 'smug'][i]); pose.idle(x, t + i); }); updBlau(ctx, t); W.popIn(ctx.t, p * 4 - 0.4); W.popIn(ctx.e, p * 4 - 1.3); camMove(cam, ...HOOK_CAM, p); },
+    setup(scene, ctx) { tag(ctx, scene, 'lv', 'LEVEL 1/2', 'red', 0.45, [0, 4.45, 3.6]); strasse(scene, ctx); trio(scene, ctx); blaulicht(scene, ctx, [0, 2.5, 10]); tag(ctx, scene, 't', 'EINBRUCH · 0:00 UHR', 'white', 0.55, [0, 4.05, 3.6]); tag(ctx, scene, 'e', 'EINER LÜGT', 'red', 0.8, [0, 3.65, 3.6]); },
+    update(t, d, cam, ctx) { W.popIn(ctx.lv, t * 4); const p = t / d; [ctx.a, ctx.b, ctx.c].forEach((x, i) => { pose.reset(x); W.face(x, ['neutral', 'neutral', 'smug'][i]); pose.idle(x, t + i); }); updBlau(ctx, t); W.popIn(ctx.t, p * 4 - 0.4); W.popIn(ctx.e, p * 4 - 1.3); camMove(cam, ...HOOK_CAM, p); },
   },
   // 1b Namen + „Beweis im Bild“
   drei: {
@@ -113,9 +113,25 @@ export const shots = {
     update(t, d, cam, ctx) { const p = t / d; pose.reset(ctx.p); W.face(ctx.p, 'shock'); pose.handsOnHead(ctx.p, ease(clamp01(p * 3 - 0.3))); updBlau(ctx, t); W.popIn(ctx.t, p * 4 - 0.2); W.popIn(ctx.e, p * 4 - 0.8);
       camMove(cam, [HX.carl + 0.3, 2.3, 7.4], [HX.carl + 0.2, 2.2, 6.4], [HX.carl, 1.8, 1.0], [HX.carl, 1.85, 1.0], p); },
   },
+  // B1 Bonus-Frage: Wann kam Carl zurück?
+  bonus: {
+    setup(scene, ctx) { strasse(scene, ctx); const [x, , z] = CAR('carl'); tag(ctx, scene, 'f', 'LEVEL 2/2', 'red', 0.55, [x, 3.55, z]); tag(ctx, scene, 't', 'CARL KAM ZURÜCK …', 'white', 0.5, [x, 3.2, z]); tag(ctx, scene, 'e', 'VOR ODER NACH 22 UHR?', 'yellow', 0.6, [x, 2.85, z]); },
+    update(t, d, cam, ctx) { const p = t / d; const [x, , z] = CAR('carl'); W.popIn(ctx.f, p * 5 - 0.1); W.popIn(ctx.t, p * 4 - 0.6); W.popIn(ctx.e, p * 3 - 1.3); camMove(cam, [x + 1.2, 4.2, z + 7.0], [x + 0.8, 3.9, z + 6.2], [x, 1.6, z], [x, 1.65, z], p); },
+  },
+  // B2 Denkpause Bonus: Regeln oben, Autos + Spuren unten, Mitte frei
+  bonusDenk: {
+    setup(scene, ctx) { strasse(scene, ctx); ['ANNA', 'BEN', 'CARL'].forEach((n, i) => tag(ctx, scene, 'n' + i, n, 'white', 0.45, [[HX.anna, HX.ben, HX.carl][i] + 1.7, 2.3, 1.4]));
+      tag(ctx, scene, 't', 'CARL ZURÜCK?', 'white', 0.55, [7.0, 9.2, 2.0]); tag(ctx, scene, 'e', 'VOR ODER NACH 22 UHR?', 'yellow', 0.55, [7.0, 8.5, 2.0]); },
+    update(t, d, cam, ctx) { const p = t / d; [0, 1, 2].forEach((i) => W.popIn(ctx['n' + i], 1)); W.popIn(ctx.t, 1); W.popIn(ctx.e, 1); camMove(cam, [13.6, 8.2, 15.4], [13.2, 8.0, 14.8], [5.0, 4.0, 0], [5.0, 4.0, 0], p); },
+  },
+  // B3 Bonus-Lösung: nach 22 Uhr – sonst wären die Reifenspuren zugeschneit
+  bonusLsg: {
+    setup(scene, ctx) { strasse(scene, ctx); const [x, , z] = CAR('carl'); tag(ctx, scene, 'f', 'NACH 22 UHR', 'green', 0.75, [x, 2.75, z + 2]); tag(ctx, scene, 'e', 'SPUREN NICHT ZUGESCHNEIT', 'white', 0.5, [x, 2.35, z + 2]); },
+    update(t, d, cam, ctx) { const p = t / d; const [x, , z] = CAR('carl'); W.popIn(ctx.f, p * 4 - 0.2); W.popIn(ctx.e, p * 4 - 1.0); camMove(cam, [x - 0.3, 1.1, 10.8], [x - 0.2, 1.2, 8.2], [x, 0.4, z + 1], [x, 0.6, z], p); },
+  },
   // 11a Aufruf: alle drei schauen in die Kamera
   cta: {
-    setup(scene, ctx) { strasse(scene, ctx); trio(scene, ctx); blaulicht(scene, ctx, [0, 2.5, 10]); tag(ctx, scene, 't', 'BEIM ERSTEN HINSEHEN?', 'white', 0.5, [0, 4.5, 3.6]); tag(ctx, scene, 'e', 'IN DIE KOMMENTARE', 'yellow', 0.6, [0, 4.15, 3.6]); },
+    setup(scene, ctx) { strasse(scene, ctx); trio(scene, ctx); blaulicht(scene, ctx, [0, 2.5, 10]); tag(ctx, scene, 't', 'BEIDE GELÖST?', 'white', 0.5, [0, 4.5, 3.6]); tag(ctx, scene, 'e', 'IN DIE KOMMENTARE', 'yellow', 0.6, [0, 4.15, 3.6]); },
     update(t, d, cam, ctx) { const p = t / d; [ctx.a, ctx.b, ctx.c].forEach((x, i) => { pose.reset(x); W.face(x, i === 2 ? 'sad' : 'happy'); pose.idle(x, t + i); }); ctx.a.userData.armR.rotation.z = 2.5 + Math.sin(t * 6) * 0.3; ctx.b.userData.armL.rotation.z = -2.5 - Math.sin(t * 6) * 0.3; updBlau(ctx, t);
       W.popIn(ctx.t, p * 4 - 0.2); W.popIn(ctx.e, p * 4 - 0.8); camMove(cam, [0, 2.1, 9.2], [0, 2.2, 9.8], [0, 1.85, 3.6], [0, 1.85, 3.6], p); },
   },

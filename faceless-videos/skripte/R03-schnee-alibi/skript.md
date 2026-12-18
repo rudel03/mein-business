@@ -7,4 +7,7 @@
 **Fairness:** Der Hinweis ist vor der Denkpause sichtbar (Carls Auto im Bild bei seiner Aussage + in der Denkpause neben Bens verschneitem Auto).
 **Falsche Antwort zuerst:** Ben (Joggen klingt verdächtig).
 **Quelle:** eigenes Rätsel (17.12.2026), kein Vorbild kopiert. Personen frei erfunden.
-**Musik:** „Spy Glass“ – Kevin MacLeod (incompetech.com), CC BY 4.0. **Stimme:** Max. **Szene:** `engine/scenes/r03_alibi.js`.
+**Musik:** „Spy Glass“ – Kevin MacLeod (incompetech.com), CC BY 4.0. **Stimme:** Sterling (seit 18.12.2026, vorher Max). **Szene:** `engine/scenes/r03_alibi.js`.
+
+## Level 2 (seit 18.12.2026, für ≥ 61 s)
+**Frage:** Kam Carl vor oder nach 22 Uhr nach Hause? **Lösung:** nach 22 Uhr – seine Reifenspuren sind frisch, also nicht mehr eingeschneit (es schneite bis 22 Uhr). Passt zum schneefreien Dach (Auto stand während des Schneefalls nicht dort). Eindeutig aus den Bildhinweisen.

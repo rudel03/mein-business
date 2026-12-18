@@ -33,3 +33,8 @@ Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache übernehmen – **nie** Inh
 | R02 | Logik | 3 Schalter, 1 Glühbirne, 1× nachsehen | ≈ 44 s |
 | R03 | Detektiv (Hinweis im Bild) | Schnee-Alibi, wer lügt? | ≈ 50 s |
 Welches Format gewinnt, entscheiden die echten Zahlen (`lernen.md`).
+
+## Änderung 18.12.2026: mindestens 61 s + Level 2
+- Inhaber: „mindestens eine Minute“ (passt zu TikTok Creator Rewards: nur Videos > 1 min). Stimme jetzt Sterling, natürliches Tempo.
+- Länge kommt aus einem **zweiten, kurzen Rätsel (Level 2)** zum selben Thema statt aus Füllsätzen. Vom Hook an sichtbar als „LEVEL 1/2“ angekündigt (offene Schleife: Zuschauer wissen, dass noch etwas kommt), Kommentar-Frage am Ende: „Wie viele hattest du richtig – 0, 1 oder 2?“.
+- Gemini-Testzuschauer (skript_check) bewerten Rätsel-Hooks durchgehend streng (3–4/10) und wollen < 30 s. Das widerspricht der 1-Minuten-Vorgabe; echte Zahlen (Halte-Kurve, Kommentare) entscheiden → nach den ersten Posts in `lernen.md` eintragen.

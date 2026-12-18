@@ -1,22 +1,23 @@
 {
  "id": "raetsel",
  "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
- "status": "R01–R03 werden mit Sterling neu vertont und auf ≥ 61 s verlängert (17.12.2026); Max vom Inhaber abgelehnt ('Stimme katastrophal')",
+ "status": "R01–R03 mit Sterling neu vertont, Level 2 (Bonus-Rätsel) ergänzt, 66–72 s (18.12.2026); warten auf Freigabe",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
  "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
  "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
  "aufbau": [
-  "Hook ≤ 10 Wörter: Rätsel sofort + Herausforderung (kein Intro)",
+  "Hook ≤ 10 Wörter: Rätsel sofort + Herausforderung, 3D-Etikett 'LEVEL 1/2'",
   "Regeln knapp, alles Nötige im Bild",
-  "Zeitansage + Kommentar-Aufruf VOR der Denkpause",
-  "Denkpause 5–6 s: Ring-Countdown + Frage-Pill + Ticken, keine Stimme (Beat 'pause')",
+  "Zeitansage + Kommentar-Aufruf VOR der Denkpause (Denkpause spätestens ≈ 15 s)",
+  "Denkpause 5–6 s: Ring-Countdown + Frage-Pill + Ticken",
   "'Zeit um' + Ding → häufigste falsche Antwort zuerst ('Falsch' + Buzzer)",
-  "Richtige Lösung ('Richtig' + Glocke) + kurzes Warum/Probe",
-  "Kommentar-Frage + Folgen, letztes Bild = erstes Bild (Loop)"
+  "Richtige Lösung ('Richtig' + Glocke) + kurze Probe",
+  "'Jetzt Level zwei': Bonus-Rätsel zum selben Thema, Etikett 'LEVEL 2/2', Denkpause 3–4 s, Lösung",
+  "Kommentar-Frage ('Wie viele hattest du richtig?') + Folgen, letztes Bild = erstes Bild (Loop)"
  ],
  "laenge_s": [
   61,
-  75
+  80
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [

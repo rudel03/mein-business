@@ -11,22 +11,22 @@
     "hook",
     "schalter"
    ],
-   "audio": "audio/01.mp3",
-   "text": "Drei Schalter, eine Lampe. Und du darfst nur ein einziges Mal nachsehen.",
-   "say": "Drei Schalter, eine Lampe. Und du darfst nur ein einziges Mal nachsehen."
+   "audio": "audio/s01.mp3",
+   "text": "Drei Schalter, eine Lampe. Du darfst nur einmal nachsehen.",
+   "say": "Drei Schalter, eine Lampe. Du darfst nur einmal nachsehen."
   },
   {
    "shot": [
     "keller",
     "dachboden"
    ],
-   "audio": "audio/02.mp3",
-   "text": "Die Schalter sind unten im Keller. Die alte Glühbirne hängt ganz oben auf dem Dachboden. Hoch gehst du nur ein einziges Mal.",
-   "say": "Die Schalter sind unten im Keller. Die alte Glühbirne hängt ganz oben auf dem Dachboden. Hoch gehst du nur ein einziges Mal."
+   "audio": "audio/s02.mp3",
+   "text": "Die Schalter sind im Keller, die Glühbirne auf dem Dachboden. Hoch gehst du genau einmal.",
+   "say": "Die Schalter sind im Keller, die Glühbirne auf dem Dachboden. Hoch gehst du genau einmal."
   },
   {
    "shot": "zeit",
-   "audio": "audio/03.mp3",
+   "audio": "audio/s03.mp3",
    "text": "Welcher Schalter gehört zur Lampe? Sechs Sekunden. Schreib deinen Plan in die Kommentare.",
    "say": "Welcher Schalter gehört zur Lampe? Sechs Sekunden. Schreib deinen Plan in die Kommentare."
   },
@@ -38,24 +38,24 @@
   },
   {
    "shot": "falsch",
-   "audio": "audio/04.mp3",
-   "text": "Zeit um. Nur an und aus schalten? Falsch. Damit unterscheidest du zwei Schalter, aber nicht drei.",
-   "say": "Zeit um. Nur an und aus schalten? Falsch. Damit unterscheidest du zwei Schalter, aber nicht drei."
+   "audio": "audio/s04.mp3",
+   "text": "Zeit um. Nur an und aus? Falsch. Damit unterscheidest du nur zwei Schalter, nicht drei.",
+   "say": "Zeit um. Nur an und aus? Falsch. Damit unterscheidest du nur zwei Schalter, nicht drei."
   },
   {
    "shot": [
     "eins",
     "warten"
    ],
-   "audio": "audio/05.mp3",
-   "text": "Richtig ist der Wärme-Trick. Schalter eins an und zehn Minuten warten. Die Birne wird heiß. Dann Schalter eins wieder aus.",
-   "say": "Richtig ist der Wärme-Trick. Schalter eins an und zehn Minuten warten. Die Birne wird heiß. Dann Schalter eins wieder aus."
+   "audio": "audio/s05.mp3",
+   "text": "Richtig ist der Wärme-Trick. Schalter eins an, zehn Minuten warten, wieder aus.",
+   "say": "Richtig ist der Wärme-Trick. Schalter eins an, zehn Minuten warten, wieder aus."
   },
   {
    "shot": "zwei",
-   "audio": "audio/06.mp3",
-   "text": "Jetzt Schalter zwei an. Schalter drei bleibt aus. Und dann ab nach oben.",
-   "say": "Jetzt Schalter zwei an. Schalter drei bleibt aus. Und dann ab nach oben."
+   "audio": "audio/s06.mp3",
+   "text": "Dann Schalter zwei an. Und jetzt hoch.",
+   "say": "Dann Schalter zwei an. Und jetzt hoch."
   },
   {
    "shot": [
@@ -63,9 +63,27 @@
     "warm",
     "kalt"
    ],
-   "audio": "audio/07.mp3",
-   "text": "Brennt die Lampe, ist es Nummer zwei. Ist sie aus, aber warm, ist es Nummer eins. Aus und kalt: Nummer drei.",
-   "say": "Brennt die Lampe, ist es Nummer zwei. Ist sie aus, aber warm, ist es Nummer eins. Aus und kalt: Nummer drei."
+   "audio": "audio/s07.mp3",
+   "text": "Lampe brennt: Nummer zwei. Aus, aber warm: Nummer eins. Aus und kalt: Nummer drei.",
+   "say": "Lampe brennt: Nummer zwei. Aus, aber warm: Nummer eins. Aus und kalt: Nummer drei."
+  },
+  {
+   "shot": "bonus",
+   "audio": "audio/s08.mp3",
+   "text": "Jetzt Level zwei. Ohne Wärme-Trick, wie oft müsstest du hochgehen, um sicher zu sein?",
+   "say": "Jetzt Level zwei. Ohne Wärme-Trick, wie oft müsstest du hochgehen, um sicher zu sein?"
+  },
+  {
+   "shot": "bonusDenk",
+   "pause": 3,
+   "text": "",
+   "overlay": "WIE OFT?"
+  },
+  {
+   "shot": "bonusLsg",
+   "audio": "audio/s09.mp3",
+   "text": "Zweimal. Erst Schalter eins testen. Brennt nichts, Schalter zwei an und noch mal hoch. Dann weißt du's.",
+   "say": "Zweimal. Erst Schalter eins testen. Brennt nichts, Schalter zwei an und noch mal hoch. Dann weißt du's."
   },
   {
    "shot": [
@@ -73,24 +91,26 @@
     "cta",
     "loop"
    ],
-   "audio": "audio/08.mp3",
-   "text": "Mit einer LED klappt das übrigens nicht, die wird kaum warm. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir für das nächste Rätsel.",
-   "say": "Mit einer LED klappt das übrigens nicht, die wird kaum warm. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir für das nächste Rätsel."
+   "audio": "audio/s10.mp3",
+   "text": "Mit LED klappt der Wärme-Trick übrigens nicht. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir.",
+   "say": "Mit LED klappt der Wärme-Trick übrigens nicht. Wärst du drauf gekommen? Schreib's in die Kommentare und folg mir."
   }
  ],
  "highlight": [
-  "Schalter",
-  "Lampe",
+  "Folg",
   "Glühbirne",
-  "einmal",
   "Kommentare",
-  "falsch",
-  "Richtig",
-  "Wärme-Trick",
-  "warm",
-  "kalt",
   "LED",
-  "Folg"
+  "Lampe",
+  "Richtig",
+  "Schalter",
+  "Wärme-Trick",
+  "Zweimal",
+  "einmal",
+  "falsch",
+  "kalt",
+  "warm",
+  "Level"
  ],
  "sound": {
   "whoosh": "sound/whoosh.mp3",
