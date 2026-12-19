@@ -1,0 +1,30 @@
+# Faceless-Videos mit Codex
+
+Diese Hinweise gelten für Aufgaben in `faceless-videos/`.
+
+## Vor der Produktion
+
+- Prüfe bei regulären Produktionsläufen, ob der Checkout dem vorgesehenen Git-Stand entspricht. Verwende bei einer Aufgabe mit festgelegtem Branch oder Commit genau diesen Stand.
+- Lies `COPYWRITING.md` sowie `kanal.json` und `stil.md` des betroffenen Kanals, sofern vorhanden. Für englische Rätsel gilt ergänzend `kanaele/raetsel/ENGLISH.md`. `FORMAT.md` enthält die Produktionsvorgaben für Business Bruder.
+- Formuliere den Einstieg aus Bild, gesprochenem Satz und kurzer Einblendung. Gib jedem dieser Elemente eine eigene Aufgabe. Löse das Versprechen des Einstiegs im Video ein.
+- Halte bestätigte neue Standards im betroffenen Kanalprofil oder, falls sie kanalübergreifend gelten, in `COPYWRITING.md` fest. Vorläufige Ideen bleiben als solche erkennbar.
+
+## Vorhandene YouTube-Skills
+
+Die Anleitungen in `../.claude/skills/` sind Referenzen, die Codex bei Bedarf lesen und verwenden kann. Details zu Stimme, Sprache und Veröffentlichungsfrequenz ergeben sich aus dem jeweiligen Kanalprofil.
+
+| Aufgabe | Relevante Anleitungen |
+| --- | --- |
+| Hook und Skript | `yt-script`, `copywriting`, `copy-editing` |
+| Titel, Vorschaubild und Beschreibung | `yt-package`, `yt-seo` |
+| Themen und Redaktionsplan | `yt-viral`, `yt-plan` |
+| Auswertung mit vorhandenen Kanaldaten | `yt-retention`, `yt-audit` |
+| Material kürzen oder wiederverwenden | `yt-edit`, `yt-shorts` |
+| Kapitel oder Kommentarentwürfe | `yt-chapters`, `yt-comment` |
+
+Verwende für vorhandene Skripte und Beschreibungen das Kanalprofil aus dem Repo als Stimmreferenz. Hook-Scores sind Hinweise zum Überarbeiten. Für deutsche Hooks sind englische Sprachmuster als Bewertung ungeeignet.
+
+## Fertigstellung
+
+- Prüfe die fertige Datei auf verständlichen Ton, lesbare Einblendungen im Hochformat, Schnittfehler und die korrekte Auflösung des Themas. Verwende die vorhandene technische QA, wenn das Renderformat zur Pipeline passt.
+- Prüfe vor dem Einplanen Zielkonto, Plattform und Kalender in Postiz. Plane Beiträge und veröffentliche sie im Rahmen der vom Betreiber erteilten Freigabe. Ein deutscher Bestandskanal ist kein Standardziel für ein englisches Testvideo.
