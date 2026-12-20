@@ -2,7 +2,7 @@
 
 `Who Stole the Answer Key? – Golden Hour` aus dem Content-HQ-Chat ist die Referenz für Dramaturgie, Kameraführung und Denkpause. Die ursprüngliche MP4 und das bearbeitbare Projekt liegen in den Chat-Anhängen. Dieses Profil ergänzt das deutschsprachige Kanalprofil.
 
-- Sprache und Stimme – US-Englisch für Erzählung, Einblendungen und Post-Texte. Eine männliche Stimme spricht ruhig und klar mit neutraler US-Aussprache (General American). Vor der Vertonung eine kurze Hörprobe prüfen.
+- Sprache und Stimme – US-Englisch für Erzählung, Einblendungen und Post-Texte. Eine männliche Stimme spricht ruhig und klar mit neutraler US-Aussprache (General American). Die Stimme trocken und mittig abmischen, ohne Hall, Echo oder Dopplung. Eine kurze Hörprobe solo und im Mix prüfen. In den Folgen 02 und 03 wurde Kokoro `am_fenrir` getestet.
 - Ton – Eine neue, zum Fall passende Musik wählen. Die Musik aus Golden Hour entfällt. Stimme, Effekte und Musik getrennt halten. Für jeden Short zwei bildgleiche MP4-Dateien liefern. `-music.mp4` enthält Stimme, Effekte und Musik. `-no-music.mp4` enthält dieselbe Stimme und dieselben Effekte inklusive Countdown ohne Musik.
 - Bild – Das Rätsel am passenden Schauplatz inszenieren. Die Zuschauer sollen Handlung und Hinweise im Bild nachvollziehen können. Beim Museumsdiebstahl etwa die leere Vitrine und die Spuren am Schloss zeigen. Ein Klassenzimmer passt zu einem Schulfall. Figuren für jede Geschichte frei gestalten. Papierfiguren sind optional. Schrift und Licht dürfen wechseln. Auf dem Handy müssen alle Hinweise gut lesbar bleiben.
 - Einstieg: Das konkrete Rätsel und seine Spielregel schnell zeigen. Herausforderung und Einsatz dürfen neugierig machen. Erfolgsquoten nur mit echten Daten behaupten.
