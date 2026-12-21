@@ -1,4 +1,4 @@
-# One Minute Riddle – Kanal-Profil (Name vom Inhaber gewählt 21.12.2026)
+# One Minute Riddle – Kanal-Profil (Name, Logo + Banner vom Inhaber freigegeben 21.12.2026)
 
 ## Name
 **One Minute Riddle** · Handle **@OneMinuteRiddle** (YouTube, TikTok und oneminuteriddle.com am 21.12.2026 frei; Instagram beim Anlegen prüfen). Universell, unabhängig vom Look (Inhaber: „universeller, es sind nicht immer Papierfiguren“).
