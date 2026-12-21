@@ -1,0 +1,160 @@
+{
+ "scene": "montag",
+ "kanal": "motivation",
+ "audio_full": "audio/full_v2_sloane.mp3",
+ "voice": {
+  "tempo": 1.25,
+  "tight": 0.18
+ },
+ "voice_info": "v2 (Inhaber 16.12.: verführerischer, frecher, schneller): ElevenLabs Sloane mit Regie-Tags im Text ([seductive, teasing], [playful], [mocking], [smirking], [confident, commanding]) in EINEM Auftrag, Tempo 1.25, Pausen auf 0,18 s begrenzt (v3, Inhaber: schneller + kürzere Lücken; v2 = 1.18 ohne Pausenkürzung). v1 = audio/full.mp3 (Tempo 1.07, ohne Tags).",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "x_moti",
+    "x_montag",
+    "x_irgend"
+   ],
+   "text": "Scheiß auf Motivation. Scheiß auf Montag. Scheiß auf irgendwann.",
+   "cut_at": [
+    "Scheiß",
+    "Scheiß"
+   ]
+  },
+  {
+   "shot": "couch",
+   "text": "Denn weißt du, wer auf Montag wartet? Dein Kumpel."
+  },
+  {
+   "shot": "montage",
+   "text": "Seit einem Jahr will er ab Montag ins Gym. Das sind 52 Montage."
+  },
+  {
+   "shot": "gym",
+   "text": "Und er zahlt jeden Monat 30 Euro. Fürs Nicht-Hingehen."
+  },
+  {
+   "shot": "januar",
+   "text": "Deine Freundin. Jeden Januar ein neues Leben."
+  },
+  {
+   "shot": [
+    "februar",
+    "du"
+   ],
+   "text": "Jeden Februar wieder das alte. Und du?",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": "handy",
+   "text": "Du speicherst Videos wie dieses. Für später. Aber später kommt nie."
+  },
+  {
+   "shot": [
+    "zuhoeren",
+    "gefuehl"
+   ],
+   "text": "Jetzt hör mir zu. Motivation ist ein Gefühl.",
+   "cut_at": [
+    "Motivation"
+   ]
+  },
+  {
+   "shot": "wetter",
+   "text": "Und Gefühle kommen und gehen. Wie das Wetter."
+  },
+  {
+   "shot": "bock",
+   "text": "Die Leute, die du bewunderst, haben auch nicht jeden Tag Bock."
+  },
+  {
+   "shot": [
+    "trotzdem",
+    "schlecht"
+   ],
+   "text": "Sie machen es trotzdem. Also: Mach es schlecht.",
+   "cut_at": [
+    "Also:"
+   ]
+  },
+  {
+   "shot": [
+    "muede",
+    "heute"
+   ],
+   "text": "Mach es müde. Aber mach es heute.",
+   "cut_at": [
+    "Aber"
+   ]
+  },
+  {
+   "shot": [
+    "timer",
+    "spaeter"
+   ],
+   "text": "2 Minuten reichen für den Anfang. Und in einem Jahr fragt dich genau dieser Kumpel:",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": [
+    "frage",
+    "dienstag"
+   ],
+   "text": "Wie hast du das geschafft? Und du sagst: Ich hab an einem Dienstag angefangen.",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": "cta",
+   "text": "Schick das dem einen Freund, der immer noch auf Montag wartet."
+  }
+ ],
+ "highlight": [
+  "Montag",
+  "Montage",
+  "Euro",
+  "Januar",
+  "heute",
+  "Dienstag",
+  "Minuten",
+  "Jahr",
+  "Freund",
+  "trotzdem"
+ ],
+ "highlight_red": [
+  "Scheiß",
+  "Nicht-Hingehen",
+  "nie",
+  "Februar",
+  "Bock",
+  "schlecht",
+  "müde",
+  "später"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m002-montag-v3.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   7
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

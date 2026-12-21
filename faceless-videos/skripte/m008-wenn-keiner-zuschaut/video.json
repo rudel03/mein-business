@@ -1,0 +1,191 @@
+{
+ "scene": "wennkeiner",
+ "kanal": "motivation",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.08,
+  "tight": 0.18
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield) mit Regie-Tags in EINEM Auftrag, Pipeline-Tempo 1.08 wie m007. Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "w_eyes",
+    "w_alone",
+    "w_oder"
+   ],
+   "text": "Ganz ehrlich: Wenn keiner zuschauen würde, hättest du's längst gemacht. Oder?",
+   "cut_at": [
+    "hättest",
+    "Oder?"
+   ]
+  },
+  {
+   "shot": [
+    "w_gym",
+    "w_post",
+    "w_sing",
+    "w_start"
+   ],
+   "text": "Ins Gym gehen. Das Video posten. Vor anderen singen. Neu anfangen.",
+   "cut_at": [
+    "Das",
+    "Vor",
+    "Neu"
+   ]
+  },
+  {
+   "shot": [
+    "w_shrink",
+    "w_three"
+   ],
+   "text": "Du machst dich kleiner. Leiser. Unsichtbar. Nur damit drei Fremde nicht lachen.",
+   "cut_at": [
+    "Nur"
+   ]
+  },
+  {
+   "shot": [
+    "w_door",
+    "w_turn"
+   ],
+   "text": "Du stehst vor der Tür, die Hand am Griff. Und drehst wieder um.",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": [
+    "w_candles",
+    "w_dissolve"
+   ],
+   "text": "Und jedes Mal, wenn du umdrehst, stirbt ein kleines Stück von dem, was du hättest sein können.",
+   "cut_at": [
+    "stirbt"
+   ]
+  },
+  {
+   "shot": [
+    "w_wake",
+    "w_crowd",
+    "w_self"
+   ],
+   "text": "Aber hör mir jetzt zu. Die Leute, vor denen du Angst hast? Die denken gerade an sich. Nicht an dich.",
+   "cut_at": [
+    "Die",
+    12
+   ]
+  },
+  {
+   "shot": [
+    "w_laugh",
+    "w_bench"
+   ],
+   "text": "Und die drei, die lachen? Die sitzen selbst nur am Rand.",
+   "cut_at": [
+    5
+   ]
+  },
+  {
+   "shot": [
+    "w_year",
+    "w_tried"
+   ],
+   "text": "In einem Jahr weiß keiner mehr, dass du gestolpert bist. Aber du weißt, ob du's versucht hast.",
+   "cut_at": [
+    "Aber"
+   ]
+  },
+  {
+   "shot": [
+    "w_enter",
+    "w_press",
+    "w_mic",
+    "w_cringe"
+   ],
+   "text": "Also: Geh rein. Drück auf Posten. Sing die erste Zeile. Peinlich ist nur der Anfang.",
+   "cut_at": [
+    "Drück",
+    "Sing",
+    "Peinlich"
+   ]
+  },
+  {
+   "shot": [
+    "w_storm",
+    "w_through"
+   ],
+   "text": "Mutig sein heißt nicht, keine Angst zu haben. Es heißt, trotzdem zu gehen.",
+   "cut_at": [
+    "Es"
+   ]
+  },
+  {
+   "shot": "w_finale",
+   "text": "Lass sie gucken."
+  },
+  {
+   "shot": [
+    "w_save",
+    "w_comment"
+   ],
+   "text": "Speicher dir das für den Moment vor der Tür. Und schreib mir: Was traust du dich ab heute?",
+   "cut_at": [
+    "Und"
+   ]
+  }
+ ],
+ "highlight": [
+  "gemacht",
+  "Gym",
+  "posten",
+  "singen",
+  "anfangen",
+  "sich",
+  "Rand",
+  "versucht",
+  "rein",
+  "Posten",
+  "Zeile",
+  "Anfang",
+  "Mutig",
+  "trotzdem",
+  "gucken",
+  "Speicher",
+  "heute"
+ ],
+ "highlight_red": [
+  "Oder",
+  "kleiner",
+  "Leiser",
+  "Unsichtbar",
+  "lachen",
+  "um",
+  "stirbt",
+  "Angst",
+  "gestolpert"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m008-wenn-keiner-zuschaut.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   5,
+   10
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

@@ -1,0 +1,203 @@
+{
+ "scene": "showup_en",
+ "kanal": "motivation",
+ "lang": "en",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.0,
+  "tight": 0.28
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield), ENGLISCH, Regie-Tags in EINEM Auftrag. Prompt in skript.md. Tempo 1.0 (Rohlänge 65,6 s, sonst < 60 s).",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "z_battery",
+    "z_permission"
+   ],
+   "text": "You don't need motivation. You need to stop asking your mood for permission.",
+   "cut_at": [
+    4
+   ]
+  },
+  {
+   "shot": [
+    "z_wait",
+    "z_mood",
+    "z_playlist",
+    "z_sign"
+   ],
+   "text": "You're waiting to feel like it. The perfect mood. The right playlist. A sign.",
+   "cut_at": [
+    6,
+    9,
+    12
+   ]
+  },
+  {
+   "shot": [
+    "z_timelapse",
+    "z_night"
+   ],
+   "text": "And just like that, the whole day's gone.",
+   "cut_at": [
+    4
+   ]
+  },
+  {
+   "shot": [
+    "z_feed",
+    "z_backstage"
+   ],
+   "text": "Here's what nobody posts: the people you admire don't feel like it either.",
+   "cut_at": [
+    4
+   ]
+  },
+  {
+   "shot": [
+    "z_tired",
+    "z_bored",
+    "z_bed"
+   ],
+   "text": "They're tired. They're bored. They'd rather stay in bed, scrolling, like you.",
+   "cut_at": [
+    2,
+    4
+   ]
+  },
+  {
+   "shot": [
+    "z_start",
+    "z_ready"
+   ],
+   "text": "They just start before they feel ready.",
+   "cut_at": [
+    "before"
+   ]
+  },
+  {
+   "shot": [
+    "z_late",
+    "z_leave"
+   ],
+   "text": "Motivation shows up late. And leaves early.",
+   "cut_at": [
+    "And"
+   ]
+  },
+  {
+   "shot": [
+    "z_door",
+    "z_mornings"
+   ],
+   "text": "Discipline is already at the door. Every single morning.",
+   "cut_at": [
+    "Every"
+   ]
+  },
+  {
+   "shot": [
+    "z_spark",
+    "z_juststart"
+   ],
+   "text": "So stop waiting for the spark. Just start.",
+   "cut_at": [
+    "Just"
+   ]
+  },
+  {
+   "shot": [
+    "z_timer",
+    "z_set",
+    "z_onepage",
+    "z_rain",
+    "z_storm"
+   ],
+   "text": "Five minutes. One set. One page. Even on the bad days. Especially on the bad days.",
+   "cut_at": [
+    2,
+    4,
+    6,
+    11
+   ]
+  },
+  {
+   "shot": [
+    "z_counts",
+    "z_addup"
+   ],
+   "text": "Because a bad day you showed up for still counts. And those days add up.",
+   "cut_at": [
+    "And"
+   ]
+  },
+  {
+   "shot": "z_finale",
+   "text": "Show up anyway."
+  },
+  {
+   "shot": [
+    "z_save",
+    "z_comment"
+   ],
+   "text": "Save this for tomorrow morning. And tell me: what are you showing up for, even when you don't feel like it?",
+   "cut_at": [
+    "And"
+   ]
+  }
+ ],
+ "highlight": [
+  "permission",
+  "admire",
+  "start",
+  "ready",
+  "Discipline",
+  "door",
+  "morning",
+  "Just",
+  "minutes",
+  "set",
+  "page",
+  "counts",
+  "add",
+  "Show",
+  "anyway",
+  "Save",
+  "feel"
+ ],
+ "highlight_red": [
+  "waiting",
+  "gone",
+  "tired",
+  "bored",
+  "bed",
+  "late",
+  "early",
+  "spark",
+  "bad",
+  "Especially"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/me010-show-up-anyway.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   3,
+   11
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (TikTok/IG Sound in der App; YouTube-Fassung mit Dreamer)"
+}

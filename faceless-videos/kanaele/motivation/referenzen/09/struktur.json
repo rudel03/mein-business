@@ -1,0 +1,188 @@
+{
+ "hook": {
+  "satz": "If you want to be rich, you have to be obsessed with something other than money.",
+  "bild_0_3s": "Stilisierte Figur an einem PC, Net Worth steigt rasant ($21,132 bis über $1,000,000) im minimalistischen Schwarz-Weiss-Stil.",
+  "text_overlay": "NET WORTH $21,132",
+  "formel": "widerspruch",
+  "warum_wirkt_er": "Bricht direkt mit dem Mainstream-Glauben, dass man sich voll auf Geld fixieren muss, um reich zu werden. Setzt einen starken Kontrast."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "If you want to be rich, you have to be obsessed with something other than money.",
+   "liefert_info": "Kern-These des Videos",
+   "oeffnet_frage": "Womit soll man stattdessen obsessiv sein?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:04",
+   "satz": "The uncomfortable truth about building wealth is that the first years usually pay nothing.",
+   "liefert_info": "Realitätscheck zum Vermögensaufbau",
+   "oeffnet_frage": "Wie überlebt man diese Phase?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:09",
+   "satz": "Whatever you start, there's a long stretch where you give full effort for zero results.",
+   "liefert_info": "Verstärkung der Durststrecken-Theorie",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:14",
+   "satz": "And what you're obsessed with decides whether you survive that stretch.",
+   "liefert_info": "Die Lösung wird an die Obsession geknüpft",
+   "oeffnet_frage": "Welche Typen von Menschen gibt es?",
+   "beantwortet_frage_von": "0:04"
+  },
+  {
+   "t": "0:17",
+   "satz": "Imagine someone who only wants the money.",
+   "liefert_info": "Szenario A: Geld-Fokus",
+   "oeffnet_frage": "Was passiert mit ihm?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:20",
+   "satz": "Every unpaid month feels like proof that it isn't working because the only reward he cares about isn't showing up and motivation that never gets rewarded eventually runs out.",
+   "liefert_info": "Psychologie des Aufgebens bei Geld-Fokus",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:17"
+  },
+  {
+   "t": "0:30",
+   "satz": "Now imagine someone who's obsessed with the thing itself with making videos, writing code or improving a product.",
+   "liefert_info": "Szenario B: Prozess-Fokus",
+   "oeffnet_frage": "Wie unterscheidet sich sein Outcome?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:36",
+   "satz": "He gets his reward every single day because the work itself is the reward and the absence of money barely affects him.",
+   "liefert_info": "Vorteil der Prozess-Obsession",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:30"
+  },
+  {
+   "t": "0:43",
+   "satz": "Five years later, one of them has quit ten times and the other has become exceptional at something and money always finds the people who became exceptional.",
+   "liefert_info": "Der Kontrast und das Endergebnis nach 5 Jahren",
+   "oeffnet_frage": "Warum genau passiert das?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:52",
+   "satz": "This happens because obsession produces the two things wealth actually requires which are unreasonable amounts of practice and attention to details nobody pays you to care about.",
+   "liefert_info": "Mechanismus hinter dem Erfolg (Practice & Details)",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:43"
+  },
+  {
+   "t": "1:02",
+   "satz": "Money as a goal can't produce either of them. It can only make you impatient.",
+   "liefert_info": "Schlussfolgerung zu Geld als alleiniges Ziel",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:07",
+   "satz": "Of course, you still have to sell your work and an obsession nobody needs stays a hobby.",
+   "liefert_info": "Realitäts-Nuance (Marktwert beachten)",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:12",
+   "satz": "But if you remember one thing, remember this.",
+   "liefert_info": "Call-to-Attention für das Finale",
+   "oeffnet_frage": "Was ist das ultimative Takeaway?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "1:15",
+   "satz": "Money is a reward for creating value and nobody creates real value with something they secretly find boring.",
+   "liefert_info": "Pointe und Kernbotschaft",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "1:12"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Womit soll man stattdessen obsessiv sein, wenn nicht mit Geld?",
+   "aufgeloest": "0:30"
+  },
+  {
+   "geoeffnet": "0:17",
+   "frage": "Wie scheitert der rein geldorientierte Mensch?",
+   "aufgeloest": "0:30"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:30",
+   "mittel": "Wendung",
+   "beschreibung": "Wechsel von Szenario A (Geld-Fokus) zu Szenario B (Prozess-Fokus) mit 'Now imagine...'"
+  },
+  {
+   "t": "0:43",
+   "mittel": "Zahl",
+   "beschreibung": "'Five years later' setzt einen zeitlichen Meilenstein als Kontrastpunkt."
+  }
+ ],
+ "payoff": {
+  "wann": "1:15",
+  "was": "Die finale Definition: Geld ist eine Belohnung für Wertschöpfung, die nur durch echte Obsession für die Arbeit entsteht."
+ },
+ "techniken": [
+  {
+   "t": "0:00",
+   "technik": "Konträre These im Hook"
+  },
+  {
+   "t": "0:17",
+   "technik": "Zwei-Personen-Vergleich (Gegenüberstellung von Archetypen)"
+  },
+  {
+   "t": "0:05",
+   "technik": "Visuelle Daten-Animation (Diagramme, Zähler, Balken im minimalistischen Vektorstil)"
+  },
+  {
+   "t": "0:52",
+   "technik": "Logische Herleitung ('This happens because...')"
+  },
+  {
+   "t": "1:12",
+   "technik": "Pattern Interrupt / Meta-Ansprache ('But if you remember one thing...')"
+  }
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "Kein direkter CTA, endet mit starker philosophischer Pointe die nahtlos an den Anfang (Reichtum/Geld) loopt.",
+  "pointe": "Nobody creates real value with something they secretly find boring."
+ },
+ "ton": "Analytisch, weise, direkt, motivierend, ungeschönt",
+ "zielgruppe_vermutet": "Ambitionierte Young Professionals, Gründer, Content Creator und Menschen, die finanzielle Freiheit suchen",
+ "laenge_s": 78,
+ "woerter_pro_satz_mittel": 14,
+ "uebernehmen": [
+  "Komplexe psychologische Prinzipien durch klare Zwei-Wege-Vergleiche (Person A vs. Person B) greifbar machen",
+  "Hochwertige, minimalistische Schwarz-Weiß-Animationen zur visuellen Untermauerung jeder Aussage nutzen",
+  "Starke Kontraste und harte Realitätschecks ('Uncomfortable truth') als Hook einsetzen",
+  "Visuelle Zähler und Zeitleisten verwenden, um Zeitverläufe und Durststrecken fühlbar zu machen"
+ ],
+ "vermeiden": [
+  "Zu schnelle Schnitte ohne inhaltliche Progression",
+  "Platitüden ohne psychologische Tiefe oder greifbare Beispiele (wie Code schreiben oder Videos machen)",
+  "Ungefilterte Positivität – stattdessen ehrliche Härte ('the first years usually pay nothing') zeigen"
+ ],
+ "passt_zu_kanaelen": [
+  "geschaeftsmodelle",
+  "psychotricks",
+  "wie-gemacht"
+ ],
+ "_modell": "gemini-flash-lite-latest",
+ "_quelle": "16a08152-v26044gc0000dbtigp7og65rjqqgis90.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-17"
+}

@@ -1,34 +1,37 @@
 {
  "id": "motivation",
- "name": "Motivation, schön animiert (Arbeitstitel; Namen: Noch mal aufstehen / Weitermachen / Aufsteh-Bruder)",
- "status": "Profil angelegt – Referenzen + Probevideo offen",
+ "name": "Rise Again Club (@riseagainclub, Inhaber 17.12.2026; Slogan „Fall. Rise. Repeat.“)",
+ "status": "17.12.2026: Kanal auf ENGLISCH umgestellt (me007/me008 = Neufassungen von m007/m008). Motivation 2.0 – Regeln stil.md oben",
  "nische": "Kurze, emotionale Motivationsvideos mit hochwertiger, ruhiger Animation: kleine wahre Geschichten, Metaphern (Bambus, Marathon, Bergsteiger), Disziplin, Neuanfang, Durchhalten",
- "zielgruppe": "16–35, DE; Schüler/Azubis/Studenten/Gym/Selbstständige; abends + früh morgens",
- "ton": "ruhig, warm, eindringlich, direkte Du-Ansprache, kurze Sätze mit Pausen; kein Kalenderspruch-Kitsch, keine Hustle-Bro-Übertreibung, keine Kraftausdrücke",
+ "zielgruppe": "16–35, englischsprachig (US/UK); Schüler/Studenten/Gym/Selbstständige; abends + früh morgens",
+ "ton": "emotional, packend, motivierend wie eine Rede kurz vor dem Spiel: Rätsel-Hook, Zuschauer fühlt sich ertappt, Sehnsucht, Wende, Befehl, Gänsehaut-Satz; frech erlaubt (1 derbes Wort), nie gegen Personen/Gruppen; KEIN Studien-Vortrag, kein Kalenderspruch-Kitsch",
  "aufbau": [
-  "Hook: konkrete Szene/Gefühl in 1 Satz ('Es ist 5:40 Uhr. Alle schlafen. Du nicht.')",
-  "Rückschlag/Problem (aber)",
-  "Wendepunkt: kleine Handlung oder wahre Geschichte (deshalb)",
-  "Steigerung mit Musik-Aufbau",
-  "Kernsatz, den man teilen will",
-  "Stille + Bild als Ende (Share-Auslöser)"
+  "Hook (≤ 12 Wörter): Rätsel oder emotionaler Schlag, der eine Frage öffnet („was meint die damit?“) – spektakuläres Bild dazu",
+  "Ertappt: den Schmerz des Zuschauers konkret spiegeln (Alltagsbilder: Handy, ‚morgen‘, liegen bleiben)",
+  "Sehnsucht/Fallhöhe: zeigen, was möglich wäre und was es kostet (große Bilder)",
+  "Wende: ‚Aber hör mir zu‘ – Ursache aufdecken, Entlastung; höchstens EIN Beleg als Nebensatz",
+  "Befehl: eine kleine Handlung für heute (Mehrwert)",
+  "Gänsehaut-Satz ≤ 6 Wörter auf dem Höhepunkt",
+  "Ende: Speichern (mit Grund) + Kommentar-Frage"
  ],
  "laenge_s": [
-  30,
-  60
+  58,
+  72
  ],
  "look": {
-  "engine": "3D-Low-Poly, filmisch – Silhouetten-Figur, Gegenlicht, Sonnenauf-/untergang, Nebel, Regen, Stadt bei Nacht, Berge",
-  "farben": "warm Gold/Orange vs. kühles Blau, weiches Licht, viel Glow, langsame Partikel",
-  "kamera": "langsame Fahrten, Aufzug von unten nach oben (Hoffnung), Zeitlupe",
-  "extra": "eigene oder lizenzfreie emotionale Musik (Klavier/Streicher), Musik-Aufbau zum Kernsatz, Untertitel ruhig (2–4 Wörter, sanftes Einblenden)"
+  "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
+  "farben": "schwarz, KEIN Boden/Gitter (Inhaber 16.12.), stattdessen Ambient-Hintergrund: aufsteigende Partikel + große blasse Umriss-Formen; Pink #ff2d6f = schlecht, Gelb #ffd400 = Zahlen, Gold/Cyan = gut; Bogen dunkel-lila → nach der Wende cyan/gold",
+  "kamera": "Zoom-Kick an jedem Schnitt, schnelle Pop-Ins, Wackler bei Treffern, Schnitt genau aufs Wort (cut_at)",
+  "extra": "Satz-Untertitel oben (caption_style build: Anton, Wort für Wort, Zahlen gelb, Reizwörter pink, Glow), keine Musik (Inhaber 16.12.), dezente SFX: weicher Whoosh −19 dB, Pop, Boom auf der Wende"
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "(Test offen – tief, ruhig, warm, z. B. Gideon oder Sterling)",
-  "voice_id": null,
-  "tempo": 1.0,
-  "tight": false
+  "name": "Sloane (weiblich, Inhaber 16.12.: weibliche Stimme; Gemini-Hörtest bester von 6)",
+  "voice_id": "b57b22a0-f287-405b-bc82-6f08f5e6bb1f",
+  "modus": "ganzer Text in EINEM Auftrag (audio_full), Pausen weich auf 0,18 s begrenzen (Inhaber 16.12.: schneller, kürzere Lücken)",
+  "tempo": 1.25,
+  "regie_tags": "[seductive, teasing] / [playful] / [mocking] / [smirking] / [confident, commanding] im Text",
+  "tight": 0.18
  },
  "quellen_pflicht": "Geschichten und Fakten belegt; Zitate nur mit geprüfter Quelle (viele Motivationszitate sind falsch zugeordnet)",
  "recht": "Keine Heil-/Therapie-/Erfolgsversprechen; bei Themen wie Depression/Suizid keine Ratschläge, ggf. Hinweis auf Hilfsangebote (TelefonSeelsorge 0800 111 0 111); keine fremden Reden/Filmmusik (Urheberrecht, Content-ID).",
@@ -51,5 +54,16 @@
  "videos_pro_woche": 4,
  "ki_label": true,
  "text_oben_unten": false,
- "akzent_check": true
+ "akzent_check": true,
+ "musik": null,
+ "mehrwert_pflicht": "Inhaber 16.12.2026: Zuschauer müssen einen DICKEN MEHRWERT mitnehmen. Jedes Video liefert etwas Anwendbares (Methode, Regel, Schritt-Liste, belegte Zahl), nicht nur Gefühl/Sprüche. Faustregel: nach dem Video kann man heute etwas anders machen. Zahlen/Studien mit Quelle in skript.md, keine Heil-/Einkommensversprechen.",
+ "cta_pflicht": {
+  "regel": "Inhaber 16.12.2026: am Ende IMMER zum Speichern UND Kommentieren animieren (Engagement). Speichern mit konkretem Grund ('Speicher dir das für Tag 22'), Kommentar mit leichter, persönlicher Frage ('welche Gewohnheit startest du heute?'). Beides im Bild zeigen (Lesezeichen füllt sich, Kommentar-Blase). Die Frage zusätzlich in Beschreibung + angepinntem Kommentar.",
+  "optional": "Teilen-Aufruf mit konkretem Empfänger nur, wenn er natürlich passt; nicht mehr als 2 Aufforderungen am Ende."
+ },
+ "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
+ "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md.",
+ "referenz": "m007 „Sie wartet“ (freigegeben 17.12.2026: „das ist perfekt“)",
+ "sprache": "en (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch“; video.json \"lang\": \"en\")",
+ "musik_youtube": "„Dreamer“ – Kevin MacLeod (incompetech.com), CC BY 4.0, −31 LUFS + Ducking unter der Stimme; Namensnennung in jeder Beschreibung. TikTok/IG: Fassung ohne Musik, Sound in der App."
 }

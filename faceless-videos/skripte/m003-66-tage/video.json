@@ -1,0 +1,120 @@
+{
+ "scene": "spielstand",
+ "kanal": "motivation",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.25,
+  "tight": 0.18
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield) mit Regie-Tags in EINEM Auftrag, Tempo 1.25, Pausen weich auf 0,18 s (Rezept m002 v3). Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "regel",
+    "tag22"
+   ],
+   "text": "Die 21-Tage-Regel ist Bullshit. Und genau deswegen gibst du an Tag 22 auf.",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": "studie",
+   "text": "Forscher aus London haben 96 Leute zwölf Wochen lang begleitet."
+  },
+  {
+   "shot": "kurve",
+   "text": "Im Schnitt hat es 66 Tage gedauert, bis eine neue Gewohnheit von allein lief. Bei manchen, laut Hochrechnung, über 200."
+  },
+  {
+   "shot": "fertig",
+   "text": "Heißt: Wenn's an Tag 22 noch schwer ist, bist du nicht schwach. Du bist nur noch nicht fertig."
+  },
+  {
+   "shot": "regeln",
+   "text": "Also: drei Regeln, die es wirklich leichter machen."
+  },
+  {
+   "shot": [
+    "wenn",
+    "studien"
+   ],
+   "text": "1: Plan mit Wenn-Dann. Nicht: ich mach mehr Sport. Sondern: Wenn ich heimkomme, ziehe ich sofort die Laufschuhe an. Eine Auswertung von 94 Studien zeigt: Solche Pläne wirken deutlich.",
+   "cut_at": [
+    "Eine"
+   ]
+  },
+  {
+   "shot": [
+    "klein",
+    "streak"
+   ],
+   "text": "2: Mach's lächerlich klein. Ein Liegestütz. Eine Seite. Du trainierst nicht deinen Körper. Du trainierst, aufzutauchen.",
+   "cut_at": [
+    "Du"
+   ]
+  },
+  {
+   "shot": "nie",
+   "text": "3: Nie zweimal hintereinander auslassen. Einen Tag verpassen? Laut derselben Studie fast egal. Aber aus zweimal wird schnell nie."
+  },
+  {
+   "shot": "finale",
+   "text": "Du brauchst keine Motivation. Du musst nur öfter auftauchen als aufgeben."
+  },
+  {
+   "shot": [
+    "speichern",
+    "kommentar"
+   ],
+   "text": "Speicher dir das für Tag 22. Und schreib in die Kommentare, welche Gewohnheit du heute startest.",
+   "cut_at": [
+    "Und"
+   ]
+  }
+ ],
+ "highlight": [
+  "Gewohnheit",
+  "Wenn-Dann",
+  "klein",
+  "Laufschuhe",
+  "auftauchen",
+  "aufzutauchen",
+  "Speicher",
+  "Kommentare",
+  "heute",
+  "Tage",
+  "Studien"
+ ],
+ "highlight_red": [
+  "Bullshit",
+  "schwach",
+  "nie",
+  "Nie",
+  "auslassen",
+  "aufgeben",
+  "verpassen"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m003-66-tage.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   8
+  ],
+  "db": {
+   "whoosh": -21
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}
