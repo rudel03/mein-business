@@ -2,6 +2,16 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+**Business Bruder ab 031 · nur ohne Musik.** Für YouTube, Instagram und TikTok gilt eine gemeinsame Fassung mit Orion, Soundeffekten und passenden Umgebungsgeräuschen. Keine Musikspur, keine zweite Exportfassung und kein nachträglich hinzugefügter Song. Ältere Musikvorgaben gelten nur für das Archiv.
+
+## [031 Lagerboxen und 032 Gerüstbau](PRODUKTION-031-032.md) · in Arbeit
+
+Die Skripte und 45 3D-Einstellungen sind vorbereitet. Die Premiere von 031 und 032 steht aus. Die getrennten Orion-Aufnahmen sind wegen zu geringen Guthabens offen. Die drei Gemini-Testleser waren je Folge nicht erreichbar. Vor der Vertonung den aktuellen Stand prüfen. Die stummen Storyboards sind keine fertigen Veröffentlichungen.
+
+## Business Bruder · Neugier bis zur Pointe
+
+Für alle neuen Skripte gilt zusätzlich [COPYWRITING §18](COPYWRITING.md#18-business-bruder--neugier-bis-zur-pointe). Erst muss das Geschäft selbst tragen. Die absurd übertriebene Konsequenz folgt ganz am Schluss. [Zwei Arbeitsbeispiele](skripte/entwuerfe/README.md) zeigen die Umsetzung. Die verworfenen Kurzfassungen 029 und 030 sind keine Referenzen. Bei Änderungen erneut am aktuellen Skript prüfen. Fehlende Prüfungen oder Credits rechtfertigen keine Kürzung.
+
 ## ⭐⭐ HAUPT-REFERENZ SEIT 15.12.2026: `ausgabe/016-weihnachtsbaum.mp4`
 Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … transkript tempo editing sinn frechheit alles so beibehalten.“ Muster Satz für Satz: **`FORMAT.md` Kasten ganz oben**. Postiz 016: **YouTube geplant 15.12., 17:00 Uhr** (cmxorya9c03tppa07xb1knjkq); TikTok + Instagram als Entwürfe (16.12., 17:00 Uhr). Instagram-Verbindung heißt jetzt „Business Bruder“.
 
@@ -28,7 +38,7 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - `skript_check.py` prüft Perspektive + Aufruf schon vor der Vertonung (rot, wenn es fehlt).
 - **021–024 bleiben unverändert wie in Postiz geplant** (Inhaber 16.12.: „so lassen … merk dir das ab jetzt für die Zukunft“). Neue Regeln gelten **ab Video 025**. Die verbesserte Abschlepp-Animation liegt im Code, 021 wird nicht neu gerendert.
 
-## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
+## Archiv der früheren Musikvorgaben · Effekte gelten weiter (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
 - **Musik = nur freie Kult-Beats** (Inhaber-Entscheidung): Kevin MacLeod, CC BY 4.0, aus `kanaele/geschaeftsmodelle/musik/` (+ `LIZENZ.md`). **Namensnennung in jeder Post-Beschreibung Pflicht.** Keine geschützten Trend-Songs fest einbauen (YouTube Content ID, TikTok-Business nur kommerzielle Bibliothek). Keinen Beat per KI generieren (Inhaber: nein).
 - Soundeffekte: Epidemic Sound über Higgsfield (`search_sound_effects` / `download_sound_effect`, **je Video neu herunterladen**, Dateien in `skripte/<nr>/sound/` = .gitignore, IDs in `video.json` → `sound_ids`). Standard-Set: Whoosh **a1aeab5c (mild, seit 15.12. abends; alter 93505bfe zu nervig)**, Pop b359f164, Kasse 6caad476, Boom 2f0a40ab + Atmo zum Thema.
 - Technik: `video.json` → `"sound"`; `pipeline/sound_mix.py`: Whoosh an jedem Schnitt, Pop auf gelben Wörtern, Kasse auf Zahl nach „Macht“, Boom auf vorletzter Zeile (Plotwist), Musik −18 dB / Atmo −22 dB unter der Stimme + Ducking. Ergebnis ≈ 12 LU unter der Stimme.
@@ -37,7 +47,7 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **Musik-Rotation Business Bruder (16.12., Inhaber: „ja top benutz solche sounds“):** 14 Kevin-MacLeod-Titel im Cartoon-Comedy-Stil, Liste + „zuletzt genutzt“ in `kanaele/geschaeftsmodelle/musik/LIZENZ.md`. Je Video ein Titel, nicht derselbe wie in den letzten 4 Videos; Tabelle nach jedem Video aktualisieren.
 - vidIQ-Trendsound-Suche (15.12.): aktuelle TikTok-Trends in der Nische sind Lip-Sync-/Sprach-Audios, keine Hintergrund-Beats → für unser Format ungeeignet.
 
-## 📅 Posting-Ablauf seit 16.12.2026 (Inhaber: „erstmal mit sound posten, für youtube freie musik“)
+## 📅 Bisheriger Posting-Ablauf · Musikregeln nur bis 030 (seit 16.12.2026, Inhaber: „erstmal mit sound posten, für youtube freie musik“)
 - **YouTube:** Fassung mit freier Musik (`-v3.mp4`), automatisch über Postiz, 17:00 Uhr (16:00 UTC). Musik-Namensnennung in der Beschreibung.
 - **TikTok:** Fassung **ohne Musik** (`video_ohne_musik.json` → `-ohne-musik.mp4`), Postiz `content_posting_method: UPLOAD` → landet als Entwurf in der TikTok-App; Inhaber fügt Trend-Sound hinzu, Text + KI-Schalter von Hand (UPLOAD verwirft Text/Einstellungen). TikTok ist **Business-Konto** → nur kommerzielle Musikbibliothek. Alternative voll automatisch: Postiz `music`-Feld (DIRECT_POST, Suche nur nach Genre).
 - **Instagram:** Fassung ohne Musik, Inhaber postet selbst in der App mit Song (Postiz „instagram-standalone“ kann weder Entwurf noch Musik; über Facebook-Business-Verbindung gäbe es eine Audio-Suche – ungetestet).

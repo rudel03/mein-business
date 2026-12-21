@@ -1,0 +1,182 @@
+{
+  "sound": {
+    "whoosh": "sound/whoosh_soft.mp3",
+    "pop": "sound/pop.mp3",
+    "kaching": "sound/kaching.mp3",
+    "boom": "sound/boom.mp3",
+    "ambience": "sound/atmo.mp3",
+    "ambience_start": 5,
+    "db": {
+      "whoosh": -17,
+      "ambience": -22,
+      "pop": -23,
+      "boom": -14,
+      "kaching": -16
+    },
+    "boom_beats": [
+      12
+    ],
+    "kaching_words": [
+      "Tausender",
+      "120"
+    ]
+  },
+  "sound_ids": {
+    "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+    "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+    "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+    "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
+    "ambience": "epidemic_sound:ea012d80-a5d6-4674-9dab-cb889c7f6990"
+  },
+  "scene": "geruestbau",
+  "kanal": "geschaeftsmodelle",
+  "voice": {
+    "tempo": 1.15,
+    "tight": true
+  },
+  "beats": [
+    {
+      "text": "Du kassierst 100 Euro, weil der scheiß Maler nicht kommt.",
+      "audio": "audio/01.mp3",
+      "shot": "maler"
+    },
+    {
+      "text": "Der Kunde verlängert die Miete für dein Gerüst um eine Woche. Du würdest am liebsten ablehnen.",
+      "audio": "audio/02.mp3",
+      "shot": [
+        "woche",
+        "chef"
+      ]
+    },
+    {
+      "text": "Montag früh. Ein Kunde will die scheiß Fassade streichen lassen. 10 Meter breit, 10 Meter hoch.",
+      "audio": "audio/03.mp3",
+      "shot": [
+        "haus",
+        "mass"
+      ]
+    },
+    {
+      "text": "Du verlangst zum Beispiel 10 Euro pro Quadratmeter. Macht bei 100 Quadratmetern einen verfickten Tausender.",
+      "audio": "audio/04.mp3",
+      "shot": [
+        "flaeche",
+        "angebot"
+      ]
+    },
+    {
+      "text": "Dein Team liefert, montiert, prüft und baut wieder ab. 4 Wochen sind drin.",
+      "audio": "audio/05.mp3",
+      "shot": [
+        "fahrt",
+        "pruefung"
+      ]
+    },
+    {
+      "text": "Du brauchst einen Eintrag in die Handwerksrolle. Zwei Leitern und ein scheiß Bügelbrett reichen nicht.",
+      "audio": "audio/06.mp3",
+      "shot": [
+        "rolle",
+        "brett"
+      ]
+    },
+    {
+      "text": "Sagen wir, Personal, Transport, Materialverschleiß und der ganze Scheiß kosten 800 Euro. Bleiben 200 vor Steuern und eigener Arbeit.",
+      "audio": "audio/07.mp3",
+      "shot": [
+        "aufwand",
+        "rest"
+      ]
+    },
+    {
+      "text": "Aber der Maler fällt aus. Für Woche 5 habt ihr 100 Euro extra vereinbart. Geil, oder?",
+      "audio": "audio/08.mp3",
+      "shot": [
+        "eimer",
+        "extra"
+      ]
+    },
+    {
+      "text": "Blöd nur, dass du genau dieses scheiß Gerüst Montag am nächsten Haus brauchst. Ersatz kostet dich im Beispiel 180 Euro.",
+      "audio": "audio/09.mp3",
+      "shot": [
+        "folge",
+        "ersatz"
+      ]
+    },
+    {
+      "text": "Du nimmst 100 mehr ein und hast 80 weniger übrig. Von deinen 200 bleiben noch 120 Euro.",
+      "audio": "audio/10.mp3",
+      "shot": [
+        "verlust",
+        "ergebnis"
+      ]
+    },
+    {
+      "text": "Freitag ist das Haus fertig. Aber der Maler schickt dir ein Foto. „Euer Gerüst ist ja scheißgrau. Soll ich’s streichen?“",
+      "audio": "audio/11.mp3",
+      "shot": [
+        "fertig",
+        "farbe"
+      ]
+    },
+    {
+      "text": "Du sagst ja. Zehn Sekunden später ruft er wieder an. „Für die Außenseite bräuchte ich ein zweites verficktes Gerüst.“",
+      "audio": "audio/12.mp3",
+      "shot": [
+        "handy",
+        "doppelt"
+      ]
+    },
+    {
+      "text": "Was würdest du für die Extrawoche nehmen? Kommentier und folg uns!",
+      "audio": "audio/13.mp3",
+      "shot": "ende"
+    }
+  ],
+  "highlight": [
+    "Euro",
+    "Gerüst",
+    "Lagerboxen",
+    "verfickte",
+    "verfickten",
+    "verficktes",
+    "scheiß",
+    "Scheiß",
+    "Monat",
+    "Wochen",
+    "Tagen",
+    "Eigenbedarf",
+    "gratis",
+    "leer",
+    "Kohle",
+    "ab",
+    "Montag",
+    "Ersatz",
+    "Maler",
+    "Leitern",
+    "Handwerksrolle",
+    "Chef",
+    "Außenseite",
+    "Sofa",
+    "Frist",
+    "Gewinn",
+    "Kosten",
+    "100",
+    "10",
+    "10",
+    "10",
+    "100",
+    "4",
+    "800",
+    "200",
+    "5",
+    "100",
+    "180",
+    "100",
+    "80",
+    "200",
+    "120"
+  ],
+  "out": "../../ausgabe/032-geruestbau.mp4"
+}

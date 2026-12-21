@@ -38,6 +38,15 @@ def tts(text, model, speed, out):
     os.replace(trimmed, out)
 
 
+def export_sound(cfg):
+    """Bei Business Bruder auch aus älteren Vorlagen nur Effekte und Atmo mischen."""
+    sound = dict(cfg.get("sound") or {})
+    if cfg.get("kanal") == "geschaeftsmodelle":
+        sound.pop("music", None)
+        sound.pop("music_start", None)
+    return sound
+
+
 def main(cfg_path):
     base = os.path.dirname(os.path.abspath(cfg_path))
     P = lambda x: os.path.join(base, x)
@@ -184,9 +193,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # 4b) Sounds (optional, Feld "sound" in video.json): Whoosh an Schnitten, Pop auf gelben Wörtern,
     # Kasse auf dem Ergebnis ("Macht …"), Beat + Hintergrund-Atmo, unter der Stimme abgesenkt.
     afilter, ainputs = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]", []
-    if cfg.get("sound"):
+    sound = export_sound(cfg)
+    if sound:
         import sound_mix
-        mix = sound_mix.build(cfg["sound"], P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats])
+        mix = sound_mix.build(sound, P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats])
         ainputs = ["-i", mix]
         afilter = "[1:a][2:a]amix=inputs=2:normalize=0[m];[m]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
 

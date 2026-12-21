@@ -13,7 +13,8 @@ Weitere Ideen (unterschätzt, viele Details, Plotwist-Potenzial):
 - ✅ Abschleppdienst (Privatparkplätze) (021)
 - ☐ Hausmeisterservice · Winterdienst ✅ 019
 - ☐ Bestatter
-- ☐ Gerüstbauer
+- ▶ Lagerboxen (031) · Vier-Wochen-Abrechnung und Leerstand
+- ▶ Gerüstbau (032) · Standzeit und Ersatzgerüst
 - ✅ Reifenwechsel + Reifenhotel (024) / ☐ mobil
 - ☐ Pfandsammel-/Leergut-Logistik
 - ☐ Hochzeits-DJ / Fotobox-Vermietung

@@ -223,3 +223,27 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 ## 17. Perspektive + Aufruf (Inhaber, 16.12.2026 – gilt für Business Bruder)
 - **Du = Unternehmer.** Der Zuschauer macht das Geschäft selbst („Du schleppst ab …, die Leute zahlen dir …“), Kunden sind andere. Nie „dieser Typ … du zahlst“. Details + Beispielsätze: `FORMAT.md` Kasten 🆕🔴 ganz oben.
 - **Letzter Satz = Aufruf:** Kommentar-Frage + Folgen, jedes Video anders formuliert. `skript_check.py` und `qa_check.py` prüfen beides (rot, wenn es fehlt).
+
+## 18. Business Bruder · Neugier bis zur Pointe
+
+Mit „Dopamin-Loop“ meinen wir hier eine Schreibtechnik. Der Zuschauer entdeckt eine Lücke, vermutet eine Antwort und bekommt einen überprüfbaren Aha-Moment. Aus der Antwort ergibt sich die nächste Frage. Am Schluss bleibt nur noch der Witz offen.
+
+**Themenwahl.** Streiche probeweise die Pointe. Würde jemand trotzdem wissen wollen, wer hier für was zahlt und weshalb sich das Geschäft lohnen kann? Wenn der Reiz schon mit der Nennung eines kuriosen Berufs verpufft, wähle ein anderes Geschäft.
+
+1. **Einstieg.** Verwende die Hook-Auswahl aus §6. Zeige das Geschäft im ersten Bild. Lass einen konkreten Widerspruch offen. Beispiel „Du vermietest Lagerboxen und kassierst 13-mal im verfickten Jahr.“ Der Kalender hat zwölf Monate. Wer zusieht, kann selbst eine Erklärung vermuten.
+2. **Erste Spur.** Liefere früh ein brauchbares Detail. Der Mieter sagt „nur vier Wochen“. Zeige vier Wochen auf dem Kalender. Kein Hinweis auf das absurde Ende, kein „Warte ab“.
+3. **Auflösung.** Gib die vollständige Rechnung. 52 Wochen ergeben 13 Abrechnungen zu je vier Wochen. Das ist ein Abrechnungsrhythmus. Der Jahrespreis bei gleichem Wochenpreis bleibt gleich.
+4. **Neue Frage aus der Antwort.** Die volle Box bringt Geld. Die leere Box kostet weiter Miete. Wie viel Leerstand hältst du aus? Lass kurz mitrechnen, dann liefere Schwelle, Kosten und Risiko. Keine Folge abgehackter Fragen. Die meisten Fragen entstehen im Kopf des Zuschauers.
+5. **Pointe.** Alle Sachfragen sind beantwortet. Erst jetzt übertreibst du ein bekanntes Detail der Geschichte. Beispiel „Frist? Vier Wochen.“ Danach bleibt der gesprochene Aufruf aus §17.
+
+**Prüfung vor der Stimme.** Halte für zwei bis drei Fragen die Zeilen mit Auslöser, Spur und Antwort fest. Prüfe jede Übergabe zwischen den Fragen. Welche neue Information hat der Zuschauer gerade erhalten, und warum interessiert ihn der nächste Satz? Achte im Bild auf vorweggenommene Ergebnisse. Die 8–12 Sekunden aus §3 sind ein redaktioneller Richtwert. Ein Wechsel kann eine Handlung, eine Zahl oder ein sichtbarer Widerspruch sein. Eine beliebige Zahl allein erfüllt die Aufgabe nicht.
+
+Prüfe nach jeder Änderung die tatsächlich zu vertonende Fassung erneut. Verwende für Business Bruder eine JSON-Datei mit dem Kanal `geschaeftsmodelle`. Die Vorgaben aus FORMAT.md für 60–75 Sekunden, Stimme, Perspektive, Ton und Endkontrolle gelten weiterhin. [Beispiele und Auswertung](skripte/entwuerfe/README.md).
+
+### Was die Forschung belegt
+
+- [Loewenstein, 1994](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf) beschreibt, wie eine bemerkte Wissenslücke Neugier wecken kann. Deshalb verraten wir genug, damit der Zuschauer die Lücke erkennt.
+- [Gruber, Gelman und Ranganath, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494/) fanden bei hoher Neugier besseres Erinnern und veränderte Aktivität in Hirnregionen, die auch an Motivation beteiligt sind. Die Studie untersuchte Wissensfragen im Labor.
+- [Schultz, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767/) erläutert Signale für Abweichungen zwischen erwarteter und erhaltener Belohnung. [Berridge und Robinson, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5171207/) unterscheiden Verlangen und Genuss. Aus diesen Arbeiten lässt sich weder ein Takt für Dopaminausschüttungen noch eine garantierte Wiedergabedauer ableiten.
+
+**Praxisprüfung.** Vor Veröffentlichung die Zeitpunkte der ersten Antwort, der Kostenauflösung und der Pointe im fertigen Schnitt notieren. Nach Veröffentlichung in lernen.md je Plattform die Zuschauerbindung direkt vor und nach diesen Stellen sowie die durchschnittlich angesehene Dauer vergleichen. Bei Abbrüchen nach der ersten Antwort den Übergang zur nächsten Frage prüfen. Erst mehrere ähnliche Folgen vergleichen und pro Versuch möglichst nur eine Sache ändern.

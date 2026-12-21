@@ -1,4 +1,6 @@
-# Musik Business Bruder – Lizenz
+# Musik Business Bruder – Lizenzarchiv
+
+Ab 031 erscheinen alle neuen Folgen ohne Musik. Die folgenden Titel und Nachweise betreffen frühere Produktionen.
 
 Alle Titel: **Kevin MacLeod (incompetech.com)**, Lizenz **Creative Commons: By Attribution 4.0** (https://creativecommons.org/licenses/by/4.0/).
 Heruntergeladen am 15.12.2026 direkt von incompetech.com (offizielle Quelle). Bekannte Kult-Hintergrundmusik aus unzähligen viralen Witz- und Erklärvideos.
