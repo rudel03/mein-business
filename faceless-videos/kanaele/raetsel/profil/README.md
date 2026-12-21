@@ -23,3 +23,9 @@ Vergeben: @RiddleDoodle, @DoodleLogic, @StickRiddles, @BrainDoodles, @StickLogic
 - **YouTube-Beschreibung:** Short riddles you can solve in 5 seconds… or not. Logic puzzles, detective cases and brain traps, explained step by step with doodles. New riddles every week. Comment your answer before the reveal!
 - **TikTok/Instagram-Bio (≤ 80 Zeichen):** Riddles in doodles 🧠 Can you solve them? New ones every week
 - Hinweis: Videos sind mit KI erstellt (Stimme), KI-Label beim Posten setzen.
+
+## Universelle Namen (21.12.2026, Inhaber: „universeller, es sind nicht immer Papierfiguren“)
+Frei auf YouTube + TikTok + .com (Prüfung 21.12., Instagram ungeprüft): **Five Second Riddle**, **Brain Flip Riddles**, **The Riddle Board**, **Riddle Notes**, **One Minute Riddle**.
+Vergeben (mind. eine Plattform): Think Twice Riddles, The Riddle Hour, Mind Trap Riddles, Quick Riddles, Riddle Loop, Riddle Minute, Solve It First, Riddle Quest, Riddle Vault, Riddle Shorts, The Riddle Lab.
+TikTok-Prüfung: statusCode 10221 = frei; statusCode 0 + uniqueId = Konto existiert.
+→ Nach Namenswahl Logo + Banner neutral neu bauen (ohne Strichmännchen-Maskottchen).
