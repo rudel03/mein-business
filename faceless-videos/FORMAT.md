@@ -5,6 +5,8 @@
 
 Jedes neue Video wird **genau so** gemacht. Abweichungen nur, wenn der Inhaber es ausdrücklich sagt.
 
+> **Business Bruder ab 031 · nur ohne Musik.** Für YouTube, Instagram und TikTok gilt eine gemeinsame Fassung mit Orion, Soundeffekten und passenden Umgebungsgeräuschen. Keine Musikspur, keine zweite Exportfassung und kein nachträglich hinzugefügter Song. Ältere Musikvorgaben gelten nur für das Archiv.
+
 > ## 🆕🔴 PFLICHT-REGELN SEIT 16.12.2026 (Inhaber: „mach es als Regel, damit ich mich nicht wiederholen muss“) – Vorrang vor allem darunter
 > **1. Perspektive: DU machst das Geschäft.** Der Zuschauer ist der Unternehmer, nicht der Kunde. Nie „Dieser Typ macht X … und du zahlst“, sondern „Du machst X. Die Leute zahlen dir …“.
 > - Hook: „Du schleppst Falschparker ab. Und jedes Auto bringt dir fast 600 Euro.“ · Name: „Das heißt Abschleppdienst. Klingt scheiß langweilig …“ · Alltag: „Pass auf: Samstag, Supermarkt-Parkplatz, einer holt nur schnell nen Döner …“ (der Kunde ist ein ANDERER) · Rechnung: „Sagen wir, du schleppst sechs Autos …“ · Kosten: „Aber ehrlich: Du brauchst nen Abschleppwagen für …“ · Krassestes/Trick/Tipp: aus Unternehmersicht („Du darfst die Karre behalten, bis die zahlen.“) · Plotwist: trifft DICH als Unternehmer (z. B. „dein Hof ist so voll, dass du dich selbst abschleppen musst“).

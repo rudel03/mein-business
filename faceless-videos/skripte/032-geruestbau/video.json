@@ -4,12 +4,10 @@
     "pop": "sound/pop.mp3",
     "kaching": "sound/kaching.mp3",
     "boom": "sound/boom.mp3",
-    "music": "../../kanaele/geschaeftsmodelle/musik/scheming-weasel-faster.mp3",
     "ambience": "sound/atmo.mp3",
     "ambience_start": 5,
     "db": {
       "whoosh": -17,
-      "music": -18,
       "ambience": -22,
       "pop": -23,
       "boom": -14,
@@ -28,7 +26,6 @@
     "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
     "kaching": "epidemic_sound:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
     "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7",
-    "music": "Scheming Weasel (faster) – Kevin MacLeod • CC BY 4.0",
     "ambience": "epidemic_sound:ea012d80-a5d6-4674-9dab-cb889c7f6990"
   },
   "scene": "geruestbau",
