@@ -7,9 +7,9 @@
 - Räumlichkeit – Jede Folge in einer dreidimensionalen Kulisse mit Vordergrund, Handlungsebene und Hintergrund inszenieren. Die Kamera im Raum bewegen, sodass sich Perspektive und Abstände im Bild sichtbar ändern. Licht und Schatten verankern die Figuren und Gegenstände in der Szene. Von der Übersicht zu den entscheidenden Details fahren und für die Denkpause alle Hinweise ruhig zusammen zeigen.
 - Bild – Das Rätsel am passenden Schauplatz inszenieren. Die Zuschauer sollen Handlung und Hinweise im Bild nachvollziehen können. Beim Museumsdiebstahl etwa die leere Vitrine und die Spuren am Schloss zeigen. Ein Klassenzimmer passt zu einem Schulfall. Die räumliche Inszenierung bleibt beim Wechsel von Schauplatz, Figuren oder Typografie erhalten. Figuren für jede Geschichte frei gestalten. Papierfiguren sind optional. Schrift und Licht dürfen wechseln. Auf dem Handy müssen alle Hinweise gut lesbar bleiben.
 - Einstieg: Das konkrete Rätsel und seine Spielregel schnell zeigen. Herausforderung und Einsatz dürfen neugierig machen. Erfolgsquoten nur mit echten Daten behaupten.
-- Mitraten: Alle benötigten Hinweise zusammen lesbar zeigen und ca. fünf Sekunden Denkzeit geben. Countdown und ruhiger Bildausschnitt gehören zusammen.
+- Mitraten: Alle benötigten Hinweise zusammen lesbar zeigen und fünf bis zehn Sekunden Denkzeit geben. Countdown und ruhiger Bildausschnitt gehören zusammen.
 - Auflösung: Vor der Vertonung eine eindeutige Lösung prüfen. Im fertigen Short den entscheidenden Hinweis im Bild markieren und das Warum erklären. Zum Schluss eine konkrete Frage zur ersten Vermutung oder zum entscheidenden Hinweis stellen.
-- Export: 9:16, 1080 × 1920, 30 fps. Die Referenz dauert 38 Sekunden. Länge nach Lesbarkeit und Komplexität wählen.
+- Export: 9:16, 1080 × 1920, 30 fps. Jede fertige Fassung dauert exakt 60,000 Sekunden (1.800 Bilder). Die Länge vor der Übergabe an Bild- und Tonspur prüfen. Golden Hour dient als Stilreferenz.
 - Veröffentlichung: Pilot für YouTube Shorts, TikTok und Instagram Reels vorbereiten. Zielkonten für diese englische Reihe sind noch offen.
 
 Als nächste Folge eignet sich ein neuer Detektivfall mit drei sichtbaren Hinweisen. Beim Countdown alle drei Hinweise gleichzeitig im Bild halten.
