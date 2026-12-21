@@ -7,7 +7,7 @@
  "ton": "frech, Jugendsprache + Kraftausdrücke als Füllwörter (verfickt, scheiß, geil, Bruder; Digga max. 1×), nie gegen echte Personen/Firmen",
  "aufbau": [
   "Hook: überraschende Zahl/Behauptung + Neugier-Lücke",
-  "Name + 'klingt nach X, ist aber Y'",
+  "Geschäft sofort benennen. Was will der Zuschauer über die erste Zahl oder den Widerspruch erfahren?",
   "Pass auf – das Problem",
   "Lösung/Ablauf",
   "Preis",
@@ -16,7 +16,8 @@
   "Das Krasseste / fettester Trick",
   "Pro-Tipp",
   "Plotwist 1",
-  "Plotwist 2 + trockene Pointe"
+  "Trockene Pointe aus dem Geschäft, erst nach der letzten sachlichen Antwort",
+  "Gesprochene Kommentarfrage und Aufruf zum Folgen"
  ],
  "laenge_s": [
   60,
