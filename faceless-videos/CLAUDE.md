@@ -2,6 +2,10 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+## [031 Lagerboxen und 032 Gerüstbau](PRODUKTION-031-032.md) · in Arbeit
+
+Die Skripte und 45 3D-Einstellungen sind vorbereitet. Die Premiere von 031 und 032 steht aus. Die getrennten Orion-Aufnahmen sind wegen zu geringen Guthabens offen. Die drei Gemini-Testleser waren je Folge nicht erreichbar. Vor der Vertonung den aktuellen Stand prüfen. Die stummen Storyboards sind keine fertigen Veröffentlichungen.
+
 ## Business Bruder · Neugier bis zur Pointe
 
 Für alle neuen Skripte gilt zusätzlich [COPYWRITING §18](COPYWRITING.md#18-business-bruder--neugier-bis-zur-pointe). Erst muss das Geschäft selbst tragen. Die absurd übertriebene Konsequenz folgt ganz am Schluss. [Zwei Arbeitsbeispiele](skripte/entwuerfe/README.md) zeigen die Umsetzung. Die verworfenen Kurzfassungen 029 und 030 sind keine Referenzen. Bei Änderungen erneut am aktuellen Skript prüfen. Fehlende Prüfungen oder Credits rechtfertigen keine Kürzung.
