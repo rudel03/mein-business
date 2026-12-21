@@ -37,6 +37,7 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 ## 📅 YouTube 2× pro Tag (Test ab 18.12.2026, Inhaber: „plane es so ab heute“)
 - BusinessBruder-YouTube: 12:00 + 17:00 Uhr Berlin (11:00 + 16:00 UTC). 18.12. 020 + 019, 19.12. 021 + 022, 20.12. 023 + 024 → **ab 21.12. keine Videos mehr in der Warteschlange: 025+ dringend produzieren** (2 pro Tag nötig).
 - Nach 1 Woche Aufrufe pro Video mit der Woche davor vergleichen; deutlich weniger pro Video → zurück auf 1/Tag. Instagram + TikTok unverändert 1/Tag.
+- **TikTok-Fallstrick (21.12.):** `UPLOAD` (Entwurf) meldet PUBLISHED, kommt beim Inhaber aber NIE an (weder Entwürfe noch Posteingang). `DIRECT_POST` funktioniert, **ignoriert aber `privacy_level: SELF_ONLY`** → Test-Video ging öffentlich raus. Keine Tests auf TikTok mehr. Nach dem Posten kann man bei TikTok keine Musik mehr hinzufügen → entweder automatisch mit fest eingebauter Musik (Hot-Swing-Fassung) oder Inhaber postet selbst.
 - TikTok über Postiz scheitert seit 17.12. („sent but couldn't confirm“, auch nach neuer Anmeldung) → Inhaber postet TikTok von Hand, Dateien per Datei-Karte.
 
 ## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)
