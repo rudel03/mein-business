@@ -2,6 +2,10 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+## Business Bruder · Neugier bis zur Pointe
+
+Für alle neuen Skripte gilt zusätzlich [COPYWRITING §18](COPYWRITING.md#18-business-bruder--neugier-bis-zur-pointe). Erst muss das Geschäft selbst tragen. Die absurd übertriebene Konsequenz folgt ganz am Schluss. [Zwei Arbeitsbeispiele](skripte/entwuerfe/README.md) zeigen die Umsetzung. Die verworfenen Kurzfassungen 029 und 030 sind keine Referenzen. Bei Änderungen erneut am aktuellen Skript prüfen. Fehlende Prüfungen oder Credits rechtfertigen keine Kürzung.
+
 ## ⭐⭐ HAUPT-REFERENZ SEIT 15.12.2026: `ausgabe/016-weihnachtsbaum.mp4`
 Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … transkript tempo editing sinn frechheit alles so beibehalten.“ Muster Satz für Satz: **`FORMAT.md` Kasten ganz oben**. Postiz 016: **YouTube geplant 15.12., 17:00 Uhr** (cmxorya9c03tppa07xb1knjkq); TikTok + Instagram als Entwürfe (16.12., 17:00 Uhr). Instagram-Verbindung heißt jetzt „Business Bruder“.
 
