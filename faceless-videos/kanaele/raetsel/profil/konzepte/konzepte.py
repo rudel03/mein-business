@@ -30,13 +30,15 @@ def bulb(img, cx, cy, r):
     glow(img, (cx, cy), r * 1.9, (255, 196, 70), 170); d = ImageDraw.Draw(img)
     d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, 246, 214), outline=(40, 20, 70), width=int(r * 0.07))
     nw = r * 0.55; ny = cy + r * 0.82
-    d.polygon([(cx - r * 0.62, cy + r * 0.72), (cx + r * 0.62, cy + r * 0.72), (cx + nw, ny + r * 0.25), (cx - nw, ny + r * 0.25)], fill=(255, 246, 214))
+    neck = [(cx - r * 0.66, cy + r * 0.66), (cx + r * 0.66, cy + r * 0.66), (cx + nw, ny + r * 0.27), (cx - nw, ny + r * 0.27)]
+    d.polygon(neck, fill=(255, 246, 214)); lw = int(r * 0.07)
+    d.line([neck[0], neck[3]], fill=(40, 20, 70), width=lw); d.line([neck[1], neck[2]], fill=(40, 20, 70), width=lw)
     for i in range(3):
         y0 = ny + r * 0.25 + i * r * 0.2; d.rounded_rectangle((cx - nw, y0, cx + nw, y0 + r * 0.17), r * 0.06, fill=(150, 156, 176) if i % 2 == 0 else (120, 126, 150), outline=(40, 20, 70), width=int(r * 0.035))
     d.pieslice((cx - r * 0.25, ny + r * 0.78, cx + r * 0.25, ny + r * 1.12), 0, 180, fill=(40, 20, 70))
     d.text((cx, cy + r * 0.02), '?', font=F('Fredoka.ttf', r * 1.55, [700, 100]), fill=(255, 122, 26), anchor='mm', stroke_width=int(r * 0.03), stroke_fill=(214, 80, 10))
-    for a in range(-60, 241, 30):  # Strahlen
-        an = math.radians(a - 90 - 30); r0, r1 = r * 1.22, r * 1.45
+    for a in (-180, -150, -120, -90, -60, -30, 0):  # Strahlen nur oben/seitlich
+        an = math.radians(a); r0, r1 = r * 1.22, r * 1.45
         d.line((cx + math.cos(an) * r0, cy + math.sin(an) * r0, cx + math.cos(an) * r1, cy + math.sin(an) * r1), fill=(255, 214, 90), width=int(r * 0.07))
 def k1():
     lg = radial((L, L), (92, 46, 160), (34, 16, 66)); bulb(lg, L / 2, L * 0.43, L * 0.24)

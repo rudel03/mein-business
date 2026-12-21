@@ -1,12 +1,12 @@
-# One Minute Riddle – Kanal-Profil (Name, Logo + Banner vom Inhaber freigegeben 21.12.2026)
+# One Minute Riddle – Kanal-Profil (Name 21.12.2026; Logo/Banner = Konzept 1 Glühbirne, vom Inhaber gewählt 21.12.)
 
 ## Name
 **One Minute Riddle** · Handle **@OneMinuteRiddle** (YouTube, TikTok und oneminuteriddle.com am 21.12.2026 frei; Instagram beim Anlegen prüfen). Universell, unabhängig vom Look (Inhaber: „universeller, es sind nicht immer Papierfiguren“).
 
 ## Dateien
-- `logo-800.png`: Profilbild 800×800, Stoppuhr mit großem Fragezeichen, Navy/Gelb. Auch klein (98 px) erkennbar. Für YouTube, TikTok und Instagram.
-- `banner-2560x1440.jpg`: YouTube-Banner, Stoppuhr + „ONE MINUTE RIDDLE“ + Slogan, alles im Handy-Sicherbereich 1546×423.
-- Neu erzeugen (0 Credits): `python3 -I make_brand.py` (Pillow, Schriften Anton/Kalam aus `engine/fonts/`).
+- `logo-800.png`: Profilbild 800×800, **Glühbirne mit orangem Fragezeichen als Glühfaden auf lila** (Konzept 1, Inhaber-Wahl 21.12.). Für YouTube, TikTok und Instagram.
+- `banner-2560x1440.jpg`: YouTube-Banner, Glühbirne + „One Minute Riddle“ (Fredoka) + Slogan „a bright idea in 60 seconds?“, alles im Handy-Sicherbereich 1546×423.
+- Neu erzeugen (0 Credits): `python3 -I konzepte/konzepte.py <ordner/>` → `k1_gluehbirne_*` (Schrift Fredoka liegt in `engine/fonts/`, OFL). Verworfen: Stoppuhr (`make_brand.py`, Inhaber: „komplett anders“), Konzepte 2–4 (`konzepte/vergleich.jpg`).
 
 ## Profiltexte (Englisch)
 - **YouTube-Beschreibung:** Short riddles for curious minds. Logic puzzles, detective cases and brain traps, each with a countdown and a clear step-by-step answer. New riddles every week. Comment your answer before the reveal!
