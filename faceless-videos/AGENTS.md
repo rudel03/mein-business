@@ -29,6 +29,12 @@ Verwende für vorhandene Skripte und Beschreibungen das Kanalprofil aus dem Repo
 - Plane für jeden aktiven YouTube-Kanal zwei Videos pro Kalendertag, auch am Wochenende. Zähle pro Kanal und Zeitzone des Veröffentlichungsplans. Diese Vorgabe hat bei YouTube Vorrang vor abweichenden Wochenzielen oder einzelnen Uhrzeiten in den Kanalprofilen. TikTok und Instagram haben ihren eigenen Rhythmus.
 - Prüfe in Postiz je Kanal, welche Tage zwei geplante oder bereits veröffentlichte Videos haben. Entwürfe und fehlgeschlagene Posts zählen als offene Plätze. Halte fehlende Plätze im Produktionsplan fest.
 
+## Musikfassungen und Übergabe
+
+- Für YouTube wechseln sich die Shorts je Kanal in Veröffentlichungsreihenfolge ab. Der erste Tagesplatz ist für ein Short ohne Hintergrundmusik, der zweite für ein anderes Short mit Hintergrundmusik. Zähle ein Short pro Veröffentlichung. Verwende bei Musik die passende Lizenzangabe in der Beschreibung.
+- Stelle für TikTok und Instagram pro vorgesehenem Short eine MP4 ohne Hintergrundmusik zum Download bereit. Stimme und Soundeffekte bleiben enthalten. Bereite die YouTube-Fassung mit Musik in Postiz vor.
+- Prüfe bei bestehenden Terminen anhand der tatsächlich angehängten Datei und der Beschreibung, welche Fassung eingeplant ist. Prüfe neue Plätze auf bereits verwendete Folgen und vermerke fehlende Fassungen oder Inhalte als Lücke im Plan.
+
 ## Fertigstellung
 
 - Prüfe die fertige Datei auf verständlichen Ton, lesbare Einblendungen im Hochformat, Schnittfehler und die korrekte Auflösung des Themas. Verwende die vorhandene technische QA, wenn das Renderformat zur Pipeline passt.
