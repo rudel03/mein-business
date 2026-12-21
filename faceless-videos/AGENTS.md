@@ -24,6 +24,11 @@ Die Anleitungen in `../.claude/skills/` sind Referenzen, die Codex bei Bedarf le
 
 Verwende für vorhandene Skripte und Beschreibungen das Kanalprofil aus dem Repo als Stimmreferenz. Hook-Scores sind Hinweise zum Überarbeiten. Für deutsche Hooks sind englische Sprachmuster als Bewertung ungeeignet.
 
+## Veröffentlichungsrhythmus auf YouTube
+
+- Plane für jeden aktiven YouTube-Kanal zwei Videos pro Kalendertag, auch am Wochenende. Zähle pro Kanal und Zeitzone des Veröffentlichungsplans. Diese Vorgabe hat bei YouTube Vorrang vor abweichenden Wochenzielen oder einzelnen Uhrzeiten in den Kanalprofilen. TikTok und Instagram haben ihren eigenen Rhythmus.
+- Prüfe in Postiz je Kanal, welche Tage zwei geplante oder bereits veröffentlichte Videos haben. Entwürfe und fehlgeschlagene Posts zählen als offene Plätze. Halte fehlende Plätze im Produktionsplan fest.
+
 ## Fertigstellung
 
 - Prüfe die fertige Datei auf verständlichen Ton, lesbare Einblendungen im Hochformat, Schnittfehler und die korrekte Auflösung des Themas. Verwende die vorhandene technische QA, wenn das Renderformat zur Pipeline passt.
