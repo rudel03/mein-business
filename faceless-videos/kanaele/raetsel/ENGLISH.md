@@ -13,3 +13,9 @@
 - Veröffentlichung: Pilot für YouTube Shorts, TikTok und Instagram Reels vorbereiten. Zielkonten für diese englische Reihe sind noch offen.
 
 Als nächste Folge eignet sich ein neuer Detektivfall mit drei sichtbaren Hinweisen. Beim Countdown alle drei Hinweise gleichzeitig im Bild halten.
+
+## Übergabe an das Content HQ
+
+Nach jedem fertig geprüften Export die aktuelle [HQ-Tabelle](../../HQ-UEBERGABE.md) öffnen und die Zeile für `Rätsel (EN)` ergänzen oder aktualisieren. Folge, Titel, Status, Musikfassung `ohne`, Laufzeit und eine Kurzbeschreibung eintragen. Der Status bleibt bis zur Freigabe `fertig zur Sichtung`.
+
+Die Postiz-Medien-ID oder einen dauerhaft für das HQ abrufbaren MP4-Link hinterlegen. Bei für das öffentliche Repo freigegebenen Dateien den Raw-Link mit dem Commit der MP4 verwenden. Den Abruf prüfen und den Tabelleneintrag mit der Produktion ins Repo übertragen. Änderungen anderer Kanäle erhalten. Eine neue Schnittfassung ersetzt die bisherige Fassung derselben Folge und belegt keinen weiteren Sendeplatz.
