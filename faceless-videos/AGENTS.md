@@ -31,11 +31,13 @@ Verwende für vorhandene Skripte und Beschreibungen das Kanalprofil aus dem Repo
 
 ## Musikfassungen und Übergabe
 
-- Für YouTube wechseln sich die Shorts je Kanal in Veröffentlichungsreihenfolge ab. Der erste Tagesplatz ist für ein Short ohne Hintergrundmusik, der zweite für ein anderes Short mit Hintergrundmusik. Zähle ein Short pro Veröffentlichung. Verwende bei Musik die passende Lizenzangabe in der Beschreibung.
+- Soweit das Kanalprofil keine eigene Vorgabe zur Musik macht, wechseln sich für YouTube die Shorts je Kanal in Veröffentlichungsreihenfolge ab. Der erste Tagesplatz ist für ein Short ohne Hintergrundmusik, der zweite für ein anderes Short mit Hintergrundmusik. Zähle ein Short pro Veröffentlichung. Verwende bei Musik die passende Lizenzangabe in der Beschreibung.
 - Stelle für TikTok und Instagram pro vorgesehenem Short eine MP4 ohne Hintergrundmusik zum Download bereit. Stimme und Soundeffekte bleiben enthalten. Bereite die YouTube-Fassung mit Musik in Postiz vor.
 - Prüfe bei bestehenden Terminen anhand der tatsächlich angehängten Datei und der Beschreibung, welche Fassung eingeplant ist. Prüfe neue Plätze auf bereits verwendete Folgen und vermerke fehlende Fassungen oder Inhalte als Lücke im Plan.
 
 ## Fertigstellung
+
+- Trage jeden fertigen Export in `HQ-UEBERGABE.md` ein. Verwende eine für das HQ abrufbare Datei oder eine Postiz-Medien-ID.
 
 - Prüfe die fertige Datei auf verständlichen Ton, lesbare Einblendungen im Hochformat, Schnittfehler und die korrekte Auflösung des Themas. Verwende die vorhandene technische QA, wenn das Renderformat zur Pipeline passt.
 - Prüfe vor dem Einplanen Zielkonto, Plattform und Kalender in Postiz. Plane Beiträge und veröffentliche sie im Rahmen der vom Betreiber erteilten Freigabe. Ein deutscher Bestandskanal ist kein Standardziel für ein englisches Testvideo.
