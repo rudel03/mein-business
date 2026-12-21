@@ -34,6 +34,9 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **17.12.2026 Inhaber: „für YouTube nutze das letzte Lied, bei TikTok und Insta weg lassen.“** → YouTube **immer „Hot Swing“** (Kevin MacLeod) mit `db.music −5`, `duck_ratio 2` (`video_yt.json` → `ausgabe/<nr>-yt.mp4`); TikTok + Instagram **immer ohne Musik**, ohne Musik-Zeile im Text. Rotation in `LIZENZ.md` = Archiv.
 - **Umgesetzt 17.12. nachts:** YouTube 019–024 (18.–23.12.) mit Hot-Swing-Fassung neu in Postiz, Instagram 017–024 (19.–26.12.) mit Ohne-Musik-Fassung neu, alte Posts gelöscht. TikTok-Entwürfe waren schon ohne Musik.
 
+## 📅 TikTok + Instagram ab 21.12.2026: Inhaber postet selbst (Inhaber: „schick ab jetzt einfach die videos mit text ohne musik für tiktok und instagram“)
+- Nur YouTube läuft automatisch über Postiz. TikTok + Instagram: Fassung **ohne Musik** + Text per Datei-Karte schicken, Inhaber fügt Lied in der App hinzu. Texte: `kanaele/geschaeftsmodelle/posts-tiktok-insta.md` (für jedes neue Video ergänzen). Alle TikTok-/Instagram-Posts in Postiz am 21.12. gelöscht. Instagram 017 + 018 waren schon automatisch online.
+
 ## 📅 YouTube 2× pro Tag (Test ab 18.12.2026, Inhaber: „plane es so ab heute“)
 - BusinessBruder-YouTube: 12:00 + 17:00 Uhr Berlin (11:00 + 16:00 UTC). 18.12. 020 + 019, 19.12. 021 + 022, 20.12. 023 + 024 → **ab 21.12. keine Videos mehr in der Warteschlange: 025+ dringend produzieren** (2 pro Tag nötig).
 - Nach 1 Woche Aufrufe pro Video mit der Woche davor vergleichen; deutlich weniger pro Video → zurück auf 1/Tag. Instagram + TikTok unverändert 1/Tag.
