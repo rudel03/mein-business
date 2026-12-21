@@ -1,4 +1,21 @@
-# Riddle Doodles – Kanal-Profil (Vorschlag 21.12.2026, wartet auf Freigabe)
+# One Minute Riddle – Kanal-Profil (Name vom Inhaber gewählt 21.12.2026)
+
+## Name
+**One Minute Riddle** · Handle **@OneMinuteRiddle** (YouTube, TikTok und oneminuteriddle.com am 21.12.2026 frei; Instagram beim Anlegen prüfen). Universell, unabhängig vom Look (Inhaber: „universeller, es sind nicht immer Papierfiguren“).
+
+## Dateien
+- `logo-800.png`: Profilbild 800×800, Stoppuhr mit großem Fragezeichen, Navy/Gelb. Auch klein (98 px) erkennbar. Für YouTube, TikTok und Instagram.
+- `banner-2560x1440.jpg`: YouTube-Banner, Stoppuhr + „ONE MINUTE RIDDLE“ + Slogan, alles im Handy-Sicherbereich 1546×423.
+- Neu erzeugen (0 Credits): `python3 -I make_brand.py` (Pillow, Schriften Anton/Kalam aus `engine/fonts/`).
+
+## Profiltexte (Englisch)
+- **YouTube-Beschreibung:** Short riddles for curious minds. Logic puzzles, detective cases and brain traps, each with a countdown and a clear step-by-step answer. New riddles every week. Comment your answer before the reveal!
+- **TikTok/Instagram-Bio (≤ 80 Zeichen):** Riddles with a countdown ⏱️ Can you solve them? New ones every week
+- KI-Label beim Posten setzen (KI-Stimme).
+
+---
+## Verlauf: frühere Vorschläge
+### Riddle Doodles (verworfen 21.12.: zu sehr an den Kritzel-Look gebunden; alte Szene `engine/scenes/brand.js`)
 
 ## Name
 **Riddle Doodles** · Handle **@RiddleDoodles** (passt zum Sticker-/Kritzel-Stil der Videos)
@@ -14,15 +31,6 @@ Verfügbarkeit geprüft am 21.12.2026 (ohne Gewähr; Namen können jederzeit ver
 Ersatznamen (YouTube-Handle frei, 21.12.): **The Riddle Board** (@TheRiddleBoard, TikTok + .com frei), **Chalk Riddles** (@ChalkRiddles, TikTok + .com frei).
 Vergeben: @RiddleDoodle, @DoodleLogic, @StickRiddles, @BrainDoodles, @StickLogic, @ThinkDoodle.
 
-## Dateien
-- `logo-800.png`: Profilbild 800×800 (YouTube/TikTok/Instagram schneiden es rund zu). Maskottchen = Figur „you“ mit oranger Mütze aus den Videos.
-- `banner-2560x1440.jpg`: YouTube-Banner. Die Tafel mit Name und Slogan liegt komplett im Handy-Sicherbereich (1546×423 in der Mitte).
-- Neu erzeugen (0 Credits): Szene `engine/scenes/brand.js`, Shots `logo` (Plan W/H 1080) und `banner` (2560×1440), Standbild bei 1,5 s mit `engine/render3d.mjs <plan> <out> --stills 1.5`.
-
-## Profiltexte (Englisch)
-- **YouTube-Beschreibung:** Short riddles you can solve in 5 seconds… or not. Logic puzzles, detective cases and brain traps, explained step by step with doodles. New riddles every week. Comment your answer before the reveal!
-- **TikTok/Instagram-Bio (≤ 80 Zeichen):** Riddles in doodles 🧠 Can you solve them? New ones every week
-- Hinweis: Videos sind mit KI erstellt (Stimme), KI-Label beim Posten setzen.
 
 ## Universelle Namen (21.12.2026, Inhaber: „universeller, es sind nicht immer Papierfiguren“)
 Frei auf YouTube + TikTok + .com (Prüfung 21.12., Instagram ungeprüft): **Five Second Riddle**, **Brain Flip Riddles**, **The Riddle Board**, **Riddle Notes**, **One Minute Riddle**.
