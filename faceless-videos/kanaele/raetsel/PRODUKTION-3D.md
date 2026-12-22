@@ -37,7 +37,7 @@ Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. De
 0–5 Lage + offene Frage · 5–14 Einsatz, Verdächtige, Versprechen · 14–27 Regeln/Hinweise mit Wendung · 27–32 Frage · **32–42 Countdown (10 s, Ticken)** · 42–55 Lösung Schritt für Schritt · 55–60 Pointe + konkrete Frage + Loop. Kein Füllmaterial.
 
 ## Ton
-- Stimme **Kevin** (jung, lebhaft, reines US-Englisch; seit 22.12. abends, Bestätigung des Inhabers steht aus): Higgsfield `text2speech_v2`, `variant: elevenlabs`, voice_id `f1373f24-3b96-433f-9a68-e595810ef608`, eine MP3 pro Zeile, etwa 0,3 Credits je Zeile, höchstens 6 Aufträge gleichzeitig. **Dylan ist abgelehnt** („katastrophal“, Akzent). Neue Stimmen immer mit `en/accent.py` messen. Trocken und mittig: kein Hall, kein Echo, keine Dopplung. Nie Hintergrundmusik, auch keine Zweitfassung. Dezente, synchrone Geräusche.
+- Stimme **Kevin** (jung, lebhaft, reines US-Englisch; vom Inhaber bestätigt): Higgsfield `text2speech_v2`, `variant: elevenlabs`, voice_id `f1373f24-3b96-433f-9a68-e595810ef608`, eine MP3 pro Zeile, etwa 0,3 Credits je Zeile, höchstens 6 Aufträge gleichzeitig. **Dylan ist abgelehnt** („katastrophal“, Akzent). Neue Stimmen immer mit `en/accent.py` messen. Trocken und mittig: kein Hall, kein Echo, keine Dopplung. Nie Hintergrundmusik, auch keine Zweitfassung. Dezente, synchrone Geräusche.
 
 ## Rätsel
 - Kategorien abwechseln (Detektiv, Logik, Waage, Lügner, Flucht, Bilderrätsel, räumlich …). Vor der Vertonung per Skript auf eine eindeutige Lösung prüfen (`en/check_logic.py`). Alles Nötige vor dem Countdown zeigen oder sagen. Keine unbelegten Quoten.
