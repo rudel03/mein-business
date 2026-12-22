@@ -56,7 +56,7 @@ const SONG = { bpm: 117, szenen: [
     const ab = X < 520, g = c.createLinearGradient(0, 1100, 0, 1920), col = ab ? '#ff6a3d' : '#ffc94d'; g.addColorStop(0, ab ? 'rgba(255,106,61,.45)' : 'rgba(255,201,77,.45)'); g.addColorStop(1, 'rgba(0,0,0,0)'); poly([...pts, [X, 1920], [-20, 1920]], g); line(pts, K, 30); line(pts, col, 18);
     const st = (kx(X + 4) - kx(X - 4)) / 8, q = G({ t, x: X, floor: kx(X) - 12, s: 1.12, schatten: 0, rot: Math.atan(st) / D * .55, turn: .5, sway: ab ? -16 : 10, mimik: ab ? .9 : .2, pose: b > 3.4 ? { la: [-60, -130], ra: [60, 130], ll: [-12, -8], rl: [12, 8] } : { lean: 8, la: [-75 + 14 * Math.sin(t * 12), -95], ra: [75 - 14 * Math.sin(t * 12), 95], ll: [-26, 6], rl: [30, -6] } });
     for (let i = 0; i < 12; i++) { const k = (hash(i) + t * 1.1) % 1; if (ab) at(X + (hash(i + 3) - .5) * 260 - k * 160, kx(X) - 180 - k * 520, 1, t * 4 + i, () => { rr(-42, -21, 84, 42, 5); c.fillStyle = '#fff3df'; c.fill(); c.strokeStyle = K; c.lineWidth = 5; c.stroke(); circ(0, 0, 11, '#c98a1c'); }); else if (i < 7) coin(X + (hash(i + 3) - .5) * 460, lerp(850, kx(X) - 30, k), 26, t + i); }
-    const v = ab ? 5e6 * (1 - seg(X, 150, 520)) : 5e6 * seg(X, 520, 850); card(60, 1700, 540, 150, () => txt((ab ? '▼ $' : '▲ $') + Math.floor(v).toLocaleString('en-US'), 36, 76, 62, col, { w: 800 }), 1); } },
+    const v = ab ? 5e6 * (1 - seg(X, 150, 520)) : 5e6 * seg(X, 520, 850); card(60, 1700, 540, 150, () => txt((ab ? '▼ $' : '▲ $') + (Math.round(v / 1e5) * 1e5).toLocaleString('en-US'), 36, 76, 62, col, { w: 800 }), 1); } },
 // 7 – Einer redet über ihn: aus Gerede macht er Geld
 { text: [{ b: 0, w: [['SAY', N, .3], ['MY NAME', Y, 1.1]] }],
   draw(b, t) { sky(0, 0); city(1700, 1540, .8); ground(1540); const auf = .5 + .5 * Math.sin(t * 22);

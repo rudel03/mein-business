@@ -19,7 +19,7 @@ const ein = t => {
   const q = v.createRadialGradient(W / 2, H * .5, 600, W / 2, H * .5, 1250); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(1, 'rgba(20,5,40,.4)'); v.fillStyle = q; v.fillRect(0, 0, W, H);
   // schwebende Lichtpunkte + feines Korn
   for (let i = 0; i < 16; i++) { const y = ((hash(i + 60) - t * (.03 + .05 * hash(i))) % 1 + 1) % 1 * H, x = hash(i + 80) * W + Math.sin(t + i) * 24, r = 5 + 16 * hash(i + 7), h = v.createRadialGradient(x, y, 0, x, y, r); h.addColorStop(0, 'rgba(255,214,160,.4)'); h.addColorStop(1, 'rgba(255,214,160,0)'); v.fillStyle = h; v.fillRect(x - r, y - r, r * 2, r * 2); }
-  v.globalAlpha = .05; const f = Math.floor(t * 24); v.fillStyle = v.createPattern(KORN, 'repeat'); v.save(); v.translate(-hash(f) * 256, -hash(f + 5) * 256); v.fillRect(0, 0, W + 256, H + 256); v.restore(); v.globalAlpha = 1;
+  v.globalAlpha = .022; const f = Math.floor(t * 24); v.fillStyle = v.createPattern(KORN, 'repeat'); v.save(); v.translate(-hash(f) * 256, -hash(f + 5) * 256); v.fillRect(0, 0, W + 256, H + 256); v.restore(); v.globalAlpha = 1;
 };
 const KORN = new OffscreenCanvas(256, 256); { const k = KORN.getContext('2d'), d = k.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = hash(i) * 255; d.data[i + 3] = 255; } k.putImageData(d, 0, 0); }
 // Bewegungsunschärfe: mehrere Zeitpunkte pro Bild mitteln
