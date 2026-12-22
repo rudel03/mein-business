@@ -2,7 +2,7 @@
 Stand 22.12.2026: **zur Sichtung, nicht geplant, nicht veröffentlicht.** Erstes Video nach `kanaele/motivation/PRODUKTIONSSTANDARD.md`.
 
 - **Thema:** Selbstwert – warum wir das Schöne für eine „bessere“ Version von uns aufheben.
-- **Zwei Fassungen, beide ohne Musik:** `me012-cut-the-tag-kurz.mp4` (57 s) und `…-lang.mp4` (64 s). In der kurzen fehlen „You had a date. Gray hoodie!“ und „Listen. I know why you do it …“.
+- **Fassung:** `me012-cut-the-tag-kurz.mp4`, 57 s, ohne Musik. Die lange (64 s) entfällt seit der Regel „alle Videos unter 1 Minute“. Gegenüber dem ganzen Text fehlen „You had a date. Gray hoodie!“ und „Listen. I know why you do it …“.
 - **Stimme:** Higgsfield `seed_audio_1_5`, Referenz = Sprachspur von 02 „Step Eight“ (Job `8a726044-8ca5-4f77-acee-2885312ad573`), `speech_rate` 10. Verwendet: Job `5c15e31b-84b9-4343-ae16-4692d73f2efa`; Reserve: `005de6ea-5408-42bb-815b-1ef24b65454c`. Etwa 6 Credits pro Aufnahme.
 - **Text:** `skript.txt`; Untertitel und Szenen: `engine2d/szenen/the_tag.py`.
 - **Neu bauen:** Aufnahme nach `sound/stimme.wav` laden, dann `python3 engine2d/fertig.py the_tag skripte/me012-the-tag/sound/stimme.wav ausgabe me012-cut-the-tag`

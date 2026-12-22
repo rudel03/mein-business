@@ -17,12 +17,15 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **Umgebung detaillierter + jedes Video eigene Welt:** neues Modul **`engine/detail.js`** (prozedurale Texturen Putz/Ziegel/Pflaster/Asphalt/Holz/Fliesen/Schiefer/Schnee/Tapete/Parkett, Instancing `Batch`, Lichthöfe, Laternen, Rauch, Feuerwerk). Sets: `silvesterStreet`/`altbauEntrance` (017), `marketSquare` (018), `suburbStreet` (019), `roofscape` (020), `detailRoom` (eingerichtete Innenräume). **Figuren blinzeln + atmen** (`animatePeople`, automatisch in index.html), Figuren haben jetzt Augen mit Glanzpunkt, Nase, Ohren, Hals, Kragen, Gürtel. Neue Videos: eigenes Set bauen oder ein vorhandenes stark abwandeln – nie mehr nackter Boden + Klötze.
 - Fallstrick: in `altbauRow`/`suburbStreet` Laternen/Bäume nicht bei x≈0 (stehen sonst hinter der Hauptfigur). Altbau-Gehweg-Oberkante y = 0,15 → Figuren davor auf y 0,15 stellen.
 
+## ⏱️ LÄNGE: ALLE VIDEOS UNTER 1 MINUTE (Inhaber, 22.12.2026)
+„alle videos sollen ab jz kürzer als eine Minute sein“ → gilt für **alle Kanäle** und ersetzt jede ältere Längenangabe (60–75 s usw.) in allen Dateien. Ziel **50–58 s**, hart **unter 60 s**, etwa 160–185 Wörter (Englisch bis 200). Nur eine Fassung pro Video. `qa_check.py` meldet alles ab 60 s als Fehler. Nachteil, dem Inhaber gesagt: TikTok-Creator-Rewards zahlt nur für Videos über 1 Minute. Bereits geplante Videos bleiben, solange der Inhaber nichts anderes sagt.
+
 ## 🔴 MOTIVATION: NEUER PRODUKTIONSSTANDARD SEIT 22.12.2026
 Regeln: **`kanaele/motivation/PRODUKTIONSSTANDARD.md`**. Sie haben Vorrang vor allen älteren Motivations-Regeln in dieser Datei, in `stil.md` und in `kanal.json`, auch vor me007 als Vorlage, dem Welten-Look, Sloane und der Musik „Dreamer“.
 - Qualitätsmaßstab sind die Folgen **02 „Step Eight“** und **03 „The Other Chair“** aus der Content-HQ-Liste (`HQ-UEBERGABE.md` auf `codex/content-hq-pilot`). Sie wurden in einer anderen Sitzung mit einer Python-2D-Pipeline gebaut. Folgen 04 und 05 sind abgelehnt.
-- **Keine Hintergrundmusik, nur eine finale Fassung.** Stimme bevorzugt Higgsfield Seed Audio 1.5 mit derselben Referenz wie 02/03. Länge 60–75 s, 30–40 Szenen pro Minute.
-- **me012 „Cut the Tag“ (22.12.2026) zur Sichtung:** erstes Video nach dem neuen Standard, vom Inhaber ausdrücklich beauftragt, zwei Fassungen ohne Musik (57 s und 64 s). Details: `skripte/me012-the-tag/skript.md`.
-- **Neue Engine `engine2d/`** (Python, Skia + OpenCV, weiß leuchtende Strichfiguren auf Schwarz): `leucht.py` = Figur, Requisiten, Glow; `szenen/<name>.py` = Skript mit Untertitel-Umbrüchen und eine Funktion je Einstellung; `render.py` = Bild (`--stills mid` für den Kontaktbogen, etwa 90 s pro Minute Video); `fertig.py` = Stimme → Wortzeiten → beide Längen. Alles hängt an den Wortzeiten, eine neue Stimme braucht also nur einen neuen Lauf. Einmalig nötig: `pip install skia-python faster-whisper`, `apt-get update && apt-get install libegl1`.
+- **Keine Hintergrundmusik, nur eine finale Fassung.** Stimme bevorzugt Higgsfield Seed Audio 1.5 mit derselben Referenz wie 02/03. Länge unter 60 s, 30–40 Szenen pro Minute.
+- **me012 „Cut the Tag“ (22.12.2026) zur Sichtung:** erstes Video nach dem neuen Standard, vom Inhaber ausdrücklich beauftragt, ohne Musik, 57 s. Details: `skripte/me012-the-tag/skript.md`.
+- **Neue Engine `engine2d/`** (Python, Skia + OpenCV, weiß leuchtende Strichfiguren auf Schwarz): `leucht.py` = Figur, Requisiten, Glow; `szenen/<name>.py` = Skript mit Untertitel-Umbrüchen und eine Funktion je Einstellung; `render.py` = Bild (`--stills mid` für den Kontaktbogen, etwa 90 s pro Minute Video); `fertig.py` = Stimme → Wortzeiten → fertiges Video. Alles hängt an den Wortzeiten, eine neue Stimme braucht also nur einen neuen Lauf. Einmalig nötig: `pip install skia-python faster-whisper`, `apt-get update && apt-get install libegl1`.
 - **Originalstimme gefunden:** Sprachspuren 01/02/03 liegen als Jobs im Higgsfield-Konto (`63df7e7d-9c01-41cf-81bf-d663f8cdbaea`, `8a726044-8ca5-4f77-acee-2885312ad573`, `8ffb5306-3d67-4af6-8725-2bd7e5973501`). Als `audio_references` mitgeben.
 - **Fehlt noch:** MP4s von 02/03 und die ZIP. Der Look von me012 folgt nur der schriftlichen Beschreibung, der direkte Bildvergleich steht aus.
 - Jeden fertigen Export in `HQ-UEBERGABE.md` eintragen. Nichts planen oder veröffentlichen ohne Freigabe.
@@ -79,7 +82,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 ## 🔬 Tiefenrecherche 15.12.2026 – Entscheidungen
 - Bericht: `reports/Kurzvideo Copywriting und Branche.md`, Notizen `research_notes/…`. Regelwerk übernommen in `COPYWRITING.md` §9–12.
 - **YouTube ab 01.02.2027 (offiziell bestätigt, blog.youtube):** Shorts-Werbegeld nur bei ≥ 10 Mio. qualifizierten Shorts-Aufrufen in 90 Tagen **pro Kanal**; Neuaufnahme ins Partnerprogramm 8.000 Std. oder 20 Mio. Shorts-Aufrufe. → Auf YouTube wenige gebündelte Kanäle statt viele kleine; Shorts-Werbegeld bis dahin mit 0 planen. Einnahmen eher über Marken-Deals, Affiliate, eigene Produkte.
-- **TikTok Creator Rewards:** nur Videos > 1 Minute, ab 10.000 Follower. → Kanäle, die TikTok-Geld wollen: 61–75 s.
+- **TikTok Creator Rewards:** nur Videos > 1 Minute, ab 10.000 Follower. → Seit 22.12.2026 bewusst nicht genutzt: alle Videos unter 1 Minute.
 - **EU AI Act Art. 50 seit 02.08.2026:** KI-Schalter der Plattform immer setzen; bei Wahre Storys sichtbarer Hinweis in den ersten Sekunden. Stilisiertes 3D = in der Regel kein Deepfake.
 - **Loop vs. Pointe:** Geschäftsmodelle + Wahre Storys enden auf Pointe; Wie gemacht, Rätsel, Tier-Fakten im Loop.
 - Belegt: Neugier = umgekehrtes U (mittleres Vorwissen), Teilantwort öffnet nächste Frage, Überraschung, Du-Bezug, Geschichten, hohe Erregung → Teilen. Mythen: 8-Sekunden-Goldfisch, Zeigarnik als Gedächtniseffekt, „Dopamin pro Swipe“, „85 % ohne Ton“.
@@ -102,7 +105,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 ## 🆕 Feedback 15.12.2026 zu 015 Fotobox (gilt ab sofort)
 - ❌ 015 Fotobox „nicht gut“: **Inhalt verwirrend**, Logik unglaubwürdig (warum macht Jürgen 80 Fotos? wer will Werbung auf Fotos?). Animation, Sprecher, Tempo, Schnitt = **sehr gut**, beibehalten.
 - **Kraftausdrücke wieder in fast JEDEM Satz** („verfickt“, „scheiß“ als Adjektiv vor fast allem), wie früher.
-- **Länge Pflicht: 60–75 s** (≈ 240 Wörter bei 12 Beats; Faustregel: fertige Länge ≈ 0,76 × Summe der Roh-Sprachdateien).
+- **Länge Pflicht: unter 60 s, Ziel 50–58 s** (≈ 180 Wörter bei 9 Beats; Faustregel: fertige Länge ≈ 0,76 × Summe der Roh-Sprachdateien).
 - **Geschäft muss in einem Satz klar sein** und jeder Schritt logisch/realistisch; Absurdes nur im Plotwist. Keine konstruierten Running Gags, die erst erklärt werden müssen.
 - Postiz-Entwürfe 015 gelöscht. Instagram in Postiz ist laut Inhaber nicht mehr „Alexander Rudel“ (vor dem Posten Liste neu abrufen).
 

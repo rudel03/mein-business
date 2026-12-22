@@ -4,7 +4,7 @@ Aufruf:  python3 -I pipeline/qa_check.py skripte/<nr>-<thema>/video.json [--ohne
 Braucht ein fertig gerendertes Video (make_video.py) – nutzt _tmp/plan.json, _tmp/narration.wav, _tmp/subs.ass.
 
 Prüft:
- 1. Format-Regeln: Ich-/Du-Perspektive (DU machst das Geschäft), Aufruf am Ende (Kommentar/Folgen), Länge 60–75 s.
+ 1. Format-Regeln: Ich-/Du-Perspektive (DU machst das Geschäft), Aufruf am Ende (Kommentar/Folgen), Länge unter 60 s.
  2. Rechtschreibung + Grammatik (Gemini): Sprechtext, Untertitel, alle Etiketten im Bild (Szenen-Datei), Post-Text.
  3. Sprache: Whisper hört die fertige Stimme und vergleicht Wort für Wort mit dem Skript (verschluckt, falsch, Akzent).
  4. Animation automatisch: schwarze Bilder, eingefrorene Bilder.
@@ -55,7 +55,7 @@ def format_regeln(beats, dauer):
         out.append(f"✅ Perspektive: Du = Unternehmer ({du} Zeilen)")
     letzte = " ".join(b["text"] for b in beats[-2:])
     out.append("✅ Aufruf am Ende vorhanden" if CTA.search(letzte) else "❌ Kein Aufruf am Ende (Kommentar-Frage / Folgen) in den letzten 2 Zeilen")
-    out.append(("✅" if 60 <= dauer <= 75 else "❌") + f" Länge {dauer:.1f} s (Soll 60–75 s)")
+    out.append(("✅" if 45 <= dauer < 60 else "❌") + f" Länge {dauer:.1f} s (Soll unter 60 s, Ziel 50–58 s)")
     return out
 
 

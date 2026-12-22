@@ -30,7 +30,7 @@
 - Jeder Satz bekommt ein eigenes Bild. Animationen werden pro Geschichte neu gebaut, keine wiederkehrenden Standardposen.
 
 ## 4. Voiceover (besonders wichtig)
-- **Bevorzugt Higgsfield Seed Audio 1.5** (`seed_audio_1_5`, mode `generate`, `voice_style` ≤ 500 Zeichen) mit **derselben Sprachreferenz und denselben Einstellungen wie in 02 und 03**. Die Referenz-Stimme und die Einstellungen fehlen noch und müssen aus den Projektdateien kommen.
+- **Bevorzugt Higgsfield Seed Audio 1.5** (`seed_audio_1_5`, mode `generate`, `voice_style` ≤ 500 Zeichen) mit **derselben Sprachreferenz und denselben Einstellungen wie in 02 und 03**. Sprachspur von 02 = Higgsfield-Job `8a726044-8ca5-4f77-acee-2885312ad573` als `audio_references` (gefunden 22.12.2026).
 - ElevenLabs nur, wenn Stimme und Qualität vergleichbar sind. **Vor jedem Stimmwechsel beim Inhaber nachfragen.**
 - Die Stimme als **eine zusammenhängende Performance** erzeugen, damit die Gefühlsentwicklung erhalten bleibt.
 - Voice Direction (wörtlich verwenden):
@@ -59,9 +59,9 @@ Ziel ist eine fortlaufende Kette aus Neugier, Erwartung, Erkenntnis und neuer Ne
 | 8–15 s | Überraschung oder Widerspruch |
 | 15–25 s | neue offene Frage |
 | 25–35 s | emotionale Vertiefung |
-| 35–45 s | unerwarteter Perspektivwechsel |
-| 45–55 s | Erkenntnis + konkrete Handlung |
-| 55–65+ s | emotionaler Höhepunkt + Auflösung |
+| 35–42 s | unerwarteter Perspektivwechsel |
+| 42–50 s | Erkenntnis + konkrete Handlung |
+| 50–58 s | emotionaler Höhepunkt + Auflösung |
 
 Das Raster ist eine Orientierung und darf an die Geschichte angepasst werden.
 
@@ -87,7 +87,7 @@ Innerhalb dieser Themen nach konkreten Situationen suchen, die viele erleben und
 ## 9. Technik und Export
 - Die Folgen 02 und 03 kamen aus einer eigenen **Python-2D-Pipeline** (Python, OpenCV, NumPy, Pillow, SciPy, FFmpeg, ONNX für Wortzeiten, Higgsfield für die Stimme). Darauf aufbauen, sobald die ZIP-Datei vorliegt.
 - Die Three.js-Engine dieses Repos (`engine/`, zum Beispiel `flach.js`) ist nur die Reserve. Wenn die Qualität von 02 und 03 damit nicht erreichbar ist, **zuerst den Inhaber fragen, bevor auf eine schwächere Alternative ausgewichen wird.**
-- Export: 9:16, 1080 × 1920, 30 fps, H.264-MP4, mindestens 60 s (ideal 63–75 s), englisches Frauen-Voiceover.
+- Export: 9:16, 1080 × 1920, 30 fps, H.264-MP4, **immer unter 60 s (Ziel 50–58 s, Inhaber 22.12.2026, ersetzt „mindestens 60 s“)**, englisches Frauen-Voiceover.
 - **Keine Hintergrundmusik. Nur eine finale Fassung pro Video**, also keine Musikfassung (der Inhaber legt die Musik selbst an). Soundeffekte nur, wenn sie in 02 und 03 vorkommen (prüfen).
 
 ## 10. Qualitätskontrolle vor jeder Auslieferung
@@ -101,7 +101,7 @@ Zusätzlich zu `pipeline/qa_check.py`, wenn das Format passt:
 - [ ] Gibt es keine visuellen Fehler oder unnatürlichen Bewegungen?
 - [ ] Ist die Neugier vom Anfang vollständig aufgelöst?
 - [ ] Bleibt die Schlusszeile im Gedächtnis?
-- [ ] Ist das Video ≥ 60 s lang?
+- [ ] Ist das Video kürzer als 60 s?
 - [ ] Ist in der Datei **keine** Hintergrundmusik?
 
 ## 11. Übergabe und Freigabe

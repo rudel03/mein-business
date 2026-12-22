@@ -1,5 +1,5 @@
-"""Stimme -> fertiges Video in beiden Laengen.
-python3 engine2d/fertig.py <szene> <stimme.wav> <ausgabe-ordner> <name> [--lang 64] [--kurz 57]
+"""Stimme -> fertiges Video (unter 60 s).
+python3 engine2d/fertig.py <szene> <stimme.wav> <ausgabe-ordner> <name> [--kurz 57] [--lang 64]
 Erkennt Wortzeiten (faster-whisper), gleicht sie mit dem SKRIPT ab, schneidet fuer die Kurzfassung ganze Saetze heraus,
 kuerzt lange Pausen, passt das Tempo an, rendert und legt NUR die Stimme darunter (keine Musik)."""
 import sys, os, json, subprocess, difflib, importlib, numpy as np
@@ -47,7 +47,8 @@ def schnitt(M, x, Z, kurz, ziel, maxp=.42, ende=.55):
 if __name__ == '__main__':
     name, wav, od, nm = sys.argv[1:5]; A = sys.argv; os.makedirs(od, exist_ok=True); g = lambda k, d: float(A[A.index(k) + 1]) if k in A else d
     M, Z = abgleich(name, wav); x = lade(wav)
-    for art, ziel in (("lang", g("--lang", 64.)), ("kurz", g("--kurz", 57.))):
+    # Regel seit 22.12.2026: alle Videos unter 60 s. Lange Fassung nur noch mit --lang <sek> auf ausdruecklichen Wunsch.
+    for art, ziel in ([("lang", g("--lang", 64.))] if "--lang" in A else []) + [("kurz", g("--kurz", 57.))]:
         y, NZ, v = schnitt(M, x, Z, art == "kurz", ziel); print(art, f"Tempo x{v:.2f}")
         if not .85 <= v <= 1.45: print("  !! Tempo ausserhalb des natuerlichen Bereichs - Text anpassen")
         P = PL.bau(name, art == "kurz", NZ); b = os.path.join(od, f"{nm}-{art}"); json.dump(P, open(b + ".json", "w"))

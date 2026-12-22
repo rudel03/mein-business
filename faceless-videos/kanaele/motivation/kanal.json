@@ -15,8 +15,8 @@
   "Ende: Speichern (mit Grund) + Kommentar-Frage"
  ],
  "laenge_s": [
-  60,
-  75
+  50,
+  58
  ],
  "look": {
   "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",

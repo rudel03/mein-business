@@ -20,8 +20,8 @@
   "Gesprochene Kommentarfrage und Aufruf zum Folgen"
  ],
  "laenge_s": [
-  60,
-  70
+  50,
+  58
  ],
  "look": {
   "engine": "3D-Low-Poly (world.js)",

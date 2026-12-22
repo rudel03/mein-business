@@ -17,7 +17,7 @@ Maßstab: Folge **02 „Step Eight“** + **03 „The Other Chair“** (HQ-Liste
 - Alle neuen Motivations-Videos auf **Englisch** (Nummern `me0xx`). Erste: **me007 „Go catch up“** (= m007) und **me008 „Let them watch“** (= m008) – ✅ **freigegeben** (Inhaber 17.12.2026: „perfekt so geht's weiter“) = Vorlage.
 - `video.json` → `"lang": "en"` (Whisper-Sprache, QA-Korrekturlesen + CTA-Regex englisch). Szenen mit englischen Schildern als eigene Datei `<szene>_en.js` (Wort-Schlüssel in `A(c, [...])` = englische Wörter!).
 - Hooks nicht wörtlich übersetzen: eine **englische** Gemini-Gruppe (10 Zuschauer US/UK 16–30) wertet 4–8 Kandidaten. Beispiel: „Be honest: if nobody was watching…“ 6,5/10 → „You're living a smaller life so three people won't laugh.“ 9,5/10.
-- Englisch ist kürzer: gleiche Texte ≈ 10 % weniger Rohlänge → Tempo 1.05, Pausen 0,28 s für 60–72 s.
+- Englisch ist kürzer: gleiche Texte ≈ 10 % weniger Rohlänge → Tempo 1.05, Pausen 0,28 s für unter 60 s.
 - Englische Schilder sind oft länger („WHAT DO THEY THINK?“) → Standbilder prüfen, Schrift kleiner oder Schild weglassen.
 
 ## ⭐ MOTIVATION 2.0 (seit 17.12.2026, gilt vor allen älteren Regeln unten)
