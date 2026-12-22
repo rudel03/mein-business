@@ -1,0 +1,76 @@
+{
+ "kanal": "psychotricks",
+ "lang": "en",
+ "titel": "Your crush went climbing",
+ "scene": "pe001",
+ "out": "../../ausgabe/pe001-follow-up.mp4",
+ "highlight": [
+  "climbing",
+  "weekend",
+  "you",
+  "interview",
+  "crack",
+  "listening",
+  "nine",
+  "four",
+  "more",
+  "follow-up",
+  "deeper",
+  "scariest",
+  "opened",
+  "everybody",
+  "less",
+  "answer",
+  "comments",
+  "level"
+ ],
+ "beats": [
+  {
+   "text": "\"I went climbing this weekend,\" says your crush. Quick. What do you say?",
+   "shot": "cafe"
+  },
+  {
+   "text": "\"Oh nice, I love climbing!\" And now it's about you.",
+   "shot": "me"
+  },
+  {
+   "text": "\"So, what do you do for work?\" And now it's a job interview.",
+   "shot": "interview"
+  },
+  {
+   "text": "Let's crack their head open. One tiny guard. And he only checks one thing. Are you actually listening?",
+   "shot": "crack"
+  },
+  {
+   "text": "Harvard researchers put almost 400 people in chats with a stranger. Some had to ask a lot of questions. Others, barely any.",
+   "shot": "lab"
+  },
+  {
+   "text": "The big askers got liked more. And they had no idea it was working.",
+   "shot": "result"
+  },
+  {
+   "text": "But the kind that counted was the follow-up. Grab the last thing they said. Go one level deeper.",
+   "shot": "hook"
+  },
+  {
+   "text": "\"Climbing? Wait, what was the scariest part?\" And the gate opens.",
+   "shot": "deeper"
+  },
+  {
+   "text": "But don't work the whole room. In speed dating, people who wanted everybody got wanted less.",
+   "shot": "room"
+  },
+  {
+   "text": "And if they never ask you anything back? That's an answer too.",
+   "shot": "answer"
+  },
+  {
+   "text": "So. \"I went climbing this weekend.\" What do you say? Drop it in the comments.",
+   "shot": "loop"
+  }
+ ],
+ "voice": "audio/voice.mp3",
+ "max_pause": 0.3,
+ "tempo": 1.0
+}

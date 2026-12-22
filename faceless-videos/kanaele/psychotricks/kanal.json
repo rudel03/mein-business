@@ -1,37 +1,40 @@
 {
  "id": "psychotricks",
- "name": "So wirst du ausgetrickst (Arbeitstitel)",
- "status": "Profil angelegt – Probevideo offen",
- "nische": "Psychologie-Tricks im Alltag: Supermarkt, Apps, Casino, Werbung, Preise – und wie man sich wehrt",
- "zielgruppe": "18–40, DE, hohe Speicherrate",
- "ton": "ruhig, leicht verschwörerisch, 'ich verrat dir was', wenig Kraftausdrücke",
+ "name": "Cracked Open (Arbeitstitel, Vorschlag – Inhaber entscheidet)",
+ "status": "Seit 22.12.2026 neu ausgerichtet: Englisch, soziale Psychologie. Erste zwei Folgen pe001 + pe002, warten auf Freigabe.",
+ "nische": "Psychologische Tricks im Umgang mit Menschen: Crush, Kennenlernen, Respekt, Freunde, Gruppen, Gespräche",
+ "zielgruppe": "16–30, USA/UK und englischsprachige Welt",
+ "ton": "Englisch. Freche beste Freundin/bester Freund, der heimlich Psychologie liest: direkt, trocken, witzig, nie belehrend, kaum Kraftausdrücke. Kurze gesprochene Sätze.",
  "aufbau": [
-  "Hook: 'Dein Supermarkt will, dass du …'",
-  "Situation zeigen",
-  "Der Trick + Name des Effekts (Etikett)",
-  "Studie/Zahl",
-  "Wie du dich wehrst (Mehrwert)",
-  "Pointe"
+  "Hook = Selbsttest oder Satz, den der Zuschauer sofort im Kopf beantwortet",
+  "Typischer Fehler mit trockenem Spruch",
+  "'Crack it open': Kopf klappt auf, ein winziger Angestellter zeigt den Mechanismus",
+  "Studie in einem Satz (ehrlich, mit Grenzen in der Beschreibung)",
+  "Überraschung oder Wendung",
+  "Konkreter Satz zum Nachmachen",
+  "Grenze: ein Nein bleibt ein Nein",
+  "Schluss führt zum Hook zurück + Kommentar-Aufruf"
  ],
  "laenge_s": [
-  45,
-  60
+  50,
+  57
  ],
  "look": {
-  "engine": "3D-Low-Poly",
-  "himmel": "indoor/night",
-  "farben": "dunkler, Spotlights, Neon-Akzente",
+  "engine": "engine_kopf/ (Python, Skia, 0 Credits)",
+  "name": "Cracked Open",
+  "farben": "Pflaumen-Nacht, Koralle, Senfgelb, Mint; dicke dunkle Konturen",
   "etiketten": true,
-  "extra": "Röntgen-/Aufdeck-Effekt, Puppenfäden"
+  "extra": "Aufklappender Kopf mit winzigem Angestellten = Erkennungszeichen in jeder Folge",
+  "qa_stil": "2D-Cartoon-Kurzvideo (dicke Konturen, Comedy; Köpfe klappen absichtlich auf, im Kopf arbeitet ein winziger Wächter)"
  },
  "stimme": {
-  "engine": "elevenlabs",
-  "name": "(Test: Julian/Sterling – ruhig, tief)",
-  "voice_id": null,
-  "tempo": 1.08,
-  "tight": true
+  "engine": "elevenlabs über Higgsfield text2speech_v2",
+  "name": "Quinn (elevenlabs-Preset)",
+  "voice_id": "80914268-dfae-4f76-8306-36f2d55f58f8",
+  "tempo": 1.0,
+  "tight": false
  },
- "quellen_pflicht": "Studie oder Fachbuch pro Effekt, keine Pseudo-Psychologie",
+ "quellen_pflicht": "Studie oder Fachbuch pro Effekt; Grenzen und Gegenbefunde in skript.md und Beschreibung. Keine Pseudo-Psychologie.",
  "recht": "Keine echten Händler/Marken nennen oder zeigen (UWG/Markenrecht)",
  "plattformen": [
   "youtube_shorts",
@@ -52,5 +55,8 @@
  "ki_label": true,
  "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
  "text_oben_unten": false,
- "akzent_check": true
+ "akzent_check": true,
+ "sprache": "en (video.json \"lang\": \"en\")",
+ "ethik": "Tipps verbessern das eigene Auftreten. Keine Manipulation, kein Druck, keine Eifersuchts- oder Ignorier-Spielchen, kein Überreden nach einem Nein (COPYWRITING §10).",
+ "musik": "keine Hintergrundmusik, eine Fassung (Annahme nach PR 12, vom Inhaber für diesen Kanal noch nicht bestätigt); eigene synthetische Geräusche"
 }

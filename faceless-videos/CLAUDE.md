@@ -66,6 +66,15 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Stimmtests 14.12. (Akzent-Check, match/Sicherheit): Marcus 0.97/0.95, Julian 0.95/0.94, Max 0.97/0.93, Caspian 0.89 (verschluckt „Zuckersirup“), Zoe 0.90/0.95, Skye 0.90/0.94, Sterling 1.00/0.97, Gideon 1.00/0.97, Andre 1.00/0.94, Knox 0.90 („Broder“). Datei für den Inhaber: `kanaele/_stimmtests/stimmproben-alle-kanaele.mp3`.
 - Higgsfield-Credits 14.12.: 159,6 (≈ 26 Videos à 6 Credits).
 
+## 🧠 Kanal psychotricks neu: „Cracked Open“ (22.12.2026, wartet auf Freigabe)
+- **Neue Richtung:** Englisch, Psychologie im Umgang mit Menschen (Crush, Respekt, Kennenlernen, Freunde). Supermarkt-/App-Themen ruhen. Profil, Themen, Stil: `kanaele/psychotricks/`.
+- **Stil:** eigene 2D-Engine `engine_kopf/` (Python + Skia, 0 Credits, etwa 40 s Rechenzeit pro Video). Erkennungszeichen: Kopf klappt auf, winziger Wächter zeigt den Mechanismus. Braucht `pip install skia-python numpy faster-whisper` und `apt install libegl1`.
+- **Fertig, nicht gepostet:** `skripte/pe001-follow-up` (Crush, 55 s), `skripte/pe002-warning-label` (Respekt, 54 s). Videos und Texte im Drive-Ordner „CrackedOpen“ unter „Content HQ - Short“.
+- **Stimme:** Quinn (`80914268-dfae-4f76-8306-36f2d55f58f8`, text2speech_v2, elevenlabs), ganzer Text in einem Stück mit Regie-Tags, etwa 3 Credits pro Video.
+- **Annahmen, die der Inhaber noch bestätigen muss:** Kanalname, Stimme, Stil, eine Fassung ohne Musik, Länge 50–57 s.
+- Prüfwerkzeuge: `qa_check.py` liest Länge und Look jetzt aus `kanal.json`, die Unternehmer-Perspektive gilt nur noch für `geschaeftsmodelle`. `skript_check.py` versteht englische Skripte.
+- Fallstrick: Lehnübersetzungen vor dem Vertonen prüfen. Studien mit umstrittenen Mitautoren (z. B. Gino) einzeln prüfen und in `skript.md` offenlegen.
+
 ## 🔬 Tiefenrecherche 15.12.2026 – Entscheidungen
 - Bericht: `reports/Kurzvideo Copywriting und Branche.md`, Notizen `research_notes/…`. Regelwerk übernommen in `COPYWRITING.md` §9–12.
 - **YouTube ab 01.02.2027 (offiziell bestätigt, blog.youtube):** Shorts-Werbegeld nur bei ≥ 10 Mio. qualifizierten Shorts-Aufrufen in 90 Tagen **pro Kanal**; Neuaufnahme ins Partnerprogramm 8.000 Std. oder 20 Mio. Shorts-Aufrufe. → Auf YouTube wenige gebündelte Kanäle statt viele kleine; Shorts-Werbegeld bis dahin mit 0 planen. Einnahmen eher über Marken-Deals, Affiliate, eigene Produkte.

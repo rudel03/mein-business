@@ -1,0 +1,76 @@
+{
+ "kanal": "psychotricks",
+ "lang": "en",
+ "titel": "I don't want to sound arrogant, but",
+ "scene": "pe002",
+ "out": "../../ausgabe/pe002-warning-label.mp4",
+ "highlight": [
+  "arrogant",
+  "late",
+  "waiting",
+  "crack",
+  "labels",
+  "label",
+  "blank",
+  "proof",
+  "warning",
+  "more",
+  "lazy",
+  "less",
+  "shield",
+  "sign",
+  "you",
+  "respect",
+  "delete",
+  "but",
+  "marathon",
+  "cried",
+  "needy",
+  "comment"
+ ],
+ "beats": [
+  {
+   "text": "\"I don't want to sound arrogant, but...\" Stop. That line makes you sound more arrogant.",
+   "shot": "party"
+  },
+  {
+   "text": "Too late. Now they're waiting for it.",
+   "shot": "late"
+  },
+  {
+   "text": "Let's crack one open. Up here sits a tiny clerk with a stack of labels. Yours was blank. Until you handed him one.",
+   "shot": "crack"
+  },
+  {
+   "text": "He reads the label first. Then he looks for proof.",
+   "shot": "proof"
+  },
+  {
+   "text": "Psychologists tested it. Same arrogant line, with the warning and without. With it? Even more arrogant.",
+   "shot": "lab"
+  },
+  {
+   "text": "Another team tried \"I don't mean to sound lazy.\" It didn't help. People just liked the speaker less.",
+   "shot": "lazy"
+  },
+  {
+   "text": "But you thought it was a shield, right? It's a sign. And it points at you.",
+   "shot": "sign"
+  },
+  {
+   "text": "So, you want respect when you meet someone new? Delete everything before the \"but.\"",
+   "shot": "delete"
+  },
+  {
+   "text": "\"I ran a marathon. I cried at mile twenty.\" Done. No label. Now ask about them.",
+   "shot": "marathon"
+  },
+  {
+   "text": "Now, I don't want to sound needy, but... follow me. See? Comment the one you always use.",
+   "shot": "needy"
+  }
+ ],
+ "voice": "audio/voice.mp3",
+ "max_pause": 0.3,
+ "tempo": 1.0
+}

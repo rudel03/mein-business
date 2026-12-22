@@ -23,7 +23,7 @@ def saetze(t):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", t) if s.strip()]
 
 
-def regeln(beats):
+def regeln(beats, kanal=None):
     out, rot, gelb = [], 0, 0
     alle = [s for b in beats for s in saetze(b)]
     text = " ".join(beats); worte = text.split(); dauer = len(worte) / WPM * 60
@@ -43,17 +43,17 @@ def regeln(beats):
     ampel(fragen <= 3, fragen <= 5, f"{fragen} Fragen im Skript (Rückfrage+Antwort max. 2–3)")
     zahlen = [s for s in alle if len(re.findall(r"\d[\d.,]*", s)) > 2]
     ampel(not zahlen, len(zahlen) <= 1, f"{len(zahlen)} Sätze mit mehr als 2 Zahlen")
-    du = sum(1 for w in worte if w.lower().strip(",.!?") in ("du", "dich", "dir", "dein", "deine", "deinen"))
+    du = sum(1 for w in worte if w.lower().strip(",.!?") in ("du", "dich", "dir", "dein", "deine", "deinen", "you", "your", "you're", "yours"))
     ampel(du >= 2, du >= 1, f"Du-Ansprache {du}× (Zuschauer reinziehen, Ziel ≥ 2)")
     # Re-Hooks: Beats, die mit Wendungs-/Steigerungswort anfangen oder Zahl/Frage enthalten
-    rehook = [i for i, b in enumerate(beats) if re.search(r"\b(und das krasseste|und jetzt|aber|plötzlich|doch|der trick|pro-tipp|stell dir vor)\b|\?|\d", b.lower())]
+    rehook = [i for i, b in enumerate(beats) if re.search(r"\b(but|now|until|und das krasseste|und jetzt|aber|plötzlich|doch|der trick|pro-tipp|stell dir vor)\b|\?|\d", b.lower())]
     luecke = max((b - a for a, b in zip([0] + rehook, rehook + [len(beats)])), default=0) * (dauer / max(1, len(beats)))
     ampel(luecke <= 12, True, f"Längste Strecke ohne Re-Hook ≈ {luecke:.0f} s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)")
     # Regeln 16.12.2026 (Inhaber): Zuschauer macht das Geschäft SELBST + Aufruf am Ende
     dritte = re.findall(r"\b(dieser typ|der typ|dieser kerl|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", text.lower())
     unt = sum(1 for b in beats if re.search(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|du verlangst|du startest)\b", b.lower()))
-    ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
-    cta = re.search(r"(kommentar|kommentier|schreib|folg|abonnier|like|teil das|schick das)", " ".join(beats[-2:]).lower())
+    if kanal in (None, "geschaeftsmodelle"): ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
+    cta = re.search(r"(comment|follow|kommentar|kommentier|schreib|folg|abonnier|like|teil das|schick das)", " ".join(beats[-2:]).lower())
     ampel(bool(cta), False, "Aufruf am Ende (Kommentar-Frage + Folgen) " + ("vorhanden" if cta else "FEHLT"))
     return out, rot, gelb, dauer
 
@@ -130,7 +130,7 @@ def main():
                 "die nächste Frage. Markiere leere Versprechen, vorweggenommene Antworten "
                 "und offene Fragen. Würdest du auch ohne die Pointe bis zur Rechnung bleiben? "
                 "Ergibt sich der absurde Schluss aus einem schon gezeigten Detail?")
-    out, rot, gelb, dauer = regeln(beats)
+    out, rot, gelb, dauer = regeln(beats, k)
     noten = []
     bericht = ["# Skript-Check", "", f"Datei: `{pfad}` · {len(beats)} Beats · ≈ {dauer:.0f} s", "", "## Regeln (COPYWRITING.md)"] + out
     if "--ohne-gemini" not in sys.argv:
