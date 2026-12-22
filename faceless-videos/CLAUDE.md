@@ -2,6 +2,15 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)
+Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst“, dazu: **keine Musik, mindestens 1 Minute, fragwürdiger Hook, Dopamin-Schleifen, zum Mitmachen animieren, krank absurdes Ende direkt vor der Antwort auf eine wichtige Frage.** Umsetzung = Folge **034** (`skripte/034-eiswuerfel-pinguine/`, wartet auf Freigabe).
+- Technik: eigener Baukasten `engine/knete.js` (Figuren `person`/`penguin`, Mimik, Requisiten), Seite `engine/knete.html` (Untertitel, Schilder oben), Renderer `engine/knete.mjs`, Szenen `engine/scenes/eis_knete.js`. Unabhängig von `index.html`.
+- Look: runde Knet-Figuren, große Glanzaugen, Schnitt alle 1–3 s, Untertitel Montserrat Black mit 1–3 Wörtern, gekippte Preis-Schilder oben.
+- Dialog mit mehreren Stimmen; vidIQ-Dialogmodus kostet nur 1 Credit je 100 Zeichen (einzelne Stimme: 28 je 1.000).
+- Das absurde Ende muss aus dem Geschäft folgen (Eis verkauft → Pinguine wollen es zurück).
+- `angry`: positiv = verzweifelt, negativ = böse. Hochformat ist schmal: Requisiten nahe der Kamera innerhalb ±0,5 m.
+- 033 „Schlussmacher“: nur Skript-Entwurf.
+
 ## Business Bruder · Neugier bis zur Pointe
 
 Für alle neuen Skripte gilt zusätzlich [COPYWRITING §18](COPYWRITING.md#18-business-bruder--neugier-bis-zur-pointe). Erst muss das Geschäft selbst tragen. Die absurd übertriebene Konsequenz folgt ganz am Schluss. [Zwei Arbeitsbeispiele](skripte/entwuerfe/README.md) zeigen die Umsetzung. Die verworfenen Kurzfassungen 029 und 030 sind keine Referenzen. Bei Änderungen erneut am aktuellen Skript prüfen. Fehlende Prüfungen oder Credits rechtfertigen keine Kürzung.
