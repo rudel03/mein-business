@@ -1,0 +1,51 @@
+{
+ "kanal": "warum-ist-das-so",
+ "lang": "de",
+ "status": "Skript-Entwurf, noch keine Stimme/Szenen",
+ "beats": [
+  {
+   "shot": "tanken",
+   "text": "Die Zapfpistole merkt, wann dein Tank voll ist. Ohne ein einziges Stück Elektronik."
+  },
+  {
+   "shot": "schnitt",
+   "text": "Kein Sensor. Kein Kabel. Schneiden wir sie auf. Da ist ein Rohr, eine Membran und ein winziges Loch."
+  },
+  {
+   "shot": "spitze",
+   "text": "Das Loch sitzt ganz vorne an der Spitze. Achte beim nächsten Tanken mal drauf. Denn dieses Loch atmet."
+  },
+  {
+   "shot": "sog",
+   "text": "Innen wird das Rohr kurz enger. Da schießt der Sprit schneller durch, und das erzeugt einen Sog."
+  },
+  {
+   "shot": "luft",
+   "text": "Der Sog zieht die ganze Zeit Luft durch das Loch. Solange Luft kommt, läuft der Sprit."
+  },
+  {
+   "shot": "pegel",
+   "text": "Aber dann steigt der Sprit bis zur Spitze. Und das Loch ist zu."
+  },
+  {
+   "shot": "membran",
+   "text": "Jetzt zerrt der Sog an der Membran. Die bewegt sich vielleicht einen Millimeter. Das reicht. Klack."
+  },
+  {
+   "shot": "schaum",
+   "text": "Deshalb klackt es manchmal viel zu früh. Da war nur Schaum am Loch. Dein Tank hat noch Platz."
+  },
+  {
+   "shot": "filter",
+   "text": "Ist er aber wirklich voll und du drückst weiter, kann Sprit in einen Filter laufen. Der ist nur für Dämpfe gebaut und kann kaputtgehen."
+  },
+  {
+   "shot": "klo",
+   "text": "Und wer denkt sich sowas aus? Ein Arbeiter aus New York, vor über 80 Jahren. Die Idee soll ihm bei einer Klospülung gekommen sein."
+  },
+  {
+   "shot": "aufruf",
+   "text": "Du tankst also mit einer Idee vom Klo. Was soll ich als Nächstes aufschneiden? Schreib's in die Kommentare."
+  }
+ ]
+}

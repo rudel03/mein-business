@@ -4,7 +4,7 @@ Jeder Kanal = ein Ordner mit `kanal.json` (Nische, Ton, Aufbau, Look, Stimme, Po
 Gemeinsame Technik für alle: `../engine/` (3D), `../pipeline/make_video.py` (Ton, Untertitel, Schnitt), `../pipeline/check_voice.py` (Akzent-Check).
 Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich `"kanal": "<id>"` in der video.json.
 
-## Kanäle (Stand 14.12.2026)
+## Kanäle (Stand 22.12.2026)
 | id | Arbeitstitel | Stimme | Stand |
 |---|---|---|---|
 | geschaeftsmodelle | Geschäftsmodelle, auf die keiner kommt | Orion 🔒 | aktiv, Stil freigegeben, Videos 009–014 |
@@ -17,6 +17,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |
+| warum-ist-das-so | Warum ist das so? (Erklärungen für alles) | Test: Max oder Julian | Profil + Marktcheck + 32 Themen (22.12.), Skript e001 Zapfpistole wartet auf Freigabe |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.

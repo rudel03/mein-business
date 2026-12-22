@@ -1,0 +1,53 @@
+{
+ "id": "warum-ist-das-so",
+ "name": "Warum ist das so? (Arbeitstitel, Name offen)",
+ "status": "Profil angelegt (22.12.2026) – erstes Skript e001 Zapfpistole fertig, Probevideo offen",
+ "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist, wie es ist. Dinge, die jeder täglich sieht und nie hinterfragt, werden aufgeschnitten und von innen gezeigt",
+ "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Körper/Gehirn; tier-fakten = Tiere. Hier: Alltag, Technik, Straße, Haus, Natur, Regeln",
+ "zielgruppe": "breit 12–50, DE; familienfreundlich",
+ "sprache": "de (Annahme, Inhaber entscheidet)",
+ "ton": "neugierig, klar, trocken-witzig, wie ein Kumpel, der dir kurz was zeigt; für Leute ohne Vorwissen; KEINE Kraftausdrücke, keine Belehrung, Fachbegriff nur als Belohnung nach dem Aha",
+ "aufbau": [
+  "Hook (≤ 12 Wörter): Alltagsding + echte Frage oder Widerspruch, Bild in Bewegung",
+  "Naheliegende Erklärung wegräumen (kein Sensor, keine Elektronik …)",
+  "Spur: ein Detail, das der Zuschauer selbst nachsehen kann",
+  "Aufschneiden: Querschnitt zeigt den Mechanismus, ein Schritt pro Satz, mit aber/deshalb verkettet",
+  "Alltagsvergleich (Strohhalm, La-Ola-Welle …)",
+  "Aha-Moment = Auflösung der Hook-Frage, frühestens nach der Hälfte",
+  "Nutzen: deshalb passiert dir X / das solltest du deshalb (nicht) tun",
+  "Bonus-Fakt als Pointe, stärker als die Mitte",
+  "Kurzer Aufruf: Was soll ich als Nächstes aufschneiden?"
+ ],
+ "laenge_s": [60, 72],
+ "look": {
+  "engine": "3D-Low-Poly (eigene Three.js-Engine)",
+  "farben": "heller, aufgeräumter Hintergrund; Objekt groß; genau 1 Signalfarbe für das, was sich bewegt (Sprit, Luft, Strom, Kraft)",
+  "markenzeichen": "In jedem Video wird das Ding sichtbar aufgeschnitten (Querschnitt), danach läuft der Mechanismus in Zeitlupe",
+  "kamera": "ruhige Fahrten nach vorn, Bewegung passiert im Bild; Außenansicht → Schnitt → Nahaufnahme → wieder außen",
+  "etiketten": true
+ },
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Max oder Julian, beide im Akzent-Check ok; Inhaber wählt)",
+  "voice_id": null,
+  "tempo": 1.12,
+  "tight": true
+ },
+ "quellen_pflicht": "Jede Aussage mit Quelle in skript.md, mindestens 2 unabhängige Quellen oder 1 Primärquelle (Norm, Behörde, Hersteller, Studie, Patent). Beliebte Internet-Erklärungen sind oft falsch: Mythos aktiv prüfen. Unsicheres mit 'soll' sprechen oder weglassen",
+ "recht": [
+  "Keine Logos/Marken im Bild",
+  "Keine Anleitungen, die gefährlich sind (Strom, Gas, Chemie) – erklären ja, nachmachen nein",
+  "Keine Heilversprechen, keine Rechtsberatung",
+  "Themenideen anderer Kanäle nur als Nachfrage-Signal; Skript, Bild und Recherche immer eigen"
+ ],
+ "plattformen": ["youtube_shorts", "instagram_reels", "tiktok"],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {"youtube": null, "instagram": null, "tiktok": null},
+ "posting_slots": ["18:00"],
+ "videos_pro_woche": 4,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "text_oben_unten": false,
+ "akzent_check": true
+}

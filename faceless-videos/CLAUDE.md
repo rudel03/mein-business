@@ -2,6 +2,13 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+## 🆕 Kanal „Warum ist das so?“ (22.12.2026, Inhaber: „Erklärungen für alles, wie etwas funktioniert, wieso etwas so ist wie es ist“)
+- Ordner `kanaele/warum-ist-das-so/` (`kanal.json`, `stil.md`, `themen.md`, `markt.md`, `lernen.md`). Video-Nummern: `e001`, `e002` …
+- Markenzeichen (Vorschlag): Alltagsding wird aufgeschnitten, Mechanismus läuft innen ab. 60–72 s, familienfreundlich.
+- Erstes Skript `skripte/e001-zapfpistole/` fertig, **nicht freigegeben**; Hook-Note 5,3 (Ziel 7), Klo-Pointe braucht eine zweite unabhängige Quelle. Noch keine Stimme, keine Szenen.
+- Offen (Inhaber): Kanalname, Sprache (Annahme Deutsch), Stimme (Max/Julian), Look/Referenzvideo.
+- `skript_check.py`: Regel „Du = Unternehmer“ gilt nur noch für `geschaeftsmodelle` und Dateien ohne `kanal`.
+
 ## Business Bruder · Neugier bis zur Pointe
 
 Für alle neuen Skripte gilt zusätzlich [COPYWRITING §18](COPYWRITING.md#18-business-bruder--neugier-bis-zur-pointe). Erst muss das Geschäft selbst tragen. Die absurd übertriebene Konsequenz folgt ganz am Schluss. [Zwei Arbeitsbeispiele](skripte/entwuerfe/README.md) zeigen die Umsetzung. Die verworfenen Kurzfassungen 029 und 030 sind keine Referenzen. Bei Änderungen erneut am aktuellen Skript prüfen. Fehlende Prüfungen oder Credits rechtfertigen keine Kürzung.
