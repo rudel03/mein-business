@@ -1,5 +1,9 @@
 # ✍️ Copywriting-Bibel für Kurzvideos (alle Kanäle)
 
+> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept.
+
+> **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
+
 Ziel: **In der ersten Sekunde abholen, bis zur letzten halten, am Ende nochmal schauen lassen.**
 Gilt für jeden Kanal. Kanal-eigener Ton steht in `kanaele/<id>/kanal.json`. Ablauf und Prüfung unten.
 **Tiefenrecherche (15.12.2026):** `reports/Kurzvideo Copywriting und Branche.md` (+ Notizen in `research_notes/`). Belegstärke in Abschnitt 9–11: (B) belegt, (P) Praxis/unbelegt, (A) eigene Ableitung.
@@ -231,7 +235,7 @@ Mit „Dopamin-Loop“ meinen wir hier eine Schreibtechnik. Der Zuschauer entdec
 **Themenwahl.** Streiche probeweise die Pointe. Würde jemand trotzdem wissen wollen, wer hier für was zahlt und weshalb sich das Geschäft lohnen kann? Wenn der Reiz schon mit der Nennung eines kuriosen Berufs verpufft, wähle ein anderes Geschäft.
 
 1. **Einstieg.** Verwende die Hook-Auswahl aus §6. Zeige das Geschäft im ersten Bild. Lass einen konkreten Widerspruch offen. Beispiel „Du vermietest Lagerboxen und kassierst 13-mal im verfickten Jahr.“ Der Kalender hat zwölf Monate. Wer zusieht, kann selbst eine Erklärung vermuten.
-2. **Erste Spur.** Liefere früh ein brauchbares Detail. Der Mieter sagt „nur vier Wochen“. Zeige vier Wochen auf dem Kalender. Kein Hinweis auf das absurde Ende, kein „Warte ab“.
+2. **Erste Spur.** Liefere früh ein brauchbares Detail. Der Mieter sagt „nur vier Wochen“. Zeige vier Wochen auf dem Kalender. Das erste Bild darf das Verrückte schon zeigen (PRODUKTIONSREGELN §1), der Text verrät aber nicht, warum es passiert und wie es ausgeht, kein „Warte ab“.
 3. **Auflösung.** Gib die vollständige Rechnung. 52 Wochen ergeben 13 Abrechnungen zu je vier Wochen. Das ist ein Abrechnungsrhythmus. Der Jahrespreis bei gleichem Wochenpreis bleibt gleich.
 4. **Neue Frage aus der Antwort.** Die volle Box bringt Geld. Die leere Box kostet weiter Miete. Wie viel Leerstand hältst du aus? Lass kurz mitrechnen, dann liefere Schwelle, Kosten und Risiko. Keine Folge abgehackter Fragen. Die meisten Fragen entstehen im Kopf des Zuschauers.
 5. **Pointe.** Alle Sachfragen sind beantwortet. Erst jetzt übertreibst du ein bekanntes Detail der Geschichte. Beispiel „Frist? Vier Wochen.“ Danach bleibt der gesprochene Aufruf aus §17.
