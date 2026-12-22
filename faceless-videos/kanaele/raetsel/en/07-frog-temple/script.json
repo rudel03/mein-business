@@ -1,4 +1,6 @@
-{"title":"Find the Hollow Frog – Frog Temple","lines":[
+{"title":"Find the Hollow Frog – Frog Temple",
+"fast":[[17.5, 18.5], [58.2, 60]],
+"lines":[
 ["hook", 0.15, "One of these eight golden frogs is hollow."],
 ["same", 3.3, "It looks exactly like the others. It's just a little lighter."],
 ["limit", 7.6, "You've got one old scale, and only two weighings to find it. Miss it, and the temple door stays shut."],

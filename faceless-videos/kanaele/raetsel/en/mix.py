@@ -1,4 +1,4 @@
-"""Tonspur: python3 -I mix.py <folge-ordner> → audio/voice.wav, audio/sfx.wav, audio/mix.wav (48 kHz, exakt 60 s, ohne Musik). Alle Geräusche selbst synthetisiert."""
+"""Tonspur: python3 -I mix.py <folge-ordner> → audio/voice.wav, audio/sfx.wav, audio/mix.wav (48 kHz, ohne Musik; Länge = 60 s minus Zeitraffer 'fast'). Alle Geräusche selbst synthetisiert."""
 import sys, json, os, subprocess, re, numpy as np, soundfile as sf, librosa
 from scipy.signal import butter, sosfilt
 SR = 48000; ep = sys.argv[1]; R = np.random.default_rng(3); T = lambda d: np.arange(int(d * SR)) / SR
@@ -26,10 +26,11 @@ def page(): t = T(.28); return fade(bp(R.normal(size=t.size), 1800, 6500) * np.s
 def click(): t = T(.05); return fade(bp(R.normal(size=t.size), 600, 3000) * np.exp(-t * 120), .001)
 G = {'06': [('whoosh', 1.25, .20), ('pop', 1.72, .28), ('whoosh', 3.75, .15), ('wind', 3.9, .11, 3.6), ('bong', 8.6, .16), ('click', 9.15, .5), ('glass', 9.3, .32), ('click', 10.0, .45), ('whoosh', 11.8, .15), ('whoosh', 15.05, .22), ('page', 16.0, .12), ('whoosh', 18.1, .22), ('whoosh', 23.0, .15), ('ding', 24.6, .08), ('ding', 26.1, .08), ('whoosh', 28.75, .15), ('whoosh', 42.05, .22), ('chime', 42.3, .13), ('whoosh', 45.2, .13), ('glass', 45.7, .26), ('thud', 46.65, .24), ('whoosh', 49.2, .13), ('glass', 49.7, .26), ('thud', 50.5, .2)] + [('crunch', 52.2 + i * .07, .2) for i in range(12)] + [('pop', 53.95, .16), ('pop', 55.75, .22), ('whoosh', 58.0, .16), ('ding', 58.9, .13)],
      '07': [('pop', .3 + i * .09, .12, 420 + i * 35) for i in range(8)] + [('whoosh', 2.2, .15), ('whoosh', 3.6, .12), ('whoosh', 7.2, .15), ('ding', 9.3, .08), ('ding', 9.9, .08), ('whoosh', 11.1, .15), ('thud', 13.0, .22), ('thud', 14.75, .28), ('thud', 15.5, .32, 70), ('creak', 15.55, .10), ('whoosh', 17.95, .12), ('thud', 18.7, .28), ('creak', 18.75, .08), ('whoosh', 22.2, .12), ('ding', 23.1, .09), ('ding', 23.6, .09), ('whoosh', 25.3, .15), ('pop', 28.4, .14), ('pop', 29.3, .14), ('pop', 29.9, .14), ('chime', 42.15, .13)] + [('thud', 42.92 + i * .16, .18, 110) for i in range(3)] + [('thud', 43.12 + i * .16, .16, 100) for i in range(3)] + [('creak', 44.3, .10), ('ding', 45.6, .09), ('creak', 48.0, .09), ('ding', 49.5, .09), ('whoosh', 50.7, .13), ('thud', 51.92, .18, 110), ('thud', 52.12, .18, 110), ('ding', 52.6, .1), ('pop', 53.05, .1), ('pop', 53.6, .1), ('click', 55.35, .5), ('chime', 55.6, .13), ('stone', 56.0, .30), ('whoosh', 57.9, .13), ('stone', 58.9, .14, .7), ('click', 58.9, .3)]}[os.path.basename(ep.rstrip('/'))[:2]]
-N = 60 * SR; v = np.zeros(N); fx = np.zeros(N)
-for n, t, _ in json.load(open(ep + '/script.json'))['lines']:
+J = json.load(open(ep + '/script.json')); sh = lambda t: t - sum(max(0, min(t, b) - a) / 2 for a, b in J['fast'])  # 'fast' = Stellen ohne Sprache in doppeltem Tempo
+N = round(sh(60) * SR); G = [(n, sh(t), *r) for n, t, *r in G]; v = np.zeros(N); fx = np.zeros(N)
+for n, t, _ in [(n, sh(t), x) for n, t, x in J['lines']]:
     a, sr = sf.read(f'{ep}/voice/{n}.wav'); a = librosa.resample(a, orig_sr=sr, target_sr=SR); a = a[:N - int(t * SR)]; i = int(t * SR); v[i:i + a.size] += a
-G += [('tick', 32 + i, .16 if i < 7 else .24, 1 if i % 2 else .84) for i in range(10)]
+G += [('tick', sh(32 + i), .16 if i < 7 else .24, 1 if i % 2 else .84) for i in range(10)]
 for name, t, g, *a in G:
     x = globals()[name](*a); x = x / np.abs(x).max() * g; i = int(t * SR); x = x[:N - i]; fx[i:i + x.size] += x
 def lufs(x):

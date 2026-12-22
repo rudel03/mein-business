@@ -13,7 +13,10 @@ Vom Inhaber am 22.12.2026 als dauerhafter Standard vorgegeben. Ersetzt Sticker-S
 - Kamera: Fahrten, Parallaxe, Orbits, Nah/Weit im Wechsel, Reißschwenks, weiche Beschleunigung. Start auf Detail oder überraschender Aktion. Beim Countdown fast ruhig, alle Hinweise zusammen sichtbar.
 - Schrift: creme/gelbe Tafeln mit dunkler Schrift, grün = richtig, rot = falsch, kurz und in Großbuchstaben, ohne Ton verständlich. Sichere Bereiche der Apps frei halten.
 
-## Ablauf: exakt 60,000 s
+## Länge: etwas unter einer Minute (etwa 58–59 s), eine Version pro Folge
+Inhaber 22.12.2026, nachmittags; ersetzt „exakt 60 s“ aus dem ersten Auftrag und aus `ENGLISH.md`. Gebaut wird auf einer 60-s-Zeitleiste, `fast` in `script.json` kürzt Stellen ohne Sprache auf doppeltes Tempo. Nie Denkzeit oder Hinweise kürzen.
+
+## Ablauf (60-s-Zeitleiste)
 0–3 Hook · 3–12 Situation · 12–27 Regeln/Hinweise · 27–32 Frage · **32–42 Countdown (10 s, Ticken)** · 42–55 Lösung Schritt für Schritt · 55–60 Überraschung + konkrete Frage + Loop. Kein Füllmaterial.
 
 ## Ton
@@ -30,7 +33,7 @@ Vom Inhaber am 22.12.2026 als dauerhafter Standard vorgegeben. Ersetzt Sticker-S
 - **Fallstricke:** Boden unter Innenräumen absenken, sonst ragt Schnee herein. Scherben am Rahmen unregelmäßig setzen, sonst sehen sie wie Zähne aus. Pegelspitzen per Lautstärke absenken, nicht verformen. „At ten“ wird undeutlich gesprochen → „At ten o'clock“. Flug und Ruhelage von Teilchen aus **einer** Formel berechnen. Keine Szene verrät die Lösung vor dem Countdown (Glasbruch deshalb im Dunkeln).
 
 ## Prüfung vor jeder Übergabe
-1.800 Bilder und 60,000 s in Bild und Ton · Kontaktbogen aus dem **fertigen** Video · Kamera ohne Sprünge und Durchdringungen · Texte korrekt und nicht abgeschnitten · Spracherkennung gegen das Skript · keine Musik · Lösung korrekt animiert. Danach Zeile in `HQ-UEBERGABE.md` und Abruf des Links testen. Posten nur nach Freigabe.
+Länge knapp unter 60 s, Bild und Ton gleich lang · Kontaktbogen aus dem **fertigen** Video · Kamera ohne Sprünge und Durchdringungen · Texte korrekt und nicht abgeschnitten · Spracherkennung gegen das Skript · keine Musik · Lösung korrekt animiert. Danach Zeile in `HQ-UEBERGABE.md` und Abruf des Links testen. Posten nur nach Freigabe.
 
 ## Folgen
 | Nr. | Titel | Welt | Kategorie | Lösung |

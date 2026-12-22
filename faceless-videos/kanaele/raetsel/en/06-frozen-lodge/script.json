@@ -1,4 +1,6 @@
-{"title":"One of Them Is Lying – Frozen Lodge","lines":[
+{"title":"One of Them Is Lying – Frozen Lodge",
+"fast":[[11, 12], [58.2, 60]],
+"lines":[
 ["hook", 0.15, "One of these three is lying, and the golden cup is gone."],
 ["set", 4.2, "A mountain lodge, late at night. The snowstorm stops at nine."],
 ["crash", 8.7, "At ten o'clock, a crash! And the cup is gone."],

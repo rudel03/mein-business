@@ -1,7 +1,7 @@
 {
  "id": "raetsel",
  "name": "One Minute Riddle (@OneMinuteRiddle), vom Inhaber gewählt 21.12.2026; Logo/Banner/Texte in profil/",
- "status": "Seit 22.12.2026 gilt PRODUKTION-3D.md (3D-Welten, Kokoro am_fenrir, exakt 60 s, ohne Musik). Folgen 01–05 aus Codex, ab 06 hier. RE01–RE03 (Sticker-Stil) sind als Vorlage überholt.",
+ "status": "Seit 22.12.2026 gilt PRODUKTION-3D.md (3D-Welten, Kokoro am_fenrir, etwas unter 60 s, eine Version, ohne Musik). Folgen 01–05 aus Codex, ab 06 hier. RE01–RE03 (Sticker-Stil) sind als Vorlage überholt.",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
  "zielgruppe": "breit 12–45, englischsprachig (USA/UK/weltweit); Kommentare + Wiederholungen + Teilen als Hauptsignal",
  "ton": "dry, playful, clear; erklärt jeden Schritt so, dass man ihn versteht (Inhaber 18.12.: „ausführlicher, man muss alles verstehen“); familientauglich, keine Kraftausdrücke",
@@ -15,8 +15,8 @@
   "55–60 Überraschung, konkrete Frage, Loop"
  ],
  "laenge_s": [
-  60,
-  60
+  57,
+  59
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
