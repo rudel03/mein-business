@@ -60,6 +60,8 @@ Hier melden die Kanalsitzungen exportierte Shorts an. Das HQ nutzt die Tabelle z
 | Business Bruder | 027 · Parkplatzvermietung | freigegeben | Sneaky Snitch | `5af768db-6d97-4801-9275-ebb01231381a` | [Text und Lizenz](kanaele/geschaeftsmodelle/hq-unterlagen.md#bb-027) · YouTube eingeplant |
 | Business Bruder | 028 · Eiswürfel-Lieferdienst | freigegeben | ohne | `3abde4c3-8a6e-4416-98a5-ae5235cf92e5` | [Text und Lizenz](kanaele/geschaeftsmodelle/hq-unterlagen.md#bb-028) |
 | Business Bruder | 028 · Eiswürfel-Lieferdienst | freigegeben | Fluffing a Duck | `3ce6c282-325c-4fac-b699-45f3437a23cc` | [Text und Lizenz](kanaele/geschaeftsmodelle/hq-unterlagen.md#bb-028) · YouTube eingeplant |
+| Business Bruder | 033 · Schlussmacher V2 – Dein Haus macht mit dir Schluss (52 s) | freigegeben | ohne | Drive · <code>033-Schlussmacher-NEU-52s-ohne-musik.mp4</code> · nur mit Kontozugriff | [Skript](https://github.com/rudel03/mein-business/blob/7c68f56ec5a8812b264d398d5ea20ab093a92ed3/faceless-videos/skripte/033-schlussmacher/skript.md) · [Freigabe](https://github.com/rudel03/mein-business/blob/7c68f56ec5a8812b264d398d5ea20ab093a92ed3/faceless-videos/CLAUDE.md) |
+| Business Bruder | 034 · Eiswürfel und Pinguine – 250 € für gefrorenes Wasser. Ist das Abzocke? (58 s) | fertig zur Sichtung | ohne | Drive · <code>034-Eiswuerfel-Pinguine-YOUTUBE-58s.mp4</code> · nur mit Kontozugriff | [Skript](https://github.com/rudel03/mein-business/blob/7c68f56ec5a8812b264d398d5ea20ab093a92ed3/faceless-videos/skripte/034-eiswuerfel-pinguine/skript.md) · [Kurzschnitt](https://github.com/rudel03/mein-business/blob/7c68f56ec5a8812b264d398d5ea20ab093a92ed3/faceless-videos/skripte/034-eiswuerfel-pinguine/kurz.py) |
 | Rätsel (EN) | 01 · Who Stole the Answer Key? – Golden Hour | fertig zur Sichtung | ohne | [MP4](https://raw.githubusercontent.com/rudel03/mein-business/63cc39da68a21bfa382a387168e17de925f3a161/faceless-videos/kanaele/raetsel/exports/01-Golden-Hour-no-music.mp4) | 38 s · Kurzfassung · Drei Verdächtige, nur eine wahre Aussage. |
 | Rätsel (EN) | 02 · Pirate Cove | fertig zur Sichtung | ohne | [MP4](https://raw.githubusercontent.com/rudel03/mein-business/63cc39da68a21bfa382a387168e17de925f3a161/faceless-videos/kanaele/raetsel/exports/02-Pirate-Cove-3D-no-music.mp4) | 33,73 s · Kurzfassung · Welche der drei Truhen enthält das Gold? |
 | Rätsel (EN) | 03 · Orbital Lift | fertig zur Sichtung | ohne | [MP4](https://raw.githubusercontent.com/rudel03/mein-business/63cc39da68a21bfa382a387168e17de925f3a161/faceless-videos/kanaele/raetsel/exports/03-Orbital-Lift-3D-no-music.mp4) | 38,10 s · Kurzfassung · Darf das Roboterpaar zusammen in den Aufzug? |
@@ -82,6 +84,8 @@ Die Folgen 016–024 und 026–028 sind auf YouTube bereits veröffentlicht oder
 
 **025 · Graffiti-Entfernung** liegt in der Herz-Fassung zur Sichtung vor. Die Stimme klingt zwischen den Sätzen unterschiedlich. Der Produktionsvermerk sieht keinen Postiz-Upload vor. Beide MP4s müssen direkt im HQ-Chat übergeben werden. Die Dateinamen dienen nur zur Zuordnung.
 
+**Abruf für 033 und 034** über den Google-Drive-Ordner `BusinessBruder` mit dem verbundenen Produktionskonto. Die Dateien sind privat. Ohne Kontozugriff bleibt die direkte Übergabe offen. Für 034 gilt die 58-Sekunden-Fassung auf allen Plattformen.
+
 ### Business Bruder · Archiv, für die Planung gesperrt
 
 | Kanal | Folge oder Titel | Status | Hintergrundmusik | Abrufbare MP4 oder Postiz-Medien-ID | Unterlagen |
@@ -100,3 +104,4 @@ Die Folgen 016–024 und 026–028 sind auf YouTube bereits veröffentlicht oder
 | Business Bruder | 029 · Hühnervermietung | abgelehnt | Quirky Dog | Zugriff ausstehend · <code>029-miethuhn.mp4</code> | [Beschreibung](kanaele/geschaeftsmodelle/hq-unterlagen.md#bb-029) |
 | Business Bruder | 030 · Ringfinder | abgelehnt | ohne | Zugriff ausstehend · <code>030-ringfinder-ohne-musik.mp4</code> | [Beschreibung](kanaele/geschaeftsmodelle/hq-unterlagen.md#bb-030) |
 | Business Bruder | 030 · Ringfinder | abgelehnt | Hidden Agenda | Zugriff ausstehend · <code>030-ringfinder.mp4</code> | [Beschreibung](kanaele/geschaeftsmodelle/hq-unterlagen.md#bb-030) |
+| Business Bruder | 034 · Eiswürfel und Pinguine – Langfassung (72 s) | fertig zur Sichtung | ohne | Drive · <code>034-Eiswuerfel-Pinguine-TIKTOK-72s.mp4</code> · nur mit Kontozugriff | [Skript](https://github.com/rudel03/mein-business/blob/7c68f56ec5a8812b264d398d5ea20ab093a92ed3/faceless-videos/skripte/034-eiswuerfel-pinguine/skript.md) · Archiv, über der Laufzeitgrenze. Nicht einplanen. |
