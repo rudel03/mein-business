@@ -53,16 +53,16 @@ export function build(E) {
   const put = (A, x, y, z, ry = 0) => { A.g.position.set(x, y, z); A.g.rotation.y = ry; };
   const IN = { sun: 0xffd9a0, si: 2.1, from: [4.5, 9, 8], to: [0, .5, -1], sky: 0xffe2c0, ground: 0x7a5a86, hi: 1.25, r: 8 }, OUT = { sun: 0xbccdff, si: 1.9, from: [-7, 11, -15], to: [0, 0, -6], sky: 0x9fb4ff, ground: 0x6a76b8, hi: 1.15, r: 10 };
   return t => {
-    const out = (t >= 4 && t < 8.4) || (t >= 24.4 && t < 43.7) || (t >= 48.1 && t < 55.3), dark = t >= 8.4 && t < 12 ? clamp(S(t, 9.15, 9.22) - S(t, 9.95, 10.15)) : 0; if (t >= 22.6 && t < 24.4) E.mix(IN, OUT, S(t, 22.8, 23.9)); else E.light(out ? OUT : IN); if (dark) { E.sun.intensity *= 1 - dark * .93; E.hemi.intensity *= 1 - dark * .8; }
+    const out = (t >= 4 && t < 6.1) || (t >= 24.4 && t < 43.7) || (t >= 48.1 && t < 55.3), dark = t >= 8.4 && t < 12 ? clamp(S(t, 9.15, 9.22) - S(t, 9.95, 10.15)) : 0; if (t >= 22.6 && t < 24.4) E.mix(IN, OUT, S(t, 22.8, 23.9)); else E.light(out ? OUT : IN); if (dark) { E.sun.intensity *= 1 - dark * .93; E.hemi.intensity *= 1 - dark * .8; }
     const fk = 1 + Math.sin(t * 13) * .08 + Math.sin(t * 23.7) * .06; fireL.intensity = 13 * fk; warm.intensity = (out ? 34 : 7) * (1 - dark); spill.intensity = out ? 3.5 : 0; face.intensity = t >= 28.9 && t < 43.7 ? 5 : 0; bulbs.forEach(b => b.material.opacity = .7 * (1 - dark)); fl.forEach((f, i) => { const h = .75 + .3 * Math.sin(t * (9 + i * 1.7) + i * 2); f.scale.set(1, h, 1); f.position.y = .15 + .37 * h; }); fh.material.opacity = .5 * fk;
     const demoIn = t >= 43.7 && t < 48.1, demoOut = t >= 48.1 && t < 51.9, whole = t >= 4 && t < 9.5 || demoIn && t < 45.7 || demoOut && t < 49.7; pane.visible = whole; shine.forEach(s => s.visible = whole); rim.visible = !whole;
     if (whole) burst(1, -1); else if (demoIn) burst(1, t - 45.7); else if (demoOut) burst(-1, t - 49.7); else burst(-1, 99);
     stone.visible = demoIn && t > 44.9 || demoOut && t > 49.0; if (demoIn) { const p = t - 45.7; stone.position.set(.1 + p * .1, p < .85 ? 2 + p * .3 - 1.6 * p * p : .2, p < 0 ? WZ + p * 9 : WZ + Math.min(p, .95) * 4.6); stone.rotation.set(t * 7, t * 5, 0); if (p > .95) stone.rotation.set(1, 1, 0); if (p >= .85) stone.position.y = .2; } else if (demoOut) { const p = t - 49.7; stone.position.set(.1, p < 0 ? 1.9 : p < .8 ? 1.9 + p * .4 - 3.6 * p * p * .94 : G + .14, p < 0 ? WZ - p * 8 : WZ - Math.min(p, .8) * 4.6); stone.rotation.set(Math.min(t, 50.5) * 7, 1, 0); }
     // Pokal
-    const has = t < 1.75 || t >= 4 && t < 9.5; cup.visible = has || t >= 55.3; cupH.visible = cup.visible; cup.position.set(0, .985, .5); cup.rotation.set(0, t * .5, 0); cup.scale.setScalar(t < 1.75 ? Math.max(.01, 1 - S(t, 1.5, 1.74)) : 1); if (t < 1.75) { cup.position.y += S(t, 1.35, 1.7) * .35; cup.rotation.y = t * .5 + S(t, 1.3, 1.75) * 9; }
+    const has = t < 1.8 || t >= 4 && t < 9.5; cup.visible = has || t >= 55.3; cupH.visible = cup.visible; cup.position.set(0, .985, .5); cup.rotation.set(0, t * .5, 0); cup.scale.setScalar(1);
     // Zeiger & Dampf
     steam.forEach((s, i) => { const p = (t * .5 + i / 3) % 1; s.position.set(Math.sin(t * 2 + i * 2) * .06, .35 + p * .75, 0); s.material.opacity = .22 * Math.sin(p * Math.PI); s.scale.setScalar(.25 + p * .3); });
-    const st = t >= 4 && t < 8.4 ? 1 - S(t, 6.0, 7.4) : 0; fg.visible = st > .01; if (fg.visible) fd.forEach(([x, y, z, v], i) => { const yy = ((y - t * 4.4 * v) % 12 + 12) % 12, xx = ((x + t * 3.4 * v + 8) % 16 + 16) % 16 - 8, k = i / N < st ? 1 : 0; M.makeScale(k, k, k).setPosition(xx, yy + G, z); fg.setMatrixAt(i, M); }); fg.instanceMatrix.needsUpdate = true;
+    const st = t >= 4 && t < 6.1 ? 1 - S(t, 4.7, 5.6) : 0; fg.visible = st > .01; if (fg.visible) fd.forEach(([x, y, z, v], i) => { const yy = ((y - t * 4.4 * v) % 12 + 12) % 12, xx = ((x + t * 3.4 * v + 8) % 16 + 16) % 16 - 8, k = i / N < st ? 1 : 0; M.makeScale(k, k, k).setPosition(xx, yy + G, z); fg.setMatrixAt(i, M); }); fg.instanceMatrix.needsUpdate = true;
     fps.forEach((g, i) => { const p = prog(t, 52.2 + i * .07, 52.4 + i * .07) * (1 - prog(t, 53.9 + i * .03, 54.1 + i * .03)); g.visible = p > .01; g.scale.setScalar(Math.max(.01, outBack(p))); });
     // Figuren
     book.visible = false; [B, O, F].forEach(a => a.g.visible = true);
@@ -75,9 +75,10 @@ export function build(E) {
     else if (t < 55.3) [B, O, F].forEach(a => a.g.visible = false);
     else { const p = S(t, 55.5, 56.3), sad = S(t, 56.6, 57.2); put(B, -1.42, 0, -1.5, .3); put(O, 0, 0, -1.9, .35); put(F, 1.42, 0, -1.5, -.16); pose(B, t, { ph: .1, turn: .7, lx: 1, brow: .35 }); pose(O, t, { ph: .5, turn: .7, lx: 1 }); pose(F, t, { ph: .8, turn: -.2 * p, lx: -1, ly: -.6 * sad, nod: .15 * sad, brow: -.5, lax: -1.35 * p, rax: -1.35 * p, laz: -.35 * p + .18, raz: -.35 * p + .18 }); const back = 1 - p; cup.position.set(1.42 - .11 * p + .1 * back, .62 + .02 * p, -1.5 + lerp(-.75, .68, p)); cup.visible = p > .25; cup.scale.setScalar(.85 * clamp(p * 1.5)); const j = S(t, 58.0, 58.9); if (j) { const a = cup.position; a.set(lerp(a.x, 0, j), lerp(a.y, .985, j) + Math.sin(j * Math.PI) * .7, lerp(a.z, .5, j)); cup.scale.setScalar(lerp(.85, 1, j)); cup.rotation.y = (t - 60) * .5; } }
     // Phil: bewacht den Pokal (sehr schlecht). Kniet er, versinken die Beine hinter Sockel bzw. Fensterwand.
-    Ph.g.visible = true; Ph.legs.visible = t < 28.9 || t >= 55.3; const kn = S(t, 2.15, 2.7), W1 = -3.42;
-    if (t < 4) { const pn = S(t, 1.72, 1.95); put(Ph, 0, -.62 * kn, lerp(-.28, -.2, kn), 0); mood(Ph, t, { panic: pn, ly: -.8 * (1 - pn), laz: .1, raz: .1, brow: .3 * (1 - pn) }); }
-    else if (t < 8.4) Ph.g.visible = false;
+    Ph.g.visible = true; Ph.legs.visible = t < 28.9 || t >= 55.3; const kn = S(t, 2.5, 3.05), W1 = -3.42;
+    if (t < 4) { const pn = S(t, 2.0, 2.2); put(Ph, 0, -.62 * kn, lerp(-.28, -.2, kn), 0); mood(Ph, t, { panic: pn, ly: -.8 * (1 - pn), laz: .1, raz: .1, brow: .3 * (1 - pn) }); }
+    else if (t < 6.1) Ph.g.visible = false;
+    else if (t < 8.4) { const dz = S(t, 7.5, 8.2), hi = S(t, 6.2, 6.45) * (1 - S(t, 7.2, 7.5)); put(Ph, 0, 0, -.28, 0); mood(Ph, t, { sleep: dz, rax: -2.45 * hi, raz: .16 - .5 * hi, brow: .3 * (1 - dz), ly: -.5 * dz }); }
     else if (t < 12) { const aw = S(t, 10.15, 10.35); put(Ph, 0, .12 * Math.sin(Math.PI * prog(t, 10.15, 10.5)), -.28, 0); mood(Ph, t, { sleep: 1 - aw, panic: S(t, 10.45, 10.8), ly: -1 }); }
     else if (t < 18.4) Ph.g.visible = false;
     else if (t < 23.6) { put(Ph, -.38, -.08, -3.25, .5); mood(Ph, t, { panic: S(t, 20.9, 21.3), sad: 0, lx: 1, ly: .3, nod: .12 * Math.sin(t * 7) * (1 - S(t, 20.7, 21)), brow: -.3 }); }
@@ -90,8 +91,9 @@ export function build(E) {
     cupH.position.copy(cup.position); cupH.position.y += .45; };
 }
 export const shots = [
-  { t0: 0, k: [[0, [.35, 1.75, 2.35], [0, 1.35, .3], 48], [1.2, [.12, 1.75, 2.75], [0, 1.35, .2], 48], [2.3, [0, 2.0, 6.2], [0, 1.5, -1.5], 50], [4, [0, 1.95, 5.8], [0, 1.5, -1.5], 50]] },
-  { t0: 4, k: [[4, [-3.4, 3.4, -19], [0, 2.9, -4], 50], [6.6, [.6, 2.4, -13.5], [0, 2.2, -4], 50], [8.4, [.2, 1.95, -8.6], [0, 1.75, 0], 48]] },
+  { t0: 0, k: [[0, [.35, 1.75, 2.35], [0, 1.35, .3], 48], [1.75, [.2, 1.7, 2.0], [0, 1.35, .3], 48], [2.2, [.18, 1.72, 2.2], [0, 1.35, .25], 48], [2.95, [0, 2.0, 6.2], [0, 1.5, -1.5], 50], [4, [0, 1.95, 5.8], [0, 1.5, -1.5], 50]] },
+  { t0: 4, k: [[4, [-3.4, 3.4, -19], [0, 2.9, -4], 50], [6.1, [.4, 2.3, -11.5], [0, 2.1, -4], 50]] },
+  { t0: 6.1, k: [[6.1, [.55, 1.75, 3.6], [0, 1.45, -.2], 48], [8.4, [.3, 1.75, 2.8], [0, 1.42, -.2], 48]] },
   { t0: 8.4, k: [[8.4, [-1.1, 1.75, 4.4], [0, 1.45, -1], 50], [9.6, [-.5, 1.8, 4.2], [0, 1.45, -1], 50], [12, [.5, 1.7, 2.9], [0, 1.5, -2.2], 50]] },
   { t0: 12, k: [[12, [.9, 1.85, 1.3], [2.6, 1.35, -1.3], 54], [15.1, [1.05, 1.8, .95], [2.55, 1.35, -1.25], 54], [15.55, [.6, 1.7, .9], [-1.9, 1.3, -2.2], 48], [18.1, [.15, 1.6, .45], [-1.95, 1.25, -2.3], 48], [18.6, [-.1, 1.75, 1.5], [.5, 1.6, -3], 50], [21.8, [.15, 1.8, .75], [.5, 1.62, -3.2], 50], [22.6, [.0, 1.9, -.4], [0, 1.45, -5], 50]] },
   { t0: 22.6, k: [[22.6, [0, 1.9, -.4], [0, 1.45, -5], 50], [23.8, [0, 1.95, -3.0], [0, .1, -6.0], 54], [25.2, [0, 2.5, -4.75], [0, -.3, -6.5], 54], [26.7, [.1, 3.0, -5.3], [0, -.3, -8.3], 54], [28.6, [0, 3.7, -6.2], [0, .2, -13], 54], [28.9, [0, 3.7, -6.2], [0, .2, -13], 54]] },
@@ -103,13 +105,16 @@ export const whips = [[15.1, 15.6], [18.15, 18.6], [42.12, 42.55]];
 export const countdown = { t0: 32, n: 10, y: 1400 };
 const hd = (a, b, x, o = {}) => ({ t0: a, t1: b, txt: x, y: 250, size: 92, ...o }), sub = (a, b, x, o = {}) => ({ t0: a, t1: b, txt: x, y: 366, size: 62, style: 'yellow', ...o });
 export const texts = [
-  hd(-1, 3.9, 'ONE OF THEM IS LYING', { size: 96 }), sub(1.9, 3.9, 'WHO TOOK THE GOLDEN CUP?'), { t0: .35, t1: 1.8, txt: 'PHIL', x: 830, y: 700, size: 64, style: 'yellow' }, { t0: 8.7, t1: 9.25, txt: 'ZZZ', x: 720, y: 560, size: 70, style: 'dark', rot: -.12 },
-  hd(4.2, 8.3, 'MOUNTAIN LODGE'), sub(6.7, 8.3, '9 PM: THE STORM STOPS'), hd(8.6, 11.9, '10 PM'), sub(10.3, 11.9, 'THE CUP IS GONE'),
-  hd(12.2, 15.1, 'BEAR'), sub(12.9, 15.1, '“I WAS IN THE KITCHEN.”', { y: 1330, size: 70 }), hd(15.7, 18.15, 'OWL'), sub(16.1, 18.15, '“I WAS READING.”', { y: 1330, size: 70 }), sub(17.05, 18.15, '“HOW TO STAY AWAKE”', { y: 1415, size: 56, style: 'cream' }), hd(18.7, 22.4, 'FOX'), sub(19.6, 22.4, '“A BURGLAR CLIMBED IN.”', { y: 1330, size: 70 }),
-  hd(22.9, 28.8, 'LOOK OUTSIDE'), sub(24.5, 26.0, 'GLASS ON THE SNOW'), sub(26.1, 28.8, 'NO FOOTPRINTS', { style: 'cream' }),
-  hd(29.2, 42.05, 'WHO IS LYING?'),
-  ...[['BEAR', '“KITCHEN”', 1.38], ['OWL', '“READING”', 0], ['FOX', '“BURGLAR”', -1.38]].flatMap(([n, s, x], i) => [{ t0: 29.6 + i * .2, t1: 42.05, txt: n, at: [-x, 3.2, WZ], size: 56, style: 'cream' }, { t0: 30 + i * .2, t1: 42.05, txt: s, at: [-x, 3.2, WZ], dy: 68, size: 50, style: 'yellow' }]),
-  { t0: 30.6, t1: 42.05, txt: 'GLASS OUTSIDE  /  NO FOOTPRINTS', x: 540, y: 1235, size: 54, style: 'cream' },
+  hd(-1, 1.66, 'DON’T BLINK', { size: 110 }), hd(2.2, 3.9, 'TOO LATE', { style: 'red', size: 110 }), sub(2.95, 3.9, 'WHO TOOK IT?'), { t0: .35, t1: 1.6, txt: 'PHIL', x: 830, y: 700, size: 64, style: 'yellow' }, { t0: 7.95, t1: 9.25, txt: 'ZZZ', x: 760, y: 560, size: 70, style: 'dark', rot: -.12 },
+  hd(4.2, 6.05, 'WORTH $1,000,000'), sub(4.8, 6.05, '9 PM: THE SNOW STOPS'), hd(6.2, 8.3, 'PHIL HAD ONE JOB'), sub(7.2, 8.3, 'WATCH THE CUP'), hd(8.45, 9.6, '10 PM'), hd(9.8, 11.95, '3 SUSPECTS'), sub(10.9, 11.95, '1 LIAR', { style: 'red' }),
+  hd(12.3, 15.0, 'BEAR'), sub(12.7, 15.0, '“I WAS BAKING A PIE.”', { y: 1330, size: 70 }), hd(15.4, 18.15, 'OWL'), sub(15.8, 18.15, '“I WAS READING.”', { y: 1330, size: 70 }), sub(16.4, 18.15, '“HOW TO STAY AWAKE”', { y: 1415, size: 56, style: 'cream' }), hd(18.6, 21.95, 'FOX'), sub(19.2, 21.95, '“A BURGLAR CLIMBED IN.”', { y: 1330, size: 70 }),
+  hd(22.2, 24.3, 'SOUNDS LEGIT…'), hd(24.5, 29.7, 'LOOK OUTSIDE'), sub(24.7, 25.9, 'GLASS ON THE SNOW'), sub(26.0, 27.45, 'NO FOOTPRINTS', { style: 'cream' }), sub(27.6, 29.7, 'SNOW STOPPED 9 PM  /  CRASH 10 PM', { size: 54 }),
+  hd(29.95, 42.05, 'WHO IS LYING?'),
+  ...[['BEAR', '“BAKING”', 1.38], ['OWL', '“READING”', 0], ['FOX', '“BURGLAR”', -1.38]].flatMap(([n, s, x], i) => [{ t0: 30.1 + i * .2, t1: 42.05, txt: n, at: [-x, 3.2, WZ], size: 56, style: 'cream' }, { t0: 30.5 + i * .2, t1: 42.05, txt: s, at: [-x, 3.2, WZ], dy: 68, size: 50, style: 'yellow' }]),
+  { t0: 31.2, t1: 42.05, txt: 'GLASS OUTSIDE  /  NO FOOTPRINTS', x: 540, y: 1235, size: 54, style: 'cream' },
   hd(42.25, 43.7, 'IT’S FOX!', { style: 'green', size: 110 }),
   hd(44, 48.05, 'BROKEN FROM OUTSIDE?'), sub(46.0, 48.05, 'MOST GLASS LANDS INSIDE'), hd(48.4, 51.9, 'BROKEN FROM INSIDE'), sub(50.0, 51.9, 'GLASS LANDS ON THE SNOW', { style: 'green' }),
-  hd(52.2, 55.25, 'NO FOOTPRINTS'), sub(53.0, 55.25, 'NOBODY CLIMBED IN', { style: 'red' }), hd(55.6, 59.9, 'NO BURGLAR. JUST FOX.'), sub(57.9, 59.9, 'WHICH CLUE GAVE IT AWAY?')];
+  hd(52.2, 55.25, 'NO FOOTPRINTS'), sub(53.0, 55.25, 'NOBODY CLIMBED IN', { style: 'red' }), hd(55.6, 59.9, 'DID FOX FOOL YOU?'), sub(57.3, 59.9, 'WHICH CLUE GAVE IT AWAY?')];
+
+// Blinzeln: Lider schließen sich, dahinter verschwindet der Pokal
+export function overlay(q, t, W, H) { const k = Math.min(1, Math.max(0, (t - 1.64) / .1)) * (1 - Math.min(1, Math.max(0, (t - 1.84) / .14))); if (k <= 0) return; q.fillStyle = '#1d0f26'; const b = W * .28 * (1 - k * .75); [-1, 1].forEach(s => { const y0 = s < 0 ? -9 : H + 9, y = H / 2 + s * (H * .5 + b) * (1 - k) - s * 4 * k; q.beginPath(); q.moveTo(-9, y0); q.lineTo(W + 9, y0); q.lineTo(W + 9, y); q.quadraticCurveTo(W / 2, y + s * b * (1 - k) * 2, -9, y); q.fill(); }); }

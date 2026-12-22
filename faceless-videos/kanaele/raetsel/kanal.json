@@ -1,7 +1,7 @@
 {
  "id": "raetsel",
  "name": "One Minute Riddle (@OneMinuteRiddle), vom Inhaber gewählt 21.12.2026; Logo/Banner/Texte in profil/",
- "status": "Seit 22.12.2026 gilt PRODUKTION-3D.md (3D-Welten, Phil in jeder Folge, Humor, Stimme Dylan, etwas unter 60 s, eine Version, ohne Musik). Folgen 01–05 aus Codex, ab 06 hier. RE01–RE03 (Sticker-Stil) sind als Vorlage überholt.",
+ "status": "Seit 22.12.2026 gilt PRODUKTION-3D.md (3D-Welten, Phil in jeder Folge, Humor, Stimme Kevin, etwas unter 60 s, eine Version, ohne Musik). Folgen 01–05 aus Codex, ab 06 hier. RE01–RE03 (Sticker-Stil) sind als Vorlage überholt.",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
  "zielgruppe": "breit 12–45, englischsprachig (USA/UK/weltweit); Kommentare + Wiederholungen + Teilen als Hauptsignal",
  "ton": "dry, playful, clear; erklärt jeden Schritt so, dass man ihn versteht (Inhaber 18.12.: „ausführlicher, man muss alles verstehen“); familientauglich, keine Kraftausdrücke",
@@ -36,10 +36,10 @@
  },
  "stimme": {
   "engine": "higgsfield text2speech_v2 (elevenlabs)",
-  "name": "Dylan",
-  "voice_id": "b847bc29-f184-583a-8ad9-d1f1e16d1a60",
+  "name": "Kevin",
+  "voice_id": "f1373f24-3b96-433f-9a68-e595810ef608",
   "tempo": 1.0,
-  "einstellung": "Inhaber 22.12.2026: jüngere Stimme (Dylan zur Bestätigung); trocken, kein Hall, kein Echo, keine Dopplung"
+  "einstellung": "Inhaber 22.12.2026: junge US-Stimme ohne Akzent (Kevin zur Bestätigung, Dylan abgelehnt); trocken, kein Hall, kein Echo, keine Dopplung"
  },
  "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
  "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",

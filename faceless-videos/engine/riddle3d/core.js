@@ -63,4 +63,4 @@ export async function boot(ep, W, H) {
     for (let i = 0; i < n; i++) { one(t + i / n / 36); q.globalAlpha = 1 / (i + 1); q.drawImage(R.domElement, 0, 0); } q.globalAlpha = 1; if (fast) one(t);
     const g = q.createRadialGradient(W / 2, H * .48, H * .3, W / 2, H * .5, H * .66); g.addColorStop(0, 'rgba(10,5,30,0)'); g.addColorStop(1, 'rgba(10,5,30,.34)'); q.fillStyle = g; q.fillRect(0, 0, W, H);
     const fd = ep.fade?.(t) || 0; if (fd) { q.fillStyle = `rgba(6,5,16,${fd})`; q.fillRect(0, 0, W, H); }
-    ep.texts.forEach(T => plate(q, T, t, cam, W, H)); count(q, t, ep.countdown, W, H); return out.toDataURL('image/jpeg', quality); }; }
+    ep.overlay?.(q, t, W, H); ep.texts.forEach(T => plate(q, T, t, cam, W, H)); count(q, t, ep.countdown, W, H); return out.toDataURL('image/jpeg', quality); }; }
