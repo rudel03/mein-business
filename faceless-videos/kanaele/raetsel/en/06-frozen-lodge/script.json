@@ -1,0 +1,15 @@
+{"title":"One of Them Is Lying – Frozen Lodge","lines":[
+["hook", 0.15, "One of these three is lying, and the golden cup is gone."],
+["set", 4.2, "A mountain lodge, late at night. The snowstorm stops at nine."],
+["crash", 8.7, "At ten o'clock, a crash! And the cup is gone."],
+["bear", 12.3, "Bear says, I was in the kitchen, baking a pie."],
+["owl", 15.7, "Owl says, I was reading by the fire."],
+["fox", 18.7, "Fox says, a burglar smashed the window and climbed in."],
+["out", 22.7, "Now look outside. Broken glass, all over the snow. But no footprints."],
+["storm", 27.2, "And the storm was already over."],
+["ask", 29.4, "So, who's the liar? Take ten seconds."],
+["ans", 42.2, "It's Fox."],
+["why1", 43.9, "Smash a window from outside, and most of the glass flies into the room."],
+["why2", 48.3, "But the glass is out here. So it was broken from inside."],
+["why3", 52.1, "And no footprints? Then nobody climbed in."],
+["cta", 55.5, "There was no burglar. Which clue gave Fox away?"]]}

@@ -1,22 +1,22 @@
 {
  "id": "raetsel",
  "name": "One Minute Riddle (@OneMinuteRiddle), vom Inhaber gewählt 21.12.2026; Logo/Banner/Texte in profil/",
- "status": "RE01–RE03 (Englisch, Sticker-Stil, Andre) am 18.12.2026 vom Inhaber freigegeben = Vorlage. Posten wartet auf Kanalname + Konten.",
+ "status": "Seit 22.12.2026 gilt PRODUKTION-3D.md (3D-Welten, Kokoro am_fenrir, exakt 60 s, ohne Musik). Folgen 01–05 aus Codex, ab 06 hier. RE01–RE03 (Sticker-Stil) sind als Vorlage überholt.",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
  "zielgruppe": "breit 12–45, englischsprachig (USA/UK/weltweit); Kommentare + Wiederholungen + Teilen als Hauptsignal",
  "ton": "dry, playful, clear; erklärt jeden Schritt so, dass man ihn versteht (Inhaber 18.12.: „ausführlicher, man muss alles verstehen“); familientauglich, keine Kraftausdrücke",
  "aufbau": [
-  "Hook ≤ 12 Wörter + Hook-Kacheln oben links (Anton, Schlüsselwort gelb)",
-  "Regeln Satz für Satz, jede Regel live aufs Wort ins Bild geschrieben",
-  "Zeitansage + Kommentar-Aufruf, Denkpause 5–6 s (Ring-Countdown + Frage-Pill + Ticken)",
-  "'Time's up' → häufigste falsche Antwort → live an der Tafel durchrechnen, warum sie falsch ist",
-  "Saubere Lösung Schritt für Schritt (Tafel/Blatt, Kreide/Stift schreibt mit)",
-  "Probe (beide Regeln prüfen) + Warum fällt man drauf rein",
-  "Kommentar-Frage + Folgen, letzte Einstellung fährt zum ersten Bild zurück (Loop)"
+  "0–3 Hook",
+  "3–12 Situation",
+  "12–27 Regeln und Hinweise animiert",
+  "27–32 Frage",
+  "32–42 Countdown 10 s mit Ticken",
+  "42–55 Lösung Schritt für Schritt",
+  "55–60 Überraschung, konkrete Frage, Loop"
  ],
  "laenge_s": [
-  61,
-  100
+  60,
+  60
  ],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
@@ -28,20 +28,17 @@
   "Licht/Schalter-, Waage-, Hut-Rätsel"
  ],
  "look": {
-  "engine": "Three.js + engine/sticker.js",
-  "stil": "Sticker-Strichmännchen (schwarze Linien, weiße Kontur), flache Illustrations-Räume, Kreidetafel/Papier wird live beschrieben, Kamera nie still (Push-ins), kinetische Handschrift-Notizen",
-  "szenen": "engine/scenes/re0x_*.js, gemeinsame Bausteine engine/scenes/_raetsel.js",
-  "etiketten": false,
+  "engine": "Three.js, engine/riddle3d/",
+  "stil": "3D-Low-Poly-Welt pro Rätsel, echte Kamerafahrten, warmes Licht, kühle Schatten; Details in PRODUKTION-3D.md",
+  "szenen": "engine/riddle3d/episodes/",
+  "etiketten": true,
   "untertitel": false
  },
  "stimme": {
-  "engine": "elevenlabs",
-  "name": "Andre",
-  "voice_id": "f1e8226e-2248-4d5f-b43c-0a79e9949dbf",
+  "engine": "kokoro",
+  "name": "am_fenrir",
   "tempo": 1.0,
-  "tight": 0.4,
-  "gap": 0.4,
-  "einstellung": "Inhaber 18.12.2026: Stimme 6 = Andre. Natürliches Tempo, Pausen gleichmäßig: nach jeder Zeile genau 0,4 s, Pausen innerhalb einer Zeile auf höchstens 0,4 s gekürzt (vorher: mal keine, mal lange Lücken)."
+  "einstellung": "Inhaber 22.12.2026: trocken, kein Hall, kein Echo, keine Dopplung"
  },
  "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
  "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",
@@ -62,8 +59,9 @@
  ],
  "videos_pro_woche": 4,
  "ki_label": true,
- "untertitel": "keine Wort-Untertitel (Referenz 01); Text erscheint als Handschrift/Tafel im Bild. Denkpause: Frage-Pill (y 760) + Countdown-Ring (y 1180)",
- "text_oben_unten": false,
+ "untertitel": "keine Wort-Untertitel; kurze Tafeln (Barlow Condensed ExtraBold), Countdown-Kreis im unteren Drittel",
+ "text_oben_unten": true,
  "akzent_check": true,
- "sprache": "en"
+ "sprache": "en",
+ "musik": "keine, auch keine Zweitfassung"
 }

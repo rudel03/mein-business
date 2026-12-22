@@ -1,0 +1,26 @@
+"""Prüft die Eindeutigkeit der Rätsel 06 und 07 durch vollständiges Durchprobieren."""
+from itertools import product, permutations
+# 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
+sol = set()
+for liar, broken_from, someone_entered in product(('Bear', 'Owl', 'Fox'), ('inside', 'outside'), (True, False)):
+    glass_side = 'outside' if broken_from == 'inside' else 'inside'      # Scherben fallen von der Schlagseite weg
+    footprints = someone_entered                                         # Sturm vorbei: wer kommt, hinterlässt Spuren
+    if glass_side != 'outside' or footprints: continue                   # sichtbare Spuren
+    fox_true = broken_from == 'outside' and someone_entered              # "A burglar smashed the window and climbed in"
+    if (liar == 'Fox') == (not fox_true): sol.add(liar)
+assert sol == {'Fox'}, sol
+# 07: 8 Frösche, einer leichter, 2 Wägungen. Welche erste Aufteilung k gegen k garantiert den Fund?
+def solvable(c, w):       # c Verdächtige (genau einer leichter), w Wägungen; genug echte Frösche egal, da k gegen k
+    if c <= 1: return True
+    if w == 0: return False
+    return any(solvable(k, w - 1) and solvable(c - 2 * k, w - 1) for k in range(1, c // 2 + 1))
+first = [k for k in range(1, 5) if solvable(k, 1) and solvable(8 - 2 * k, 1)]
+assert first == [3], first
+def find(fake):           # gezeigter Ablauf für jede mögliche Fälschung
+    w = lambda i: 9 if i == fake else 10
+    L, R = [1, 2, 3], [4, 5, 6]; a, b = sum(map(w, L)), sum(map(w, R))
+    g = L if a < b else R if b < a else [7, 8]
+    x, y = w(g[0]), w(g[1])
+    return g[0] if x < y else g[1] if y < x else g[2]
+assert all(find(f) == f for f in range(1, 9))
+print('06 Lügner:', sol, '| 07 erste Wägung:', first, '| Ablauf findet jede der 8 Fälschungen')

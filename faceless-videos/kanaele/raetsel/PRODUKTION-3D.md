@@ -1,0 +1,40 @@
+# One Minute Riddle – verbindlicher Produktionsstandard (seit 22.12.2026)
+
+Vom Inhaber am 22.12.2026 als dauerhafter Standard vorgegeben. Ersetzt Sticker-Stil und Stimme Andre (RE01–RE03). Grundlegende Merkmale nur auf ausdrückliche Anweisung ändern. Ergänzt `ENGLISH.md`.
+„Produziere zwei weitere“ heißt: zwei neue, unterschiedliche Rätsel selbst auswählen und **fertige MP4s** liefern, keine Konzepte.
+
+## Referenzen (`exports/01–05`, gemessen)
+- **01 Golden Hour** (38 s): Maßstab für Raumtiefe und Kamera. Detail groß → Totale → Schwenk von Figur zu Figur → ruhiges Blatt beim Countdown.
+- **04 Candy Shop, 05 Laser Vault** (je 60,000 s, 1.800 Bilder): Maßstab für Länge und Format. 02 Pirate Cove und 03 Orbital Lift sind Kurzfassungen.
+- Typografie dort: Barlow Condensed ExtraBold, Titel bei etwa 13 % der Höhe, gelbe Zweitzeile darunter, Countdown-Kreis bei etwa 75 %. Lautheit −17,3 LUFS, mono.
+
+## Bild
+- Stilisierte 3D-Low-Poly-Welt aus echter Geometrie, Vordergrund + Handlungsebene + Hintergrund, warmes Licht, kühle Schatten. Pro Rätsel eine **eigene passende Welt**. Jeder genannte Gegenstand ist zu sehen, jede Handlung wirklich animiert.
+- Kamera: Fahrten, Parallaxe, Orbits, Nah/Weit im Wechsel, Reißschwenks, weiche Beschleunigung. Start auf Detail oder überraschender Aktion. Beim Countdown fast ruhig, alle Hinweise zusammen sichtbar.
+- Schrift: creme/gelbe Tafeln mit dunkler Schrift, grün = richtig, rot = falsch, kurz und in Großbuchstaben, ohne Ton verständlich. Sichere Bereiche der Apps frei halten.
+
+## Ablauf: exakt 60,000 s
+0–3 Hook · 3–12 Situation · 12–27 Regeln/Hinweise · 27–32 Frage · **32–42 Countdown (10 s, Ticken)** · 42–55 Lösung Schritt für Schritt · 55–60 Überraschung + konkrete Frage + Loop. Kein Füllmaterial.
+
+## Ton
+- Kokoro **`am_fenrir`, Speed 1.0**, trocken und mittig: kein Hall, kein Echo, keine Dopplung. Nie Hintergrundmusik, auch keine Zweitfassung. Dezente, synchrone Geräusche.
+
+## Rätsel
+- Kategorien abwechseln (Detektiv, Logik, Waage, Lügner, Flucht, Bilderrätsel, räumlich …). Vor der Vertonung per Skript auf eine eindeutige Lösung prüfen (`en/check_logic.py`). Alles Nötige vor dem Countdown zeigen oder sagen. Keine unbelegten Quoten.
+
+## Technik (`engine/riddle3d/`)
+- `core.js` Kamera/Schrift/Countdown/Licht/Bauteile · `animals.js` Bär, Eule, Fuchs mit Mimik · `episodes/NN-*.js` eine Welt pro Folge als reine Funktion der Zeit · `render.mjs` Einzelbilder (`--stills 1,2 --small`) oder Bildbereich · `produce.sh <folge> <arbeitsordner>` fertige MP4.
+- Pro Folge `en/NN-*/script.json` ([Name, Startzeit, Satz]) → `en/voice.py` → `en/mix.py` → `audio/voice.flac` + `audio/sfx.flac`. WAVs entstehen neu und bleiben außerhalb von Git.
+- Kokoro in neuer Sitzung: `pip install kokoro-onnx`; `kokoro-v1.0.onnx` + `voices-v1.0.bin` aus dem GitHub-Release `thewh1teagle/kokoro-onnx`, Tag `model-files-v1.0` (große Datei in Teilen laden, ein einzelner Abruf brach ab). Danach Python immer mit `-I`.
+- Die ursprüngliche Codex-Engine lag nur in dessen Arbeitsbereich und fehlt hier; diese Engine ist eine eigene Umsetzung.
+- **Fallstricke:** Boden unter Innenräumen absenken, sonst ragt Schnee herein. Scherben am Rahmen unregelmäßig setzen, sonst sehen sie wie Zähne aus. Pegelspitzen per Lautstärke absenken, nicht verformen. „At ten“ wird undeutlich gesprochen → „At ten o'clock“. Flug und Ruhelage von Teilchen aus **einer** Formel berechnen. Keine Szene verrät die Lösung vor dem Countdown (Glasbruch deshalb im Dunkeln).
+
+## Prüfung vor jeder Übergabe
+1.800 Bilder und 60,000 s in Bild und Ton · Kontaktbogen aus dem **fertigen** Video · Kamera ohne Sprünge und Durchdringungen · Texte korrekt und nicht abgeschnitten · Spracherkennung gegen das Skript · keine Musik · Lösung korrekt animiert. Danach Zeile in `HQ-UEBERGABE.md` und Abruf des Links testen. Posten nur nach Freigabe.
+
+## Folgen
+| Nr. | Titel | Welt | Kategorie | Lösung |
+|---|---|---|---|---|
+| 01–05 | siehe `exports/` | Schule, Pirateninsel, Raumstation, Süßigkeitenladen, Tresor | – | – |
+| 06 | One of Them Is Lying – Frozen Lodge | verschneite Berghütte | Detektiv | Fuchs: Glas liegt draußen, keine Fußspuren |
+| 07 | Find the Hollow Frog – Frog Temple | Dschungeltempel | Waage/Logik | zuerst 3 gegen 3 |

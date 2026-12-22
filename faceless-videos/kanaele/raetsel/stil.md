@@ -1,4 +1,7 @@
-# ⭐ AKTUELLER STIL seit 18.12.2026 (Inhaber: Referenz 01 umsetzen, Englisch, Stimme 6 Andre)
+# ⛔ ÜBERHOLT seit 22.12.2026 → es gilt [PRODUKTION-3D.md](PRODUKTION-3D.md)
+Der Sticker-Stil unten bleibt nur als Archiv.
+
+# Sticker-Stil, Stand 18.12.2026 (Inhaber: Referenz 01 umsetzen, Englisch, Stimme 6 Andre)
 Referenz: `referenzen/01/` (Zusammenfassung + Gemini-Analyse). Was wir übernehmen (Rhythmus + Bildsprache, keine Inhalte):
 - **Sticker-Strichmännchen:** schwarze Linien mit dicker weißer Kontur, flach, wie Gliederpuppen animiert (`engine/sticker.js`: `stickman`, `POSES`, `animate`, Gesichter, Blinzeln, Atmen), in einfachen illustrierten 3D-Räumen (flache Farben + Tusche-Kanten `S.ink`).
 - **Kamera nie still:** jede Einstellung ein Push-in/Schwenk, Schnitt spätestens alle ≈ 2–4 s.
