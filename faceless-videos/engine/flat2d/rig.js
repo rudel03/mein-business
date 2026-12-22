@@ -185,8 +185,10 @@ const zeig = (q, x, y, size, col, k) => at(x, y + (1 - eo(k)) * 26, lerp(1.12, 1
 function words(z, b, voll) {
   if (voll) {                                    // eigene Textdatei des Inhabers: ganze Zeile, Wort für Wort
     const w = voll.toUpperCase().split(/\s+/).filter(Boolean); let size = 128, rows; const br = q => { c.font = `400 ${size}px Anton`; return c.measureText(q).width; };
-    for (;; size -= 6) { rows = [[]]; for (const q of w) { const r = rows[rows.length - 1]; if (r.length && br([...r, q].join(' ')) > 940) rows.push([q]); else r.push(q); } if (rows.length <= 2 || size < 70) break; }
-    let n = 0; rows.forEach((r, j) => { let x = (W - br(r.join(' '))) / 2; for (const q of r) { const ww = br(q), k = seg(b, .1 + n / w.length * 3.5, .3 + n / w.length * 3.5); if (k > 0) zeig(q, x + ww / 2, 390 + (j - (rows.length - 1) / 2) * size * 1.18, size, k < 1 || n === w.length - 1 ? P.yel : P.wht, k); x += ww + br(' '); n++; c.font = `400 ${size}px Anton`; } });
+    for (;; size -= 6) { rows = [[]]; for (const q of w) { const r = rows[rows.length - 1]; if (r.length && br([...r, q].join(' ')) > 940) rows.push([q]); else r.push(q); } if (rows.length <= 3 || size < 70) break; }
+    // Wortdauer nach Wortlänge geschätzt; das gerade gerappte Wort ist gold
+    const ge = w.map(q => 1.6 + q.replace(/[^A-Z]/g, '').length), sum = ge.reduce((p, q) => p + q, 0); let acc = 0; const ab = ge.map(q => { const r = .08 + acc / sum * 3.55; acc += q; return r; });
+    let n = 0; rows.forEach((r, j) => { c.font = `400 ${size}px Anton`; let x = (W - br(r.join(' '))) / 2; for (const q of r) { const ww = br(q), k = seg(b, ab[n], ab[n] + .18); if (k > 0) zeig(q, x + ww / 2, 390 + (j - (rows.length - 1) / 2) * size * 1.18, size, b < (ab[n + 1] ?? 9) ? P.yel : P.wht, k); x += ww + br(' '); n++; } });
   } else for (const L of z.text) { if (b < L.b || b >= (L.bis ?? 9)) continue;
     let size = 172; const big = () => { c.font = `400 ${size}px Anton`; return L.w.map(q => c.measureText(q[0]).width); }; let ws = big(); const sum = () => ws.reduce((a, q) => a + q, 0) + 42 * (ws.length - 1); while (sum() > 930) { size -= 5; ws = big(); }
     let x = (W - sum()) / 2; L.w.forEach(([q, col, wb], i) => { const k = seg(b, wb, wb + .28); if (k > 0) zeig(q, x + ws[i] / 2, 385, size, col, k); x += ws[i] + 42; }); }

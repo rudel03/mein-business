@@ -10,7 +10,7 @@ Quellenlage: **Genius sperrt automatische Abrufe (403)**, nicht umgangen. Genutz
 | 4 | Drip, Met Gala | Drip = Style; Gala = höchstes Mode-Prestige | hoch | jeder Schlag ein neuer Look |
 | 5 | Treffsicherheit | wörtlich Waffe, übertragen Präzision → nur die übertragene Seite zeigen | mittel | drei Ziele, drei Treffer |
 | 6 | Millionen weg, zurück | Verlust verkraftet, derselbe geblieben | mittel | reitet die Kurve runter und hoch |
-| 7 | Einer sagt seinen Namen | macht Aufmerksamkeit zu Geld | **niedrig**, Wortlaut unklar | Gerede wird zu Münzen |
+| 7 | Einer sagt seinen Namen | das Gerede stört ihn nicht, er entspannt sich lieber | mittel (Wortlaut vom Inhaber, Deutung eigene) | Sprechblasen lösen sich in seinem Dunst auf |
 | 8 | Kein Crash, Spur | Fokus, kein Beef | hoch | BEEF/HATE/DRAMA krachen |
 | 9 | Nicht vergleichen | unvergleichlich, echt | mittel (1 Analyse) | Kopien am Band, er = ORIGINAL |
 | 10 | Kein Gimmick/Clown | macht sich nicht für Aufmerksamkeit lächerlich | hoch | Clown im Handy, Nase weggeschlagen |

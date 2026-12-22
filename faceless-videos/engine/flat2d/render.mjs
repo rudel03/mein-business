@@ -3,10 +3,10 @@
 import { createRequire } from 'module'; import { spawn, spawnSync } from 'child_process'; import { writeFileSync, mkdirSync, rmSync, existsSync, readFileSync } from 'fs'; import { fileURLToPath } from 'url'; import path from 'path';
 const require = createRequire(import.meta.url); let pw; try { pw = require('playwright'); } catch { pw = require(spawnSync('npm', ['root', '-g']).stdout.toString().trim() + '/playwright'); }
 const [song, out, mode, list] = process.argv.slice(2), FPS = 30, here = path.dirname(fileURLToPath(import.meta.url));
-// Songtext liefert der Inhaber selbst: songs/<song>.text.txt, 1 Zeile pro Szene (nicht im Repo)
-const tf = `${here}/songs/${song}.text.txt`, TEXT = existsSync(tf) ? readFileSync(tf, 'utf8').split(/\r?\n/).map(q => q.trim()) : [];
+// Szenen ohne gelieferte Textzeile am Ende entfallen. Songtext liefert der Inhaber selbst: songs/<song>.text.txt, 1 Zeile pro Szene (nicht im Repo)
+const tf = `${here}/songs/${song}.text.txt`, TEXT = existsSync(tf) ? readFileSync(tf, 'utf8').split(/\r?\n/).map(q => q.trim()).filter(Boolean) : [];
 const br = await pw.chromium.launch({ args: ['--allow-file-access-from-files'] });
-const open = async () => { const p = await br.newPage(); p.on('pageerror', e => { console.error('SEITE:', e.message); process.exitCode = 1; }); await p.goto('file://' + here + '/index.html?song=' + song); p.dauer = await p.evaluate('ready'); if (process.env.OHNE_TEXT) await p.evaluate('window.OHNE = 1'); if (TEXT.length) await p.evaluate(x => { window.TEXT = x; }, TEXT); return p; };
+const open = async () => { const p = await br.newPage(); p.on('pageerror', e => { console.error('SEITE:', e.message); process.exitCode = 1; }); await p.goto('file://' + here + '/index.html?song=' + song); p.dauer = await p.evaluate('ready'); if (process.env.OHNE_TEXT) await p.evaluate('window.OHNE = 1'); if (TEXT.length) p.dauer = await p.evaluate(x => { window.TEXT = x; SONG.szenen.length = Math.min(SONG.szenen.length, x.length); return SONG.szenen.length * 4 * 60 / SONG.bpm; }, TEXT); return p; };
 if (mode === '--stills') { mkdirSync(out, { recursive: true }); const p = await open(); let i = 0; for (const t of list.split(',')) writeFileSync(`${out}/s${String(i++).padStart(3, '0')}.jpg`, Buffer.from(await p.evaluate(`shot(${t})`), 'base64')); }
 else {
   const K = 3, ps = await Promise.all(Array.from({ length: K }, open)), N = Math.round(ps[0].dauer * FPS), teile = [];
