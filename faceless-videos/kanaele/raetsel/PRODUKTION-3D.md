@@ -13,6 +13,13 @@ Vom Inhaber am 22.12.2026 als dauerhafter Standard vorgegeben. Ersetzt Sticker-S
 - Kamera: Fahrten, Parallaxe, Orbits, Nah/Weit im Wechsel, Reißschwenks, weiche Beschleunigung. Start auf Detail oder überraschender Aktion. Beim Countdown fast ruhig, alle Hinweise zusammen sichtbar.
 - Schrift: creme/gelbe Tafeln mit dunkler Schrift, grün = richtig, rot = falsch, kurz und in Großbuchstaben, ohne Ton verständlich. Sichere Bereiche der Apps frei halten.
 
+## Humor und Phil (Inhaber 22.12.2026, verbindlich)
+- **Phil ist in JEDER Folge dabei** (`engine/riddle3d/phil.js`): erwachsener Pechvogel, gelber Pulli mit Glühbirne, runde Brille, zerzaustes Haar. Das Rätsel ist immer sein Problem und er verzweifelt daran: Hände am Kopf, Schweiß, Tränen. Namenstafel „PHIL“ im Hook. Nie anders aussehen lassen.
+- **Der Erzähler bleibt trocken, die Figuren machen den Witz.** Drei Gags pro Folge genügen: ein kurzer Nachsatz im Text („baking a pie. And eating it.“), ein Bildgag, ein Gag am Schluss.
+- **Der Countdown ist Phils Bühne:** rechnen, zusammenbrechen, wieder auftauchen. Hinweise bleiben dabei frei sichtbar.
+- Kein Gag verrät die Lösung, deutet auf die richtige Antwort oder verändert die Fakten des Rätsels (Phil hinterlässt z. B. keine Fußspuren). Niemand wird verletzt, keine Witze über Gruppen.
+- Schluss: Phil hat nichts gelernt; der Loop führt zurück in seine Verzweiflung.
+
 ## Länge: etwas unter einer Minute (etwa 58–59 s), eine Version pro Folge
 Inhaber 22.12.2026, nachmittags; ersetzt „exakt 60 s“ aus dem ersten Auftrag und aus `ENGLISH.md`. Gebaut wird auf einer 60-s-Zeitleiste, `fast` in `script.json` kürzt Stellen ohne Sprache auf doppeltes Tempo. Nie Denkzeit oder Hinweise kürzen.
 
@@ -20,17 +27,19 @@ Inhaber 22.12.2026, nachmittags; ersetzt „exakt 60 s“ aus dem ersten Auftrag
 0–3 Hook · 3–12 Situation · 12–27 Regeln/Hinweise · 27–32 Frage · **32–42 Countdown (10 s, Ticken)** · 42–55 Lösung Schritt für Schritt · 55–60 Überraschung + konkrete Frage + Loop. Kein Füllmaterial.
 
 ## Ton
-- Kokoro **`am_fenrir`, Speed 1.0**, trocken und mittig: kein Hall, kein Echo, keine Dopplung. Nie Hintergrundmusik, auch keine Zweitfassung. Dezente, synchrone Geräusche.
+- Stimme **Dylan** (jünger, lebendig; Inhaber 22.12. „jüngere Stimme“, Auswahl per Messung, seine Bestätigung steht aus): Higgsfield `text2speech_v2`, `variant: elevenlabs`, voice_id `b847bc29-f184-583a-8ad9-d1f1e16d1a60`, eine MP3 pro Zeile, etwa 0,3 Credits je Zeile, höchstens 6 Aufträge gleichzeitig. Vorher Kokoro `am_fenrir`. Trocken und mittig: kein Hall, kein Echo, keine Dopplung. Nie Hintergrundmusik, auch keine Zweitfassung. Dezente, synchrone Geräusche.
 
 ## Rätsel
 - Kategorien abwechseln (Detektiv, Logik, Waage, Lügner, Flucht, Bilderrätsel, räumlich …). Vor der Vertonung per Skript auf eine eindeutige Lösung prüfen (`en/check_logic.py`). Alles Nötige vor dem Countdown zeigen oder sagen. Keine unbelegten Quoten.
 
 ## Technik (`engine/riddle3d/`)
-- `core.js` Kamera/Schrift/Countdown/Licht/Bauteile · `animals.js` Bär, Eule, Fuchs mit Mimik · `episodes/NN-*.js` eine Welt pro Folge als reine Funktion der Zeit · `render.mjs` Einzelbilder (`--stills 1,2 --small`) oder Bildbereich · `produce.sh <folge> <arbeitsordner>` fertige MP4.
+- `core.js` Kamera/Schrift/Countdown/Licht/Bauteile · `animals.js` Bär, Eule, Fuchs mit Mimik · `phil.js` Phil mit `mood()` (panic, sad, joy, sleep) und `run()` · `episodes/NN-*.js` eine Welt pro Folge als reine Funktion der Zeit · `render.mjs` Einzelbilder (`--stills 1,2 --small`) oder Bildbereich · `produce.sh <folge> <arbeitsordner>` fertige MP4.
 - Pro Folge `en/NN-*/script.json` ([Name, Startzeit, Satz]) → `en/voice.py` → `en/mix.py` → `audio/voice.flac` + `audio/sfx.flac`. WAVs entstehen neu und bleiben außerhalb von Git.
-- Kokoro in neuer Sitzung: `pip install kokoro-onnx`; `kokoro-v1.0.onnx` + `voices-v1.0.bin` aus dem GitHub-Release `thewh1teagle/kokoro-onnx`, Tag `model-files-v1.0` (große Datei in Teilen laden, ein einzelner Abruf brach ab). Danach Python immer mit `-I`.
+- `voice.py <episode> <mp3-ordner> .26` kürzt nur Stille und meldet Überlappungen; Dylan spricht etwas langsamer als Kokoro, Sätze knapp halten.
+- Kokoro (Reserve) in neuer Sitzung: `pip install kokoro-onnx`; `kokoro-v1.0.onnx` + `voices-v1.0.bin` aus dem GitHub-Release `thewh1teagle/kokoro-onnx`, Tag `model-files-v1.0` (große Datei in Teilen laden, ein einzelner Abruf brach ab). Danach Python immer mit `-I`.
 - Die ursprüngliche Codex-Engine lag nur in dessen Arbeitsbereich und fehlt hier; diese Engine ist eine eigene Umsetzung.
 - **Fallstricke:** Boden unter Innenräumen absenken, sonst ragt Schnee herein. Scherben am Rahmen unregelmäßig setzen, sonst sehen sie wie Zähne aus. Pegelspitzen per Lautstärke absenken, nicht verformen. „At ten“ wird undeutlich gesprochen → „At ten o'clock“. Flug und Ruhelage von Teilchen aus **einer** Formel berechnen. Keine Szene verrät die Lösung vor dem Countdown (Glasbruch deshalb im Dunkeln).
+- Beim Abtauchen hinter einer Wand `Phil.legs` ausblenden und ihn ganz unten unsichtbar schalten, sonst schaut er unter der Hütte heraus. `fast` nach jeder neuen Vertonung auf Sprechpausen legen.
 
 ## Prüfung vor jeder Übergabe
 Länge knapp unter 60 s, Bild und Ton gleich lang · Kontaktbogen aus dem **fertigen** Video · Kamera ohne Sprünge und Durchdringungen · Texte korrekt und nicht abgeschnitten · Spracherkennung gegen das Skript · keine Musik · Lösung korrekt animiert. Danach Zeile in `HQ-UEBERGABE.md` und Abruf des Links testen. Posten nur nach Freigabe.

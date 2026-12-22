@@ -1,5 +1,5 @@
 import { THREE, group, box, rbox, cyl, ball, rock, mesh, mat, glow, gold, halo, decal, skyDome, rng, S, prog, lerp, clamp, outBack } from '../core.js';
-import { bear, owl, fox, pose } from '../animals.js';
+import { bear, owl, fox, pose } from '../animals.js'; import { phil, mood } from '../phil.js';
 const WZ = -4, G = -.28; // Fensterwand, Schneehöhe draußen
 export function build(E) {
   const { scene } = E, r = rng(6); scene.fog = new THREE.Fog(0x2b3f7a, 26, 120); scene.add(skyDome([[0, '#0b1440'], [.35, '#1d2f73'], [.5, '#5a6bb8'], [.56, '#8fa3dd'], [1, '#3a4a86']]));
@@ -49,7 +49,7 @@ export function build(E) {
   // Spuren (nur gedacht), Schneeball, Schneefall
   const fpM = new THREE.MeshBasicMaterial({ color: 0xff5a52, transparent: true, opacity: .85 }), fps = []; for (let i = 0; i < 12; i++) { const g = group((i % 2 ? .2 : -.2) + .35, G + .03, -11.6 + i * .56, scene); mesh(new THREE.CylinderGeometry(.13, .13, .02, 12), fpM, 0, 0, .08, g, { cast: false, s: [1, 1, 1.35] }); mesh(new THREE.CylinderGeometry(.095, .095, .02, 12), fpM, 0, 0, -.18, g, { cast: false }); fps.push(g); }
   const stone = rock(.24, 0x8d90ab, 0, 0, 0, scene, 4), N = 700, fg = new THREE.InstancedMesh(new THREE.OctahedronGeometry(.045), new THREE.MeshBasicMaterial({ color: 0xffffff }), N), fd = [...Array(N)].map(() => [(r() - .5) * 16, r() * 12, -4.9 - r() * 14, .7 + r() * .8]), M = new THREE.Matrix4(); fg.frustumCulled = false; scene.add(fg);
-  const B = bear(), O = owl(), F = fox(); [B, O, F].forEach(a => scene.add(a.g)); const book = group(0, 0, 0, scene); [-1, 1].forEach(s => { rbox(.34, .03, .44, .01, 0xe8604c, s * .17, 0, 0, book, { r: [0, 0, s * .25] }); rbox(.3, .04, .4, .01, 0xfff6e0, s * .16, .03, 0, book, { r: [0, 0, s * .25] }); });
+  const B = bear(), O = owl(), F = fox(); const Ph = phil(); [B, O, F, Ph].forEach(a => scene.add(a.g)); const book = group(0, 0, 0, scene); [-1, 1].forEach(s => { rbox(.34, .03, .44, .01, 0xe8604c, s * .17, 0, 0, book, { r: [0, 0, s * .25] }); rbox(.3, .04, .4, .01, 0xfff6e0, s * .16, .03, 0, book, { r: [0, 0, s * .25] }); });
   const put = (A, x, y, z, ry = 0) => { A.g.position.set(x, y, z); A.g.rotation.y = ry; };
   const IN = { sun: 0xffd9a0, si: 2.1, from: [4.5, 9, 8], to: [0, .5, -1], sky: 0xffe2c0, ground: 0x7a5a86, hi: 1.25, r: 8 }, OUT = { sun: 0xbccdff, si: 1.9, from: [-7, 11, -15], to: [0, 0, -6], sky: 0x9fb4ff, ground: 0x6a76b8, hi: 1.15, r: 10 };
   return t => {
@@ -69,11 +69,24 @@ export function build(E) {
     if (t < 4) { const n = S(t, 1.2, 1.9), side = Math.sin(t * 2.2) > 0 ? 1 : -1; put(B, -1.42, 0, -1.5, .16); put(O, 0, 0, -1.9); put(F, 1.42, 0, -1.5, -.16); pose(B, t, { ph: .1, lx: 1, turn: .3 * n, lax: -.3 }); pose(O, t, { ph: .5, lx: side, tilt: .12 * n }); pose(F, t, { ph: .8, lx: -1.2, ly: .6 * n, turn: -.25 * n, brow: .3, laz: .1 }); }
     else if (t < 12) { [B, O, F].forEach(a => a.g.visible = false); }
     else if (t < 22.6) { put(B, 2.25, 0, -1.25, 1.0); pose(B, t, { ph: .1, talk: t > 12.3 && t < 14.6, turn: -.75 + .15 * Math.sin(t * 2), rax: -1.1 - .15 * Math.sin(t * 7), lax: -.8, laz: 0, raz: 0, tilt: -.06 });
-      put(O, -2.08, .36, -2.42, .55); pose(O, t, { ph: .5, talk: t > 15.7 && t < 17.6, turn: .15, nod: t < 16.5 ? .22 : 0, lax: -1.0, rax: -1.0, laz: -.18, raz: -.18 }); book.visible = true; book.position.set(-1.79, 1.02, -1.87); book.rotation.set(.55, .55, 0, 'YXZ');
+      put(O, -2.08, .36, -2.42, .55); const dz = S(t, 17.0, 17.4); pose(O, t, { ph: .5, talk: t > 15.7 && t < 17.0, wide: 1 - .93 * dz, tilt: .3 * dz, turn: .15, nod: t < 16.5 ? .22 : .25 * dz, lax: -1.0, rax: -1.0, laz: -.18, raz: -.18 }); book.visible = true; book.position.set(-1.79, 1.02, -1.87); book.rotation.set(.55, .55, 0, 'YXZ');
       const jab = S(t, 18.9, 19.3) * (1 + .06 * Math.sin(t * 9)); put(F, .95, 0, -2.5, -.25); pose(F, t, { ph: .8, talk: t > 18.7 && t < 21.6, lax: -2.0 * jab, laz: .18 + 1.0 * jab, turn: t > 19.8 && t < 20.9 ? -.5 : .1, lx: t > 21 ? -1 : 0, brow: -.35 }); }
     else if (t < 43.7) { const g = S(t, 42.1, 42.6); put(B, -1.38, 0, -3.25, Math.PI); put(O, 0, 0, -3.2, Math.PI); put(F, 1.38, 0, -3.25, Math.PI); if (t < 24.6) [B, O, F].forEach(a => a.g.visible = false); const w = Math.floor(t / 1.7) % 3 - 1; pose(B, t, { ph: .1, lx: w, turn: g ? .55 * g : w * .1, tilt: .05 }); pose(O, t, { ph: .5, lx: -w, turn: g ? .55 * g : 0, tilt: Math.sin(t * .9) * .12 }); pose(F, t, { ph: .8, lx: g ? 0 : -w, ly: g ? .8 : 0, wide: 1 + g * .3, brow: -.45 * g, rax: -2.6 * g, lax: -2.6 * g, laz: .18 + g * .15, raz: .18 + g * .15 }); }
     else if (t < 55.3) [B, O, F].forEach(a => a.g.visible = false);
     else { const p = S(t, 55.5, 56.3), sad = S(t, 56.6, 57.2); put(B, -1.42, 0, -1.5, .3); put(O, 0, 0, -1.9, .35); put(F, 1.42, 0, -1.5, -.16); pose(B, t, { ph: .1, turn: .7, lx: 1, brow: .35 }); pose(O, t, { ph: .5, turn: .7, lx: 1 }); pose(F, t, { ph: .8, turn: -.2 * p, lx: -1, ly: -.6 * sad, nod: .15 * sad, brow: -.5, lax: -1.35 * p, rax: -1.35 * p, laz: -.35 * p + .18, raz: -.35 * p + .18 }); const back = 1 - p; cup.position.set(1.42 - .11 * p + .1 * back, .62 + .02 * p, -1.5 + lerp(-.75, .68, p)); cup.visible = p > .25; cup.scale.setScalar(.85 * clamp(p * 1.5)); const j = S(t, 58.0, 58.9); if (j) { const a = cup.position; a.set(lerp(a.x, 0, j), lerp(a.y, .985, j) + Math.sin(j * Math.PI) * .7, lerp(a.z, .5, j)); cup.scale.setScalar(lerp(.85, 1, j)); cup.rotation.y = (t - 60) * .5; } }
+    // Phil: bewacht den Pokal (sehr schlecht). Kniet er, versinken die Beine hinter Sockel bzw. Fensterwand.
+    Ph.g.visible = true; Ph.legs.visible = t < 28.9 || t >= 55.3; const kn = S(t, 2.15, 2.7), W1 = -3.42;
+    if (t < 4) { const pn = S(t, 1.72, 1.95); put(Ph, 0, -.62 * kn, lerp(-.28, -.2, kn), 0); mood(Ph, t, { panic: pn, ly: -.8 * (1 - pn), laz: .1, raz: .1, brow: .3 * (1 - pn) }); }
+    else if (t < 8.4) Ph.g.visible = false;
+    else if (t < 12) { const aw = S(t, 10.15, 10.35); put(Ph, 0, .12 * Math.sin(Math.PI * prog(t, 10.15, 10.5)), -.28, 0); mood(Ph, t, { sleep: 1 - aw, panic: S(t, 10.45, 10.8), ly: -1 }); }
+    else if (t < 18.4) Ph.g.visible = false;
+    else if (t < 23.6) { put(Ph, -.38, -.08, -3.25, .5); mood(Ph, t, { panic: S(t, 20.9, 21.3), sad: 0, lx: 1, ly: .3, nod: .12 * Math.sin(t * 7) * (1 - S(t, 20.7, 21)), brow: -.3 }); }
+    else if (t < 28.9) Ph.g.visible = false;
+    else if (t < 43.7) { const dn = S(t, 35.6, 36.2) * (1 - S(t, 37.3, 37.7)), flop = S(t, 39.3, 39.7) * (1 - S(t, 41.6, 41.9)), who = S(t, 32.6, 33) * (1 - S(t, 35, 35.4)), sw = Math.sin((t - 32.8) * 3.4), g = S(t, 42.1, 42.5); // Countdown: verdächtigt alle, taucht ab, gibt auf
+      put(Ph, -.7, -.06 - 1.15 * dn - .2 * flop, W1, Math.PI); mood(Ph, t, { panic: clamp(1 - who - flop) * (1 - g * .3), sad: flop, nod: .55 * flop, turn: who * sw * .9 + g * 1.0, lx: g ? 1 : who * sw, brow: -.2 }); }
+    else if (t < 50.24) Ph.g.visible = false;
+    else if (t < 55.3) { const up = S(t, 50.1, 50.5); put(Ph, -.7, -.25 - .95 * (1 - up), W1, Math.PI); mood(Ph, t, { panic: t < 53.4 ? .9 : .35, ly: t > 53.4 ? 1 : -.8, nod: t > 53.4 ? -.45 : .2, brow: -.2 }); }
+    else { const see = S(t, 56.3, 56.6), ok = S(t, 58.6, 59.2), nod = see * (1 - ok); put(Ph, 0, -.62 * (1 - ok), lerp(-.2, -.28, ok), 0); mood(Ph, t, { panic: nod * .8, sad: 1 - see, turn: nod * .9, lx: nod, ly: -.8 * ok, brow: .3 * ok, laz: .1, raz: .1 }); }
     cupH.position.copy(cup.position); cupH.position.y += .45; };
 }
 export const shots = [
@@ -85,18 +98,18 @@ export const shots = [
   { t0: 28.9, k: [[28.9, [-2.2, 2.6, -14.8], [0, 1.0, -4], 50], [31.8, [0, 2.15, -13], [0, .72, -4], 50], [42.1, [0, 2.12, -12.6], [0, .74, -4], 50], [42.6, [1.2, 2.0, -7.1], [1.3, 1.75, -3.3], 46], [43.7, [1.3, 1.95, -6.7], [1.36, 1.75, -3.3], 46]] },
   { t0: 43.7, k: [[43.7, [-1.6, 2.0, 1.6], [0, 1.6, -4], 52], [45.8, [-1.1, 1.9, 1.3], [0, 1.4, -4], 52], [48.1, [-.7, 2.2, 1.5], [0, .7, -3], 52]] },
   { t0: 48.1, k: [[48.1, [2.4, 2.3, -11.2], [0, 1.5, -4], 52], [49.8, [1.9, 2.2, -10.7], [0, 1.1, -4.4], 52], [51.7, [.9, 2.5, -10.3], [0, .5, -5], 52], [52.6, [-2.2, 4.4, -12.6], [.2, .1, -7], 52], [55.3, [-1.5, 4.7, -12.9], [.2, .2, -7], 52]] },
-  { t0: 55.3, k: [[55.3, [.7, 1.9, 3.2], [1.1, 1.3, -1.5], 48], [57.0, [.4, 1.85, 3.0], [.95, 1.3, -1.5], 48], [58.2, [0, 1.9, 4.2], [0, 1.4, -1.2], 48], [60, [.35, 1.75, 2.35], [0, 1.35, .3], 48]] }];
+  { t0: 55.3, k: [[55.3, [.5, 1.9, 4.0], [.72, 1.3, -1.0], 48], [57.0, [.35, 1.85, 3.7], [.62, 1.3, -1.0], 48], [58.2, [0, 1.9, 4.2], [0, 1.4, -1.2], 48], [60, [.35, 1.75, 2.35], [0, 1.35, .3], 48]] }];
 export const whips = [[15.1, 15.6], [18.15, 18.6], [42.12, 42.55]];
 export const countdown = { t0: 32, n: 10, y: 1400 };
 const hd = (a, b, x, o = {}) => ({ t0: a, t1: b, txt: x, y: 250, size: 92, ...o }), sub = (a, b, x, o = {}) => ({ t0: a, t1: b, txt: x, y: 366, size: 62, style: 'yellow', ...o });
 export const texts = [
-  hd(-1, 3.9, 'ONE OF THEM IS LYING', { size: 96 }), sub(1.7, 3.9, 'WHO TOOK THE GOLDEN CUP?'),
+  hd(-1, 3.9, 'ONE OF THEM IS LYING', { size: 96 }), sub(1.9, 3.9, 'WHO TOOK THE GOLDEN CUP?'), { t0: .35, t1: 1.8, txt: 'PHIL', x: 830, y: 700, size: 64, style: 'yellow' }, { t0: 8.7, t1: 9.25, txt: 'ZZZ', x: 720, y: 560, size: 70, style: 'dark', rot: -.12 },
   hd(4.2, 8.3, 'MOUNTAIN LODGE'), sub(6.7, 8.3, '9 PM: THE STORM STOPS'), hd(8.6, 11.9, '10 PM'), sub(10.3, 11.9, 'THE CUP IS GONE'),
-  hd(12.2, 15.1, 'BEAR'), sub(12.9, 15.1, '“I WAS IN THE KITCHEN.”', { y: 1330, size: 70 }), hd(15.7, 18.15, 'OWL'), sub(16.1, 18.15, '“I WAS READING.”', { y: 1330, size: 70 }), hd(18.7, 22.4, 'FOX'), sub(19.6, 22.4, '“A BURGLAR CLIMBED IN.”', { y: 1330, size: 70 }),
+  hd(12.2, 15.1, 'BEAR'), sub(12.9, 15.1, '“I WAS IN THE KITCHEN.”', { y: 1330, size: 70 }), hd(15.7, 18.15, 'OWL'), sub(16.1, 18.15, '“I WAS READING.”', { y: 1330, size: 70 }), sub(17.05, 18.15, '“HOW TO STAY AWAKE”', { y: 1415, size: 56, style: 'cream' }), hd(18.7, 22.4, 'FOX'), sub(19.6, 22.4, '“A BURGLAR CLIMBED IN.”', { y: 1330, size: 70 }),
   hd(22.9, 28.8, 'LOOK OUTSIDE'), sub(24.5, 26.0, 'GLASS ON THE SNOW'), sub(26.1, 28.8, 'NO FOOTPRINTS', { style: 'cream' }),
   hd(29.2, 42.05, 'WHO IS LYING?'),
   ...[['BEAR', '“KITCHEN”', 1.38], ['OWL', '“READING”', 0], ['FOX', '“BURGLAR”', -1.38]].flatMap(([n, s, x], i) => [{ t0: 29.6 + i * .2, t1: 42.05, txt: n, at: [-x, 3.2, WZ], size: 56, style: 'cream' }, { t0: 30 + i * .2, t1: 42.05, txt: s, at: [-x, 3.2, WZ], dy: 68, size: 50, style: 'yellow' }]),
   { t0: 30.6, t1: 42.05, txt: 'GLASS OUTSIDE  /  NO FOOTPRINTS', x: 540, y: 1235, size: 54, style: 'cream' },
   hd(42.25, 43.7, 'IT’S FOX!', { style: 'green', size: 110 }),
   hd(44, 48.05, 'BROKEN FROM OUTSIDE?'), sub(46.0, 48.05, 'MOST GLASS LANDS INSIDE'), hd(48.4, 51.9, 'BROKEN FROM INSIDE'), sub(50.0, 51.9, 'GLASS LANDS ON THE SNOW', { style: 'green' }),
-  hd(52.2, 55.25, 'NO FOOTPRINTS'), sub(53.3, 55.25, 'NOBODY CLIMBED IN', { style: 'red' }), hd(55.6, 59.9, 'NO BURGLAR. JUST FOX.'), sub(56.9, 59.9, 'WHICH CLUE DID YOU SPOT FIRST?')];
+  hd(52.2, 55.25, 'NO FOOTPRINTS'), sub(53.0, 55.25, 'NOBODY CLIMBED IN', { style: 'red' }), hd(55.6, 59.9, 'NO BURGLAR. JUST FOX.'), sub(57.9, 59.9, 'WHICH CLUE GAVE IT AWAY?')];

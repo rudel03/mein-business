@@ -1,15 +1,16 @@
 {"title":"Find the Hollow Frog – Frog Temple",
-"fast":[[17.5, 18.5], [58.2, 60]],
+"fast":[[17.1,18.9],[21.8,22.8]],
 "lines":[
-["hook", 0.15, "One of these eight golden frogs is hollow."],
-["same", 3.3, "It looks exactly like the others. It's just a little lighter."],
-["limit", 7.6, "You've got one old scale, and only two weighings to find it. Miss it, and the temple door stays shut."],
-["rule1", 14.7, "Here's how the scale works. The lighter side goes up."],
-["rule2", 19.2, "And if both sides weigh the same, it stays level."],
+["hook", 0.15, "One of these eight golden frogs is hollow. And Phil needs the key inside."],
+["same", 4.1, "They look exactly alike. But the hollow one is a little lighter."],
+["limit", 8.0, "He's got one scale and two tries. Miss it, and the door stays shut."],
+["tue", 12.5, "Phil's been here since Tuesday."],
+["rule1", 14.5, "Here's how it works. The lighter side goes up."],
+["rule2", 19.1, "And if both sides weigh the same, it stays level."],
 ["twice", 22.9, "But you can only use it twice."],
 ["ask", 25.6, "So how many frogs do you put on each side first? Four, three, or two? Take ten seconds."],
 ["ans", 42.2, "Three on each side."],
 ["up", 44.1, "One side goes up? The hollow frog is one of those three."],
 ["lvl", 48.0, "It stays level? Then it's one of the two left over."],
 ["second", 51.4, "Now weigh one against one. If they match, it's the third."],
-["cta", 55.5, "There's your hollow frog. Did you start with four?"]]}
+["cta", 55.5, "No thoughts. Just a key. Phil tried four. Did you?"]]}
