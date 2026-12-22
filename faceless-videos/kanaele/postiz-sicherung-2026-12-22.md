@@ -29,3 +29,25 @@ Video: https://uploads.postiz.com/2Qac5wYv72.mp4 · Titel: 250 € für Eiswürf
 > KI-animiert. Fiktive Geschichte, kein Einkommensversprechen.
 > Musik „Fluffing a Duck“ von Kevin MacLeod (incompetech.com), gekürzt und abgemischt. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 > #businessideen #geschäftsmodell #eiswürfel #silvester #shorts
+
+# TikTok + Instagram (Business Bruder, ebenfalls gelöscht am 22.12.)
+Alle 16:00 UTC, KI-Label an, TikTok über `tiktok-business` (UPLOAD).
+
+| Beitrag | Datum | Video |
+|---|---|---|
+| TikTok Waschsalon „8 € für eine Ladung Unterhosen 🧺“ | 25.12. | https://uploads.postiz.com/ZZm4W4gvZo.mp4 |
+| TikTok Parkplatz „Ein Parkplatz, zwei Kunden und eine verdammt knappe Stunde 🅿️“ | 26.12. | https://uploads.postiz.com/IOF6HMOY4l.mp4 |
+| TikTok Eiswürfel „250 € für Eiswürfel an Silvester? 🧊“ | 27.12. | https://uploads.postiz.com/walXomBasw.mp4 |
+| Instagram Waschsalon | 27.12. | https://uploads.postiz.com/5XKSz020Iq.mp4 |
+| Instagram Parkplatz | 28.12. | https://uploads.postiz.com/l16u38DBW5.mp4 |
+| Instagram Eiswürfel | 29.12. | https://uploads.postiz.com/2Qac5wYv72.mp4 |
+
+Instagram-Texte Parkplatz/Eiswürfel = YouTube-Texte oben, letzter Hashtag #reels statt #shorts. Waschsalon (Instagram):
+> Timo zahlt 5 € fürs Waschen. Dann steht er mit der nassen Wäsche direkt vor deinem Trockner. 🧺
+> 30 Wäschen und 20 Trocknergänge bringen im Beispiel 210 € am Tag. Ziehst du 160 € angenommene Kosten ab, bleiben 50 € vor Steuern und eigener Arbeit.
+> 💬 Was zahlst du fürs Waschen?
+> KI-animiert. Fiktive Geschichte, kein Einkommensversprechen.
+> Musik „Monkeys Spinning Monkeys“ von Kevin MacLeod (incompetech.com), gekürzt und abgemischt. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+> #businessideen #geschäftsmodell #waschsalon #selbstständig #reels
+
+TikTok-Texte: jeweils erster Absatz + 💬-Frage + „Beispielrechnung, kein Einkommensversprechen. KI-animiert.“ + Hashtags ohne #shorts/#reels.
