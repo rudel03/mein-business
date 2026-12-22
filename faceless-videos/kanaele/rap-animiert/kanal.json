@@ -1,7 +1,7 @@
 {
  "id": "rap-animiert",
  "name": "Animierte Rap-Songs (Arbeitstitel, Kanalname offen)",
- "status": "Gunna MET GALA v2 fertig (genauer Kopf, Bedeutung statt wörtlich), wartet auf Feedback",
+ "status": "Gunna MET GALA v3 (eine Farbwelt, keine Erklärungen), wartet auf Songtext + Songdatei vom Inhaber",
  "sprache": "en",
  "nische": "Ausschnitte bekannter englischsprachiger Rap-Songs, jede Zeile nach ihrer Bedeutung animiert; Hauptfigur ist eine Strichfigur mit den Erkennungsmerkmalen des Rappers",
  "zielgruppe": "16-34, USA/UK, Rap-Fans",
@@ -16,8 +16,8 @@
   "Rapper ist in jeder Szene dabei"
  ],
  "look": {
-  "stil": "flaches buntes 2D mit Tintenkontur; Rapper als Strichfigur mit genau gezeichnetem Kopf, Nebenfiguren weiße Strichmännchen",
-  "text": "Stichwörter + Bedeutung in eigenen Worten; ganzer Songtext nur über Textdatei des Inhabers",
+  "stil": "flaches 2D, eine Farbwelt Violett/Pfirsich/Gold; Rapper als Strichfigur mit genau gezeichnetem Kopf",
+  "text": "nur Songtext/Stichwörter, nie Erklärungen; ganzer Text nur über Textdatei des Inhabers",
   "renderer": "engine/flat2d"
  },
  "ton": "Kein Song in der Datei, die hochgeladen wird; Inhaber fügt ihn in der App über die Musikbibliothek hinzu",

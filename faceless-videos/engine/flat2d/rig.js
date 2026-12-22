@@ -1,7 +1,7 @@
 // Flacher 2D-Baukasten für rap-animiert: Strichfigur mit Merkmalen, Autos, Widgets, Stadt, Texte.
 const W = 1080, H = 1920;
 let c;                                   // aktueller 2D-Kontext
-const P = { ink: '#1b0d26', red: '#ff4b33', dred: '#8d0b12', yel: '#ffcf1a', wht: '#fff6ee', blk: '#0c0406', card: '#1d1c1f', card2: '#2c2a2e', blue: '#2f8dff', grn: '#35d07f', grey: '#8d868a',
+const P = { ink: '#1b0d26', red: '#ff6a3d', dred: '#8d0b12', yel: '#ffc94d', wht: '#fff6ee', blk: '#0c0406', card: '#1d1038', card2: '#2c2a2e', blue: '#2f8dff', grn: '#ffc94d', grey: '#8d868a',
   cop: '#d8752c', copD: '#8a3d14', copL: '#ffb066', skin: '#6b3f28', skinD: '#4a2819', skinL: '#8a5638', ice: '#dff3ff' };
 const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), lerp = (a, b, k) => a + (b - a) * k;
 const seg = (v, a, b) => cl((v - a) / (b - a));
@@ -17,11 +17,13 @@ const txt = (s, x, y, size, col = P.wht, o = {}) => { c.font = `${o.w || 700} ${
 const glow = (col, r, fn) => { c.save(); c.shadowColor = col; c.shadowBlur = r; fn(); c.restore(); };
 function spark(x, y, r, k = 1, col = '#fff') {              // vierzackiger Glanz
   if (k <= 0) return; r *= k;
-  at(x, y, 1, 0, () => { c.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, q = i % 2 ? r * .16 : r; c.lineTo(Math.cos(a) * q, Math.sin(a) * q); } c.closePath(); c.fillStyle = col; c.shadowColor = '#bfe6ff'; c.shadowBlur = 18; c.fill(); });
+  at(x, y, 1, 0, () => { c.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, q = i % 2 ? r * .16 : r; c.lineTo(Math.cos(a) * q, Math.sin(a) * q); } c.closePath(); c.fillStyle = col; c.shadowColor = '#e3d3ff'; c.shadowBlur = 18; c.fill(); });
 }
 // ---------- Himmel, Stadt, Boden ----------
-function sky(a = '#4a2a8c', b = '#ff9d7a', hor = 1500) { const g = c.createLinearGradient(0, 0, 0, hor); g.addColorStop(0, a); g.addColorStop(1, b); c.fillStyle = g; c.fillRect(-200, -200, W + 400, H + 400); }
-function city(scroll, floor = 1500, dens = 1, cols = ['#a45fa8', '#6e3f92', '#3d2468']) {
+// EINE Farbwelt für alle Szenen: Nachtviolett → Pfirsich, Akzente Orange + Gold, Creme. Szenen geben nur die Horizonthöhe an.
+function sky(_a, _b, hor = 1500) { const g = c.createLinearGradient(0, 0, 0, hor); [[0, '#1d0f3d'], [.45, '#4b2577'], [.8, '#a4528f'], [1, '#ff9d7a']].forEach(q => g.addColorStop(...q)); c.fillStyle = g; c.fillRect(-200, -200, W + 400, H + 400); for (let i = 0; i < 46; i++) circ(hash(i + 900) * W, hash(i + 950) * 760, 1.5 + hash(i) * 2.5, `rgba(255,243,223,${.2 + .5 * hash(i + 30)})`); }
+function city(scroll, floor = 1500, dens = 1) {
+  const cols = ['#8f4c94', '#5c3186', '#341b5e'];
   for (let L = 0; L < 3; L++) {
     const w = [120, 160, 220][L], sp = [.12, .3, .6][L], n = 12, tot = w * n;
     for (let i = 0; i < n; i++) {
@@ -30,9 +32,10 @@ function city(scroll, floor = 1500, dens = 1, cols = ['#a45fa8', '#6e3f92', '#3d
       const cw = [14, 17, 24][L], gx = bw / 5;
       for (let r = 0; r < h / (cw * 2.4) - 1; r++) for (let k = 0; k < 4; k++) if (hash(i * 71 + r * 13 + k * 7 + L * 900) > .6) { c.fillStyle = `rgba(255,222,140,${.25 + L * .25})`; c.fillRect(x + gx * (k + .6), y + 24 + r * cw * 2.4, cw * .7, cw); }
     }
+    const z = c.createLinearGradient(0, floor - 520, 0, floor); z.addColorStop(0, 'rgba(255,157,122,0)'); z.addColorStop(1, `rgba(255,157,122,${[.4, .26, .12][L]})`); c.fillStyle = z; c.fillRect(-200, floor - 520, W + 400, 520);
   }
 }
-function ground(y = 1500, col = '#2a1748') { const g = c.createLinearGradient(0, y, 0, H); g.addColorStop(0, col); g.addColorStop(1, '#150a26'); c.fillStyle = g; c.fillRect(-200, y, W + 400, H - y + 200); line([[-200, y], [W + 200, y]], P.ink, 7); }
+function ground(y = 1500) { const col = '#331a5c'; const g = c.createLinearGradient(0, y, 0, H); g.addColorStop(0, col); g.addColorStop(1, '#150a26'); c.fillStyle = g; c.fillRect(-200, y, W + 400, H - y + 200); line([[-200, y], [W + 200, y]], P.ink, 6); line([[-200, y + 7], [W + 200, y + 7]], 'rgba(255,190,150,.35)', 4); }
 function rings(x, y, beat, n = 3, r0 = 180, col = '255,255,255') { for (let i = 0; i < n; i++) { const r = r0 + ((beat % 1) + i) * 190; circ(x, y, r); c.strokeStyle = `rgba(${col},${cl(.5 - r / 1500)})`; c.lineWidth = 5; c.stroke(); } }
 function beam(x, y, x2, y2, w, col = 'rgba(255,240,200,.16)') { const g = c.createLinearGradient(x, y, x2, y2); g.addColorStop(0, col); g.addColorStop(1, 'rgba(255,240,200,0)'); const a = Math.atan2(y2 - y, x2 - x) + Math.PI / 2; poly([[x - 12, y], [x + 12, y], [x2 + Math.cos(a) * w, y2 + Math.sin(a) * w], [x2 - Math.cos(a) * w, y2 - Math.sin(a) * w]], g); }
 // ---------- Karten ----------
@@ -46,14 +49,15 @@ const walk = (ph, amp = 1, arms = 1) => { const s = Math.sin(ph), q = Math.cos(p
 // Gehen von vorn: nichts kreuzt vor dem Körper
 const front = ph => { const s = Math.sin(ph), l = cl(s), r = cl(-s); return { lean: s * 3, head: -s * 3, ll: [-9 - 20 * l, -5 + 26 * l], rl: [9 + 20 * r, 5 - 26 * r], la: [-20 - 12 * r, -8 + 16 * r], ra: [20 + 12 * l, 8 - 16 * l] }; };
 const D = Math.PI / 180, pt = (p, a, l) => [p[0] + Math.sin(a * D) * l, p[1] + Math.cos(a * D) * l];
-const FIT = { std: { top: '#f3e6cd', topD: '#d6c19c', hose: '#d9609b', hoseD: '#a83c74' }, tux: { top: '#17131d', topD: '#4b4258', hose: '#17131d', hoseD: '#4b4258', lang: 1, glanz: 1, stacheln: 1 }, mint: { top: '#6fd0c0', topD: '#3f9d90', hose: '#2f3f6e', hoseD: '#1f2a4d', lang: 1 }, satin: { top: '#8a4422', topD: '#c9794a', hose: '#201822', hoseD: '#3c2f40', lang: 1, glanz: 1 }, gold: { top: '#ffcf1a', topD: '#c78f00', hose: '#fff6ee', hoseD: '#cdbfb0', lang: 1, glanz: 1 } };
-const RO = 9;                                                     // Konturstärke
+const FIT = { std: { top: '#fff3df', topD: '#d9c4a8', hose: '#2b1a47', hoseD: '#5a3d85' }, lila: { top: '#7d4bb5', topD: '#a97bdb', hose: '#fff3df', hoseD: '#d9c4a8', lang: 1, glanz: 1 }, gold: { top: '#ffc94d', topD: '#c98a1c', hose: '#2b1a47', hoseD: '#5a3d85', lang: 1, glanz: 1 }, tux: { top: '#17101f', topD: '#4b3d60', hose: '#17101f', hoseD: '#4b3d60', lang: 1, glanz: 1, stacheln: 1 } };
+const RO = 7.5;                                                     // Konturstärke
 function person(o) {
   const { x, floor = 0, s = 1, look = 'plain', t = 0, turn = 0, talk = 0, sway = 0, lift = 0, ice = 0, flip = 1, rim = P.ink } = o, p = { ...STAND, ...o.pose }, G = look === 'gunna', F = FIT[o.fit || 'std'];
   const hipL = [-17, 0], hipR = [17, 0], kL = pt(hipL, p.ll[0], 98), fL = pt(kL, p.ll[1], 98), kR = pt(hipR, p.rl[0], 98), fR = pt(kR, p.rl[1], 98);
   const neck = pt([0, 0], 180 - p.lean, 158), sd = Math.cos(p.lean * D), sn = Math.sin(p.lean * D), sw = G ? 42 : 30;
   const sL = [neck[0] - sw * sd, neck[1] + 20 - sw * sn], sR = [neck[0] + sw * sd, neck[1] + 20 + sw * sn], eL = pt(sL, p.la[0], 84), hL = pt(eL, p.la[1], 78), eR = pt(sR, p.ra[0], 84), hR = pt(eR, p.ra[1], 78);
-  const Y = o.hipY ?? floor - (Math.max(fL[1], fR[1]) + 20) * s - lift, J = {}, W1 = '#fdf8f2';
+  const Y = o.hipY ?? floor - (Math.max(fL[1], fR[1]) + 20) * s - lift, J = {}, W1 = '#fff3df';
+  if (o.hipY == null && !o.rot && o.schatten !== 0) { c.save(); c.filter = 'blur(7px)'; c.beginPath(); c.ellipse(x, floor + 4 * s, 88 * s, 15 * s, 0, 0, 7); c.fillStyle = 'rgba(12,4,30,.5)'; c.fill(); c.restore(); }
   at(x, Y, [s * flip, s], (o.rot || 0) * D, () => {
     const duo = (pts, col, w) => { line(pts, rim, w + RO * 1.7); line(pts, col, w); };
     // Beine + Schuhe
@@ -92,8 +96,8 @@ function person(o) {
   const w = q => { const a = (o.rot || 0) * D, X = q[0] * s * flip, Z = q[1] * s; return [x + X * Math.cos(a) - Z * Math.sin(a), Y + X * Math.sin(a) + Z * Math.cos(a)]; }; return { hL: w(J.hL), hR: w(J.hR), neck: w(J.neck), hip: [x, Y] };
 }
 function plainHead(look, rim, o = {}) {
-  circ(0, 0, 52, rim); circ(0, 0, 44, look === 'clown' ? '#fff' : '#fdf8f2');
-  if (look === 'clown') { for (const [a, b, r] of [[-50, -10, 26], [-44, -38, 24], [50, -10, 26], [44, -38, 24]]) { circ(a, b, r + 5, rim); circ(a, b, r, '#3fc1ff'); } circ(0, 0, 44, '#fff'); poly([[-22, -40], [22, -40], [4, -100]], P.yel, rim, 6); circ(4, -102, 11, P.red); }
+  circ(0, 0, 52, rim); circ(0, 0, 44, look === 'clown' ? '#fff' : '#fff3df');
+  if (look === 'clown') { for (const [a, b, r] of [[-50, -10, 26], [-44, -38, 24], [50, -10, 26], [44, -38, 24]]) { circ(a, b, r + 5, rim); circ(a, b, r, '#ffb37a'); } circ(0, 0, 44, '#fff'); poly([[-22, -40], [22, -40], [4, -100]], P.yel, rim, 6); circ(4, -102, 11, P.red); }
   if (look === 'polizei') { poly([[-48, -22], [48, -22], [56, -54], [0, -70], [-56, -54]], '#2a4fb8', rim, 6); circ(0, -44, 9, P.yel); }
   const m = o.mund ?? .2, bl = o.brille; if (bl) { rr(-34, -14, 30, 18, 5); c.fillStyle = P.ink; c.fill(); rr(4, -14, 30, 18, 5); c.fill(); line([[-34, -10], [34, -10]], P.ink, 5); } else { circ(-14, -6, 6, rim); circ(18, -6, 6, rim); }
   if (look === 'clown') circ(2, 8, 11, P.red); c.beginPath(); c.ellipse(2, 24, 13, 2 + m * 13, 0, 0, 7); c.fillStyle = look === 'clown' ? P.red : rim; c.fill();
@@ -177,14 +181,13 @@ function umbrella(x, y, s, open, rot = 0) {
 }
 function rain(t, a = 1, n = 110) { c.save(); c.globalAlpha = a; for (let i = 0; i < n; i++) { const x = hash(i) * 1300 - 60, y = ((hash(i + 500) + t * (1.5 + hash(i + 90))) % 1) * 2000 - 60; line([[x, y], [x - 12, y + 50]], 'rgba(170,205,235,.5)', 3.5); } c.restore(); }
 // ---------- Texte ----------
-const zeig = (s, x, y, size, col, k) => at(x, y, lerp(1.5, 1, eo(k)), (1 - eo(k)) * -.05, () => { c.globalAlpha = cl(k * 3); c.font = `400 ${size}px Anton`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.lineWidth = size * .17; c.strokeStyle = P.ink; c.strokeText(s, 0, size * .03); c.fillStyle = col; c.fillText(s, 0, 0); });
+const zeig = (q, x, y, size, col, k) => at(x, y + (1 - eo(k)) * 26, lerp(1.12, 1, eo(k)), 0, () => { c.globalAlpha = cl(k * 2.5); c.font = `400 ${size}px Anton`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.shadowColor = 'rgba(12,4,30,.75)'; c.shadowBlur = 26; c.shadowOffsetY = 8; c.lineWidth = size * .09; c.strokeStyle = P.ink; c.strokeText(q, 0, 0); c.shadowColor = 'transparent'; const g = c.createLinearGradient(0, -size * .5, 0, size * .5), gold = col !== P.wht; g.addColorStop(0, gold ? '#ffe08a' : '#ffffff'); g.addColorStop(1, gold ? '#ffb52e' : '#ffe9d6'); c.fillStyle = g; c.fillText(q, 0, 0); });
 function words(z, b, voll) {
   if (voll) {                                    // eigene Textdatei des Inhabers: ganze Zeile, Wort für Wort
     const w = voll.toUpperCase().split(/\s+/).filter(Boolean); let size = 128, rows; const br = q => { c.font = `400 ${size}px Anton`; return c.measureText(q).width; };
     for (;; size -= 6) { rows = [[]]; for (const q of w) { const r = rows[rows.length - 1]; if (r.length && br([...r, q].join(' ')) > 940) rows.push([q]); else r.push(q); } if (rows.length <= 2 || size < 70) break; }
     let n = 0; rows.forEach((r, j) => { let x = (W - br(r.join(' '))) / 2; for (const q of r) { const ww = br(q), k = seg(b, .1 + n / w.length * 3.5, .3 + n / w.length * 3.5); if (k > 0) zeig(q, x + ww / 2, 390 + (j - (rows.length - 1) / 2) * size * 1.18, size, k < 1 || n === w.length - 1 ? P.yel : P.wht, k); x += ww + br(' '); n++; c.font = `400 ${size}px Anton`; } });
   } else for (const L of z.text) { if (b < L.b || b >= (L.bis ?? 9)) continue;
-    let size = 190; const big = () => { c.font = `400 ${size}px Anton`; return L.w.map(q => c.measureText(q[0]).width); }; let ws = big(); const sum = () => ws.reduce((a, q) => a + q, 0) + 42 * (ws.length - 1); while (sum() > 930) { size -= 5; ws = big(); }
+    let size = 172; const big = () => { c.font = `400 ${size}px Anton`; return L.w.map(q => c.measureText(q[0]).width); }; let ws = big(); const sum = () => ws.reduce((a, q) => a + q, 0) + 42 * (ws.length - 1); while (sum() > 930) { size -= 5; ws = big(); }
     let x = (W - sum()) / 2; L.w.forEach(([q, col, wb], i) => { const k = seg(b, wb, wb + .28); if (k > 0) zeig(q, x + ws[i] / 2, 385, size, col, k); x += ws[i] + 42; }); }
-  if (z.sinn) pill(540, 565, z.sinn, P.ink, 40, seg(b, .5, .8), P.yel);
 }

@@ -3,8 +3,11 @@
 ## ⭐ Gültige Richtung (Inhaber, 22.12.2026)
 „So wie im Referenzvideo, wo alles wortwörtlich animiert wird, was gerappt wird“, aber statt eines beliebigen Strichmännchens eine **Strichfigur mit wiedererkennbaren Merkmalen des Rappers** (Haare, Kette, Face-Tattoos, Brille …). Der gemalte Comic-Porträt-Look (Stiltest unten) ist **abgelehnt**.
 
-- **Look (v2, Feedback 22.12.):** bunt und flach mit dunkler Tintenkontur statt Schwarz/Rot, damit das Gesicht wirkt. Rapper = Strichfigur mit großem, genau gezeichnetem Kopf; Nebenfiguren = einfache weiße Strichmännchen.
-- **Erst Bedeutung, dann Bild:** vor jeder Szene nachlesen, was die Zeile meint, und das animieren, nicht das Wörtliche. Pro Song eine Tabelle in `bedeutung/<song>.md` mit Sicherheit der Deutung. Unter dem Text steht die Bedeutung in eigenen Worten (`sinn`).
+- **Look (v3, Feedback 22.12.: einheitliche Farben, professioneller):** eine einzige Farbwelt für alle Szenen: Himmel Nachtviolett → Pfirsich, Akzente nur Gold und Orange, Creme statt Weiß. Kein Grün, Blau, Pink. Fest in `rig.js` (`P`, `sky`, `city`, `ground`), Szenen wählen keine eigenen Farben. Gunna trägt immer dasselbe (cremefarbenes Shirt, dunkle Hose), nur bei der Gala wechselt er. Dazu Bodenschatten, Dunst, feines Korn, Bewegungsunschärfe. Schrift ruhig: weiß, Schlüsselwort gold.
+- **Keine Erklärungen im Bild.** Die Bedeutung ist nur Arbeitsgrundlage; auch keine erklärenden Etiketten (BEEF, COPY, ORIGINAL …). Das Bild muss es allein zeigen.
+- **Format-Satz (Vorschlag, vom Inhaber zu bestätigen):** Ein bekannter Rapper als Strichfigur erlebt Zeile für Zeile, was sein Text wirklich meint, immer in derselben violetten Nachtwelt.
+- **Erste Sekunde:** stärkstes Bild sofort (hier: Tempolimit-Schild zerspringt nach 0,36 s).
+- **Erst Bedeutung, dann Bild:** vor jeder Szene nachlesen, was die Zeile meint, und das animieren, nicht das Wörtliche. Pro Song eine Tabelle in `bedeutung/<song>.md` mit Sicherheit der Deutung.
 - **Ganzer Songtext (Wunsch Inhaber):** wird nicht von uns abgeschrieben (geschützt). Der Inhaber legt ihn selbst als `engine/flat2d/songs/<song>.text.txt` ab (1 Zeile pro Szene, gitignored), dann erscheint jede Zeile komplett, Wort für Wort. Ohne Datei: Stichwörter.
 - **1 Zeile = 1 Takt = 1 Szene** mit eigenem Ort und einer Wendung auf Schlag 3. Aufschläge (Hammer, Dart, Crash, Licht aus) auf den Schlag legen.
 - **Merkmale nur nach echten Bildern** (Vorschaubilder der offiziellen Videos ansehen), nichts erfinden. Gunna (nach dem WUNNA-Video): kupferfarbene, geknotete Locs bis zum Kiefer, eckige dunkelgrüne Brille mit Bernsteinglas, schwere Lider, breite Nase, volle Lippen, kleiner Kinnbart, Ohrstecker, Unterarm-Tattoos, Uhr + Armreifen; Looks in `FIT` (Gala = Cover-Outfit mit Stacheln). Keine Face-Tattoos.
@@ -14,7 +17,7 @@
 Alles selbst gerendert, 0 Credits, rund 45 s Rechenzeit für 27 s Video:
 1. Zeilenzeiten: `vidiq_video_transcript` der offiziellen Audio (5 Credits, Zeiten grob) + BPM.
 2. Neue Datei `engine/flat2d/songs/<song>.js` (Vorlage `gunna-met-gala.js`), Baukasten in `engine/flat2d/rig.js` (Figur, Autos, Karten, Stadt, Regen …). Neuer Rapper = neuer Kopf neben `gunnaHead`.
-3. `node engine/flat2d/render.mjs <song> <ordner> --stills 0.5,1.2` zum Prüfen, danach `<song> <aus.mp4>`.
+3. `node engine/flat2d/render.mjs <song> <ordner> --stills 0.5,1.2` zum Prüfen, danach `<song> <aus.mp4>`. `OHNE_TEXT=1` rendert ohne Schrift (z. B. für Untertitel in CapCut).
 4. `engine/flat2d/probebeat.py` macht einen neutralen Takt nur zum Ansehen. Hochgeladen wird die Fassung ohne Ton, Song über „Sound hinzufügen“.
 
 Fallstricke: Hände/Hammer/Dart im Kontaktbogen prüfen (Reichweite Arm ≈ 162 × Größe), Karten nie über Kopf oder Schirm, von vorn `front()` statt `walk()` benutzen, sonst kreuzen Arme und Beine.
