@@ -62,3 +62,27 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - Minimalistische, schnell wechselnde Grafiken.
 - ⚠️ vermeiden: Fäkalsprache (Gefahr von Shadowbans).
 - ⚠️ vermeiden: Zu plumpe Feindbilder ohne konstruktive Lösung.
+
+## 16.12.2026 – m001 „1 Prozent“ abgelehnt
+- Rechen-Konzept (1,01^365) = zu trocken, kein Gefühl, kein Konflikt. Motivation braucht Schock-Hook, Vorwurf, Figuren mit Zahlen, Wende, Befehle, Machtumkehr.
+- Schwarz-weiß + Grau wirkt deprimierend → Neon-Farben, Gitter, Licht.
+- Ruhig = langweilig; ruhige Musik = „katastrophal“.
+- Einzelzeilen-TTS + Pausenkürzung = abgehackte Sätze (gleiches Problem wie früher bei 011 v1 umgekehrt) → bei Motivation ganzer Text in einem Stück.
+
+### Aus Referenz `kanaele/motivation/referenzen/08` (2026-12-16)
+- Paradoxon-Struktur: Das Gegenteil einer Volksweisheit als Hook-Satz behaupten.
+- Zwei Archetypen gegeneinander visualisieren (der getriebene Chaser vs. der geduldige Builder).
+- Zählanimationen für unsichtbare Prozesse nutzen (z. B. Tage oder Prozente hochzählen lassen, um Ausdauer greifbar zu machen).
+- Klares Ursache-Wirkung-Skript: Behauptung -> Begründung Scheitern -> Gegenmodell -> Mechanismus -> Schlusssatz.
+- ⚠️ vermeiden: Zu lange Einzelsätze (Schnittmenge fast 30 Wörter pro Satz verlangt extrem hohe Konzentration).
+- ⚠️ vermeiden: Monotone Sprachmelodie ohne Dynamiksprünge in der Audio-Spur.
+- ⚠️ vermeiden: Komplettes Fehlen eines CTAs oder interaktiven Elements am Ende.
+
+### Aus Referenz `kanaele/motivation/referenzen/09` (2026-12-17)
+- Komplexe psychologische Prinzipien durch klare Zwei-Wege-Vergleiche (Person A vs. Person B) greifbar machen
+- Hochwertige, minimalistische Schwarz-Weiß-Animationen zur visuellen Untermauerung jeder Aussage nutzen
+- Starke Kontraste und harte Realitätschecks ('Uncomfortable truth') als Hook einsetzen
+- Visuelle Zähler und Zeitleisten verwenden, um Zeitverläufe und Durststrecken fühlbar zu machen
+- ⚠️ vermeiden: Zu schnelle Schnitte ohne inhaltliche Progression
+- ⚠️ vermeiden: Platitüden ohne psychologische Tiefe oder greifbare Beispiele (wie Code schreiben oder Videos machen)
+- ⚠️ vermeiden: Ungefilterte Positivität – stattdessen ehrliche Härte ('the first years usually pay nothing') zeigen

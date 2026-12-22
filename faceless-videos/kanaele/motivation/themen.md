@@ -5,10 +5,15 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - ☐ 5:40 Uhr – der Moment, in dem alle anderen schlafen
 - ☐ Der chinesische Bambus (erst Fakt prüfen – teils Mythos!)
 - ☐ Der Marathonläufer, der als Letzter ankam und trotzdem gefeiert wurde (wahre Geschichte suchen + belegen)
-- ☐ 1 % besser jeden Tag – die Rechnung (1,01^365)
-- ☐ Warum Disziplin Motivation schlägt
+- ✅ (m001) 1 % besser jeden Tag – die Rechnung (1,01^365)
+- ✅ Warum Disziplin Motivation schlägt → me010 „Show up anyway“ (18.12.2026)
 - ☐ Der Bergsteiger, der kurz vor dem Gipfel umkehrte
-- ☐ Du gegen dein altes Ich
+- ✅ Du gegen dein altes Ich / Vergleich mit anderen → me009 „Beat yesterday“ (18.12.2026)
+- ✅ Aufgeben in der langweiligen Mitte (Plateau) → me011 „Stay“ (18.12.2026, 2D-Look)
 - ☐ Die 2-Minuten-Regel gegen Aufschieben
 - ☐ Ablehnung: wie oft berühmte Bücher abgelehnt wurden (belegen)
 - ☐ Neuanfang mit 30/40/50 – wahre Beispiele
+- Scheiß auf Montag (Aufschieben, „ab Montag“) ✅ m002 (16.12.2026)
+- Aufschieben = Gefühlsproblem (Selbstvergebung, 2-Minuten-Start) ✅ m006 (17.12.2026)
+- Scrollen vor etwas weg / die Version von dir, die angefangen hat (Motivation 2.0, Gefühl statt Studie) ✅ m007 (17.12.2026)
+- Angst davor, was andere denken / „Wenn keiner zuschauen würde …“ (Motivation 2.0, Augen-Leitbild) ✅ m008 (17.12.2026), EN: me008 „Let them watch“

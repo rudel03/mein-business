@@ -1,0 +1,178 @@
+{
+ "scene": "siewartet",
+ "kanal": "motivation",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.08,
+  "tight": 0.18
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield) mit Regie-Tags in EINEM Auftrag, Pipeline-Tempo 1.08 (Aufnahme langsamer, sonst < 60 s), Pausen 0,18 s. Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "w_phone",
+    "w_void"
+   ],
+   "text": "Du scrollst gerade vor etwas weg. Und du weißt genau, wovor.",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": [
+    "w_paper",
+    "w_gym",
+    "w_msg"
+   ],
+   "text": "Die Hausarbeit. Das Training. Die Nachricht, die du seit Tagen nicht abschickst.",
+   "cut_at": [
+    "Das",
+    "Die"
+   ]
+  },
+  {
+   "shot": [
+    "w_tunnel",
+    "w_nie"
+   ],
+   "text": "Jedes Wischen ist ein kleines „nicht jetzt“. Und aus „nicht jetzt“ wird irgendwann „nie“.",
+   "cut_at": [
+    "Und"
+   ]
+  },
+  {
+   "shot": [
+    "w_night",
+    "w_loop"
+   ],
+   "text": "Es ist 23 Uhr, dein Daumen glüht, und du fühlst dich leer. Und morgen? Machst du genau das Gleiche.",
+   "cut_at": [
+    12
+   ]
+  },
+  {
+   "shot": [
+    "w_wake",
+    "w_faul",
+    "w_shadow"
+   ],
+   "text": "Aber hör mir jetzt zu. Du bist nicht faul. Du hast nur Angst, dass es schwer wird.",
+   "cut_at": [
+    "Du",
+    "Du"
+   ]
+  },
+  {
+   "shot": [
+    "w_cliff",
+    "w_timer"
+   ],
+   "text": "Und weißt du was? Es wird schwer. Genau zwei Minuten lang.",
+   "cut_at": [
+    "Genau"
+   ]
+  },
+  {
+   "shot": [
+    "w_summit",
+    "w_lust"
+   ],
+   "text": "Dann bist du drin. Die Lust kommt nicht vorher. Sie kommt beim Machen.",
+   "cut_at": [
+    "Die"
+   ]
+  },
+  {
+   "shot": [
+    "w_shoes",
+    "w_laptop",
+    "w_line"
+   ],
+   "text": "Also: Schuhe an. Laptop auf. Erste Zeile. Mehr verlangt keiner.",
+   "cut_at": [
+    "Laptop",
+    "Erste"
+   ]
+  },
+  {
+   "shot": [
+    "w_rain",
+    "w_sun"
+   ],
+   "text": "Und wenn du's gestern verkackt hast? Egal. Heute zählt.",
+   "cut_at": [
+    "Egal."
+   ]
+  },
+  {
+   "shot": "w_bridge",
+   "text": "Irgendwo wartet die Version von dir, die einfach angefangen hat."
+  },
+  {
+   "shot": "w_go",
+   "text": "Geh sie holen."
+  },
+  {
+   "shot": [
+    "w_save",
+    "w_comment",
+    "w_off"
+   ],
+   "text": "Speicher dir das für den nächsten Abend auf der Couch. Schreib mir, was du jetzt anfängst. Und dann: Handy weg.",
+   "cut_at": [
+    "Schreib",
+    "Und"
+   ]
+  }
+ ],
+ "highlight": [
+  "drin",
+  "Machen",
+  "Schuhe",
+  "Laptop",
+  "Zeile",
+  "Heute",
+  "holen",
+  "Speicher",
+  "anfängst",
+  "zwei",
+  "Minuten",
+  "Version",
+  "angefangen",
+  "zählt"
+ ],
+ "highlight_red": [
+  "weg",
+  "wovor",
+  "nie",
+  "leer",
+  "Gleiche",
+  "faul",
+  "Angst",
+  "schwer",
+  "verkackt"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/m007-sie-wartet.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   4,
+   10
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

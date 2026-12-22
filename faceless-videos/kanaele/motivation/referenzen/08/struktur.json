@@ -1,0 +1,133 @@
+{
+ "hook": {
+  "satz": "The people who chase money the hardest usually have the least of it, and the reason why explains almost everything about getting rich.",
+  "bild_0_3s": "Dunkle, minimalistische 3D-Szene: Eine weiße Figur rennt verzweifelt einer schwebenden Geldmünze hinterher, während ihr Net Worth von 38 $ auf 5 $ sinkt.",
+  "text_overlay": "NET WORTH $38",
+  "formel": "widerspruch",
+  "warum_wirkt_er": "Konfrontiert den Zuschauer sofort mit einem Paradoxon: Wer Geld am verbissensten jagt, scheitert am ehesten. Der Zusatz 'explains almost everything' baut extremen Informationshunger auf."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "The people who chase money the hardest usually have the least of it, and the reason why explains almost everything about getting rich.",
+   "liefert_info": "Geldjäger scheitern paradoxerweise meistens.",
+   "oeffnet_frage": "Warum ist das so und wie wird man wirklich reich?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:07",
+   "satz": "Most people believe chasing money is how you get rich, but in reality, money is always a payment for something, which means it can only come after a person has built something that is worth paying for.",
+   "liefert_info": "Geld ist nur eine Bezahlung für bereits erbrachten/gebauten Wert.",
+   "oeffnet_frage": "Warum scheitern Geldjäger beim Bauen von Wert?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:18",
+   "satz": "Building something like that takes years in which almost nothing gets paid, and someone who is only doing it for the money has no reason to keep going.",
+   "liefert_info": "Wertschöpfung dauert Jahre ohne Bezahlung; rein monetär Motivierte verlieren den Antrieb.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:07"
+  },
+  {
+   "t": "0:26",
+   "satz": "So they usually quit long before anything pays.",
+   "liefert_info": "Geldfokussierte geben vor der Monetarisierung auf.",
+   "oeffnet_frage": "Wer schafft es dann überhaupt?",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:29",
+   "satz": "Someone who is chasing a skill or a product they actually care about goes through the same unpaid years, and what keeps them going is that getting a little better every day already feels like a reward.",
+   "liefert_info": "Intrinsisch Motivierte halten durch, weil ihnen der tägliche Fortschritt als Belohnung genügt.",
+   "oeffnet_frage": "Wohin führt diese Ausdauer am Ende?",
+   "beantwortet_frage_von": "0:26"
+  },
+  {
+   "t": "0:41",
+   "satz": "That is how they slowly become unusually good at one thing, and that kind of rarability is what other people are willing to pay a lot of money for.",
+   "liefert_info": "Dauerhafter Fokus erzeugt seltene Meisterschaft, für die der Markt Höchstpreise zahlt.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:29"
+  },
+  {
+   "t": "0:49",
+   "satz": "The people who ended up rich were usually not more interested in money than everyone else, but they stayed interested in something else for so long that other people eventually had to pay them for it.",
+   "liefert_info": "Reiche lieben nicht das Geld mehr, sondern ihr Thema lange genug, bis Geld die unvermeidliche Folge wird.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:00"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Warum scheitern gerade die, die Geld am härtesten hinterherjagen?",
+   "aufgeloest": "0:26"
+  },
+  {
+   "geoeffnet": "0:05",
+   "frage": "Was ist der wahre Mechanismus hinter Reichtum?",
+   "aufgeloest": "0:59"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:18",
+   "mittel": "Wendung",
+   "beschreibung": "Einführung des harten Realitäts-Checks: 'Takes years in which almost nothing gets paid'."
+  },
+  {
+   "t": "0:29",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Visueller Shift zur Gegenfigur: Figur steigt Stufen empor mit schnell hochzählenden Tagen ('DAY 50... 172... 294')."
+  },
+  {
+   "t": "0:43",
+   "mittel": "Zahl",
+   "beschreibung": "Visuelle Einblendung 'TOP 13%' springt zu 'TOP 1%', parallel explodiert der Net-Worth-Counter."
+  },
+  {
+   "t": "0:54",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Wechsel auf eine exponentielle Hockey-Stick-Wachstumskurve mit Text 'BUILD FIRST' und Überschreiten der $1.000.000-Marke."
+  }
+ ],
+ "payoff": {
+  "wann": "0:49",
+  "was": "Die finale Pointe: Reichtum ist kein Ziel, das man jagt, sondern ein Nebenprodukt von seltener Meisterschaft, die nur durch intrinsische Faszination über unbezahlte Jahre hinweg entsteht."
+ },
+ "techniken": [
+  "Paradoxer Hook 0:00",
+  "Visueller A/B-Split-Screen-Vergleich (Geld-Jäger vs. Wert-Bauer) 0:03",
+  "Progression-Zähler (Tage 50 bis 294) 0:36–0:40",
+  "Perzentil-Status-Trigger ('Top 1%') 0:43",
+  "Visuelle Metapher (Reiten auf exponentieller Kurve) 0:54–0:59"
+ ],
+ "ende": {
+  "loop": false,
+  "cta": "keiner (nur TikTok-Watermark)",
+  "pointe": "Build First: Konzentriere dich so lange auf eine Sache, bis die Welt dich dafür bezahlen MUSS."
+ },
+ "ton": "philosophisch-analytisch, ruhig, belehrend",
+ "zielgruppe_vermutet": "Gründer, Selbstständige, Side-Hustle-Suchende, junge Erwachsene mit Ambitionen",
+ "laenge_s": 60,
+ "woerter_pro_satz_mittel": 27,
+ "uebernehmen": [
+  "Paradoxon-Struktur: Das Gegenteil einer Volksweisheit als Hook-Satz behaupten.",
+  "Zwei Archetypen gegeneinander visualisieren (der getriebene Chaser vs. der geduldige Builder).",
+  "Zählanimationen für unsichtbare Prozesse nutzen (z. B. Tage oder Prozente hochzählen lassen, um Ausdauer greifbar zu machen).",
+  "Klares Ursache-Wirkung-Skript: Behauptung -> Begründung Scheitern -> Gegenmodell -> Mechanismus -> Schlusssatz."
+ ],
+ "vermeiden": [
+  "Zu lange Einzelsätze (Schnittmenge fast 30 Wörter pro Satz verlangt extrem hohe Konzentration).",
+  "Monotone Sprachmelodie ohne Dynamiksprünge in der Audio-Spur.",
+  "Komplettes Fehlen eines CTAs oder interaktiven Elements am Ende."
+ ],
+ "passt_zu_kanaelen": [
+  "geschaeftsmodelle",
+  "psychotricks"
+ ],
+ "_modell": "gemini-flash-latest",
+ "_quelle": "70dfde4b-4f7a90fe-888d-4d35-b6ed-9aecde49b796.mp4",
+ "_kanal": "motivation",
+ "_datum": "2026-12-16"
+}

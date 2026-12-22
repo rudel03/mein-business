@@ -1,0 +1,194 @@
+{
+ "scene": "wennkeiner_en",
+ "kanal": "motivation",
+ "lang": "en",
+ "audio_full": "audio/full_sloane.mp3",
+ "voice": {
+  "tempo": 1.05,
+  "tight": 0.28
+ },
+ "voice_info": "Sloane (ElevenLabs über Higgsfield), ENGLISCH, Regie-Tags in EINEM Auftrag. Prompt in skript.md.",
+ "caption_style": "build",
+ "beats": [
+  {
+   "shot": [
+    "w_eyes",
+    "w_three"
+   ],
+   "text": "You're living a smaller life, just so three people won't laugh.",
+   "cut_at": [
+    "just"
+   ]
+  },
+  {
+   "shot": [
+    "w_alone",
+    "w_oder"
+   ],
+   "text": "Be honest: if nobody was watching, you'd have done it already. Right?",
+   "cut_at": [
+    "Right?"
+   ]
+  },
+  {
+   "shot": [
+    "w_gym",
+    "w_post",
+    "w_sing",
+    "w_start"
+   ],
+   "text": "Hitting the gym. Posting the video. Singing in front of people. Starting over.",
+   "cut_at": [
+    "Posting",
+    "Singing",
+    "Starting"
+   ]
+  },
+  {
+   "shot": "w_shrink",
+   "text": "You shrink. You get quieter. Invisible."
+  },
+  {
+   "shot": [
+    "w_door",
+    "w_turn"
+   ],
+   "text": "You're standing at the door, hand on the handle. And you turn back around.",
+   "cut_at": [
+    "And"
+   ]
+  },
+  {
+   "shot": [
+    "w_candles",
+    "w_dissolve"
+   ],
+   "text": "And every time you turn back, something dies. A piece of who you could have been.",
+   "cut_at": [
+    "something"
+   ]
+  },
+  {
+   "shot": [
+    "w_wake",
+    "w_crowd",
+    "w_self"
+   ],
+   "text": "But listen to me. The people you're scared of? They're thinking about themselves. Not about you.",
+   "cut_at": [
+    "The",
+    "They're"
+   ]
+  },
+  {
+   "shot": [
+    "w_laugh",
+    "w_bench"
+   ],
+   "text": "And those three laughing? They're just sitting on the sidelines.",
+   "cut_at": [
+    "They're"
+   ]
+  },
+  {
+   "shot": [
+    "w_year",
+    "w_tried"
+   ],
+   "text": "A year from now, nobody remembers you tripped. But you'll know if you tried.",
+   "cut_at": [
+    "But"
+   ]
+  },
+  {
+   "shot": [
+    "w_enter",
+    "w_press",
+    "w_mic",
+    "w_cringe"
+   ],
+   "text": "So: walk in. Hit post. Sing the first line. It's only awkward at the start.",
+   "cut_at": [
+    "Hit",
+    "Sing",
+    "It's"
+   ]
+  },
+  {
+   "shot": [
+    "w_storm",
+    "w_through"
+   ],
+   "text": "Being brave doesn't mean you're not scared. It means you go anyway.",
+   "cut_at": [
+    "It"
+   ]
+  },
+  {
+   "shot": "w_finale",
+   "text": "Let them watch."
+  },
+  {
+   "shot": [
+    "w_save",
+    "w_comment"
+   ],
+   "text": "Save this for the moment at the door. And tell me: what will you dare to do, starting today?",
+   "cut_at": [
+    "And"
+   ]
+  }
+ ],
+ "highlight": [
+  "done",
+  "gym",
+  "Posting",
+  "Singing",
+  "over",
+  "themselves",
+  "sidelines",
+  "tried",
+  "post",
+  "line",
+  "start",
+  "brave",
+  "anyway",
+  "watch",
+  "Save",
+  "today"
+ ],
+ "highlight_red": [
+  "smaller",
+  "laugh",
+  "Right",
+  "shrink",
+  "quieter",
+  "Invisible",
+  "around",
+  "dies",
+  "scared",
+  "tripped"
+ ],
+ "build_size": 170,
+ "build_wrap": 12,
+ "build_margin": 170,
+ "out": "../../ausgabe/me008-let-them-watch.mp4",
+ "sound": {
+  "whoosh": "sound/whoosh_soft.mp3",
+  "pop": "sound/pop.mp3",
+  "boom": "sound/boom.mp3",
+  "boom_beats": [
+   6,
+   11
+  ],
+  "db": {
+   "whoosh": -19
+  }
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "boom": "epidemic_sound:2f0a40ab-f23a-4927-a911-1d70459d52e7"
+ },
+ "musik": "keine (Inhaber 16.12.2026: Musik vorerst raus)"
+}

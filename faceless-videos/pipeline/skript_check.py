@@ -121,6 +121,7 @@ def main():
     pfad = sys.argv[1]; beats = lade(pfad)
     ton = "frech, Jugendsprache, für Dumme erklärt, absurder Plotwist"
     kj = None
+    k = None
     if pfad.endswith(".json"):
         cfg = json.load(open(pfad)); k = cfg.get("kanal")
         if k:
@@ -131,7 +132,15 @@ def main():
                 KANAL = k
                 if kd.get("laenge_s"): LAENGE = tuple(kd["laenge_s"])
                 if kd.get("aufbau"): PFLICHT = " → ".join(kd["aufbau"])
+    business = k == "geschaeftsmodelle"
+    if business:
+        ton += ("\nPrüfe auch die Neugier im Verlauf. Welche konkrete Frage stellt sich dir "
+                "jeweils zum Geschäft? Nenne die Zeile der ersten Spur, die Antwort und "
+                "die nächste Frage. Markiere leere Versprechen, vorweggenommene Antworten "
+                "und offene Fragen. Würdest du auch ohne die Pointe bis zur Rechnung bleiben? "
+                "Ergibt sich der absurde Schluss aus einem schon gezeigten Detail?")
     out, rot, gelb, dauer = regeln(beats)
+    noten = []
     bericht = ["# Skript-Check", "", f"Datei: `{pfad}` · {len(beats)} Beats · ≈ {dauer:.0f} s", "", "## Regeln (COPYWRITING.md)"] + out
     if "--ohne-gemini" not in sys.argv:
         ergebnisse = testzuschauer(beats, ton)
@@ -139,7 +148,23 @@ def main():
         if noten: bericht += ["", f"## 🎯 Hook-Note der 3 Testzuschauer: Ø {sum(noten) / len(noten):.1f}/10 ({', '.join(str(n) for n in noten)})"]
         for person, note, txt, m in ergebnisse:
             bericht += ["", f"## Testzuschauer: {person} ({m or '–'})", txt or "–"]
-    bericht += ["", f"**Ergebnis:** {rot} rot, {gelb} gelb → " + ("✅ bereit für die Stimme" if rot == 0 else "❌ erst überarbeiten")]
+    urteil = "✅ bereit für die Stimme" if rot == 0 else "❌ erst überarbeiten"
+    if business:
+        offen = []
+        if not 60 <= dauer <= 75:
+            offen.append("Längenschätzung außerhalb 60–75 s, Laufzeit vor der Vertonung klären")
+        if len(noten) != len(PERSONEN):
+            offen.append("drei vollständige Testurteile fehlen")
+        elif sum(noten) / len(noten) < 7:
+            offen.append("Testurteile im Mittel unter 7/10")
+        if offen:
+            urteil = "⏸ " + " · ".join(offen) + (" · rote Regeln beheben" if rot else "")
+        elif not rot:
+            urteil = "Neugier und Auflösungen nach COPYWRITING §18 redaktionell prüfen"
+        bericht += ["", "## Business Bruder · Neugier",
+                    "Frage → konkrete Spur → Antwort → nächste Frage. "
+                    "Zeilen im aktuellen Text belegen. Alle Geschäftsfragen vor der Pointe auflösen."]
+    bericht += ["", f"**Ergebnis:** {rot} rot, {gelb} gelb → " + urteil]
     txt = "\n".join(bericht)
     open(os.path.join(os.path.dirname(os.path.abspath(pfad)), "skript_check.md"), "w").write(txt)
     print(txt)
