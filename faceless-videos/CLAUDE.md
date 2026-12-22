@@ -9,6 +9,7 @@ Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst
 - Dialog mit mehreren Stimmen; vidIQ-Dialogmodus kostet nur 1 Credit je 100 Zeichen (einzelne Stimme: 28 je 1.000).
 - Das absurde Ende muss aus dem Geschäft folgen (Eis verkauft → Pinguine wollen es zurück).
 - `angry`: positiv = verzweifelt, negativ = böse. Hochformat ist schmal: Requisiten nahe der Kamera innerhalb ±0,5 m.
+- **Zwei Längen (22.12.):** Der Inhaber legt in der YouTube-App selbst einen Sound drunter; das geht nur bis 60 s (Screenshot). Darum je Folge: lange Fassung (> 60 s, TikTok) + YouTube-Fassung unter 60 s (`kurz.py`, schneidet an Zeilengrenzen, Tempo ×1,1).
 - 033 „Schlussmacher“: nur Skript-Entwurf.
 
 ## Business Bruder · Neugier bis zur Pointe
