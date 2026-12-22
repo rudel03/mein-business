@@ -60,7 +60,7 @@ def frame(g, M, P, n):
 
 def teil(plan, a, b, out):
     cv2.setNumThreads(1); P = json.load(open(plan)); M = importlib.import_module(P['szene']); g = G()
-    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "gray", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-threads", "1", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "gray", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", os.environ.get("CRF", "20"), "-threads", "1", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for n in range(a, b): p.stdin.write(frame(g, M, P, n).tobytes())
     p.stdin.close(); p.wait()
 

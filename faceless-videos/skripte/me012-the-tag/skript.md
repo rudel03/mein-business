@@ -1,5 +1,5 @@
 # me012 – Cut the Tag (Rise Again Club, EN)
-Stand 22.12.2026: **zur Sichtung, nicht geplant, nicht veröffentlicht.** Erstes Video nach `kanaele/motivation/PRODUKTIONSSTANDARD.md`.
+Stand 22.12.2026: **freigegeben, nicht geplant, nicht veröffentlicht.** Erstes Video nach `kanaele/motivation/PRODUKTIONSSTANDARD.md`.
 
 - **Thema:** Selbstwert – warum wir das Schöne für eine „bessere“ Version von uns aufheben.
 - **Fassung:** `me012-cut-the-tag-kurz.mp4`, 57 s, ohne Musik. Die lange (64 s) entfällt seit der Regel „alle Videos unter 1 Minute“. Gegenüber dem ganzen Text fehlen „You had a date. Gray hoodie!“ und „Listen. I know why you do it …“.
@@ -15,3 +15,7 @@ Für wen hebst du es auf? → „somebody“ → Oma und die guten Teller (Wendu
 **Beschreibung:** You're not saving it for a special occasion. You're saving it for someone you think you have to become first. Wear it tomorrow. What's still got the tag on in your closet? 👇
 #motivation #selfworth #selfrespect #mindset #shorts
 KI-Label beim Posten einschalten.
+
+## Ablage
+- Vom Inhaber freigegeben am 22.12.2026 („perfekt“). Drive-Ordner `RiseAgainClub` (`1syzIy3WANreeMekx_ATZwHnC2j4N7P8J`): Textdatei mit Titel und Beschreibung liegt dort. Das Video konnte diese Sitzung nicht hochladen (Dateiverweise abgelehnt), der Master ging per Datei-Karte an den Inhaber.
+- Master in bester Qualität: `CRF=12 python3 engine2d/render.py ausgabe/me012-cut-the-tag-kurz.json ausgabe/hq/stumm.mp4`, dann `me012-cut-the-tag-kurz.wav` mit AAC 320k darunterlegen.
