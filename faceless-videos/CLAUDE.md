@@ -10,6 +10,8 @@ Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst
 - Das absurde Ende muss aus dem Geschäft folgen (Eis verkauft → Pinguine wollen es zurück).
 - `angry`: positiv = verzweifelt, negativ = böse. Hochformat ist schmal: Requisiten nahe der Kamera innerhalb ±0,5 m.
 - **Zwei Längen (22.12.):** Der Inhaber legt in der YouTube-App selbst einen Sound drunter; das geht nur bis 60 s (Screenshot). Darum je Folge: lange Fassung (> 60 s, TikTok) + YouTube-Fassung unter 60 s (`kurz.py`, schneidet an Zeilengrenzen, Tempo ×1,1).
+- **Ablage + Veröffentlichung (22.12., Inhaber):** YouTube nicht mehr über Postiz planen (kein Sound möglich). Drei geplante YouTube-Beiträge gelöscht, Sicherung `kanaele/postiz-sicherung-2026-12-22.md`. Fertige Videos sollen nach Google Drive (Ordner `BusinessBruder` `1TIkdaCAx8ysDLMvRqemS_mj6Fn0nbm-Z`, daneben `RiseAgainClub`). Fallstrick: Der Drive-Connector nimmt Dateien nur als Base64 im Aufruf → Texte gehen, Videos (≈ 40 MB) nicht; Videos per Datei-Karte schicken, der Inhaber speichert sie in Drive.
+- **Musik über Postiz geht** bei TikTok Business (`music` + `musicSearch`, nur `DIRECT_POST`, nur Commercial Music Library) und bei Instagram über Facebook-Verbindung (`audio` + `audioSearch`); bei YouTube und der jetzigen Instagram-Verbindung (`instagram-standalone`) gibt es keine Musiksuche.
 - 033 „Schlussmacher“: nur Skript-Entwurf.
 
 ## Business Bruder · Neugier bis zur Pointe
