@@ -1,0 +1,258 @@
+{
+ "datei": "7307ada2-v26044gc0000dc41e2vog65j2hr9sq50.mp4",
+ "dauer": 19.764127,
+ "breite": 768,
+ "hoehe": 576,
+ "fps": 30.0,
+ "ton": true,
+ "schnitte": 1,
+ "schnitte_pro_minute": 3.0,
+ "einstellung_mittel_s": 9.88,
+ "einstellung_min_s": 4.36,
+ "einstellung_max_s": 15.4,
+ "schnitt_zeiten": [
+  4.36
+ ],
+ "sprache": "de",
+ "woerter": 46,
+ "woerter_pro_minute": 140,
+ "sprechanteil": 0.67,
+ "lange_pausen": [
+  0.56
+ ],
+ "hook_erste_3s": "Räuber feiern diese Nacht, gehen auf die Jagd, weil sie",
+ "lautheit_lufs": -13.6,
+ "transkript": "Räuber feiern diese Nacht, gehen auf die Jagd, weil sie wissen, dass heute erste Winter nacht ist Treffpunkt in den Stadt, der ist doch italian, hinter dem Gebäude ist die Übergabe Du hast mich schon so aufgefragt, jetzt weißt du Bescheid, Barbie, das ist meine Stadt",
+ "wort_zeiten": [
+  {
+   "w": "Räuber",
+   "s": 0.0,
+   "e": 0.72
+  },
+  {
+   "w": "feiern",
+   "s": 0.72,
+   "e": 1.04
+  },
+  {
+   "w": "diese",
+   "s": 1.04,
+   "e": 1.28
+  },
+  {
+   "w": "Nacht,",
+   "s": 1.28,
+   "e": 1.68
+  },
+  {
+   "w": "gehen",
+   "s": 1.84,
+   "e": 2.02
+  },
+  {
+   "w": "auf",
+   "s": 2.02,
+   "e": 2.26
+  },
+  {
+   "w": "die",
+   "s": 2.26,
+   "e": 2.46
+  },
+  {
+   "w": "Jagd,",
+   "s": 2.46,
+   "e": 2.76
+  },
+  {
+   "w": "weil",
+   "s": 2.78,
+   "e": 2.9
+  },
+  {
+   "w": "sie",
+   "s": 2.9,
+   "e": 3.02
+  },
+  {
+   "w": "wissen,",
+   "s": 3.02,
+   "e": 3.3
+  },
+  {
+   "w": "dass",
+   "s": 3.46,
+   "e": 3.58
+  },
+  {
+   "w": "heute",
+   "s": 3.58,
+   "e": 3.94
+  },
+  {
+   "w": "erste",
+   "s": 3.94,
+   "e": 4.26
+  },
+  {
+   "w": "Winter",
+   "s": 4.26,
+   "e": 4.44
+  },
+  {
+   "w": "nacht",
+   "s": 4.44,
+   "e": 4.88
+  },
+  {
+   "w": "ist",
+   "s": 4.88,
+   "e": 5.16
+  },
+  {
+   "w": "Treffpunkt",
+   "s": 5.72,
+   "e": 6.16
+  },
+  {
+   "w": "in",
+   "s": 6.16,
+   "e": 6.46
+  },
+  {
+   "w": "den",
+   "s": 6.46,
+   "e": 6.62
+  },
+  {
+   "w": "Stadt,",
+   "s": 6.62,
+   "e": 6.84
+  },
+  {
+   "w": "der",
+   "s": 7.06,
+   "e": 7.12
+  },
+  {
+   "w": "ist",
+   "s": 7.12,
+   "e": 7.2
+  },
+  {
+   "w": "doch",
+   "s": 7.2,
+   "e": 7.38
+  },
+  {
+   "w": "italian,",
+   "s": 7.38,
+   "e": 8.22
+  },
+  {
+   "w": "hinter",
+   "s": 8.34,
+   "e": 8.52
+  },
+  {
+   "w": "dem",
+   "s": 8.52,
+   "e": 8.74
+  },
+  {
+   "w": "Gebäude",
+   "s": 8.74,
+   "e": 9.2
+  },
+  {
+   "w": "ist",
+   "s": 9.2,
+   "e": 9.44
+  },
+  {
+   "w": "die",
+   "s": 9.44,
+   "e": 9.6
+  },
+  {
+   "w": "Übergabe",
+   "s": 9.6,
+   "e": 10.18
+  },
+  {
+   "w": "Du",
+   "s": 10.18,
+   "e": 10.88
+  },
+  {
+   "w": "hast",
+   "s": 10.88,
+   "e": 11.14
+  },
+  {
+   "w": "mich",
+   "s": 11.14,
+   "e": 11.34
+  },
+  {
+   "w": "schon",
+   "s": 11.34,
+   "e": 11.54
+  },
+  {
+   "w": "so",
+   "s": 11.54,
+   "e": 11.82
+  },
+  {
+   "w": "aufgefragt,",
+   "s": 11.82,
+   "e": 12.48
+  },
+  {
+   "w": "jetzt",
+   "s": 12.7,
+   "e": 12.9
+  },
+  {
+   "w": "weißt",
+   "s": 12.9,
+   "e": 13.16
+  },
+  {
+   "w": "du",
+   "s": 13.16,
+   "e": 13.3
+  },
+  {
+   "w": "Bescheid,",
+   "s": 13.3,
+   "e": 13.82
+  },
+  {
+   "w": "Barbie,",
+   "s": 13.9,
+   "e": 14.08
+  },
+  {
+   "w": "das",
+   "s": 14.18,
+   "e": 14.3
+  },
+  {
+   "w": "ist",
+   "s": 14.3,
+   "e": 14.44
+  },
+  {
+   "w": "meine",
+   "s": 14.44,
+   "e": 14.66
+  },
+  {
+   "w": "Stadt",
+   "s": 14.66,
+   "e": 14.96
+  }
+ ]
+}

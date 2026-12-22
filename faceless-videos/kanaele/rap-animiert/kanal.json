@@ -1,0 +1,16 @@
+{
+ "id": "rap-animiert",
+ "name": "Animierte Rap-Songs (Arbeitstitel, Kanalname offen)",
+ "status": "Stiltest fertig, wartet auf Stil- und Songwahl des Inhabers",
+ "sprache": "en",
+ "nische": "Ausschnitte bekannter englischsprachiger Rap-Songs als hochwertige Cartoon-Musikvideos; der Rapper ist als gezeichnete Figur klar erkennbar und rappt selbst",
+ "zielgruppe": "16-34, USA/UK, Rap-Fans",
+ "laenge_s": [15, 30],
+ "aufbau": ["Rapper rappt ab Bild 1 (kein Intro)", "Zeile wörtlich bebildert", "zurück zum Rapper", "Steigerung auf Punchline", "Loop auf Bild 1"],
+ "look": {"empfehlung": "A Comic (Tusche, Cel-Shading, Rasterpunkte, Schwarz/Rot/Weiß/Gelb)", "alternativen": ["B gemaltes 3D", "C Knetfiguren"], "text": "Lyrics oben, Wort für Wort im Takt, Schlüsselwörter rot/gelb"},
+ "ton": "Kein Song in der Datei, die hochgeladen wird; Inhaber fügt ihn in der App über die Musikbibliothek hinzu",
+ "ki_label": true,
+ "freigabe": true,
+ "plattformen": ["youtube_shorts"],
+ "accounts": {"youtube": null}
+}
