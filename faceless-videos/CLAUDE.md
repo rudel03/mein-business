@@ -14,7 +14,7 @@ Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst
 - **Eine Länge:** unter 1 Minute für alle Plattformen (Kasten ganz oben). Den Sound legt der Inhaber in der App selbst drunter, das geht nur bis 60 s. `kurz.py` in 034 zeigt, wie man ein zu langes Video an Zeilengrenzen kürzt.
 - **Ablage + Veröffentlichung (22.12., Inhaber):** YouTube nicht mehr über Postiz planen (kein Sound möglich). Alle neun geplanten Beiträge (YouTube, TikTok, Instagram) gelöscht, Postiz ist leer, Sicherung `kanaele/postiz-sicherung-2026-12-22.md`. Fertige Videos sollen nach Google Drive (Ordner `BusinessBruder` `1TIkdaCAx8ysDLMvRqemS_mj6Fn0nbm-Z`, daneben `RiseAgainClub`). **Upload-Weg:** Der Drive-Connector nimmt höchstens ≈ 7 MB je Datei → erst `pipeline/drive_klein.sh ein.mp4 aus.mp4` (HEVC, SSIM ≈ 0,98), dann `create_file` mit `base64Content` = `sha256:<hash>:<absoluter Pfad>`. Original per Datei-Karte schicken, dazu eine Text-Datei mit Titel/Beschreibung in denselben Ordner.
 - **Musik über Postiz geht** bei TikTok Business (`music` + `musicSearch`, nur `DIRECT_POST`, nur Commercial Music Library) und bei Instagram über Facebook-Verbindung (`audio` + `audioSearch`); bei YouTube und der jetzigen Instagram-Verbindung (`instagram-standalone`) gibt es keine Musiksuche.
-- 033 „Schlussmacher“: nur Skript-Entwurf.
+- **033 „Schlussmacher“** (55,8 s, 22.12.) fertig, wartet auf Feedback: `skripte/033-schlussmacher/`, Szenen `engine/scenes/schluss_knete.js`. Neue Bausteine: Haustür mit Klingel, Wohnzimmer, Haus/Auto/Frisur mit Beinen bzw. Gesicht, Mond mit Mimik.
 
 ## Business Bruder · Neugier bis zur Pointe
 

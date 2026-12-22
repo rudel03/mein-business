@@ -33,7 +33,7 @@ const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const UP = V(0, 1, 0);
 function limb(r, c) { const m = sh(new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 18), c)); m.userData.link = (a, b) => { const d = b.clone().sub(a), L = d.length(); m.position.copy(a).addScaledVector(d, .5); m.scale.set(1, L, 1); m.quaternion.setFromUnitVectors(UP, d.normalize()); }; return m; }
 
-function mouthParts(z, s = 1) {
+export function mouthParts(z, s = 1) {
   const g = new THREE.Group(); g.position.set(0, -0.2 * s, z);
   const half = new THREE.Shape(); half.moveTo(-.15, 0); half.quadraticCurveTo(-.155, -.2, 0, -.2); half.quadraticCurveTo(.155, -.2, .15, 0); half.quadraticCurveTo(0, .025, -.15, 0);
   const open = new THREE.Group();
@@ -46,7 +46,7 @@ function mouthParts(z, s = 1) {
   return g;
 }
 const PG = {}; const pupilGeo = (r, k) => { k = Math.round(k * 20) / 20; return PG[r + '_' + k] ||= new THREE.SphereGeometry(r * 1.015, 28, 14, 0, Math.PI * 2, 0, .66 * k); };
-function eyes(r, dx, y, z, skin, brow) {
+export function eyes(r, dx, y, z, skin, brow) {
   const out = [], g = new THREE.Group(), sk = M(skin);
   for (const s of [-1, 1]) {
     const e = new THREE.Group(); e.position.set(s * dx, y, z); e.scale.set(1, 1.08, .62);
