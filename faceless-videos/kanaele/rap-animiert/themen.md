@@ -6,3 +6,8 @@ Songs wählt der Inhaber. Vorher in der YouTube-App prüfen, ob der Song unter �
 - Rapmations: 158 Abonnenten, Shorts mit ca. 2.500 bis 11.100 Aufrufen
 - INKBARS: 2 Abonnenten, 1. gefundenes Short ca. 1.900 Aufrufe in 3 Tagen
 - Offizielles animiertes Snoop-Dogg-Video (05.11.2026): ca. 5,1 Mio. Aufrufe, aber Künstlerkanal mit 1,97 Mio. Abonnenten → nicht vergleichbar
+
+## Songs
+| Status | Song | Ausschnitt | Datei |
+|---|---|---|---|
+| ▶ v1, wartet auf Feedback | Gunna – MET GALA (117 BPM) | ca. 0:23,9 bis 0:50,5 (Zeit aus Transkript geschätzt, nicht am Song geprüft) | `engine/flat2d/songs/gunna-met-gala.js` |

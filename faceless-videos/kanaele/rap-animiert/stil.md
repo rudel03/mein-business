@@ -1,5 +1,25 @@
 # Stil – rap-animiert
 
+## ⭐ Gültige Richtung (Inhaber, 22.12.2026)
+„So wie im Referenzvideo, wo alles wortwörtlich animiert wird, was gerappt wird“, aber statt eines beliebigen Strichmännchens eine **Strichfigur mit wiedererkennbaren Merkmalen des Rappers** (Haare, Kette, Face-Tattoos, Brille …). Der gemalte Comic-Porträt-Look (Stiltest unten) ist **abgelehnt**.
+
+- **Look:** flach, Schwarz/Dunkelrot, rote Kontur, Skyline mit gelben Fenstern, App-Karten. Nur der Rapper trägt Farbe (Haare, Haut, Schmuck), Nebenfiguren bleiben schwarze Silhouetten → er fällt sofort auf.
+- **1 Zeile = 1 Takt = 1 Szene** mit eigenem Ort und einer Wendung auf Schlag 3. Aufschläge (Hammer, Dart, Crash, Licht aus) auf den Schlag legen.
+- **Merkmale nur nach echten Bildern** (Vorschaubilder der offiziellen Videos ansehen), nichts erfinden. Gunna: kupferfarbene Locs mit hellen Spitzen, goldene Brille, Kinnbart, Diamantketten, Uhr + Armreifen, glänzendes schwarzes Outfit wie auf dem WUNNA-Cover. Keine Face-Tattoos.
+- **Text:** nur kurze Stichwörter pro Zeile, nie der ganze Liedtext. Sexuelle Zeilen und Waffen auslassen bzw. harmlos umsetzen („shoot“ = Dartpfeil).
+
+## Produktion
+Alles selbst gerendert, 0 Credits, rund 45 s Rechenzeit für 27 s Video:
+1. Zeilenzeiten: `vidiq_video_transcript` der offiziellen Audio (5 Credits, Zeiten grob) + BPM.
+2. Neue Datei `engine/flat2d/songs/<song>.js` (Vorlage `gunna-met-gala.js`), Baukasten in `engine/flat2d/rig.js` (Figur, Autos, Karten, Stadt, Regen …). Neuer Rapper = neuer Kopf neben `gunnaHead`.
+3. `node engine/flat2d/render.mjs <song> <ordner> --stills 0.5,1.2` zum Prüfen, danach `<song> <aus.mp4>`.
+4. `engine/flat2d/probebeat.py` macht einen neutralen Takt nur zum Ansehen. Hochgeladen wird die Fassung ohne Ton, Song über „Sound hinzufügen“.
+
+Fallstricke: Hände/Hammer/Dart im Kontaktbogen prüfen (Reichweite Arm ≈ 162 × Größe), Karten nie über Kopf oder Schirm, von vorn `front()` statt `walk()` benutzen, sonst kreuzen Arme und Beine.
+
+---
+# Archiv: erster Stiltest (Comic, abgelehnt)
+
 Wunsch des Inhabers (22.12.2026): animierte Musikvideos zu englischsprachigen Rap-Songs wie in Referenz 01, aber „um eine Vielzahl verbessert“; die Rapper sollen in den Videos nachgebaut sein und man soll sehen, dass sie es sind, wenn sie rappen.
 
 ## Referenzen

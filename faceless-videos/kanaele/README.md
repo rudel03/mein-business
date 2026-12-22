@@ -17,7 +17,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |
-| rap-animiert | Animierte Rap-Songs (Englisch, erkennbare Rapper als Comic) | – (Originalsong über App) | Stiltest 22.12., wartet auf Stil + Song; `recht.md` beachten |
+| rap-animiert | Rap-Songs wörtlich animiert (Englisch), Strichfigur mit Merkmalen des Rappers | – (Originalsong über App) | Gunna – MET GALA v1 fertig, wartet auf Feedback; `recht.md` beachten |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.
