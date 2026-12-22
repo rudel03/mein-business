@@ -15,3 +15,6 @@ faceless-videos/ausgabe/*.mp4
 # Referenzvideos (fremde Videos nur zur Analyse, nicht ins Repository); Analysen + Kontaktbögen bleiben
 faceless-videos/kanaele/*/referenzen/**/*.mp4
 faceless-videos/kanaele/*/referenzen/**/*.mov
+# Zwischenstaende von engine2d/fertig.py
+faceless-videos/ausgabe/me*.json
+faceless-videos/ausgabe/me*.wav

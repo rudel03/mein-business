@@ -21,7 +21,10 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 Regeln: **`kanaele/motivation/PRODUKTIONSSTANDARD.md`**. Sie haben Vorrang vor allen älteren Motivations-Regeln in dieser Datei, in `stil.md` und in `kanal.json`, auch vor me007 als Vorlage, dem Welten-Look, Sloane und der Musik „Dreamer“.
 - Qualitätsmaßstab sind die Folgen **02 „Step Eight“** und **03 „The Other Chair“** aus der Content-HQ-Liste (`HQ-UEBERGABE.md` auf `codex/content-hq-pilot`). Sie wurden in einer anderen Sitzung mit einer Python-2D-Pipeline gebaut. Folgen 04 und 05 sind abgelehnt.
 - **Keine Hintergrundmusik, nur eine finale Fassung.** Stimme bevorzugt Higgsfield Seed Audio 1.5 mit derselben Referenz wie 02/03. Länge 60–75 s, 30–40 Szenen pro Minute.
-- **Blocker:** Die MP4s von 02/03 und die ZIP mit den Projektdateien liegen noch nicht im Repository. Ohne sie gibt es keine Analyse und keine Produktion. Erst die Dateien analysieren, dann produzieren.
+- **me012 „Cut the Tag“ (22.12.2026) zur Sichtung:** erstes Video nach dem neuen Standard, vom Inhaber ausdrücklich beauftragt, zwei Fassungen ohne Musik (57 s und 64 s). Details: `skripte/me012-the-tag/skript.md`.
+- **Neue Engine `engine2d/`** (Python, Skia + OpenCV, weiß leuchtende Strichfiguren auf Schwarz): `leucht.py` = Figur, Requisiten, Glow; `szenen/<name>.py` = Skript mit Untertitel-Umbrüchen und eine Funktion je Einstellung; `render.py` = Bild (`--stills mid` für den Kontaktbogen, etwa 90 s pro Minute Video); `fertig.py` = Stimme → Wortzeiten → beide Längen. Alles hängt an den Wortzeiten, eine neue Stimme braucht also nur einen neuen Lauf. Einmalig nötig: `pip install skia-python faster-whisper`, `apt-get update && apt-get install libegl1`.
+- **Originalstimme gefunden:** Sprachspuren 01/02/03 liegen als Jobs im Higgsfield-Konto (`63df7e7d-9c01-41cf-81bf-d663f8cdbaea`, `8a726044-8ca5-4f77-acee-2885312ad573`, `8ffb5306-3d67-4af6-8725-2bd7e5973501`). Als `audio_references` mitgeben.
+- **Fehlt noch:** MP4s von 02/03 und die ZIP. Der Look von me012 folgt nur der schriftlichen Beschreibung, der direkte Bildvergleich steht aus.
 - Jeden fertigen Export in `HQ-UEBERGABE.md` eintragen. Nichts planen oder veröffentlichen ohne Freigabe.
 
 ## 📅 Postiz-Plan Business Bruder (Stand 16.12.2026 mittags, jeweils 17:00 Uhr = 16:00 UTC)

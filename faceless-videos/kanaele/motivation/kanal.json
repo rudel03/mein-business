@@ -68,7 +68,7 @@
  "musik_youtube": "entfällt seit 22.12.2026 (vorher „Dreamer“ für me007–me011)",
  "produktionsstandard": "PRODUKTIONSSTANDARD.md (Inhaber 22.12.2026) – hat Vorrang vor allen älteren Feldern hier. Maßstab Folgen 02 Step Eight + 03 The Other Chair (HQ-Liste); 04 + 05 abgelehnt.",
  "stimme_neu": {
-  "engine": "Higgsfield seed_audio_1_5 (bevorzugt), Referenz-Stimme + Einstellungen wie Folge 02/03 – noch zu übernehmen",
+  "engine": "Higgsfield seed_audio_1_5 (bevorzugt), audio_references = Job 8a726044-8ca5-4f77-acee-2885312ad573 (Stimme Folge 02)",
   "alternative": "ElevenLabs nur nach Rückfrage",
   "modus": "eine zusammenhängende Performance",
   "direction": "siehe PRODUKTIONSSTANDARD.md §4"

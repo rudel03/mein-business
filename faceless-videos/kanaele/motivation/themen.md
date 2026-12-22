@@ -17,3 +17,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Aufschieben = Gefühlsproblem (Selbstvergebung, 2-Minuten-Start) ✅ m006 (17.12.2026)
 - Scrollen vor etwas weg / die Version von dir, die angefangen hat (Motivation 2.0, Gefühl statt Studie) ✅ m007 (17.12.2026)
 - Angst davor, was andere denken / „Wenn keiner zuschauen würde …“ (Motivation 2.0, Augen-Leitbild) ✅ m008 (17.12.2026), EN: me008 „Let them watch“
+- Das Gute für „später“ aufheben / Hemd mit Etikett, Omas Teller (Selbstwert) ✅ me012 „Cut the Tag“ (22.12.2026, EN, zur Sichtung)
