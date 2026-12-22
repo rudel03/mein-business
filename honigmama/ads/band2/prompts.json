@@ -1,0 +1,122 @@
+[
+ {
+  "index": 0,
+  "key": "freezer",
+  "ar": "4:5",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "4:5",
+   "prompt": "Photograph looking into an open kitchen freezer drawer neatly packed with homemade frozen meals: flat freezer bags of soup and stew stacked like files, glass containers of ragù and curry, small portions of muffins, each with a blank strip of paper tape as label. Light frost, warm kitchen light behind. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 1,
+  "key": "freezer",
+  "ar": "9:16",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "9:16",
+   "prompt": "Photograph looking into an open kitchen freezer drawer neatly packed with homemade frozen meals: flat freezer bags of soup and stew stacked like files, glass containers of ragù and curry, small portions of muffins, each with a blank strip of paper tape as label. Light frost, warm kitchen light behind. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 2,
+  "key": "kochtag",
+  "ar": "4:5",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "4:5",
+   "prompt": "Lifestyle photograph of a woman around 30 with warm auburn-red hair in a loose bun, wearing a soft sage-green linen dress, visibly in late pregnancy, standing at a kitchen counter ladling a hearty lentil stew from a large pot into a row of glass meal containers; two more pots on the stove, filled containers cooling on a wooden board, a printed checklist sheet with blank lines lying on the counter. Calm, capable, gentle smile. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 3,
+  "key": "kochtag",
+  "ar": "9:16",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "9:16",
+   "prompt": "Lifestyle photograph of a woman around 30 with warm auburn-red hair in a loose bun, wearing a soft sage-green linen dress, visibly in late pregnancy, standing at a kitchen counter ladling a hearty lentil stew from a large pot into a row of glass meal containers; two more pots on the stove, filled containers cooling on a wooden board, a printed checklist sheet with blank lines lying on the counter. Calm, capable, gentle smile. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 4,
+  "key": "geschenk",
+  "ar": "4:5",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "4:5",
+   "prompt": "Lifestyle photograph of a cosy baby-shower brunch table at home: two adult women friends, one visibly pregnant with auburn hair in a sage-green dress, the friend hands her a small kraft-paper envelope with a honey-yellow ribbon, both laughing warmly; flowers, pastries, tea cups on the table, a smartphone with a blank cream screen next to the envelope. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 5,
+  "key": "geschenk",
+  "ar": "9:16",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "9:16",
+   "prompt": "Lifestyle photograph of a cosy baby-shower brunch table at home: two adult women friends, one visibly pregnant with auburn hair in a sage-green dress, the friend hands her a small kraft-paper envelope with a honey-yellow ribbon, both laughing warmly; flowers, pastries, tea cups on the table, a smartphone with a blank cream screen next to the envelope. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 6,
+  "key": "partner",
+  "ar": "4:5",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "4:5",
+   "prompt": "Lifestyle photograph of a man in his early thirties with short dark hair and a rolled-up sage shirt and linen apron, cooking in a home kitchen: stirring a big pot of soup while stacked glass freezer containers wait on the counter, he writes on a blank strip of masking tape with a marker, focused and relaxed. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 7,
+  "key": "partner",
+  "ar": "9:16",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "9:16",
+   "prompt": "Lifestyle photograph of a man in his early thirties with short dark hair and a rolled-up sage shirt and linen apron, cooking in a home kitchen: stirring a big pot of soup while stacked glass freezer containers wait on the counter, he writes on a blank strip of masking tape with a marker, focused and relaxed. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 8,
+  "key": "abend",
+  "ar": "4:5",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "4:5",
+   "prompt": "Evening lifestyle photograph in a warm living room: a woman with auburn hair in a loose bun, wearing a soft oversized cardigan, sits on a sofa wrapped in a knitted blanket and eats a steaming bowl of beef and vegetable stew with a spoon, small contented smile; a warm floor lamp, a wooden baby bassinet softly out of focus in the background. Postpartum home feeling, cosy and calm. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 9,
+  "key": "abend",
+  "ar": "9:16",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "9:16",
+   "prompt": "Evening lifestyle photograph in a warm living room: a woman with auburn hair in a loose bun, wearing a soft oversized cardigan, sits on a sofa wrapped in a knitted blanket and eats a steaming bowl of beef and vegetable stew with a spoon, small contented smile; a warm floor lamp, a wooden baby bassinet softly out of focus in the background. Postpartum home feeling, cosy and calm. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 10,
+  "key": "ugc_freezer",
+  "ar": "4:5",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "4:5",
+   "prompt": "Casual smartphone snapshot, slightly imperfect framing, natural daylight: a home freezer drawer pulled open, full of homemade portions in freezer bags and glass boxes with handwritten-style blank tape labels, a hand holding one frozen bag of soup. Authentic, not styled. No readable text. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ },
+ {
+  "index": 11,
+  "key": "ugc_freezer",
+  "ar": "9:16",
+  "params": {
+   "model": "gpt_image_2_5",
+   "aspect_ratio": "9:16",
+   "prompt": "Casual smartphone snapshot, slightly imperfect framing, natural daylight: a home freezer drawer pulled open, full of homemade portions in freezer bags and glass boxes with handwritten-style blank tape labels, a hand holding one frozen bag of soup. Authentic, not styled. No readable text. Warm cream and beige tones, light oak wood, natural linen, soft natural window light, gentle shadows, subtle honey-gold accents. Photorealistic, honest everyday home look, not overstyled. Keep the upper third of the frame calm and uncluttered for a headline. All food fully cooked. No text, no readable labels, no logos, no brand names, no watermarks."
+  }
+ }
+]

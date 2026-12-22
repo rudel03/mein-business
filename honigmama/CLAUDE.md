@@ -45,7 +45,18 @@ Wird beim Start jeder Sitzung gelesen. Am Ende jeder Arbeitsrunde „Stand & off
 - Audience Network ist aus (der Inhaber hat es abgeschaltet).
 - 28.10.2026: 10 Anzeigen pausiert, danach 8 wieder aktiviert „für ein paar Tage“. Creative 1 und 13 bleiben pausiert. Nach ein paar Tagen auswerten.
 
-## Stand & offene Aufgaben (28.10.2026)
-- [ ] Inhaber: Entwurf 198629622142 prüfen und veröffentlichen.
-- [ ] Anzeigen nach ein paar Tagen auswerten und Verlierer pausieren.
-- [ ] Fachliches Gegenlesen (Hebamme/Ernährungsfachkraft), Testkochen der Kochtage aus Band 2.
+## Stand & offene Aufgaben (02.12.2026)
+**Launch Band 2: Fahrplan in `LAUNCH-CHECKLISTE_Band2.md`.** Dort steht, was erledigt ist, was Claude als Nächstes tut und was der Inhaber selbst machen muss.
+- ✅ Preise geklärt: Band 1 **14,99 €**, Band 2/3 je 19,90 €, Paket 1+2 29,90 €, Komplett 39,90 €. Herleitung: In `work/prod.py` steht beim Paket 1+2 „statt 34,89 €“.
+- ✅ Produktkontext für die Marketing-Skills: `.agents/product-marketing.md` (inklusive Meta-Zahlen).
+- ✅ Band-2-Anzeigen: 8 Motive in 4:5 und 9:16 plus 1 Video. Skripte und Texte in `ads/band2/` (`ANZEIGEN.md` mit Belegtabelle und Kampagnenplan). Die fertigen JPG/MP4 werden nicht committet, neu erzeugen mit `build_ads.py` → `node render_ads.js` bzw. `video/compose.sh`.
+- ✅ Baustein für die Widerrufs-Checkbox (§ 356 Abs. 5 BGB): `work/theme/hm-consent.liquid`. **Noch nicht im Theme eingebaut.**
+- [ ] Claude, nach neuer Shopify-Anmeldung: Shop-Audit (Produkte, Status, Pixel, Rechtsseiten, Bestellungen), Checkbox in alle Kaufformulare des Entwurfs 198629622142 einbauen.
+- [ ] Inhaber: Shopify-Connector neu anmelden (nach dem Wechsel vom DURCHSCHICHT-Store), PDFs in Digital Downloads, Cookie-Banner, Testkauf mit Test-Events, Bestellmail-Text, Entwurf veröffentlichen, Kampagne freigeben.
+- [ ] Testkochen der Kochtage aus Band 2, fachliches Gegenlesen.
+
+## Fallstricke (neu 02.12.)
+- Band-1-Anzeigen: 90 Klicks, 0 Warenkörbe. Tracking vor neuer Werbung prüfen.
+- Windsor Free-Plan: nur 1 Werbekonto und 30 Tage Historie. Sind 2 Konten verbunden, werden die Abfragen pausiert.
+- Higgsfield-Video (seedance) lehnt manche Fotos mit Gesichtern als „Urheberrecht“ ab. Dann ein anderes Startbild nehmen.
+- Alle „Jetzt kaufen“-Buttons gehen per `return_to=/checkout` am Warenkorb vorbei. Pflicht-Hinweise und Checkboxen gehören deshalb ins Kaufformular selbst.
