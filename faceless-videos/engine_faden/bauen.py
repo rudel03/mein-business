@@ -1,7 +1,7 @@
-"""Baut ein Video im Look „Cracked Open“.
-  python3 -I engine_kopf/bauen.py skripte/<nr>/video.json plan    Wortzeiten (Whisper) + Schnittplan
-  python3 -I engine_kopf/bauen.py skripte/<nr>/video.json bogen   Vorschau: 2 Bilder je Einstellung -> _tmp/bogen.jpg
-  python3 -I engine_kopf/bauen.py skripte/<nr>/video.json video   Ton mischen + alles rendern -> cfg["out"]
+"""Baut ein Video im Look „Goldener Faden“.
+  python3 -I engine_faden/bauen.py skripte/<nr>/video.json plan    Wortzeiten (Whisper) + Schnittplan
+  python3 -I engine_faden/bauen.py skripte/<nr>/video.json bogen   Vorschau: 2 Bilder je Einstellung -> _tmp/bogen.jpg
+  python3 -I engine_faden/bauen.py skripte/<nr>/video.json video   Ton mischen + alles rendern -> cfg["out"]
 Braucht: skia-python, numpy, faster-whisper, ffmpeg, libegl1. Stimme: <skript>/audio/voice.mp3."""
 import sys, os, json, re, math, subprocess, difflib, importlib
 HIER = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HIER, os.path.join(HIER, 'szenen')]
@@ -46,7 +46,7 @@ def plan():
     for q, s in enumerate(sh): s['start'] = 0. if q == 0 else round((Z[s['wort']][0] - .05) * FPS) / FPS
     for q, s in enumerate(sh): nx = sh[q + 1] if q + 1 < len(sh) else None; s['dur'] = round((nx['start'] if nx else dauer) - s['start'], 4); s['w'] = [round(Z[k][0] - s['start'], 3) for k in range(s['wort'], nx['wort'] if nx else len(Z))]
     env = np.array([np.sqrt(np.mean(y[int(i / FPS * SR):int((i + 1) / FPS * SR)] ** 2)) if int(i / FPS * SR) < len(y) else 0 for i in range(int(dauer * FPS) + 1)]); env = np.clip(env / (np.percentile(env, 90) + 1e-6), 0, 1)
-    hl = {norm(h) for h in cfg['highlight']}; W = [dict(txt=re.sub(r'[".,]|\.\.\.', '', w).upper(), key=norm(w) in hl, t0=Z[q][0], t1=min(Z[q + 1][0] if q + 1 < len(Z) else dauer - .1, Z[q][1] + .35)) for q, w in enumerate(soll)]
+    hl = {norm(h) for h in cfg['highlight']}; W = [dict(txt=re.sub(r'[".,]', '', w), key=norm(w) in hl, t0=Z[q][0], t1=min(Z[q + 1][0] if q + 1 < len(Z) else dauer - .1, Z[q][1] + .35)) for q, w in enumerate(soll)]
     json.dump(dict(dauer=dauer, shots=sh, woerter=W, env=[round(float(v), 3) for v in env]), open(os.path.join(TMP, 'plan.json'), 'w'), indent=1)
     zt = lambda t: f'{int(t // 3600)}:{int(t // 60) % 60:02d}:{t % 60:05.2f}'
     open(os.path.join(TMP, 'subs.ass'), 'w').write('[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n' + ''.join(f"Dialogue: 0,{zt(w['t0'])},{zt(w['t1'])},Wort,,0,0,0,,{w['txt']}\n" for w in W))
@@ -58,22 +58,20 @@ class Szene:
     def w(s, k): return s._w[min(k, len(s._w) - 1)]
 
 def bild(P, M, c, T, untertitel=True):
-    import malen as z, skia
-    sh = [s for s in P['shots'] if s['start'] <= T + 1e-6][-1]; f = getattr(M, sh['name']); S = Szene(sh, T, P['env']); bg, z0, z1, fx, fy = f.kamera; p = z.Stift(c)
-    k = S.t / max(S.d, .1); zoom = z.zw(z0, z1, k * k * (3 - 2 * k)) * (1 + .07 * math.exp(-S.t * 11)); wx, wy = 5 * math.sin(T * 1.7), 4 * math.sin(T * 2.3)
-    c.save(); zb = 1 + (zoom - 1) * .55; c.translate(540 + wx * .5, 860 + wy * .5); c.scale(zb, zb); c.translate(-540, -860); c.drawImage(z.hintergrund(bg), -160, -190, skia.SamplingOptions(skia.FilterMode.kLinear)); c.restore()
-    c.save(); c.translate(fx + wx, fy + wy); c.scale(zoom, zoom); c.translate(-fx, -fy); f(p, S); c.restore()
-    q = skia.Paint(); q.setShader(skia.GradientShader.MakeRadial(skia.Point(540, 860), 1250, [skia.Color(20, 8, 30, 0), skia.Color(20, 8, 30, 0), skia.Color(20, 8, 30, 120)], [0, .6, 1])); c.drawRect(skia.Rect.MakeWH(1080, 1920), q)
+    """Zustand der laufenden Einstellung, am Anfang aus dem vorigen Zustand heraus verwandelt (kein harter Schnitt)."""
+    import faden as z
+    q = max(i for i, s in enumerate(P['shots']) if s['start'] <= T + 1e-6); sh = P['shots'][q]; S = Szene(sh, T, P['env']); neu = getattr(M, sh['name'])(S); alt = None; ue = min(.8, .62 * sh['dur'])
+    if q and S.t < ue: v = P['shots'][q - 1]; A = Szene(v, T, P['env']); alt = getattr(M, v['name'])(A)
+    z.szene(c, neu, alt, S.t / ue if alt else 1, T, S.m)
     if untertitel:
         for w in P['woerter']:
-            if w['t0'] <= T < w['t1']:
-                g = 158 if w['key'] else 138; br = skia.Font(z.ANTON, g).measureText(w['txt']); g *= min(1, 960 / br)
-                with p.bei(540, 1450, 0, .8 + .2 * z.feder(T, w['t0'], .16)): p.text(0, 0, w['txt'], g, z.SENF if w['key'] else z.WEISS, rand=13)
+            if w['t0'] <= T < w['t1']: k = z.weich(T, w['t0'] - .03, .13); g = min(1, 6 / len(w['txt']) + .28); z.wort(c, 540, 1500 + 14 * (1 - k), w['txt'], (176 if w['key'] else 156) * g, z.GOLD if w['key'] else z.HELL, .6 + .4 * k, rand=11)
+    z.korn(c)
 
 def _teil(a):
     import skia
     i0, i1, nr = a; P = json.load(open(os.path.join(TMP, 'plan.json'))); M = importlib.import_module(cfg['scene']); ziel = os.path.join(TMP, f'teil{nr:02d}.mp4')
-    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-threads', '1', '-crf', '17', '-pix_fmt', 'yuv420p', ziel], stdin=subprocess.PIPE)
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-threads', '1', '-crf', '19', '-pix_fmt', 'yuv420p', ziel], stdin=subprocess.PIPE)
     a = np.zeros((1920, 1080, 4), np.uint8); fl = skia.Surface(a)
     for i in range(i0, i1):
         with fl as c: bild(P, M, c, i / FPS)
@@ -84,7 +82,7 @@ def ton(P, M):
     import geraeusche as g
     v = lade(os.path.join(TMP, 'narration.wav')); N = int(P['dauer'] * SR); s = np.zeros(N, np.float32); s[:len(v)] = v[:N]; fx = np.zeros(N, np.float32)
     for q, sh in enumerate(P['shots']):
-        for name, wann, laut in ([('zisch', 0, .10)] if q and q % 2 else [('klack', 0, .08)] if q else []) + getattr(getattr(M, sh['name']), 'ton', []):
+        for name, wann, laut in ([('hauch', 0, .07)] if q else []) + M.TON.get(sh['name'], []):
             t = sh['start'] + (sh['w'][min(int(wann[1:]), len(sh['w']) - 1)] if isinstance(wann, str) else wann); x = getattr(g, name)(); x = x / np.abs(x).max() * laut; i = int(max(t, 0) * SR); x = x[:N - i]; fx[i:i + len(x)] += x
     s *= .5 / (np.abs(s).max() + 1e-6); e = np.convolve(np.abs(s), np.ones(4800) / 4800, 'same'); m = s + fx * (1 - .35 * np.clip(e / .05, 0, 1)); wav(os.path.join(TMP, 'roh.wav'), m)
     lauf = lambda af: subprocess.run(['ffmpeg', '-hide_banner', '-y', '-i', os.path.join(TMP, 'roh.wav'), '-af', af, '-ar', str(SR), os.path.join(TMP, 'mix.wav')], capture_output=True, text=True).stderr

@@ -6,71 +6,67 @@
  "out": "../../ausgabe/pe001-follow-up.mp4",
  "highlight": [
   "climbing",
-  "weekend",
-  "you",
-  "interview",
-  "crack",
-  "listening",
-  "nine",
-  "four",
-  "more",
+  "ruin",
+  "yours",
+  "door",
+  "curious",
+  "questions",
+  "liked",
+  "idea",
   "follow-up",
   "deeper",
   "scariest",
-  "opened",
+  "opens",
   "everybody",
   "less",
   "answer",
-  "comments",
-  "level"
+  "ask",
+  "comments"
  ],
  "beats": [
   {
-   "text": "\"I went climbing this weekend,\" says your crush. Quick. What do you say?",
-   "shot": "cafe"
-  },
-  {
-   "text": "\"Oh nice, I love climbing!\" And now it's about you.",
-   "shot": "me"
-  },
-  {
-   "text": "\"So, what do you do for work?\" And now it's a job interview.",
-   "shot": "interview"
-  },
-  {
-   "text": "Let's crack their head open. One tiny guard. And he only checks one thing. Are you actually listening?",
-   "shot": "crack"
-  },
-  {
-   "text": "Harvard researchers put almost 400 people in chats with a stranger. Some had to ask a lot of questions. Others, barely any.",
-   "shot": "lab"
-  },
-  {
-   "text": "The big askers got liked more. And they had no idea it was working.",
-   "shot": "result"
-  },
-  {
-   "text": "But the kind that counted was the follow-up. Grab the last thing they said. Go one level deeper.",
+   "text": "\"I went climbing this weekend,\" says the one you like. And most of us ruin it in one sentence.",
    "shot": "hook"
   },
   {
-   "text": "\"Climbing? Wait, what was the scariest part?\" And the gate opens.",
+   "text": "\"Oh, I love climbing.\" And just like that, the story is yours.",
+   "shot": "me"
+  },
+  {
+   "text": "Look inside. In every mind there is a small door. And behind it, someone listening for one thing. Is anyone curious about me?",
+   "shot": "mind"
+  },
+  {
+   "text": "Harvard researchers let almost 400 strangers talk. Some asked many questions. Others, hardly any.",
+   "shot": "lab"
+  },
+  {
+   "text": "Those who asked more were liked more. And they had no idea.",
+   "shot": "result"
+  },
+  {
+   "text": "But one kind of question mattered most. The follow-up. Take their last word. And go one level deeper.",
+   "shot": "follow"
+  },
+  {
+   "text": "\"Climbing? What was the scariest part?\" And the door opens.",
    "shot": "deeper"
   },
   {
-   "text": "But don't work the whole room. In speed dating, people who wanted everybody got wanted less.",
-   "shot": "room"
+   "text": "Don't try it on everyone, though. In speed dating, those who wanted everybody were wanted less.",
+   "shot": "limit"
   },
   {
-   "text": "And if they never ask you anything back? That's an answer too.",
+   "text": "And if they never ask you anything back? That is an answer too.",
    "shot": "answer"
   },
   {
-   "text": "So. \"I went climbing this weekend.\" What do you say? Drop it in the comments.",
+   "text": "So. \"I went climbing this weekend.\" What would you ask? Tell me in the comments.",
    "shot": "loop"
   }
  ],
  "voice": "audio/voice.mp3",
- "max_pause": 0.3,
- "tempo": 1.0
+ "max_pause": 0.55,
+ "tempo": 1.0,
+ "ende": 0.9
 }

@@ -4,8 +4,8 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 
 | Datum | Video | Hook-Formel | Hook-Satz | Testzuschauer Ø | Angesehen vs. weggewischt | Ø angesehen % | Abbruch bei | Kommentare/Shares |
 |---|---|---|---|---|---|---|---|---|
-| – | pe001 | Selbsttest | „I went climbing this weekend,“ says your crush. | 3,3 | nicht gepostet | | | |
-| – | pe002 | Bekannter Satz + Stop | „I don't want to sound arrogant, but…“ Stop. | 3,0 | nicht gepostet | | | |
+| – | pe001 | Bekannter Satz | „I went climbing this weekend,“ says the one you like. | Fassung 1: 3,3 | nicht gepostet | | | |
+| – | pe002 | Behauptung + bekannter Satz | There is one sentence that makes you sound more arrogant. | Fassung 1: 3,0 | nicht gepostet | | | |
 
 ### Aus Referenz `kanaele/psychotricks/referenzen/01-spielautomat-knapp` (2026-12-15)
 - Abstrakte Algorithmen/Quellcodes greifbar machen durch physisches 'Aufbrechen' der Maschine ('let's crack it open')

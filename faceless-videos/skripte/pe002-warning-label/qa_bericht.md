@@ -3,14 +3,16 @@ Video: `ausgabe/pe002-warning-label.mp4`
 
 ## 1. Format-Regeln
 - ✅ Aufruf am Ende vorhanden
-- ✅ Länge 53.9 s (Soll 50–57 s)
+- ✅ Länge 55.7 s (Soll 50–57 s)
 
-## 2. Rechtschreibung + Grammatik (gemini-flash-latest)
-KEINE FEHLER
+## 2. Rechtschreibung + Grammatik (gemini-flash-lite-latest)
+* Sentence 2 – It had no opinion → It has no opinion – Tense inconsistency: the mind's current state ("The mind is...") requires the present tense ("has") rather than the past tense ("had").
+* Untertitel – Missing punctuation throughout the entire subtitle block – Subtitles lack commas, periods, and quotation marks present in the spoken text (e.g., missing question mark at the end, missing quotation marks around "but").
 
-## 3. Sprache (Whisper, Übereinstimmung 99%)
-- ✅ keine Abweichung
-Unsichere Wörter (Akzent/Betonung prüfen):   1.7 s „stop.“ (0.23),  28.6 s „It“ (0.15),  37.0 s „you“ (0.36)
+## 3. Sprache (Whisper, Übereinstimmung 98%)
+-   3.2 s – soll „want to“ · gehört „wanna“
+
+Unsichere Wörter (Akzent/Betonung prüfen):   3.2 s „wanna“ (0.24),  28.1 s „People“ (0.33),  29.2 s „liked“ (0.29)
 
 ## 4. Animation automatisch
 - Schwarze Bilder: ✅ keine
@@ -19,16 +21,9 @@ Unsichere Wörter (Akzent/Betonung prüfen):   1.7 s „stop.“ (0.23),  28.6 s
 ## 5. Kontaktbogen (4 Bilder je Einstellung, Zeilen = 2 Einstellungen)
 `skripte/pe002-warning-label/qa_kontaktbogen.jpg` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?
 
-## 6. Animation + Logik (gemini-3-flash-preview)
-Hier ist die Liste der Animations- und Logikfehler für das Video:
+## 6. Animation + Logik (gemini-flash-lite-latest)
+Hier ist die Qualitätsprüfung für das Video:
 
-* **00:06 – Animationsfehler** – Die Finger des blonden Jungen (rechts) überlagern die dicke schwarze Außenkontur des Popcorn-Eimers unsauber. Vorschlag: Hand-Ebene hinter die Eimer-Kontur legen oder Finger sauberer abschließen.
-* **00:14 – Teleport/Erscheinen** – Das „Arrogant“-Label erscheint schlagartig im Bild, ohne dass eine Hand oder ein ganzer Arm die Bewegung führt; es wirkt wie ein plötzliches Hineinschieben eines starren Objekts. Vorschlag: Kurze Arm-Animation für das Hereingeben ergänzen.
-* **00:21 – Animationsfehler** – Die Schilder „WITH“ und „WITHOUT“ schweben vor den Handflächen der Forscher; es sind keine Finger zu sehen, die das Schild greifen. Vorschlag: Daumen über die Vorderkante der Schilder zeichnen.
-* **00:29 – Animationsfehler** – Das „LAZY“-Schild schwebt vor den Händen der Figur auf dem Sofa, ohne Griffkontakt. Vorschlag: Greif-Pose der Hände anpassen.
-* **00:43 – Unphysikalische Bewegung** – Der Läufer „gleitet“ über den Asphalt; die Frequenz der Beine passt nicht zur Geschwindigkeit, mit der die Stadt im Hintergrund vorbeizieht (Moonwalk-Effekt nach vorne). Vorschlag: Schrittgeschwindigkeit der Animation an die Hintergrund-Scrollrate anpassen.
-* **00:50 – Kaputte Pose** – Die Arme, die das „NEEDY“-Schild an den Kopf halten, entspringen optisch dem Hals-/Kinnbereich statt den Schultern. Vorschlag: Armansatz nach unten auf Schulterhöhe korrigieren.
-* **00:51 – Animationsfehler** – Die erhobenen Arme des kleinen Wächters sind nicht mit dem Torso verbunden; sie schweben als isolierte Objekte neben seinem Kopf. Vorschlag: Sichtbare Verbindung zwischen Ärmel/Schulter und Oberkörper zeichnen.
+* KEINE FEHLER
 
-## 7. Urteil nach eigener Durchsicht (22.12.2026)
-Kontaktbogen angesehen, alle 32 Einstellungen in Ordnung. Behoben aus der ersten Runde: Becher verschwand, Tachonadel ragte heraus, Startnummer saß starr, Straße stand beim Laufen still. Der Rest aus Abschnitt 6 ist Stil (Schilder kleben wie Etiketten vor der Figur) oder nicht im Bild zu sehen.
+Das Video ist sauber animiert, der leuchtende Faden verwandelt sich fließend in Symbole, die Übergänge passen perfekt zum gesprochenen Text und es gibt keine visuellen Logik- oder Animationsfehler.

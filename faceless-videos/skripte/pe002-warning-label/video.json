@@ -6,71 +6,69 @@
  "out": "../../ausgabe/pe002-warning-label.mp4",
  "highlight": [
   "arrogant",
-  "late",
-  "waiting",
-  "crack",
-  "labels",
-  "label",
-  "blank",
+  "but",
+  "judge",
+  "opinion",
   "proof",
   "warning",
-  "more",
   "lazy",
   "less",
   "shield",
-  "sign",
+  "arrow",
   "you",
   "respect",
   "delete",
-  "but",
   "marathon",
   "cried",
-  "needy",
-  "comment"
+  "label",
+  "announce",
+  "notice",
+  "comments"
  ],
  "beats": [
   {
-   "text": "\"I don't want to sound arrogant, but...\" Stop. That line makes you sound more arrogant.",
-   "shot": "party"
+   "text": "There is one sentence that makes you sound more arrogant. \"I don't want to sound arrogant, but...\"",
+   "shot": "hook"
   },
   {
-   "text": "Too late. Now they're waiting for it.",
-   "shot": "late"
+   "text": "Look inside the listener. The mind is a quiet judge. It had no opinion of you. Until you handed it one.",
+   "shot": "inside"
   },
   {
-   "text": "Let's crack one open. Up here sits a tiny clerk with a stack of labels. Yours was blank. Until you handed him one.",
-   "shot": "crack"
-  },
-  {
-   "text": "He reads the label first. Then he looks for proof.",
+   "text": "Now it listens for proof. And whoever looks for proof, finds it.",
    "shot": "proof"
   },
   {
-   "text": "Psychologists tested it. Same arrogant line, with the warning and without. With it? Even more arrogant.",
+   "text": "Psychologists tested this. The same arrogant line, with the warning and without. With it, the speaker seemed even more arrogant.",
    "shot": "lab"
   },
   {
-   "text": "Another team tried \"I don't mean to sound lazy.\" It didn't help. People just liked the speaker less.",
+   "text": "A second team tried, \"I don't mean to sound lazy.\" It did not help. People simply liked the speaker less.",
    "shot": "lazy"
   },
   {
-   "text": "But you thought it was a shield, right? It's a sign. And it points at you.",
-   "shot": "sign"
+   "text": "You thought you were holding a shield. It was an arrow. And it points at you.",
+   "shot": "shield"
   },
   {
-   "text": "So, you want respect when you meet someone new? Delete everything before the \"but.\"",
-   "shot": "delete"
+   "text": "So if you want respect when you meet someone new, say less. Delete everything before the \"but.\"",
+   "shot": "fix"
   },
   {
-   "text": "\"I ran a marathon. I cried at mile twenty.\" Done. No label. Now ask about them.",
+   "text": "\"I ran a marathon. I cried at mile twenty.\" No warning. No label. Then ask about them.",
    "shot": "marathon"
   },
   {
-   "text": "Now, I don't want to sound needy, but... follow me. See? Comment the one you always use.",
-   "shot": "needy"
+   "text": "Respect is not what you announce. It is what others notice.",
+   "shot": "wise"
+  },
+  {
+   "text": "Which warning do you always use? Tell me in the comments.",
+   "shot": "loop"
   }
  ],
  "voice": "audio/voice.mp3",
- "max_pause": 0.3,
- "tempo": 1.0
+ "max_pause": 0.55,
+ "tempo": 1.0,
+ "ende": 0.9
 }

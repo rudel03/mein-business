@@ -63,10 +63,10 @@ def format_regeln(beats, dauer, kanal=None):
 
 # ---------- 2. Rechtschreibung ----------
 def bild_texte(scene):
-    py = os.path.join(ROOT, "engine_kopf", "szenen", scene + ".py")
-    if os.path.exists(py):  # Look „Cracked Open“: Etiketten stehen als Texte in den Zeichenaufrufen
+    py = os.path.join(ROOT, "engine_faden", "szenen", scene + ".py")
+    if os.path.exists(py):  # Look „Goldener Faden“: Texte im Bild stehen als wort(c, x, y, 'Text', …)
         import ast
-        return sorted({n.value for n in ast.walk(ast.parse(open(py, encoding="utf-8").read())) if isinstance(n, ast.Constant) and isinstance(n.value, str) and len(n.value) > 2 and n.value.upper() == n.value and not re.match(r"M-?\d", n.value)})
+        return sorted({a.value for n in ast.walk(ast.parse(open(py, encoding="utf-8").read())) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "wort" for a in n.args if isinstance(a, ast.Constant) and isinstance(a.value, str)})
     src = open(os.path.join(ROOT, "engine", "scenes", scene + ".js"), encoding="utf-8").read()
     t = re.findall(r"tag\(ctx, scene, '[^']+', '([^']+)'", src)
     t += re.findall(r"W\.tag\(['`]([^'`]+)['`]", src)

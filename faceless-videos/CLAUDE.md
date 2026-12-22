@@ -66,12 +66,13 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Stimmtests 14.12. (Akzent-Check, match/Sicherheit): Marcus 0.97/0.95, Julian 0.95/0.94, Max 0.97/0.93, Caspian 0.89 (verschluckt „Zuckersirup“), Zoe 0.90/0.95, Skye 0.90/0.94, Sterling 1.00/0.97, Gideon 1.00/0.97, Andre 1.00/0.94, Knox 0.90 („Broder“). Datei für den Inhaber: `kanaele/_stimmtests/stimmproben-alle-kanaele.mp3`.
 - Higgsfield-Credits 14.12.: 159,6 (≈ 26 Videos à 6 Credits).
 
-## 🧠 Kanal psychotricks neu: „Cracked Open“ (22.12.2026, wartet auf Freigabe)
+## 🧠 Kanal psychotricks neu: Stil „Goldener Faden“ (22.12.2026, Videos warten auf Freigabe)
 - **Neue Richtung:** Englisch, Psychologie im Umgang mit Menschen (Crush, Respekt, Kennenlernen, Freunde). Supermarkt-/App-Themen ruhen. Profil, Themen, Stil: `kanaele/psychotricks/`.
-- **Stil:** eigene 2D-Engine `engine_kopf/` (Python + Skia, 0 Credits, etwa 40 s Rechenzeit pro Video). Erkennungszeichen: Kopf klappt auf, winziger Wächter zeigt den Mechanismus. Braucht `pip install skia-python numpy faster-whisper` und `apt install libegl1`.
-- **Fertig, nicht gepostet:** `skripte/pe001-follow-up` (Crush, 55 s), `skripte/pe002-warning-label` (Respekt, 54 s). Videos und Texte im Drive-Ordner „CrackedOpen“ unter „Content HQ - Short“.
-- **Stimme:** Quinn (`80914268-dfae-4f76-8306-36f2d55f58f8`, text2speech_v2, elevenlabs), ganzer Text in einem Stück mit Regie-Tags, etwa 3 Credits pro Video.
-- **Annahmen, die der Inhaber noch bestätigen muss:** Kanalname, Stimme, Stil, eine Fassung ohne Musik, Länge 50–57 s.
+- **Vom Inhaber gewählt:** Stil „Goldener Faden“ (dunkle Profil-Silhouetten, ein leuchtender Faden verwandelt sich von Bild zu Bild) und Stimme **Sterling** (`dc382508-c8bd-443c-8cb2-46e57b8d2e6f`, text2speech_v2, elevenlabs, ganzer Text in einem Stück, etwa 2,6 Credits pro Video). Ton: weiser Erzähler, ruhig.
+- **Abgelehnt:** Cartoon „Cracked Open“ (Kopf klappt auf, Wächter) und Frauenstimme Quinn.
+- **Technik:** `engine_faden/` (Python + Skia, 0 Credits, etwa eine Minute pro Video). Braucht `pip install skia-python numpy faster-whisper` und `apt install libegl1 fonts-freefont-ttf`.
+- **Fertig, nicht gepostet:** `skripte/pe001-follow-up` (Crush, 55 s), `skripte/pe002-warning-label` (Respekt, 56 s). Videos und Texte im Drive-Ordner „CrackedOpen“ unter „Content HQ - Short“.
+- **Annahmen, die der Inhaber noch bestätigen muss:** Kanalname, eine Fassung ohne Musik, Länge 50–57 s.
 - Prüfwerkzeuge: `qa_check.py` liest Länge und Look jetzt aus `kanal.json`, die Unternehmer-Perspektive gilt nur noch für `geschaeftsmodelle`. `skript_check.py` versteht englische Skripte.
 - Fallstrick: Lehnübersetzungen vor dem Vertonen prüfen. Studien mit umstrittenen Mitautoren (z. B. Gino) einzeln prüfen und in `skript.md` offenlegen.
 

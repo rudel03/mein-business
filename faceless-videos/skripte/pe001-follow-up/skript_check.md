@@ -1,132 +1,119 @@
 # Skript-Check
 
-Datei: `skripte/pe001-follow-up/video.json` · 11 Beats · ≈ 56 s
+Datei: `skripte/pe001-follow-up/video.json` · 10 Beats · ≈ 52 s
 
 ## Regeln (COPYWRITING.md)
-🟢 Erster Satz 8 Wörter: „"I went climbing this weekend," says your crush.“ (Ziel ≤ 12)
-🟢 Geschätzte Länge 56 s bei 175 Wörtern/min
+🟢 Erster Satz 10 Wörter: „"I went climbing this weekend," says the one you like.“ (Ziel ≤ 12)
+🟢 Geschätzte Länge 52 s bei 175 Wörtern/min
 🟢 0 Sätze über 16 Wörter
 🟢 5 Schlag-Sätze (≤ 3 Wörter) für Rhythmus (Ziel ≥ 2)
 🟢 Verbotene Muster: keine
-🟡 5 Fragen im Skript (Rückfrage+Antwort max. 2–3)
+🟡 4 Fragen im Skript (Rückfrage+Antwort max. 2–3)
 🟢 0 Sätze mit mehr als 2 Zahlen
-🟢 Du-Ansprache 7× (Zuschauer reinziehen, Ziel ≥ 2)
+🟢 Du-Ansprache 4× (Zuschauer reinziehen, Ziel ≥ 2)
 🟢 Längste Strecke ohne Re-Hook ≈ 10 s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)
 🟢 Aufruf am Ende (Kommentar-Frage + Folgen) vorhanden
 
-## 🎯 Hook-Note der 3 Testzuschauer: Ø 3.3/10 (3, 4, 3)
+## 🎯 Hook-Note der 3 Testzuschauer: Ø 4.0/10 (4, 4)
 
-## Testzuschauer: ein 16-jähriger Schüler (gemini-3-flash-preview)
-Boah, echt jetzt? Ich lieg hier im Dunkeln, mein Gehirn ist auf Standby und du kommst mir mit Klettern? Hier ist die ehrliche Meinung, bevor ich weiter zu Katzenvideos swipe.
-
-### 1. Hook-Note: 3/10
-**Warum?** „I went climbing“ ist so ziemlich das Unspannendste, was ein Crush sagen kann. Das klingt nach Smalltalk mit meiner Tante.
-**Würde ich bleiben?** Wahrscheinlich nicht. Nach Satz 1 denke ich: „Schön für dich, ich geh pennen.“ Es fehlt der Vibe, dass ich gerade was über meine soziale Unfähigkeit lerne.
-
-### 2. Satz für Satz Feedback
-
-1. [0s] "I went climbing this weekend," says your crush. Quick. What do you say? — **⚠️ Langweilig.** Zu brav. Warum sollte mich das interessieren?
-2. [4s] "Oh nice, I love climbing!" And now it's about you. — **❌ Weg.** Viel zu langsam. Ich weiß schon, dass das falsch ist, du brauchst keine 4 Sekunden dafür.
-3. [8s] "So, what do you do for work?" And now it's a job interview. — **❌ Tot.** Ich bin schon drei Videos weiter bei einem Typen, der ein Haus im Wald baut.
-4. [12s] Let's crack their head open. One tiny guard. And he only checks one thing. Are you actually listening? — **✅ Okay.** Die Animation mit dem Kopf rettet es kurz. Der "Wächter"-Vibe ist nice.
-5. [19s] Harvard researchers put almost 400 people in chats with a stranger. Some had to ask a lot of questions. Others, barely any. — **⚠️ Zu lang.** „Harvard“ ist so 2020. Komm zum Punkt.
-6. [26s] The big askers got liked more. And they had no idea it was working. — **✅ Stabil.** Endlich ein Fakt, den ich klauen kann.
-7. [31s] But the kind that counted was the follow-up. Grab the last thing they said. Go one level deeper. — **✅ Gut.** Das ist der "Psychologie-BFF"-Ton.
-8. [37s] "Climbing? Wait, what was the scariest part?" And the gate opens. — **✅ Brauchbar.** Konkretes Beispiel ist immer gut.
-9. [41s] But don't work the whole room. In speed dating, people who wanted everybody got wanted less. — **✅ Nice.** Der Twist ist gut, hätte früher kommen können.
-10. [46s] And if they never ask you anything back? That's an answer too. — **✅ Real Talk.** Das ist der trockenste und beste Satz im Skript.
-11. [50s] So. "I went climbing this weekend." What do you say? Drop it in the comments. — **❌ Gähn.** Standard-Ende.
-
-### 3. Wahrscheinliche Abbruchstelle
-**Sekunde 5.** Wenn du bis dahin nur über "Climbing" und "I love climbing" geredet hast, bin ich weg. Das ist kein "Psychologie-Geheimnis", das ist ein Grundschul-Lehrbuch für Höflichkeit.
-
-### 4. 3 bessere Hooks (max. 12 Wörter)
-*   "Your crush talks, you fail. Here is why you’re still single."
-*   "Stop talking about yourself. It’s literally killing your charisma."
-*   "The one sentence that makes your crush actually want to text back."
-
-### 5. Die 3 wichtigsten Änderungen
-1.  **Tempo, Digga!** Satz 2 und 3 müssen in einen einzigen, schnellen Satz zusammengefasst werden. "Most people make it about themselves or a boring job interview. Don't." (Maximal 3 Sekunden für den Fehler).
-2.  **Direkterer Einstieg:** Fang nicht mit dem Klettern an, sondern mit dem Fail. "You’re accidentally ghosting your crush by being a bad listener." Dann erst das Beispiel.
-3.  **Visuals vorziehen:** Das "Kopf aufklappen" muss bei Sekunde 4-5 passieren, nicht erst bei 12. In 12 Sekunden ist meine Aufmerksamkeitsspanne schon dreimal gestorben.
+## Testzuschauer: ein 16-jähriger Schüler (–)
+Testzuschauer nicht erreichbar (Gemini-Kontingent/Schlüssel).
 
 ## Testzuschauer: eine 24-jährige Studentin (gemini-3-flash-preview)
-Hey, ich sitz gerade in der Bahn nach der Vorlesung und mein Daumen ist schneller als mein Verstand. Hier ist mein Urteil zu deinem Skript – und sei froh, dass ich heute gute Laune habe.
+Ich bin gerade in der S-Bahn, hab Kopfhörer auf und will eigentlich nur kurz mein Hirn füttern, bevor die Uni losgeht. Wenn du mich nicht in den ersten 2 Sekunden kriegst, bist du weg. Dein weiser Psychologe am Kamin ist zwar ganz nett, aber ich bin im Scroll-Modus, nicht bei einer Therapiesitzung.
+
+Hier ist mein Urteil:
 
 ### 1. Hook-Note: 4/10
-Der Einstieg ist okay, aber gähnend langsam. "I went climbing" ist so ein Standard-Satz aus jedem Englisch-Lehrbuch. Würde ich nach Satz 1 bleiben? **Vielleicht**, wenn das Visual von dem Crush extrem gut aussieht. Aber der Text allein? Eher nein, zu harmlos. Ich erwarte jetzt eine 08/15-Dating-Anleitung.
+Der Einstieg ist okay, weil jeder dieses "Gespräche an sich reißen" kennt. Aber: Es dauert **sieben Sekunden**, bis der Hook überhaupt abgeschlossen ist. In der Zeit habe ich schon drei andere Videos gesehen. Würde ich nach Satz 1 bleiben? **Vielleicht**, wenn die Visuals sofort knallen. Aber die Sprache ist zu langsam.
 
-### 2. Satz-Check
+### 2. Satz-für-Satz-Check
 
-1. **[0s] "I went climbing this weekend," says your crush. Quick. What do you say?**
-   ⚠️ *Grund: Etwas zu brav. Erzeugt zwar eine Millisekunde Druck, aber fühlt sich nach Smalltalk-Training an.*
-2. **[4s] "Oh nice, I love climbing!" And now it's about you.**
-   ⚠️ *Grund: Okay, ich checke den Fehler, aber du brauchst 4 Sekunden für eine Erkenntnis, die ich in 1 Sekunde gerafft habe.*
-3. **[8s] "So, what do you do for work?" And now it's a job interview.**
-   ❌ **HIER WISCHE ICH WEG.** *Grund: Zu repetitiv. Wir haben den Punkt verstanden: Wir sind schlecht im Reden. Komm zum Punkt oder ich bin weg.*
-4. **[12s] Let's crack their head open. One tiny guard. And he only checks one thing. Are you actually listening?**
-   ✅ *Grund: Das "Crack it open"-Ding rettet dich gerade so. Ich will den kleinen Typen sehen.*
-5. **[19s] Harvard researchers put almost 400 people in chats with a stranger. Some had to ask a lot of questions. Others, barely any.**
-   ✅ *Grund: Endlich Fakten. Harvard zieht immer, wenn man was lernen will.*
-6. **[26s] The big askers got liked more. And they had no idea it was working.**
-   ✅ *Grund: Gutes Insight. Wirkt kontraintuitiv, weil wir dachten, wir müssten beeindrucken.*
-7. **[31s] But the kind that counted was the follow-up. Grab the last thing they said. Go one level deeper.**
-   ✅ *Grund: Das ist der "Learning"-Moment, für den ich geblieben bin.*
-8. **[37s] "Climbing? Wait, what was the scariest part?" And the gate opens.**
-   ✅ *Grund: Konkretes Beispiel, kann ich mir merken.*
-9. **[41s] But don't work the whole room. In speed dating, people who wanted everybody got wanted less.**
-   ✅ *Grund: Cooler Twist. Verhindert, dass ich wie ein verzweifelter Verhörspezialist wirke.*
-10. **[46s] And if they never ask you anything back? That's an answer too.**
-    ✅ *Grund: Real-Talk. Danke. Manchmal sind die anderen einfach Langweiler.*
-11. **[50s] So. "I went climbing this weekend." What do you say? Drop it in the comments.**
-    ⚠️ *Grund: Klassischer Loop, aber "Drop it in the comments" ist so 2022. Gib mir lieber einen frechen Spruch.*
+1. **[0s] "I went climbing..."** ✅ Relatabel. Ich kenne diese Situation.
+2. **[7s] "Oh, I love climbing."** ⚠️ Zu langsam. Dass das die Story "ruiniert", hättest du schon bei Sekunde 3 sagen müssen.
+3. **[11s] Look inside...** ❌ **Hier wische ich weg.** "Small door", "someone listening"... das ist mir zu metaphorisch und kitschig für ein Kurzvideo. Ich will Wissen, kein Poesiealbum.
+4. **[19s] Harvard researchers...** ✅ (Falls ich noch da wäre): Harte Fakten ziehen bei mir immer.
+5. **[23s] Those who asked more...** ⚠️ Ein bisschen offensichtlich. Gib mir den "Twist".
+6. **[27s] But one kind of question...** ✅ Jetzt wird es interessant. "Follow-up" ist ein konkretes Tool.
+7. **[34s] "Climbing? What was the scariest part?"** ✅ Gutes Beispiel. Kurz und knackig.
+8. **[37s] Don't try it on everyone...** ⚠️ Der Speed-Dating-Fakt bremst den Flow, auch wenn er interessant ist.
+9. **[43s] And if they never ask back...** ✅ Realitätscheck. Mag ich.
+10. **[47s] So... What would you ask?** ⚠️ Standard-CTA. Gähn.
 
-### 3. Wahrscheinliche Abbruchstelle: Sekunde 8-10
-Du verlierst mich beim zweiten schlechten Beispiel ("Job interview"). In der Zeit, in der du erklärst, dass Smalltalk schwierig ist, habe ich schon drei Katzenvideos und ein Rezept für Baked Feta Pasta gesehen. Du musst schneller zum "Crack it open"-Teil kommen.
+### 3. Wahrscheinliche Abbruchstelle: Sekunde 11
+**Warum:** Sobald dieser "Look inside"-Teil mit der Tür und dem Faden kommt, verlierst du mich. Das wirkt wie diese pseudotiefgründigen Motivationsvideos. Ich will verstehen, wie Menschen funktionieren, nicht in einer animierten Gehirn-Metapher feststecken. Wenn der "Erzähler" zu langsam spricht, bin ich weg, bevor die Harvard-Studie überhaupt erwähnt wird.
 
-### 4. 3 bessere Hooks
-1. **The one sentence that kills any vibe with your crush.** (9 Wörter)
-2. **Why talking about yourself makes people like you less.** (9 Wörter)
-3. **Harvard found the secret to being the most likable person.** (10 Wörter)
+### 4. Drei bessere Hooks (max. 12 Wörter)
+1. Warum „Ich auch!“ der sicherste Weg ist, ein Gespräch zu ruinieren.
+2. Harvard-Studie: Die eine Frage, die dich sofort sympathischer wirken lässt.
+3. Du denkst, du bist ein guter Zuhörer? Wahrscheinlich liegst du falsch.
 
 ### 5. Die 3 wichtigsten Änderungen
-1. **Tempo, Schätzchen!** Streich Satz 3 komplett. Wir wissen, was ein Verhör ist. Geh von Satz 2 direkt zum Aufklappen des Kopfes. Spar dir 5 Sekunden Schrott.
-2. **Mehr Biss beim "Tiny Guard":** Lass den Typen im Kopf nicht nur "checken", lass ihn gelangweilt sein oder jemanden rausschmeißen. "He’s allergic to your ego." Das passt zum Kanal-Ton.
-3. **Streiche die Einleitung zum Harvard-Teil:** Sag nicht "Harvard researchers put 400 people...", sondern "Harvard tested 400 strangers and found a glitch in how we like people." Das klingt weniger nach Vorlesung und mehr nach Geheimwissen.
+1. **Kürze den Anfang radikal:** Satz 1 und 2 müssen in 4 Sekunden durch sein. "Jemand sagt: 'Ich war klettern.' Du sagst: 'Ich auch!' – Glückwunsch, du hast das Gespräch gerade gekillt."
+2. **Entschlacke die Metapher:** Der "Look inside"-Teil muss visuell schnell sein. Zeig das Hirn, zeig den Mechanismus, aber lass das Gelaber von "kleinen Türen". Sag einfach: "Unser Gehirn wartet nur auf eine Sache: Echtes Interesse."
+3. **Mehr Kontrast im Ton:** Auch wenn der Erzähler "weise" ist – Kurzvideos brauchen Energie. Er kann ruhig und warm sein, aber die Sätze müssen wie Pfeile kommen, nicht wie ein fließender Bach. Weniger Pausen zwischen den Sätzen 1 bis 4.
 
-## Testzuschauer: ein 34-jähriger Handwerker (gemini-3-flash-preview)
-Hör mal zu, ich hab nur 15 Minuten Pause, mein Leberkäsebrötchen wird kalt und mein Daumen ist nervös. Wenn du mich nicht in zwei Sekunden packst, bin ich weg. Hier ist meine ehrliche Meinung zu deinem Skript:
+## Testzuschauer: ein 34-jähriger Handwerker (gemini-flash-lite-latest)
+Mahlzeit. Ich sitz hier grad mit meiner Thermoskanne auf’m Palettenstapel und zieh mir den Mist rein. Wenn ich eins gelernt hab auf der Baustelle: Wer zu viel labert und gleich dick aufträgt, hat meistens keine Ahnung. Lass mal sehen, was du da für ein Video hast.
 
-### 1. Hook-Note: 3/10
-**Warum?** Das klingt wie der Anfang von so einem schleimigen Pick-up-Artist-Video oder einem furchtbaren Teenie-Film. "Your crush"? Ernsthaft? Ich bin 34, kein 14-jähriger Schulbube. Das ist mir zu viel „Beziehungs-Ratgeber-Gelaber“.
-**Würde ich nach Satz 1 bleiben?** Nein. Swipe. Zu generisch.
+---
 
-### 2. Satz-für-Satz-Analyse
+### 1. Hook-Note: 4/10
+**Warum?** 
+Nach Satz 1 bin ich fast schon weg, weil mir dieses „And most of us ruin it“ sofort wie so ein billiger Coach-Spruch vorkommt, der mir ein schlechtes Gewissen einreden will. Ich will meine Ruhe in der Pause und mich nicht von so einer ruhigen Opa-Stimme anhören, dass ich sozial inkompetent bin. Aber gut, ich bin grad faul, also hab ich noch kurz gewartet.
 
-1. **[0s] "I went climbing..."** ⚠️ Langweilig. Klettert heute nicht jeder?
-2. **[4s] "Oh nice, I love climbing!"** ⚠️ Ja, hab ich schon tausendmal gehört. Gähn.
-3. **[8s] "So, what do you do for work?"** ❌ **Hier bin ich weg.** Das ist genau das Gespräch, das ich auf Familienfeiern hasse. Warum schau ich mir das auf dem Handy an?
-4. **[12s] Let's crack their head open...** ✅ Okay, das Bild mit dem winzigen Wächter rettet es kurz. Das ist weird genug, um kurz zu stoppen.
-5. **[19s] Harvard researchers...** ⚠️ Harvard? Schon wieder? Glaubt ihr, das macht alles wahrer? Aber gut, 400 Leute ist wenigstens ehrlich.
-6. **[26s] The big askers got liked more.** ✅ Das ist ein Fakt, den ich im Alltag brauchen kann. Nicht nur bei Dates.
-7. **[31s] But the kind that counted...** ✅ Das ist der „Handwerker-Teil“: Wie funktioniert das Werkzeug? „Follow-up“ ist die Anleitung.
-8. **[37s] "Climbing? Wait, what was the scariest part?"** ✅ Gutes Beispiel. Konkret.
-9. **[41s] But don't work the whole room.** ✅ Wichtige Grenze. Ich hasse diese „Networker“-Typen, die jeden zutexten.
-10. **[46s] And if they never ask you anything back?** ✅ Wahr. Manche Leute sind einfach egoistische Pfosten.
-11. **[50s] So. "I went climbing..."** ⚠️ Der Loop ist okay, aber der Kommentar-Aufruf nervt immer.
+---
+
+### 2. Satz für Satz (Der Durchlauf)
+
+1. [0s] *"I went climbing this weekend," says the one you like. And most of us ruin it in one sentence.*  
+   👉 ⚠️ **Wird langweilig** – Typische Masche: Erstmal behaupten, man macht alles falsch. Nervt.
+
+2. [7s] *"Oh, I love climbing." And just like that, the story is yours.*  
+   👉 ❌ **Hier wische ich weg** – Ja danke, Captain Obvious. Wenn ich das sage, ist das Gespräch tot. Weiß jeder, dafür brauch ich kein Video. *Wisch.* (Aber ich tu mal so, als hätte ich weitergeschaut für die Bewertung).
+
+3. [11s] *Look inside. In every mind there is a small door. And behind it, someone listening for one thing. Is anyone curious about me?*  
+   👉 ❌ **Hier wische ich weg** – Was für Türen? Sind wir hier im Märchenwald? Red deutsch, Alter.
+
+4. [19s] *Harvard researchers let almost 400 strangers talk. Some asked many questions. Others, hardly any.*  
+   👉 ✅ **Bleibe** – Endlich mal harte Fakten statt Psychogequatsche. Harvard zieht immerhin.
+
+5. [23s] *Those who asked more were liked more. And they had no idea.*  
+   👉 ✅ **Bleibe** – Logisch, aber okay, bin gespannt, ob da noch was kommt.
+
+6. [27s] *But one kind of question mattered most. The follow-up. Take their last word. And go one level deeper.*  
+   👉 ✅ **Bleibe** – Das ist handwerklich faktisk brauchbar. Nicht einfach weiterfragen, sondern anker-setzen. Kenn ich vom Kundenkontakt.
+
+7. [34s] *"Climbing? What was the scariest part?" And the door opens.*  
+   👉 ✅ **Bleibe** – Gutes Beispiel. Kapiert sogar der Lehrling.
+
+8. [37s] *Don't try it on everyone, though. In speed dating, those who wanted everybody were wanted less.*  
+   👉 ⚠️ **Wird langweilig** – Jetzt driftet er wieder ab in so eine Dating-Ratgeber-Ecke.
+
+9. [43s] *And if they never ask you anything back? That is an answer too.*  
+   👉 ✅ **Bleibe** – Der Satz sitzt. Ehrlich und direkt.
+
+10. [47s] *So. "I went climbing this weekend." What would you ask? Tell me in the comments.*  
+    👉 ⚠️ **Wird langweilig** – Klassisches Betteln um Kommentare am Ende. Muss nicht sein.
+
+---
 
 ### 3. Wahrscheinliche Abbruchstelle
-**Sekunde 8.**
-Bis dahin klingt es wie ein langweiliges Rollenspiel-Tutorial für Leute ohne Sozialkontakte. Wenn nach 5 Sekunden kein „Punch“ kommt oder mir nicht klar ist, warum mich das klüger macht, bin ich beim nächsten Video von einem Typen, der einen Baumstamm mit der Axt spaltet.
+* **Sekunde 11 bis 15**
+* **Warum?** Dieser ganze Kitsch mit „In every mind there is a small door“ ist mir viel zu abgehoben. Da schaltet jeder Handwerker, der grad an seine Brotzeit denkt, sofort ab. Das klingt nach Sekte oder Meditations-App.
+
+---
 
 ### 4. 3 bessere Hooks (max. 12 Wörter)
-1. "Most people fail at small talk because they talk about themselves."
-2. "How to stop every conversation from feeling like a job interview."
-3. "The one psychological trick to make people actually like talking to you."
+* *„Ich war klettern“ – wer so antwortet, killt jedes Date.*
+* Kennst du die Antwort, die ein Gespräch sofort abwürgt?
+* Warum die meisten Menschen jedes Date mit einem einzigen Satz ruinieren.
 
-### 5. Die 3 wichtigsten Änderungen
-1. **Weg mit dem „Crush“-Quatsch:** Mach es allgemeiner. „Leute, die man gerade erst kennenlernt“ oder „Dein neuer Chef“. Das wirkt weniger wie ein Bravo-Foto-Roman.
-2. **Tempo beim „Harvard“-Teil:** Handwerker-Regel: Erklär mir nicht die Thermodynamik, wenn ich nur wissen will, wie ich die Heizung entlüfte. „Studie sagt: Wer fragt, gewinnt“ – reicht. Keine 7 Sekunden für die Einleitung der Studie verschwenden.
-3. **Mehr „Trockenheit“ am Anfang:** Der typische Fehler (Satz 2 & 3) muss sich schmerzhafter anfühlen. Sag direkt: „Glückwunsch, du hast das Gespräch gerade getötet.“ Das triggert mich mehr als „And now it's about you“.
+---
+
+### 5. Die 3 wichtigsten Änderungen für mich als Zuschauer
+1. **Den Kitsch streichen:** Weg mit den „kleinen Türen im Kopf“ und dem Psychologen-Gedöns. Sag einfach, was Sache ist, ohne Metaphern, die nach Esoterik klingen.
+2. **Schneller auf den Punkt:** Die ersten 10 Sekunden sind zu lahm. Komm schneller zu dem Fehler, den jeder macht, und zeig direkt die Lösung (die Follow-up-Frage).
+3. **Echtere Sprache:** Der Tonfall darf ruhig ruhig bleiben, aber er muss nach realem Leben klingen, nicht nach Hörbuch für gestresste Manager.
 
 **Ergebnis:** 0 rot, 1 gelb → ✅ bereit für die Stimme
