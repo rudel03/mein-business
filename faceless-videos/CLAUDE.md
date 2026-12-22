@@ -2,6 +2,8 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept.
+
 > **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
 
 ## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)

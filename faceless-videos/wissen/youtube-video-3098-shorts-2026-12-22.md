@@ -33,7 +33,7 @@ Median ≈ 1.205, bester 1,1× Median, kein Treffer (3× ≈ 3.600). Im Schnitt 
 ## Erste Sekunde ohne Ton (selbst angesehen)
 034: Barkeeper mit Tränen, Eiswürfel erst ab Sekunde 1. 033: Figur mit heilem Herz, bei Sekunde 1 noch nichts passiert. Beide zeigen das Verrückte zu spät.
 
-## Vorschläge, warten auf Ja/Nein des Inhabers (noch KEINE Regel)
+## Vorschläge – vom Inhaber am 22.12.2026 für alle Kanäle übernommen → `../PRODUKTIONSREGELN.md`
 1. Verrücktestes Bild in Sekunde 0–1, ohne Ton verständlich; Auflösung bleibt am Ende. (Würde COPYWRITING §18 ändern: „kein Hinweis auf das absurde Ende“.)
 2. Ein festes Format: „Du machst einen absurden Job – und er schlägt auf dich zurück“, gleiche Hauptfigur.
 3. 20 Folgen im Knet-Look, dann urteilen; Treffer = 3× Median → nächste 5 nach gleichem Rezept.
