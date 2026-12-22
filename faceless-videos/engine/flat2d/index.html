@@ -8,15 +8,15 @@ window.draw = t => {
   const beat = t * SONG.bpm / 60, n = SONG.szenen.length, i = Math.min(n - 1, Math.floor(beat / 4)), b = beat - i * 4, z = SONG.szenen[i]; c = a;
   a.setTransform(1, 0, 0, 1, 0, 0); a.globalAlpha = 1; a.fillStyle = '#000'; a.fillRect(0, 0, W, H);
   // Kamera: Schlag auf jedem Beat, Zoom-Kick am Schnitt
-  const kick = Math.exp(-(beat % 1) * 6) * .014 + Math.exp(-b * 6) * .1, zoom = 1.015 + kick + b * .006;
-  a.save(); a.translate(W / 2, 1050); a.scale(zoom, zoom); a.translate(-W / 2, -1050); z.draw(b, t); a.restore(); words(z.text, b);
+  const kick = Math.exp(-(beat % 1) * 6) * .014 + Math.exp(-b * 6) * .1, zoom = 1.015 + kick + b * .006 * (z.ruhig ? 0 : 1);
+  a.save(); a.translate(W / 2, 1050); a.scale(zoom, zoom); a.translate(-W / 2, -1050); z.draw(b, t); a.restore(); words(z, b, (window.TEXT || [])[i]);
   // Reißschwenk zwischen Szenen
   v.setTransform(1, 0, 0, 1, 0, 0); v.globalCompositeOperation = 'source-over'; v.globalAlpha = 1; v.fillStyle = '#0a0204'; v.fillRect(0, 0, W, H);
   const raus = seg(b, 3.84, 4), rein = 1 - seg(b, 0, .2), dir = i % 2 ? -1 : 1, wh = i === n - 1 && raus ? 0 : raus ? -raus * raus : i || 0 ? rein * rein * rein : 0;
   if (Math.abs(wh) > .01) { for (let k = 0; k < 9; k++) { v.globalAlpha = 1 / (k + 1); v.drawImage(A, dir * (wh * 620 + (k - 4) * wh * 60), 0); } v.globalAlpha = 1; } else v.drawImage(A, 0, 0);
   // Leuchten + Vignette
-  g.filter = 'brightness(.85) contrast(1.9) blur(7px)'; g.drawImage(v.canvas, 0, 0, W / 4, H / 4); v.globalCompositeOperation = 'lighter'; v.globalAlpha = .34; v.drawImage(B, 0, 0, W, H); v.globalAlpha = 1; v.globalCompositeOperation = 'source-over';
-  const q = v.createRadialGradient(W / 2, H * .5, 600, W / 2, H * .5, 1250); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(1, 'rgba(0,0,0,.6)'); v.fillStyle = q; v.fillRect(0, 0, W, H);
+  g.filter = 'brightness(.85) contrast(1.9) blur(7px)'; g.drawImage(v.canvas, 0, 0, W / 4, H / 4); v.globalCompositeOperation = 'lighter'; v.globalAlpha = .15; v.drawImage(B, 0, 0, W, H); v.globalAlpha = 1; v.globalCompositeOperation = 'source-over';
+  const q = v.createRadialGradient(W / 2, H * .5, 600, W / 2, H * .5, 1250); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(1, 'rgba(20,5,40,.4)'); v.fillStyle = q; v.fillRect(0, 0, W, H);
 };
 window.shot = (t, q) => { draw(t); return v.canvas.toDataURL('image/jpeg', q || .95).split(',')[1]; };
 </script>

@@ -10,4 +10,4 @@ Songs wählt der Inhaber. Vorher in der YouTube-App prüfen, ob der Song unter �
 ## Songs
 | Status | Song | Ausschnitt | Datei |
 |---|---|---|---|
-| ▶ v1, wartet auf Feedback | Gunna – MET GALA (117 BPM) | ca. 0:23,9 bis 0:50,5 (Zeit aus Transkript geschätzt, nicht am Song geprüft) | `engine/flat2d/songs/gunna-met-gala.js` |
+| ▶ v2 (neuer Kopf, Bedeutung statt wörtlich), wartet auf Feedback | Gunna – MET GALA (117 BPM) | ca. 0:23,9 bis 0:50,5 (Zeit aus Transkript geschätzt, nicht am Song geprüft) | `engine/flat2d/songs/gunna-met-gala.js` |

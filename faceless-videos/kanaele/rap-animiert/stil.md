@@ -3,9 +3,11 @@
 ## ⭐ Gültige Richtung (Inhaber, 22.12.2026)
 „So wie im Referenzvideo, wo alles wortwörtlich animiert wird, was gerappt wird“, aber statt eines beliebigen Strichmännchens eine **Strichfigur mit wiedererkennbaren Merkmalen des Rappers** (Haare, Kette, Face-Tattoos, Brille …). Der gemalte Comic-Porträt-Look (Stiltest unten) ist **abgelehnt**.
 
-- **Look:** flach, Schwarz/Dunkelrot, rote Kontur, Skyline mit gelben Fenstern, App-Karten. Nur der Rapper trägt Farbe (Haare, Haut, Schmuck), Nebenfiguren bleiben schwarze Silhouetten → er fällt sofort auf.
+- **Look (v2, Feedback 22.12.):** bunt und flach mit dunkler Tintenkontur statt Schwarz/Rot, damit das Gesicht wirkt. Rapper = Strichfigur mit großem, genau gezeichnetem Kopf; Nebenfiguren = einfache weiße Strichmännchen.
+- **Erst Bedeutung, dann Bild:** vor jeder Szene nachlesen, was die Zeile meint, und das animieren, nicht das Wörtliche. Pro Song eine Tabelle in `bedeutung/<song>.md` mit Sicherheit der Deutung. Unter dem Text steht die Bedeutung in eigenen Worten (`sinn`).
+- **Ganzer Songtext (Wunsch Inhaber):** wird nicht von uns abgeschrieben (geschützt). Der Inhaber legt ihn selbst als `engine/flat2d/songs/<song>.text.txt` ab (1 Zeile pro Szene, gitignored), dann erscheint jede Zeile komplett, Wort für Wort. Ohne Datei: Stichwörter.
 - **1 Zeile = 1 Takt = 1 Szene** mit eigenem Ort und einer Wendung auf Schlag 3. Aufschläge (Hammer, Dart, Crash, Licht aus) auf den Schlag legen.
-- **Merkmale nur nach echten Bildern** (Vorschaubilder der offiziellen Videos ansehen), nichts erfinden. Gunna: kupferfarbene Locs mit hellen Spitzen, goldene Brille, Kinnbart, Diamantketten, Uhr + Armreifen, glänzendes schwarzes Outfit wie auf dem WUNNA-Cover. Keine Face-Tattoos.
+- **Merkmale nur nach echten Bildern** (Vorschaubilder der offiziellen Videos ansehen), nichts erfinden. Gunna (nach dem WUNNA-Video): kupferfarbene, geknotete Locs bis zum Kiefer, eckige dunkelgrüne Brille mit Bernsteinglas, schwere Lider, breite Nase, volle Lippen, kleiner Kinnbart, Ohrstecker, Unterarm-Tattoos, Uhr + Armreifen; Looks in `FIT` (Gala = Cover-Outfit mit Stacheln). Keine Face-Tattoos.
 - **Text:** nur kurze Stichwörter pro Zeile, nie der ganze Liedtext. Sexuelle Zeilen und Waffen auslassen bzw. harmlos umsetzen („shoot“ = Dartpfeil).
 
 ## Produktion
