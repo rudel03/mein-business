@@ -1,5 +1,8 @@
 # Lernen aus echten Zahlen
 
+## Inhaber-Feedback (dauerhaft, bei jeder Produktion beachten)
+- 22.12.2026: Produktionsstandard → `PRODUKTIONSSTANDARD.md`. Folgen 02 „Step Eight“ + 03 „The Other Chair“ = Qualitätsmaßstab (Emotion, Animation, Stimme, Schnitttempo). Folgen 04 „The Wrong Train“ + 05 „The Cake“ abgelehnt, nie als Vorlage. Keine Musik, eine finale Fassung.
+
 Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 Videos auswerten: welche Hook-Formel gewinnt, wo brechen Leute ab → COPYWRITING.md ergänzen.
 
 | Datum | Video | Hook-Formel | Hook-Satz | Testzuschauer Ø | Angesehen vs. weggewischt | Ø angesehen % | Abbruch bei | Kommentare/Shares |

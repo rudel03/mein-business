@@ -15,8 +15,8 @@
   "Ende: Speichern (mit Grund) + Kommentar-Frage"
  ],
  "laenge_s": [
-  58,
-  72
+  60,
+  75
  ],
  "look": {
   "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
@@ -55,7 +55,7 @@
  "ki_label": true,
  "text_oben_unten": false,
  "akzent_check": true,
- "musik": null,
+ "musik": "KEINE Hintergrundmusik, nur eine finale Fassung (Inhaber 22.12.2026; Musik legt der Inhaber selbst an)",
  "mehrwert_pflicht": "Inhaber 16.12.2026: Zuschauer müssen einen DICKEN MEHRWERT mitnehmen. Jedes Video liefert etwas Anwendbares (Methode, Regel, Schritt-Liste, belegte Zahl), nicht nur Gefühl/Sprüche. Faustregel: nach dem Video kann man heute etwas anders machen. Zahlen/Studien mit Quelle in skript.md, keine Heil-/Einkommensversprechen.",
  "cta_pflicht": {
   "regel": "Inhaber 16.12.2026: am Ende IMMER zum Speichern UND Kommentieren animieren (Engagement). Speichern mit konkretem Grund ('Speicher dir das für Tag 22'), Kommentar mit leichter, persönlicher Frage ('welche Gewohnheit startest du heute?'). Beides im Bild zeigen (Lesezeichen füllt sich, Kommentar-Blase). Die Frage zusätzlich in Beschreibung + angepinntem Kommentar.",
@@ -63,7 +63,14 @@
  },
  "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
  "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md.",
- "referenz": "m007 „Sie wartet“ (freigegeben 17.12.2026: „das ist perfekt“)",
+ "referenz": "Folge 02 „Step Eight“ + 03 „The Other Chair“ (Inhaber 22.12.2026). Früher: m007/me007.",
  "sprache": "en (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch“; video.json \"lang\": \"en\")",
- "musik_youtube": "„Dreamer“ – Kevin MacLeod (incompetech.com), CC BY 4.0, −31 LUFS + Ducking unter der Stimme; Namensnennung in jeder Beschreibung. TikTok/IG: Fassung ohne Musik, Sound in der App."
+ "musik_youtube": "entfällt seit 22.12.2026 (vorher „Dreamer“ für me007–me011)",
+ "produktionsstandard": "PRODUKTIONSSTANDARD.md (Inhaber 22.12.2026) – hat Vorrang vor allen älteren Feldern hier. Maßstab Folgen 02 Step Eight + 03 The Other Chair (HQ-Liste); 04 + 05 abgelehnt.",
+ "stimme_neu": {
+  "engine": "Higgsfield seed_audio_1_5 (bevorzugt), Referenz-Stimme + Einstellungen wie Folge 02/03 – noch zu übernehmen",
+  "alternative": "ElevenLabs nur nach Rückfrage",
+  "modus": "eine zusammenhängende Performance",
+  "direction": "siehe PRODUKTIONSSTANDARD.md §4"
+ }
 }

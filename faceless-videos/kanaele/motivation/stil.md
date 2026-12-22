@@ -2,6 +2,9 @@
 
 Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + Kontaktbögen). Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache, Untertitel, Tempo, Ton übernehmen – **nie** Inhalte, Texte, Figuren, Logos, Musik oder Stimme der Vorlage kopieren.
 
+## 🔴 PRODUKTIONSSTANDARD SEIT 22.12.2026 → `PRODUKTIONSSTANDARD.md` (Vorrang vor allem unten)
+Maßstab: Folge **02 „Step Eight“** + **03 „The Other Chair“** (HQ-Liste, Python-2D-Pipeline aus einer anderen Sitzung; nicht `referenzen/02`/`03`). 04 + 05 abgelehnt. Schwarz, weiß leuchtende Strichfiguren mit runden Köpfen, 30–40 Szenen/Minute, Inter-Black-Untertitel, junge amerikanische Frauenstimme (Seed Audio 1.5), **keine Musik, eine Fassung**, 60–75 s. Die Abschnitte unten gelten nur noch, wo sie nicht widersprechen.
+
 ## 🆕 2D-FLACH-LOOK (seit 18.12.2026, Referenz 10, Inhaber: „ich will 2d animation sehen genau wie in diesem referenz video“)
 - Baukasten **`engine/scenes/flach.js`**: `room()` (schwarz, Punkt-Raster, Lichtkegel, gestrichelter Boden), `figure()` (flache weiße Figur, Posen `stand/walk/sag/hop/clap/type`, `setArm`), Linien-Grafik (`panel`, `outline`, `monitor`+`editorUI`, `desk`, `windowF`, `phoneF`, `tile`, `checkF`, `crossF`, `path` mit `draw(k)`/`tip(k)`), Zähler `stat()`, `confetti`, `glowSpot`, `cone`.
 - `fx = { bloom: [0.3, 0.45, 0.8], calm: true, warm: 0 }` → keine Handkamera, keine Überblendung, neutrales Weiß. Kamera nur `drift` (sanft heran) oder Seitwärtsfahrt.
