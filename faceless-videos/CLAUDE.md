@@ -2,6 +2,8 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
+> **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
+
 ## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)
 Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst“, dazu: **keine Musik, mindestens 1 Minute, fragwürdiger Hook, Dopamin-Schleifen, zum Mitmachen animieren, krank absurdes Ende direkt vor der Antwort auf eine wichtige Frage.** Umsetzung = Folge **034** (`skripte/034-eiswuerfel-pinguine/`, wartet auf Freigabe).
 - Technik: eigener Baukasten `engine/knete.js` (Figuren `person`/`penguin`, Mimik, Requisiten), Seite `engine/knete.html` (Untertitel, Schilder oben), Renderer `engine/knete.mjs`, Szenen `engine/scenes/eis_knete.js`. Unabhängig von `index.html`.
@@ -9,7 +11,7 @@ Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst
 - Dialog mit mehreren Stimmen; vidIQ-Dialogmodus kostet nur 1 Credit je 100 Zeichen (einzelne Stimme: 28 je 1.000).
 - Das absurde Ende muss aus dem Geschäft folgen (Eis verkauft → Pinguine wollen es zurück).
 - `angry`: positiv = verzweifelt, negativ = böse. Hochformat ist schmal: Requisiten nahe der Kamera innerhalb ±0,5 m.
-- **Zwei Längen (22.12.):** Der Inhaber legt in der YouTube-App selbst einen Sound drunter; das geht nur bis 60 s (Screenshot). Darum je Folge: lange Fassung (> 60 s, TikTok) + YouTube-Fassung unter 60 s (`kurz.py`, schneidet an Zeilengrenzen, Tempo ×1,1).
+- **Eine Länge:** unter 1 Minute für alle Plattformen (Kasten ganz oben). Den Sound legt der Inhaber in der App selbst drunter, das geht nur bis 60 s. `kurz.py` in 034 zeigt, wie man ein zu langes Video an Zeilengrenzen kürzt.
 - **Ablage + Veröffentlichung (22.12., Inhaber):** YouTube nicht mehr über Postiz planen (kein Sound möglich). Alle neun geplanten Beiträge (YouTube, TikTok, Instagram) gelöscht, Postiz ist leer, Sicherung `kanaele/postiz-sicherung-2026-12-22.md`. Fertige Videos sollen nach Google Drive (Ordner `BusinessBruder` `1TIkdaCAx8ysDLMvRqemS_mj6Fn0nbm-Z`, daneben `RiseAgainClub`). **Upload-Weg:** Der Drive-Connector nimmt höchstens ≈ 7 MB je Datei → erst `pipeline/drive_klein.sh ein.mp4 aus.mp4` (HEVC, SSIM ≈ 0,98), dann `create_file` mit `base64Content` = `sha256:<hash>:<absoluter Pfad>`. Original per Datei-Karte schicken, dazu eine Text-Datei mit Titel/Beschreibung in denselben Ordner.
 - **Musik über Postiz geht** bei TikTok Business (`music` + `musicSearch`, nur `DIRECT_POST`, nur Commercial Music Library) und bei Instagram über Facebook-Verbindung (`audio` + `audioSearch`); bei YouTube und der jetzigen Instagram-Verbindung (`instagram-standalone`) gibt es keine Musiksuche.
 - 033 „Schlussmacher“: nur Skript-Entwurf.

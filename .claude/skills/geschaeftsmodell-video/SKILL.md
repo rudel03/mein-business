@@ -5,8 +5,9 @@ description: "Produziert ein Faceless-Kurzvideo im vom Inhaber freigegebenen Sti
 
 # Geschäftsmodell-Video (freigegebener Stil)
 
+000. **🔴 Länge (Inhaber 22.12.2026): jedes Video kürzer als 1 Minute**, Ziel 45–57 s. Ersetzt alle älteren Längenangaben.
 00. **🔴 Pflicht-Regeln seit 16.12.2026 (Vorrang, `faceless-videos/FORMAT.md` Kasten ganz oben):** (1) **Du = Unternehmer** – der Zuschauer macht das Geschäft selbst, Kunden sind andere; nie „dieser Typ … du zahlst“. (2) **Letzter Satz = Aufruf** (Kommentar-Frage + Folgen, jedes Mal anders). (3) **Endkontrolle `pipeline/qa_check.py`** vor jedem Upload, alle Funde beheben, erneut prüfen. (4) **Animation wie in echt** – nichts fliegt, schwebt, teleportiert oder verschwindet.
-0. **Haupt-Referenz seit 15.12.2026: `faceless-videos/ausgabe/016-weihnachtsbaum.mp4`** (`skripte/016-weihnachtsbaum/video.json`). Transkript-Muster, Tempo, Editing, Sinn und Frechheit exakt so (FORMAT.md Kasten oben). 60–75 s, 12 Beats, ≈ 240 Wörter, Kraftausdruck in fast jedem Satz.
+0. **Haupt-Referenz seit 15.12.2026: `faceless-videos/ausgabe/016-weihnachtsbaum.mp4`** (`skripte/016-weihnachtsbaum/video.json`). Transkript-Muster, Tempo, Editing, Sinn und Frechheit exakt so (FORMAT.md Kasten oben). **unter 1 Minute (45–57 s, seit 22.12.2026)**, 9–11 Beats, ≈ 150–185 Wörter, Kraftausdruck in fast jedem Satz.
 1. **Zuerst lesen:** `faceless-videos/FORMAT.md` (Regeln, Muster-Skript, Ablauf) und `faceless-videos/CLAUDE.md` (Stand, Nicht-machen-Liste). Das Referenzvideo `faceless-videos/ausgabe/005-umzug-v2.mp4` und `skripte/005-umzug/video_v2.json` sind die Vorlage – Stil nicht eigenmächtig ändern.
 2. **Thema** aus `faceless-videos/skripte/themen.md` (oder vom Inhaber). Status dort pflegen (☐ → ▶ → ✅).
 3. **Recherche:** echte Zahlen mit Quelle (Preise, Löhne, Gebühren, Regeln, Zugangshürden). Mindestlohn aktuell prüfen. Rechnungen nachrechnen.

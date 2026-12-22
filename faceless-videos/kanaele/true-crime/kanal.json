@@ -13,10 +13,7 @@
   "Auflösung + Urteil (gerichtlich festgestellt)",
   "Nachhall: was sich durch den Fall geändert hat (Aha-Ende)"
  ],
- "laenge_s": [
-  60,
-  75
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "3D-Low-Poly",
   "himmel": "night / indoor",

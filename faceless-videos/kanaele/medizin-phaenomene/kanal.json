@@ -14,10 +14,7 @@
   "Was hilft laut Forschung (ohne Heilversprechen)",
   "Loop- oder Aha-Ende"
  ],
- "laenge_s": [
-  60,
-  75
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "3D-Low-Poly",
   "himmel": "indoor / dunkles Labor",

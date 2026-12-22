@@ -1,5 +1,7 @@
 # ✍️ Copywriting-Bibel für Kurzvideos (alle Kanäle)
 
+> **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
+
 Ziel: **In der ersten Sekunde abholen, bis zur letzten halten, am Ende nochmal schauen lassen.**
 Gilt für jeden Kanal. Kanal-eigener Ton steht in `kanaele/<id>/kanal.json`. Ablauf und Prüfung unten.
 **Tiefenrecherche (15.12.2026):** `reports/Kurzvideo Copywriting und Branche.md` (+ Notizen in `research_notes/`). Belegstärke in Abschnitt 9–11: (B) belegt, (P) Praxis/unbelegt, (A) eigene Ableitung.
