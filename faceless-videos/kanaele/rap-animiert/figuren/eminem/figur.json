@@ -1,0 +1,4 @@
+{"posen":{
+"a":{"basis":"a_offen","basis_mund":"ah","mund":[446,402,46,52],"varianten":{"m":"a_m","eh":"a_eh"}},
+"b":{"basis":"b_offen","basis_mund":"ah","mund":[464,575,46,54],"varianten":{"m":"b_m","eh":"b_eh"}},
+"c":{"basis":"c_ee","basis_mund":"eh","mund":[447,533,46,54],"varianten":{"m":"c_m","ah":"c_ah"}}}}

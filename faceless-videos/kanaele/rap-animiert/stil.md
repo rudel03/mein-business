@@ -18,13 +18,15 @@ Spalten A/B/C, oben Snoop Dogg, unten Eminem. Modell `gpt_image_2_5`, quality hi
 - Figuren immer deutlich gezeichnet/karikiert, nie fotorealistisch. Merkmale: Frisur, Gesichtsform, typische Kleidung, Haltung.
 - Nur Auftritt/Performance und wörtliche Bilder zur Zeile. Nichts Herabwürdigendes, keine Drogen/Waffen in der Hand der Figur, keine Produktwerbung, keine erfundenen Aussagen, keine geklonte Stimme.
 - Keine Logos, Albumcover oder nachgebauten Originalvideos.
-- Oberes Viertel frei für Lyrics. Schnitte auf Kick/Snare.
+- Lyrics im unteren Drittel. Schnitte auf Kick/Snare.
 
-## Produktion (Plan, noch nicht komplett getestet)
-1. Songausschnitt (15–30 s) vom Inhaber als Datei → Wortzeiten (Whisper) + Beat.
-2. Figurenbild in Stil A, daraus alle Einstellungen (gleiche Figur als Referenz).
-3. Rap-Einstellungen: Seedance 2.6 (7 Credits/s bei 720p); Lippen synchron mit Higgsfield `intone` oder `sync_so` (nimmt laut Beschreibung gezeichnete Figuren + Rap-Aufnahme) – **ungetestet**.
-4. Wörtliche Szenen, Widgets und Lyrics in der eigenen Engine (0 Credits).
+## Produktion (Bewegungstest 22.12.2026: `ausgabe/rap-bewegungstest-v1.mp4`, 8 s, nicht im Repo)
+**KI-Video geht nicht:** Seedance 2.6 hat den Clip mit der erkennbaren Figur abgelehnt (`ip_detected`, „Urheberrechtsbeschränkungen“). Den Filter nicht mit Tricks umgehen. Stattdessen eigene Animation:
+1. Figur in Stil A mit `gpt_image_2_5`, daraus als Bearbeitung mit `background: transparent`: 3 Posen, je 3 Mundformen (zu / halb / offen), dazu Hintergrund ohne Figur.
+2. `pipeline/rap_figur.py <ordner>` richtet die Mundformen auf die Grundpose aus (nur der Mundbereich wird übernommen, sonst zittert der Körper). Ausgabe PNG, fürs Repo als WebP gespeichert.
+3. `pipeline/rap_test.py <figur-ordner> <aus.mp4>`: Nicken im Takt, Posenwechsel, Kamera, Lyrics Wort für Wort, Funken, ca. 1 min Rechenzeit. Text + Trommel sind Platzhalter.
+4. Für echte Songs noch zu bauen: Wortzeiten aus der Songdatei (Whisper) statt festem Raster, wörtliche Szenen zu den Zeilen, Zwischenbilder für weichere Posenwechsel.
 5. Export ohne Song → Inhaber fügt ihn in der YouTube-App hinzu und setzt das KI-Label.
 
-Kosten: 20 s komplett per KI ≈ 140 Credits. Mischform mit 6–8 s KI ≈ 42–56 Credits plus Bilder und Lippensync.
+Fallstrick: Text nie oben, verdeckt Gesicht und Mund → unteres Drittel (ab y ≈ 1215).
+Kosten: 17 Bilder (Stiltest + Figur) ≈ 29 Credits. Neue Figur ≈ 12 Bilder ≈ 20 Credits, danach wiederverwendbar.
