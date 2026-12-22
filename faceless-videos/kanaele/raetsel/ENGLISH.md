@@ -9,7 +9,7 @@
 - Einstieg: Das konkrete Rätsel und seine Spielregel schnell zeigen. Herausforderung und Einsatz dürfen neugierig machen. Erfolgsquoten nur mit echten Daten behaupten.
 - Mitraten: Alle benötigten Hinweise zusammen lesbar zeigen und fünf bis zehn Sekunden Denkzeit geben. Countdown und ruhiger Bildausschnitt gehören zusammen.
 - Auflösung: Vor der Vertonung eine eindeutige Lösung prüfen. Im fertigen Short den entscheidenden Hinweis im Bild markieren und das Warum erklären. Zum Schluss eine konkrete Frage zur ersten Vermutung oder zum entscheidenden Hinweis stellen.
-- Export: 9:16, 1080 × 1920, 30 fps. Jede fertige Fassung dauert exakt 60,000 Sekunden (1.800 Bilder). Die Länge vor der Übergabe an Bild- und Tonspur prüfen. Golden Hour dient als Stilreferenz.
+- Export: 9:16, 1080 × 1920, 30 fps. Seit 22.12.2026 dauert jede Folge etwas weniger als eine Minute (etwa 58–59 s), eine Version pro Folge; siehe `PRODUKTION-3D.md`. Die Länge vor der Übergabe an Bild- und Tonspur prüfen. Golden Hour dient als Stilreferenz.
 - Veröffentlichung: Pilot für YouTube Shorts, TikTok und Instagram Reels vorbereiten. Zielkonten für diese englische Reihe sind noch offen.
 
 Als nächste Folge eignet sich ein neuer Detektivfall mit drei sichtbaren Hinweisen. Beim Countdown alle drei Hinweise gleichzeitig im Bild halten.
