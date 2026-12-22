@@ -2,12 +2,20 @@
 
 Status: ☐ offen · ▶ in Arbeit · ✅ fertig (mit Nr.). Außer ▶ ist alles **ungeprüft**: vor dem Video mit Quellen belegen, „Achtung“ beachten.
 
+**Kanal ist Englisch:** Bei Straßen-, Strom- und Regelthemen immer prüfen, ob es in den USA/UK auch so ist (Stecker, Ampeln, Kreisverkehr).
+
 ## Zuerst
 - ▶ **Zapfpistole:** Woher weiß sie, dass dein Tank voll ist? (e001, Skript fertig, Fakten geprüft)
 - ☐ **Rolltreppe:** Wofür sind die Bürsten an der Seite?
 - ☐ **Streichholz:** Warum brennt es an der Schachtel, aber nicht am Tisch?
 - ☐ **Thermoskanne:** Woher weiß sie, ob sie warm oder kalt halten soll?
 - ☐ **Toilette:** Warum steht unten immer Wasser drin? (Geruchsverschluss)
+
+## Auf Englisch schon gefragt (Nachfrage-Signal, eigene Recherche nötig)
+- ☐ Maßband: Warum ist der Haken vorne locker?
+- ☐ Kugelschreiber: Warum schreibt er nach dem Runterfallen nicht mehr?
+- ☐ Sprühflasche: Warum gehen manche auch über Kopf?
+- ☐ Reißverschluss: Warum geht er hinter dem Schieber wieder auf?
 
 ## Zu Hause
 - ☐ Kühlschrank: Wie macht ein warmes Gerät Kälte?

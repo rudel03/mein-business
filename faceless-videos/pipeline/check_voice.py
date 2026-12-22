@@ -1,4 +1,4 @@
-"""Aussprache-Check: jede Sprachzeile per Whisper (Deutsch) gegenlesen.
+"""Aussprache-Check: jede Sprachzeile per Whisper (Sprache aus video.json "lang", sonst Deutsch) gegenlesen.
 Aufruf: python3 -I check_voice.py skripte/<nr>-<thema>/video.json
 Markiert Zeilen mit falsch erkannten Wörtern oder niedriger Sicherheit (oft = Akzent/komische Betonung) → neu sprechen lassen."""
 import json, os, re, subprocess, sys, difflib
@@ -14,7 +14,7 @@ cfg_path = sys.argv[1]; base = os.path.dirname(os.path.abspath(cfg_path)); cfg =
 wm = WhisperModel("small", device="cpu", compute_type="int8")
 bad = []
 for i, b in enumerate(cfg["beats"], 1):
-    segs, _ = wm.transcribe(load(os.path.join(base, b["audio"])), language="de", word_timestamps=True, initial_prompt=b["text"][:0])
+    segs, _ = wm.transcribe(load(os.path.join(base, b["audio"])), language=cfg.get("lang", "de"), word_timestamps=True, initial_prompt=b["text"][:0])
     segs = list(segs); heard = " ".join(s.text for s in segs).strip()
     ws = [w for s in segs for w in s.words]
     exp = [norm(w) for w in re.sub(r"(\d)\.(\d)", r"\1\2", b["text"]).split() if norm(w)]

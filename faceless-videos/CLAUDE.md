@@ -3,10 +3,12 @@
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
 ## 🆕 Kanal „Warum ist das so?“ (22.12.2026, Inhaber: „Erklärungen für alles, wie etwas funktioniert, wieso etwas so ist wie es ist“)
+- 🇬🇧 **Kanal läuft auf ENGLISCH** (Inhaber 22.12.: „Kanal auf Englisch“), US-Englisch. e001 neu auf Englisch geschrieben, Namensvorschlag „Why It Clicks“, Stimmproben `kanaele/_stimmtests/why_{max,julian,mark,brooks}.mp3`. Offen: Name, Stimme, Skript-Freigabe.
+- **Pipeline:** `skript_check.py` und `check_voice.py` lesen jetzt `"lang": "en"` (englische Regeln + US/UK-Testzuschauer). **Fehler behoben:** Hook-Note las die Überschrift „Note 1–10“ als 1; betroffen war im Bestand nur 022-kaugummi (steht Ø 3,0, richtig 4,5 aus 2 Noten).
 - Ordner `kanaele/warum-ist-das-so/` (`kanal.json`, `stil.md`, `themen.md`, `markt.md`, `lernen.md`). Video-Nummern: `e001`, `e002` …
 - Markenzeichen (Vorschlag): Alltagsding wird aufgeschnitten, Mechanismus läuft innen ab. 60–72 s, familienfreundlich.
-- Erstes Skript `skripte/e001-zapfpistole/` fertig, **nicht freigegeben**; Hook-Note 5,3 (Ziel 7), Klo-Pointe braucht eine zweite unabhängige Quelle. Noch keine Stimme, keine Szenen.
-- Offen (Inhaber): Kanalname, Sprache (Annahme Deutsch), Stimme (Max/Julian), Look/Referenzvideo.
+- Erstes Skript `skripte/e001-zapfpistole/` fertig, **nicht freigegeben**; Hook-Note 5,3 (Ziel 7, nur kleinstes Gemini-Modell), Klo-Pointe jetzt unabhängig belegt (Mental Floss). Noch keine Stimme, keine Szenen.
+- Look/Referenzvideo: noch keins vom Inhaber.
 - `skript_check.py`: Regel „Du = Unternehmer“ gilt nur noch für `geschaeftsmodelle` und Dateien ohne `kanal`.
 
 ## Business Bruder · Neugier bis zur Pointe

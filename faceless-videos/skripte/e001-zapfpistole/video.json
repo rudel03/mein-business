@@ -1,51 +1,47 @@
 {
  "kanal": "warum-ist-das-so",
- "lang": "de",
- "status": "Skript-Entwurf, noch keine Stimme/Szenen",
+ "lang": "en",
+ "status": "Skript-Entwurf Englisch, wartet auf Freigabe; noch keine Stimme/Szenen",
  "beats": [
   {
    "shot": "tanken",
-   "text": "Die Zapfpistole merkt, wann dein Tank voll ist. Ohne ein einziges Stück Elektronik."
+   "text": "This tiny hole keeps gas off your shoes."
   },
   {
    "shot": "schnitt",
-   "text": "Kein Sensor. Kein Kabel. Schneiden wir sie auf. Da ist ein Rohr, eine Membran und ein winziges Loch."
+   "text": "It's in your gas pump, and it knows when your tank is full. No sensor. Nothing electronic. So let's cut the nozzle open."
   },
   {
    "shot": "spitze",
-   "text": "Das Loch sitzt ganz vorne an der Spitze. Achte beim nächsten Tanken mal drauf. Denn dieses Loch atmet."
+   "text": "The hole is right at the tip. And the whole time you're pumping, it's sucking in air."
   },
   {
    "shot": "sog",
-   "text": "Innen wird das Rohr kurz enger. Da schießt der Sprit schneller durch, und das erzeugt einen Sog."
-  },
-  {
-   "shot": "luft",
-   "text": "Der Sog zieht die ganze Zeit Luft durch das Loch. Solange Luft kommt, läuft der Sprit."
+   "text": "That's because the tube squeezes the gas, so it shoots through faster. And fast gas drags air along with it."
   },
   {
    "shot": "pegel",
-   "text": "Aber dann steigt der Sprit bis zur Spitze. Und das Loch ist zu."
+   "text": "But then your tank fills up. The gas climbs to the tip and covers the hole. No more air."
   },
   {
    "shot": "membran",
-   "text": "Jetzt zerrt der Sog an der Membran. Die bewegt sich vielleicht einen Millimeter. Das reicht. Klack."
+   "text": "So now all that suction yanks on a rubbery disc instead. It moves maybe a millimeter. That's enough. Click."
   },
   {
    "shot": "schaum",
-   "text": "Deshalb klackt es manchmal viel zu früh. Da war nur Schaum am Loch. Dein Tank hat noch Platz."
+   "text": "But sometimes it clicks when your tank isn't even full. That's foam. Foam covers the hole, and the nozzle can't tell the difference."
   },
   {
    "shot": "filter",
-   "text": "Ist er aber wirklich voll und du drückst weiter, kann Sprit in einen Filter laufen. Der ist nur für Dämpfe gebaut und kann kaputtgehen."
+   "text": "But don't just keep squeezing. If the tank really is full, gas can flood a filter that's only built for fumes. And you might need a new one."
   },
   {
    "shot": "klo",
-   "text": "Und wer denkt sich sowas aus? Ein Arbeiter aus New York, vor über 80 Jahren. Die Idee soll ihm bei einer Klospülung gekommen sein."
+   "text": "The guy behind this had the idea over eighty years ago. And supposedly, it came from a toilet flush."
   },
   {
    "shot": "aufruf",
-   "text": "Du tankst also mit einer Idee vom Klo. Was soll ich als Nächstes aufschneiden? Schreib's in die Kommentare."
+   "text": "So what should I cut open next? Tell me in the comments."
   }
  ]
 }

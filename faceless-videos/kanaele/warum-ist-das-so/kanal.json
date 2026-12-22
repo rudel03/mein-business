@@ -1,11 +1,11 @@
 {
  "id": "warum-ist-das-so",
- "name": "Warum ist das so? (Arbeitstitel, Name offen)",
- "status": "Profil angelegt (22.12.2026) – erstes Skript e001 Zapfpistole fertig, Probevideo offen",
+ "name": "Why It Clicks (Vorschlag, Inhaber entscheidet; intern: Warum ist das so?)",
+ "status": "Profil angelegt (22.12.2026) – Kanal auf ENGLISCH (Inhaber 22.12.2026); Skript e001 englisch wartet auf Freigabe, Probevideo offen",
  "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist, wie es ist. Dinge, die jeder täglich sieht und nie hinterfragt, werden aufgeschnitten und von innen gezeigt",
  "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Körper/Gehirn; tier-fakten = Tiere. Hier: Alltag, Technik, Straße, Haus, Natur, Regeln",
- "zielgruppe": "breit 12–50, DE; familienfreundlich",
- "sprache": "de (Annahme, Inhaber entscheidet)",
+ "zielgruppe": "breit 12–50, englischsprachig (US/UK); familienfreundlich; US-Englisch (gas, nicht petrol)",
+ "sprache": "en (Inhaber 22.12.2026: „Kanal auf Englisch“)",
  "ton": "neugierig, klar, trocken-witzig, wie ein Kumpel, der dir kurz was zeigt; für Leute ohne Vorwissen; KEINE Kraftausdrücke, keine Belehrung, Fachbegriff nur als Belohnung nach dem Aha",
  "aufbau": [
   "Hook (≤ 12 Wörter): Alltagsding + echte Frage oder Widerspruch, Bild in Bewegung",
@@ -16,7 +16,7 @@
   "Aha-Moment = Auflösung der Hook-Frage, frühestens nach der Hälfte",
   "Nutzen: deshalb passiert dir X / das solltest du deshalb (nicht) tun",
   "Bonus-Fakt als Pointe, stärker als die Mitte",
-  "Kurzer Aufruf: Was soll ich als Nächstes aufschneiden?"
+  "Kurzer Aufruf: What should I cut open next?"
  ],
  "laenge_s": [60, 72],
  "look": {
@@ -28,7 +28,7 @@
  },
  "stimme": {
   "engine": "elevenlabs",
-  "name": "(Test: Max oder Julian, beide im Akzent-Check ok; Inhaber wählt)",
+  "name": "(offen: Max, Julian, Mark oder Brooks; englische Proben kanaele/_stimmtests/why_*.mp3; Inhaber wählt)",
   "voice_id": null,
   "tempo": 1.12,
   "tight": true

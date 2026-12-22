@@ -17,7 +17,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |
-| warum-ist-das-so | Warum ist das so? (Erklärungen für alles) | Test: Max oder Julian | Profil + Marktcheck + 32 Themen (22.12.), Skript e001 Zapfpistole wartet auf Freigabe |
+| warum-ist-das-so | Warum ist das so? (Erklärungen für alles) | offen: Max, Julian, Mark, Brooks (`why_*.mp3`) | **Englisch** (Inhaber 22.12.), Namensvorschlag „Why It Clicks“, Skript e001 wartet auf Freigabe |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.

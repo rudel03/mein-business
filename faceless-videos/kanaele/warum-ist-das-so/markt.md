@@ -1,4 +1,23 @@
-# Marktcheck – Erklär-Shorts auf Deutsch (22.12.2026, Quelle: vidIQ)
+# Marktcheck
+
+## Englisch (22.12.2026, Quelle: vidIQ) – gilt, Kanal läuft auf Englisch
+| Kanal | Abos | Beispiel | Aufrufe | Länge |
+|---|---|---|---|---|
+| Hidden Mechanic | 15.900 | „How You Invented the Mechanical Pencil“ | 7,2 Mio. | 45 s |
+| Smarter with Justin | 3.100 | „How Does a Toilet Know When to Stop Filling?“ | 704.000 in 1 Woche | 2:22 |
+| SeeThroughWorks | 2.400 | „Why does a pen die when you drop it?“ | 955.000 | 18 s |
+| Starlight Casebook | 11.600 | „How Some Spray Bottles Keep Working Upside Down“ | 808.000 in 6 Tagen | 2:30 |
+| Curiously Rendered | 1.400 | „Why Is the Hook on a Tape Measure Loose?“ | 41.000 | 20 s |
+| Zack D. Films | 30 Mio. | „How A Hidden Bookshelf Door Works“ | 4,1 Mio. | 32 s |
+
+- Kleine Kanäle (unter 5.000 Abos) kommen mit Alltagsfragen auf mehrere Hunderttausend Aufrufe. Das sind aber **ausgesuchte Ausreißer**, kein Durchschnitt.
+- „How You Invented …“ gehört erkennbar zu Hidden Mechanic und wird schon kopiert → **nicht** übernehmen. Unser Merkmal bleibt das Aufschneiden.
+- Durchsichtige/aufgeschnittene Technik gibt es auf Englisch schon (SeeThroughWorks). Der Schnitt allein reicht nicht; Geschichte und Pointe müssen es tragen.
+
+**Name:** Vorschlag „Why It Clicks“: @whyitclicks und @why_it_clicks haben keine YouTube-Seite (22.12.). Vergeben: @whyitclick, @howitclicks, @cutitopen, @slicedopen, @insidewhy. TikTok, Instagram, Markenrecht ungeprüft.
+
+---
+# Deutsch (22.12.2026, vidIQ) – nur noch zum Vergleich
 
 **Ergebnis:** Nachfrage ist klar da, auch für ganz neue Kanäle. Die Konkurrenz ist aber groß und wächst. Mit reinem „Fakt vorlesen“ fällt man nicht auf.
 
@@ -20,5 +39,5 @@
 
 Aufrufzahlen sind Momentaufnahmen; Durchschnitte werden von einzelnen Ausreißern hochgezogen.
 
-## Kanalname
+## Kanalname (deutsche Vorschläge, überholt)
 Arbeitstitel „Warum ist das so?“. Geprüft wurde nur, ob es unter der Adresse schon eine YouTube-Seite gibt (22.12.): **keine Seite** bei @achsoerklaert, @echtjetztdarum, @deshalbist, @darumhalt (Letzteres zu nah an „HerrDarum“). **Vergeben:** @achsodarum, @wiesoistdasso, @achsooo, @aufgeschnitten, @achdeshalb, @deshalbalso. TikTok, Instagram und Markenrecht noch nicht geprüft.
