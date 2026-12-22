@@ -78,7 +78,7 @@ def waage(kipp=0.):
     return aus
 def lupe(): return kreis(72, 45) + [np.array([(52, 52), (118, 118)], float)]
 def uhr(z=0.): w = math.radians(z - 90); return kreis(94) + [np.array([(-16, -118), (16, -118), (0, -118), (0, -94)], float), np.array([(0, 0), (math.cos(w) * 72, math.sin(w) * 72)]), kreis(8)[0]]
-def schnecke(t=0.): return teil(SCHNECKE) if False else teil(SCHNECKE, 0, 0) + teil(spirale(74, 3, 1.4), 22, -8)
+def schnecke(): return teil(SCHNECKE, 0, 0) + teil(spirale(74, 3, 1.4), 22, -8)
 def strasse(k=1.): u = np.linspace(0, k, 240); return [np.column_stack([(150 * (1 - u) ** 1.1 + 16) * np.sin(u * 13), 130 - 250 * u ** .8])]
 
 # ---------- Personen ----------
