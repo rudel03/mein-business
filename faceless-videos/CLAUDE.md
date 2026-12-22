@@ -20,6 +20,11 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - Postiz-Media-URLs (Musik-Fassung): 017 3aAzMKdftT, 018 eSmFdpf0kc, 019 daPWnjH8As, 020 LOlAS0I7FK, 021 giTGJ6HlRF, 022 fb4iAgH2as, 023 TzwdPfaHy3, 024 5z6lDnMEGN (je `https://uploads.postiz.com/<id>.mp4`).
 - Postiz kann Termine nicht verschieben → neu anlegen, dann alten löschen.
 
+## 🔴 PRODUKTIONSREGELN SEIT 22.12.2026 (ab Video 025, alle Kanäle)
+- Volltext `PRODUKTIONSREGELN.md` (Zweig `claude/trusting-rubin-ifm0hh`, bis zum Merge: `git fetch origin claude/trusting-rubin-ifm0hh && git show FETCH_HEAD:faceless-videos/PRODUKTIONSREGELN.md`).
+- 1) Verrücktestes Bild in Sekunde 0, ohne Ton verständlich (Standbilder 0,0 s + 0,5 s prüfen), Auflösung erst später. 2) Fester Format-Satz Business Bruder: „Du machst einen absurden Job, und er schlägt auf dich zurück. Gleiche Hauptfigur, Knet-Look.“ – nur die Idee ist neu. 3) Erst nach 20 Folgen urteilen; Treffer = 3× Median → 5 weitere nach gleichem Rezept.
+- Fertige Videos (bis 024) bleiben unverändert.
+
 ## 🔴 PFLICHT-REGELN SEIT 16.12.2026 (Inhaber: „mach es als Regel, damit ich mich nicht wiederholen muss“)
 1. **Endkontrolle jedes Videos auf jede Art Fehler** (Sprachfehler, Rechtschreibung, Animation): `pipeline/qa_check.py <video.json>` → `qa_bericht.md` + `qa_kontaktbogen.jpg` (selbst ansehen). Funde beheben, neu rendern, erneut prüfen. Ohne ✅ kein Upload.
 2. **Du = Unternehmer:** Der Zuschauer macht das Geschäft selbst, nicht „dieser Typ macht's und du zahlst“. Beispielsätze in `FORMAT.md` (Kasten ganz oben). UWG: weiterhin Beispielrechnung + ehrliche Kosten, kein Einkommensversprechen.
