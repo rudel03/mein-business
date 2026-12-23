@@ -52,8 +52,9 @@ const D = Math.PI / 180, pt = (p, a, l) => [p[0] + Math.sin(a * D) * l, p[1] + M
 const FIT = { std: { top: '#fff3df', topD: '#d9c4a8', hose: '#2b1a47', hoseD: '#5a3d85' }, lila: { top: '#7d4bb5', topD: '#a97bdb', hose: '#fff3df', hoseD: '#d9c4a8', lang: 1, glanz: 1 }, gold: { top: '#ffc94d', topD: '#c98a1c', hose: '#2b1a47', hoseD: '#5a3d85', lang: 1, glanz: 1 }, tux: { top: '#17101f', topD: '#4b3d60', hose: '#17101f', hoseD: '#4b3d60', lang: 1, glanz: 1, stacheln: 1 }, anzug: { top: '#38235e', topD: '#6a4a9c', hose: '#38235e', hoseD: '#6a4a9c', lang: 1, rolli: '#ff4f38', cape: '#ff4f38' } };
 const RO = 7.5;                                                     // Konturstärke
 // Rapper: Hautton, Beinlänge, Standard-Outfit. Kopf = eigene Funktion (gunnaHead, thugHead)
+let ZIP = 0;
 const STARS = { gunna: { skin: ['#6b3f28', '#4a2819', '#8a5638'], bein: 98, fit: 'std' }, thug: { skin: ['#4d2c1e', '#331a10', '#6f4430'], bein: 110, fit: 'anzug' } };
-function person(o) { const L = STARS[o.look]; if (!L) return figur(o); const alt = [P.skin, P.skinD, P.skinL]; [P.skin, P.skinD, P.skinL] = L.skin; const r = figur({ ...o, fit: o.fit || L.fit }); [P.skin, P.skinD, P.skinL] = alt; return r; }
+function person(o) { const L = STARS[o.look]; if (!L) return figur(o); const alt = [P.skin, P.skinD, P.skinL]; [P.skin, P.skinD, P.skinL] = L.skin; ZIP = o.zip || 0; const r = figur({ ...o, fit: o.fit || L.fit }); [P.skin, P.skinD, P.skinL] = alt; return r; }
 function figur(o) {
   const { x, floor = 0, s = 1, look = 'plain', t = 0, turn = 0, talk = 0, sway = 0, lift = 0, ice = 0, flip = 1, rim = P.ink } = o, p = { ...STAND, ...o.pose }, G = !!STARS[look], F = FIT[o.fit || 'std'], BL = G ? STARS[look].bein : 98;
   const hipL = [-17, 0], hipR = [17, 0], kL = pt(hipL, p.ll[0], BL), fL = pt(kL, p.ll[1], BL), kR = pt(hipR, p.rl[0], BL), fR = pt(kR, p.rl[1], BL);
@@ -105,7 +106,7 @@ function figur(o) {
 function plainHead(look, rim, o = {}) {
   circ(0, 0, 52, rim); circ(0, 0, 44, look === 'clown' ? '#fff' : '#fff3df');
   if (look === 'clown') { for (const [a, b, r] of [[-50, -10, 26], [-44, -38, 24], [50, -10, 26], [44, -38, 24]]) { circ(a, b, r + 5, rim); circ(a, b, r, '#ffb37a'); } circ(0, 0, 44, '#fff'); poly([[-22, -40], [22, -40], [4, -100]], P.yel, rim, 6); circ(4, -102, 11, P.red); }
-  if (look === 'polizei') { poly([[-48, -22], [48, -22], [56, -54], [0, -70], [-56, -54]], '#2a4fb8', rim, 6); circ(0, -44, 9, P.yel); }
+  if (look === 'polizei') { poly([[-48, -22], [48, -22], [56, -54], [0, -70], [-56, -54]], '#5c3186', rim, 6); circ(0, -44, 9, P.yel); }
   const m = o.mund ?? .2, bl = o.brille; if (bl) { rr(-34, -14, 30, 18, 5); c.fillStyle = P.ink; c.fill(); rr(4, -14, 30, 18, 5); c.fill(); line([[-34, -10], [34, -10]], P.ink, 5); } else { circ(-14, -6, 6, rim); circ(18, -6, 6, rim); }
   if (look === 'clown') circ(2, 8, 11, P.red); c.beginPath(); c.ellipse(2, 24, 13, 2 + m * 13, 0, 0, 7); c.fillStyle = look === 'clown' ? P.red : rim; c.fill();
 }
@@ -169,6 +170,7 @@ function thugHead(t, turn, talk, sway, mimik) {                      // nach Fot
   c.beginPath(); c.moveTo(T - 19, 42); c.quadraticCurveTo(T - 7, 35 - talk * 4, T, 38 - talk * 4); c.quadraticCurveTo(T + 7, 35 - talk * 4, T + 20, 40); c.quadraticCurveTo(T, 42 - o * .7, T - 19, 42); c.fillStyle = '#5a2d26'; c.fill(); c.strokeStyle = I; c.lineWidth = 2; c.stroke();
   c.beginPath(); c.moveTo(T - 19, 42); c.bezierCurveTo(T - 10, 44 + o * 1.05, T + 10, 44 + o * 1.05, T + 20, 40); c.bezierCurveTo(T + 15, 53 + o, T + 7, 55 + o, T, 55 + o); c.bezierCurveTo(T - 7, 55 + o, T - 15, 53 + o, T - 19, 42); c.fillStyle = '#8a4a40'; c.fill(); c.stroke();
   for (const q of [-1, 1]) { circ(T + q * 11, 55 + o * .8, 4, I); circ(T + q * 11, 55 + o * .8, 2.6, '#fff'); }
+  if (ZIP > 0) { rr(T - 24, 34, 48, 22, 11); c.fillStyle = P.skinD; c.fill(); const e = lerp(-22, 22, ZIP); line([[T - 22, 45], [T + e, 45]], P.ink, 9); for (let x = -20; x < e; x += 7) line([[T + x, 39], [T + x, 51]], '#ffe27a', 3.5); rr(T + e - 5, 38, 11, 15, 3); c.fillStyle = P.yel; c.fill(); c.strokeStyle = P.ink; c.lineWidth = 3; c.stroke(); line([[T + e, 53], [T + e + 2, 64]], P.yel, 5); }
   // Haar: dunkler Ansatz, blonde Locs bis auf die Brust
   c.beginPath(); c.moveTo(-41, -28); c.bezierCurveTo(-52, -90, 52, -90, 41, -28); c.bezierCurveTo(34, -52, 16, -59, 0, -58); c.bezierCurveTo(-16, -59, -34, -52, -41, -28); c.closePath(); c.fillStyle = BLOND[0]; c.fill(); c.strokeStyle = BLOND[3]; c.lineWidth = 4; c.stroke();
   for (let i = 0; i < 12; i++) { const q = i % 2 ? 1 : -1, j = i >> 1; strand(q * (2 + j * 2.4) + T * .3, -77 + j * 1.6, q * (47 - j * 2.2) + T * .2, -14 + j * 5, q * (30 - j * 3.5), 9, i + 40, 0, BLOND); }
@@ -217,11 +219,13 @@ function rain(t, a = 1, n = 110) { c.save(); c.globalAlpha = a; for (let i = 0; 
 const zeig = (q, x, y, size, col, k) => at(x, y + (1 - eo(k)) * 26, lerp(1.12, 1, eo(k)), 0, () => { c.globalAlpha = cl(k * 2.5); c.font = `400 ${size}px Anton`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.shadowColor = 'rgba(12,4,30,.75)'; c.shadowBlur = 26; c.shadowOffsetY = 8; c.lineWidth = size * .09; c.strokeStyle = P.ink; c.strokeText(q, 0, 0); c.shadowColor = 'transparent'; const g = c.createLinearGradient(0, -size * .5, 0, size * .5), gold = col !== P.wht; g.addColorStop(0, gold ? '#ffe08a' : '#ffffff'); g.addColorStop(1, gold ? '#ffb52e' : '#ffe9d6'); c.fillStyle = g; c.fillText(q, 0, 0); });
 function words(z, b, voll) {
   if (voll) {                                    // eigene Textdatei des Inhabers: ganze Zeile, Wort für Wort
+    const ruf = (voll.match(/\(([^)]*)\)\s*$/) || [])[1]; voll = voll.replace(/\s*\([^)]*\)\s*$/, '');
     const w = voll.toUpperCase().split(/\s+/).filter(Boolean); let size = 128, rows; const br = q => { c.font = `400 ${size}px Anton`; return c.measureText(q).width; };
     for (;; size -= 6) { rows = [[]]; for (const q of w) { const r = rows[rows.length - 1]; if (r.length && br([...r, q].join(' ')) > 940) rows.push([q]); else r.push(q); } if (rows.length <= 3 || size < 70) break; }
     // Wortdauer nach Wortlänge geschätzt; das gerade gerappte Wort ist gold
-    const ge = w.map(q => 1.6 + q.replace(/[^A-Z]/g, '').length), sum = ge.reduce((p, q) => p + q, 0); let acc = 0; const ab = ge.map(q => { const r = .08 + acc / sum * 3.55; acc += q; return r; });
+    const ge = w.map(q => 1.6 + q.replace(/[^A-Z]/g, '').length), sum = ge.reduce((p, q) => p + q, 0); let acc = 0; const ab = ge.map(q => { const r = .08 + acc / sum * (ruf ? 3.1 : 3.55); acc += q; return r; });
     let n = 0; rows.forEach((r, j) => { c.font = `400 ${size}px Anton`; let x = (W - br(r.join(' '))) / 2; for (const q of r) { const ww = br(q), k = seg(b, ab[n], ab[n] + .18); if (k > 0) zeig(q, x + ww / 2, 390 + (j - (rows.length - 1) / 2) * size * 1.18, size, b < (ab[n + 1] ?? 9) ? P.yel : P.wht, k); x += ww + br(' '); n++; } });
+    if (ruf) { const k = seg(b, 3.15, 3.35); if (k > 0) { c.save(); c.translate(W / 2, 390 + (rows.length / 2) * size * 1.18 + 44); c.rotate(-.04); zeig('(' + ruf.toUpperCase() + ')', 0, 0, 66, P.yel, k); c.restore(); } }
   } else for (const L of z.text) { if (b < L.b || b >= (L.bis ?? 9)) continue;
     let size = 172; const big = () => { c.font = `400 ${size}px Anton`; return L.w.map(q => c.measureText(q[0]).width); }; let ws = big(); const sum = () => ws.reduce((a, q) => a + q, 0) + 42 * (ws.length - 1); while (sum() > 930) { size -= 5; ws = big(); }
     let x = (W - sum()) / 2; L.w.forEach(([q, col, wb], i) => { const k = seg(b, wb, wb + .28); if (k > 0) zeig(q, x + ws[i] / 2, 385, size, col, k); x += ws[i] + 42; }); }

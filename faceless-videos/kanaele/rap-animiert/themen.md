@@ -11,4 +11,4 @@ Songs wählt der Inhaber. Vorher in der YouTube-App prüfen, ob der Song unter �
 | Status | Song | Ausschnitt | Datei |
 |---|---|---|---|
 | ▶ v4 mit vollem Text, Timing vom Inhaber bestätigt | Gunna – MET GALA (117 BPM) | ca. 0:23,9 bis 0:50,5 (Zeit aus Transkript geschätzt, nicht am Song geprüft) | `engine/flat2d/songs/gunna-met-gala.js` |
-| ▶ Figur Young Thug fertig, wartet auf Text der Hook + Startzeit vom Inhaber | Gunna – ONE WATCH feat. Young Thug, nur Hook von Young Thug (WUNNA Deluxe 2020, 163 BPM laut Tunebat + SongBPM, halbes Tempo 82) | offen | – |
+| ▶ v1 fertig (12 Szenen, 35,3 s), Timing am Song noch nicht geprüft | Gunna – ONE WATCH feat. Young Thug, 2. Hook (163 BPM = 81,5 halbes Tempo, 1 Zeile = 2,94 s) | ab ca. 1:24 (aus Untertiteln geschätzt) | `engine/flat2d/songs/gunna-one-watch.js` |

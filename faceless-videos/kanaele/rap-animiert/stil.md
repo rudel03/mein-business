@@ -64,3 +64,6 @@ Kosten: 17 Bilder (Stiltest + Figur) ≈ 29 Credits. Neue Figur ≈ 12 Bilder �
 ## Figuren
 - `look: 'gunna'`, `look: 'thug'` in `rig.js` (`STARS`: Hautton, Beinlänge, Outfit). Prüfblatt: `node engine/flat2d/render.mjs figuren <ordner> --stills 0.4,1.0`.
 - **Young Thug** (nach Fotos, Grammy-Look 2020): lange blonde Locs mit dunklem Ansatz, schmales Gesicht, kleine weiße Ovalbrille, Lippenpiercings, roter Rollkragen, dunkelvioletter Anzug mit rotem Umhang, Kreuzkette, größer und schlanker als Gunna. Gesichtstattoos weggelassen, weil auf den Fotos nicht sicher erkennbar.
+- Zwischenrufe in Klammern am Zeilenende erscheinen klein und gold unter der Zeile. Bilder erst ab y ≈ 740 (darüber Text).
+- Wiederholte Songzeilen bekommen ein neues, gesteigertes Bild, nie dieselbe Szene zweimal. Mund zu = `zip: 0…1` (nur `thug`).
+- BPM prüfen: Bei schnellen Angaben (über 140) gilt meist das halbe Tempo als Takt.
