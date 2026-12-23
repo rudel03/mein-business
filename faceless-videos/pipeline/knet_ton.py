@@ -27,9 +27,13 @@ def schritte(d=1.3):
     for a in np.arange(.02, d - .1, .143): k = bp(rausch(t), 120, 900) * np.exp(-t * 55); i = int(a * SR); x[i:i + k.size] += k
     return aus(x)
 def zitter(d=1.1): t = T(d); return aus(bp(rausch(t), 900, 3000) * (np.sin(2 * np.pi * 14 * t) > .3) * .6, .02, .1)
+def troete(): t = T(.75); f = np.interp(t, [0, .12, .5, .75], [330, 620, 560, 380]) * (1 + .02 * np.sin(2 * np.pi * 28 * t)); return aus(np.tanh(2.2 * sum(np.sin(2 * np.pi * k * np.cumsum(f) / SR) / k for k in range(1, 7))) * np.interp(t, [0, .08, .55, .75], [0, 1, .8, 0]), .02, .06)
+def klick(): t = T(.05); return aus(bp(rausch(t), 1800, 6000) * np.exp(-t * 120))
+def zisch(): t = T(.4); return aus(ton(2600, 90, t) * np.exp(-t * 7) + bp(rausch(t), 2000, 8000) * np.exp(-t * 14) * .5)
 def tasse(): t = T(.16); return aus((np.sin(2 * np.pi * 2300 * t) + .5 * np.sin(2 * np.pi * 3650 * t)) * np.exp(-t * 38), .001)
 def raum(art, n):
     x = R.normal(size=n); w = 1 + .35 * np.sin(np.arange(n) / SR * 2 * np.pi * .4)
+    if art == 'regen': return bp(x, 900, 6000) * .7 + bp(x, 60, 260) * .5 * w
     return {'wind': bp(x, 150, 700) * w, 'cafe': bp(x, 250, 900) * .8 * w, 'party': bp(x, 200, 1100) * w, 'park': bp(x, 1500, 5000) * .4 * w}[art]
 v = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(TMP, 'narration.wav'), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32)
 N = int(P['total'] * SR); s = np.zeros(N); s[:min(N, len(v))] = v[:N]; s *= .5 / np.abs(s).max(); fx = np.zeros(N)

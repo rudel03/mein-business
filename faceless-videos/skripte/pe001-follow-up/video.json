@@ -1,25 +1,33 @@
 {
  "kanal": "psychotricks",
  "lang": "en",
- "titel": "Your crush went climbing",
- "scene": "pe001_knete",
+ "titel": "You slammed the door in your crush's head",
+ "scene": "pe001_kopf",
  "out": "../../ausgabe/pe001-follow-up.mp4",
  "voice": "audio/voice.mp3",
- "max_pause": 0.55,
- "tempo": 0.95,
+ "max_pause": 0.42,
+ "tempo": 1.0,
  "ende": 0.7,
  "lines": [
+  {
+   "s": "E",
+   "text": "Your crush just let you into their head."
+  },
+  {
+   "s": "E",
+   "text": "And you slammed the door!"
+  },
+  {
+   "s": "E",
+   "text": "They tell you,"
+  },
   {
    "s": "A",
    "text": "\"I went climbing this weekend!\""
   },
   {
    "s": "E",
-   "text": "your crush tells you."
-  },
-  {
-   "s": "E",
-   "text": "And you ruin it."
+   "text": "And you go,"
   },
   {
    "s": "D",
@@ -27,19 +35,31 @@
   },
   {
    "s": "E",
-   "text": "Look at that face. You just stole the story."
+   "text": "Feels like a connection, right?"
   },
   {
    "s": "E",
-   "text": "Harvard researchers let almost four hundred strangers chat."
+   "text": "But look inside their head."
   },
   {
    "s": "E",
-   "text": "The ones who asked more questions were liked more!"
+   "text": "There was a whole movie in there!"
   },
   {
    "s": "E",
-   "text": "And one kind of question mattered most. The follow-up."
+   "text": "The cliff. The storm. The moment they almost let go!"
+  },
+  {
+   "s": "E",
+   "text": "And you just switched it off."
+  },
+  {
+   "s": "E",
+   "text": "Now it's YOUR movie."
+  },
+  {
+   "s": "E",
+   "text": "So next time, don't tell your story."
   },
   {
    "s": "E",
@@ -51,21 +71,23 @@
   },
   {
    "s": "E",
-   "text": "And watch! They can't stop talking!"
+   "text": "And look at that! The movie starts again!"
   },
   {
    "s": "E",
-   "text": "Don't chase everyone.",
-   "weg": true
+   "text": "They talk, they laugh,"
   },
   {
    "s": "E",
-   "text": "At speed dating, people who wanted everybody were wanted less.",
-   "weg": true
+   "text": "and you didn't need one clever line."
   },
   {
    "s": "E",
-   "text": "And if they never ask you anything back? That's an answer too."
+   "text": "But if they never ask you anything back?"
+  },
+  {
+   "s": "E",
+   "text": "That's an answer too."
   },
   {
    "s": "E",
@@ -82,288 +104,298 @@
  ],
  "ton": [
   [
-   "wusch",
-   1,
-   "",
-   -0.15,
-   0.1
-  ],
-  [
-   "wusch",
-   2,
-   "",
-   -0.15,
-   0.1
-  ],
-  [
-   "traurig",
-   2,
-   "ruin",
-   0.25,
-   0.05
-  ],
-  [
-   "pfeif",
-   3,
-   "",
-   -0.05,
-   0.07
-  ],
-  [
    "rums",
+   1,
+   "slammed",
+   0.17,
+   0.3
+  ],
+  [
+   "plopp",
    3,
    "",
-   0.28,
-   0.18
+   0,
+   0.1
   ],
   [
    "ding",
    3,
-   "love",
+   "climbing",
    0,
-   0.06
-  ],
-  [
-   "fall",
-   4,
-   "",
-   -0.05,
    0.05
-  ],
-  [
-   "wusch",
-   4,
-   "stole",
-   -0.05,
-   0.16
-  ],
-  [
-   "plopp",
-   4,
-   "story",
-   0,
-   0.09
   ],
   [
    "wusch",
    5,
    "",
-   -0.15,
-   0.1
-  ],
-  [
-   "wusch",
-   6,
-   "",
-   -0.15,
-   0.09
-  ],
-  [
-   "plopp",
-   6,
-   "",
-   0.2,
-   0.1
-  ],
-  [
-   "plopp",
-   6,
-   "",
-   0.58,
-   0.1
-  ],
-  [
-   "plopp",
-   6,
-   "",
-   0.96,
-   0.1
-  ],
-  [
-   "ding",
-   6,
-   "liked",
-   0,
-   0.07
-  ],
-  [
-   "wusch",
-   7,
-   "the",
-   -0.12,
+   -0.05,
    0.12
   ],
   [
    "rums",
-   7,
-   "follow",
+   5,
+   "love",
    0,
+   0.16
+  ],
+  [
+   "plopp",
+   6,
+   "",
+   0,
+   0.08
+  ],
+  [
+   "schnipp",
+   6,
+   "right",
+   0.15,
    0.12
+  ],
+  [
+   "wusch",
+   7,
+   "inside",
+   -0.1,
+   0.14
   ],
   [
    "plopp",
    8,
+   "whole",
+   0,
+   0.06
+  ],
+  [
+   "rums",
+   9,
+   "storm",
+   -0.05,
+   0.2
+  ],
+  [
+   "fall",
+   9,
+   "let",
+   0,
+   0.07
+  ],
+  [
+   "klick",
+   10,
+   "switched",
+   0.05,
+   0.2
+  ],
+  [
+   "zisch",
+   10,
+   "switched",
+   0.12,
+   0.14
+  ],
+  [
+   "plopp",
+   11,
+   "your",
+   0,
+   0.12
+  ],
+  [
+   "jubel",
+   11,
+   "your",
+   0,
+   0.02
+  ],
+  [
+   "wusch",
+   12,
+   "don't",
+   -0.05,
+   0.12
+  ],
+  [
+   "fall",
+   12,
+   "story",
+   0,
+   0.06
+  ],
+  [
+   "rums",
+   12,
+   "story",
+   0.44,
+   0.12
+  ],
+  [
+   "wusch",
+   13,
+   "last",
+   0,
+   0.14
+  ],
+  [
+   "plopp",
+   13,
+   "word",
+   0.35,
+   0.12
+  ],
+  [
+   "plopp",
+   14,
    "",
    0,
    0.1
   ],
   [
-   "wusch",
-   8,
-   "last",
+   "plopp",
+   14,
+   "what",
    -0.1,
-   0.13
+   0.08
   ],
   [
    "ding",
-   9,
+   14,
    "scariest",
    0,
    0.05
   ],
   [
    "wusch",
-   10,
-   "",
-   -0.12,
+   15,
+   "look",
+   0,
    0.1
   ],
   [
-   "tasse",
-   10,
-   "they",
-   0.0,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.12,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.24,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.36,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.48,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.6,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.72,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.84,
-   0.06
-  ],
-  [
-   "tasse",
-   10,
-   "they",
-   0.96,
-   0.06
-  ],
-  [
-   "wusch",
-   11,
-   "",
-   -0.12,
-   0.08
-  ],
-  [
    "ding",
-   11,
-   "answer",
+   15,
+   "movie",
+   -0.1,
+   0.09
+  ],
+  [
+   "jubel",
+   15,
+   "movie",
    0,
    0.04
   ],
   [
-   "rums",
-   13,
-   "",
-   0.02,
-   0.16
-  ],
-  [
-   "jubel",
-   13,
-   "",
-   0.0,
-   0.03
-  ],
-  [
    "plopp",
-   14,
+   16,
    "",
    0,
    0.1
   ],
   [
    "plopp",
-   14,
-   "tell",
+   16,
+   "",
+   0.28,
+   0.1
+  ],
+  [
+   "plopp",
+   16,
+   "",
+   0.55,
+   0.1
+  ],
+  [
+   "ding",
+   17,
+   "one",
+   -0.1,
+   0.05
+  ],
+  [
+   "plopp",
+   18,
+   "",
+   0.1,
+   0.08
+  ],
+  [
+   "plopp",
+   18,
+   "",
+   0.7,
+   0.08
+  ],
+  [
+   "plopp",
+   18,
+   "",
+   1.2,
+   0.08
+  ],
+  [
+   "rums",
+   19,
+   "answer",
    -0.05,
+   0.12
+  ],
+  [
+   "plopp",
+   21,
+   "",
+   0,
+   0.12
+  ],
+  [
+   "jubel",
+   21,
+   "",
+   0,
+   0.04
+  ],
+  [
+   "ding",
+   21,
+   "cake",
+   0,
+   0.06
+  ],
+  [
+   "plopp",
+   22,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   22,
+   "tell",
+   0,
    0.1
   ]
  ],
  "raum": [
   [
    "wind",
-   0,
-   1,
-   0.025
+   8,
+   9,
+   0.03
   ],
   [
-   "cafe",
-   1,
-   3,
-   0.012
+   "regen",
+   9,
+   10,
+   0.035
   ],
   [
    "wind",
-   3,
-   4,
+   15,
+   17,
    0.025
-  ],
-  [
-   "cafe",
-   4,
-   7,
-   0.012
-  ],
-  [
-   "cafe",
-   8,
-   11,
-   0.012
   ]
- ]
+ ],
+ "seite": "kopf.html"
 }

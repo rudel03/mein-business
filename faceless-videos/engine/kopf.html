@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Mont;src:url(fonts/Montserrat-900.woff2);font-weight:900}html,body{margin:0;background:#000}</style>
+</head><body><script type="module">
+// 2D-Look „Kopfkino“ (Kanal psychotricks): zeichnet Szene, Leuchten und Untertitel auf eine Canvas. Aufruf über knete.mjs, wenn plan.json "seite": "kopf.html" hat.
+import { FARBE } from './scenes/kopf.js';
+const norm = w => w.toLowerCase().replace(/[^a-z0-9]/g, '');
+let plan, sc, C, g, L1, l1, caps, starts, c;
+window.init = async p => {
+  plan = p; await document.fonts.load('900 80px Mont'); sc = await import(`./scenes/${p.scene}.js`);
+  C = new OffscreenCanvas(p.W, p.H); g = C.getContext('2d', { alpha: false }); L1 = new OffscreenCanvas(270, 480); l1 = L1.getContext('2d', { willReadFrequently: false });
+  // Wortzeiten: c.w(Zeile, 'wort') = Sekunde, in der das Wort beginnt; c.z(Zeile) = Beginn der Zeile
+  c = { total: p.total, z: i => i >= p.lines.length ? p.total : i <= 0 ? 0 : p.lines[i].start, ende: i => p.lines[i].start + p.lines[i].dur,
+    w(i, k, n = 1) { let q = 0; for (const [w, a] of p.lines[i].words) if (norm(w).startsWith(norm(k)) && ++q === n) return a; throw new Error(`Wort fehlt: Zeile ${i} „${k}“`); },
+    env: t => p.env?.[Math.round(t * 30)] || 0 };
+  starts = sc.shots.map(([ab]) => Math.max(0, (typeof ab === 'function' ? ab(c) : c.z(ab)) - (ab === 0 ? 0 : .06)));
+  // Untertitel: 1 bis 3 Wörter, neue Gruppe nach Satzzeichen
+  caps = []; p.lines.forEach((l, i) => { let q = []; const zu = () => { if (q.length) caps.push({ s: l.s, w: q, a: q[0][1], b: q[q.length - 1][2] }); q = []; };
+    l.words.forEach((w) => { if (q.length && q.map(x => x[0]).join(' ').length + w[0].length > 14) zu(); q.push(w); if (/[.,!?:]$/.test(w[0]) || q.length === 3) zu(); }); zu(); });
+  caps.forEach((k, i) => { const n = caps[i + 1]?.a ?? p.total; k.b = n - k.b < .35 ? n : k.b + .25; });
+  return starts;
+};
+function untertitel(t) {
+  const k = caps.find(k => t >= k.a && t < k.b); if (!k) return; const hl = new Set((sc.wichtig || []).map(norm)), ws = k.w.map(w => w[0].replace(/[.,:;…]+$/, '').toUpperCase());
+  g.font = '900 84px Mont'; const sp = 24, b = ws.map(w => g.measureText(w).width), tot = b.reduce((x, y) => x + y, 0) + sp * (ws.length - 1), q = Math.min(1, (t - k.a) / .1), f = Math.min(1, 940 / tot) * (.86 + .14 * q * (2 - q));
+  g.save(); g.translate(540, 1500); g.scale(f, f); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; let x = -tot / 2;
+  ws.forEach((w, j) => { g.lineWidth = 18; g.strokeStyle = '#0a0814'; g.strokeText(w, x + b[j] / 2, 0); g.fillStyle = hl.has(norm(w)) ? FARBE.gelb : k.s === 'E' ? '#ffffff' : sc.sprecher?.[k.s] || '#ffffff'; g.fillText(w, x + b[j] / 2, 0); x += b[j] + sp; }); g.restore();
+}
+window.frame = async t => {
+  let i = 0; while (i + 1 < starts.length && t >= starts[i + 1]) i++;
+  const f = plan.W / 1080; g.setTransform(f, 0, 0, f, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.filter = 'none';
+  g.translate(540, 1120); g.scale(1.12, 1.12); g.translate(-540, -1120);
+  sc.shots[i][1](g, t, c, { s: t - starts[i], d: (starts[i + 1] ?? plan.total) - starts[i] });
+  // Leuchten: helle Stellen klein kopieren, weichzeichnen, addieren
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; l1.globalCompositeOperation = 'source-over'; l1.filter = 'none'; l1.drawImage(C, 0, 0, 270, 480); l1.globalCompositeOperation = 'multiply'; l1.drawImage(C, 0, 0, 270, 480);
+  g.globalCompositeOperation = 'lighter'; g.filter = `blur(${18 * f}px)`; g.globalAlpha = .42; g.drawImage(L1, 0, 0, plan.W, plan.H); g.filter = 'none'; g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  g.setTransform(f, 0, 0, f, 0, 0); untertitel(t);
+  const b = await C.convertToBlob({ type: 'image/jpeg', quality: .93 }); return await new Promise(r => { const l = new FileReader(); l.onload = () => r(l.result); l.readAsDataURL(b); });
+};
+</script></body></html>

@@ -53,5 +53,5 @@ env = np.array([np.sqrt(np.mean(y[k * 1600:k * 1600 + 1600] ** 2)) if k * 1600 <
 L = []; n = 0
 for l in cfg['lines']:
     k = len(l['text'].split()); z = Z[n:n + k]; L.append(dict(s=l['s'], start=round(z[0][0], 3), dur=round(z[-1][1] - z[0][0] + .06, 3), words=[[w.replace('"', ''), round(a, 3), round(b, 3)] for w, (a, b) in zip(l['text'].split(), z)])); n += k
-json.dump(dict(scene=cfg['scene'], lines=L, total=total, env=[round(float(e), 3) for e in env]), open(os.path.join(TMP, 'plan.json'), 'w'), ensure_ascii=False)
+json.dump(dict(scene=cfg['scene'], **({'seite': cfg['seite']} if 'seite' in cfg else {}), lines=L, total=total, env=[round(float(e), 3) for e in env]), open(os.path.join(TMP, 'plan.json'), 'w'), ensure_ascii=False)
 print(f"{total:.1f} s, Wortabgleich {sm.ratio():.0%}"); [print(q, l['s'], l['start'], l['dur'], ' '.join(w[0] for w in l['words'])) for q, l in enumerate(L)]
