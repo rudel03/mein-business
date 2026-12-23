@@ -14,10 +14,7 @@
   "Gänsehaut-Satz ≤ 6 Wörter auf dem Höhepunkt",
   "Ende: Speichern (mit Grund) + Kommentar-Frage"
  ],
- "laenge_s": [
-  58,
-  72
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
   "farben": "schwarz, KEIN Boden/Gitter (Inhaber 16.12.), stattdessen Ambient-Hintergrund: aufsteigende Partikel + große blasse Umriss-Formen; Pink #ff2d6f = schlecht, Gelb #ffd400 = Zahlen, Gold/Cyan = gut; Bogen dunkel-lila → nach der Wende cyan/gold",

@@ -24,7 +24,7 @@ def saetze(t):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", t) if s.strip()]
 
 
-KANAL, LAENGE = None, (40, 75)  # werden in main() aus kanal.json gesetzt
+KANAL, LAENGE = None, (40, 57)  # werden in main() aus kanal.json gesetzt
 
 
 def regeln(beats):
@@ -151,8 +151,8 @@ def main():
     urteil = "✅ bereit für die Stimme" if rot == 0 else "❌ erst überarbeiten"
     if business:
         offen = []
-        if not 60 <= dauer <= 75:
-            offen.append("Längenschätzung außerhalb 60–75 s, Laufzeit vor der Vertonung klären")
+        if not 40 <= dauer <= 57:
+            offen.append("Längenschätzung außerhalb 40–57 s, Laufzeit vor der Vertonung klären")
         if len(noten) != len(PERSONEN):
             offen.append("drei vollständige Testurteile fehlen")
         elif sum(noten) / len(noten) < 7:

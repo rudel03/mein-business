@@ -19,10 +19,7 @@
   "Trockene Pointe aus dem Geschäft, erst nach der letzten sachlichen Antwort",
   "Gesprochene Kommentarfrage und Aufruf zum Folgen"
  ],
- "laenge_s": [
-  60,
-  70
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "3D-Low-Poly (world.js)",
   "himmel": "day/sunset",
