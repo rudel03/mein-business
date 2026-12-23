@@ -1,15 +1,15 @@
 {
  "id": "psychotricks",
  "name": "Cracked Open (Arbeitstitel, Vorschlag – Inhaber entscheidet)",
- "status": "Dritte Fassung (23.12.2026): Knet-Look mit Professor, Sterling mit Gefühl. pe001 + pe002 fertig, warten auf Freigabe.",
+ "status": "Vierte Fassung (23.12.2026): 2D-Look „Kopfkino“ mit Glasköpfen, einfach erzählt. Bilder für pe001 + pe002 fertig, neue Stimme und Freigabe offen.",
  "nische": "Psychologische Tricks im Umgang mit Menschen: Crush, Kennenlernen, Respekt, Freunde, Gruppen, Gespräche",
  "zielgruppe": "16–30, USA/UK und englischsprachige Welt",
- "ton": "Englisch. Weiser Psychologe mit Begeisterung: jeder Satz hat ein Gefühl (neugierig, entsetzt, flüsternd, lachend). Alltagssprache, keine Sinnbilder, nie belehrend, keine Kraftausdrücke.",
+ "ton": "Englisch. Weiser Erzähler mit Begeisterung, erzählt einfach eine Szene: jeder Satz hat ein Gefühl (neugierig, entsetzt, flüsternd, lachend). Alltagssprache, keine Sinnbilder, nie belehrend, keine Kraftausdrücke.",
  "aufbau": [
   "Bild 0 = das Verrückteste der Folge, ohne Ton verständlich",
   "Bekannter Satz und der typische Fehler",
   "Folge des Fehlers, wörtlich gespielt",
-  "Eine Studie in ein bis zwei Sätzen (Grenzen in der Beschreibung)",
+  "Erzählerischer Dreh ohne Studie im Sprechtext (Beleg nur in skript.md und Beschreibung)",
   "Konkreter Satz zum Nachmachen, vorgespielt",
   "Merksatz oder Grenze",
   "Kommentar-Frage, die man selbst ausprobieren kann"
@@ -19,18 +19,18 @@
   57
  ],
  "look": {
-  "engine": "engine/knete.mjs + engine/scenes/psych_knete.js (three.js, 0 Credits)",
-  "name": "Knete mit Professor",
-  "format": "Ein Knet-Professor platzt in eine Alltagsszene, die gerade schiefgeht, und zeigt den einen Satz, der sie dreht.",
+  "engine": "engine/kopf.html + engine/scenes/kopf.js (2D-Canvas, 0 Credits)",
+  "name": "Kopfkino (2D, Glasköpfe)",
+  "format": "Zwei einfache Figuren mit Glasköpfen reden miteinander, und man sieht live, was ein einziger Satz im Kopf des anderen anrichtet.",
   "etiketten": false,
-  "extra": "Jeder Satz wird wörtlich gespielt. Feste Figuren: Professor, du, Crush. Fingerspuren in der Knete.",
-  "qa_stil": "Knet-Animation (Claymation-Look, 3D): runde Knetfiguren spielen jeden Satz wörtlich und übertrieben; Sprechblasen, Denkblasen, Herzen und Schilder sind absichtliche Comic-Mittel"
+  "extra": "Jeder Satz wird wörtlich gespielt. Du = weiß, Crush = koralle, andere bunt. Gelb = gutes Gefühl, Rot = falscher Satz. Keine Studien im Sprechtext.",
+  "qa_stil": "2D-Flachanimation auf dunklem Grund: Figuren ohne Gesicht mit durchsichtigen Glasköpfen, in denen man Gedanken als kleine Bilder sieht; Schilder, Sprechblasen und Übertreibung sind Absicht"
  },
  "stimme": {
   "engine": "elevenlabs über Higgsfield text2speech_v2",
   "name": "Sterling (elevenlabs-Preset)",
   "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
-  "tempo": 0.95,
+  "tempo": 1.0,
   "tight": false,
   "ausdruck": "ElevenLabs-Regie-Tags vor jedem Satz ([excited], [whispers], [curious], [sighs], [laughs] …), ganze Erzählung in einem Auftrag"
  },

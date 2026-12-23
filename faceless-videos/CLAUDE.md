@@ -86,6 +86,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 ## 🧠 Kanal psychotricks: Stil „Knete mit Professor“ (23.12.2026, Videos warten auf Freigabe)
 - **Richtung:** Englisch, Psychologie im Umgang mit Menschen (Crush, Respekt, Kennenlernen, Freunde). Profil, Themen, Stil: `kanaele/psychotricks/`.
 - **Inhaber 23.12.:** Stimme enthusiastischer mit Gefühl hinter jedem Satz, alles wörtlicher animieren, anderer Stil. Davor abgelehnt: 2D-Cartoon + Quinn (22.12.), „Goldener Faden“ (23.12.).
+- **Inhaber 23.12. (nachmittags):** weniger Quellen, einfach erzählen, 2D ähnlich den Motivations-Shorts, aber eigen → Fassung 4 „Kopfkino“ (`engine/kopf.html`, `engine/scenes/kopf.js`), Knete abgelehnt. Stimme muss noch neu aufgenommen werden (`skripte/pe…/audio/voice.mp3` passt noch zur alten Fassung).
 - **Jetzt:** Knetfiguren spielen jeden Satz wörtlich, ein Professor erklärt (Stimme Sterling mit Regie-Tags). Baukasten `engine/scenes/psych_knete.js`, Ablauf `knet_plan.py` → Standbilder → `knet_ton.py` → `knet_render.sh` → `qa_check.py`, Einzelheiten in `stil.md`.
 - **pe001 Crush** und **pe002 Respekt**: Fassung 3 fertig (38 s und 37 s), Belege und Grenzen in `skript.md`. Kürzer als das Ziel 45 s, weil nur eine Studie je Folge bleibt.
 - **Offen:** Freigabe beider Videos, Kanalname, Musik ja/nein, Konten.
