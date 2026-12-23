@@ -18,4 +18,6 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Scrollen vor etwas weg / die Version von dir, die angefangen hat (Motivation 2.0, Gefühl statt Studie) ✅ m007 (17.12.2026)
 - Angst davor, was andere denken / „Wenn keiner zuschauen würde …“ (Motivation 2.0, Augen-Leitbild) ✅ m008 (17.12.2026), EN: me008 „Let them watch“
 - Das Gute für „später“ aufheben / Hemd mit Etikett, Omas Teller (Selbstwert) ✅ me012 „Cut the Tag“ (22.12.2026, EN, freigegeben)
-- Immer für alle da, nie um Hilfe bitten / Akku in der Brust, alle hängen am Kabel ✅ me013 „Four Percent“ (23.12.2026, EN, zur Sichtung)
+- Immer für alle da, nie um Hilfe bitten / Akku in der Brust, alle hängen am Kabel ✅ me013 „Four Percent“ (23.12.2026, EN, freigegeben)
+- **Richtung seit 23.12. (Inhaber): Hustle, Geld verdienen, was möglich ist, Gas geben statt faulenzen**
+- Abends scrollen = zweiter Job ohne Lohn, 730 Stunden im Jahr ✅ me014 „Second Job“ (23.12.2026, EN, zur Sichtung)

@@ -9,15 +9,22 @@ SR = 48000; HIER = os.path.dirname(os.path.abspath(__file__))
 
 def lade(p, sr=SR): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
 ZAHL = "zero one two three four five six seven eight nine ten".split()
+def zahlwort(n):
+    """730 -> ['seven','hundred','and','thirty'], 49 -> ['fortynine'], 100 -> ['hundred']"""
+    T = "x ten twenty thirty forty fifty sixty seventy eighty ninety".split(); T2 = "eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+    if n < 11: return [ZAHL[n]]
+    if n < 20: return [T2[n - 11]]
+    if n < 100: return [T[n // 10] + (ZAHL[n % 10] if n % 10 else "")]
+    return ([ZAHL[n // 100]] if n >= 200 else []) + ["hundred"] + (["and"] + zahlwort(n % 100) if n % 100 else [])
 def zahlen(ws):
-    """'4%' -> four percent, '2' -> two"""
+    """'4%' -> four percent, '2' -> two, '730' -> seven hundred and thirty (Dauer nach Buchstaben verteilt)"""
     r = []
     for w, a, b in ws:
         if w.strip().strip('.,?!') == '%': r.append(('percent', a, b)); continue
         z = re.sub(r"[^0-9%]", "", w)
-        if z.rstrip('%').isdigit() and int(z.rstrip('%')) < 11:
-            n = ZAHL[int(z.rstrip('%'))]; m = a + (b - a) * .4
-            r += [(n, a, m), ('percent', m, b)] if '%' in z else [(n, a, b)]
+        if z.rstrip('%').isdigit() and int(z.rstrip('%')) < 1000:
+            n = zahlwort(int(z.rstrip('%'))) + (['percent'] if '%' in z else []); g = sum(map(len, n)); t = a
+            for q in n: e = t + (b - a) * len(q) / g; r.append((q, t, e)); t = e
         else: r.append((PL.rein(w), a, b))
     return r
 def abgleich(name, wav):

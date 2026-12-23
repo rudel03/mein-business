@@ -1,5 +1,5 @@
 # me013 – Four Percent (Rise Again Club, EN)
-Stand 23.12.2026: **zur Sichtung, nicht geplant, nicht veröffentlicht, noch nicht im Drive.** Erstes Video nach den Produktionsregeln vom 22.12. (`PRODUKTIONSREGELN.md`, Zweig `claude/trusting-rubin-ifm0hh`): verrücktestes Bild in Sekunde 0.
+Stand 23.12.2026: **freigegeben („gut“), im Drive-Ordner `RiseAgainClub`, nicht geplant.** Erstes Video nach den Produktionsregeln vom 22.12. (`PRODUKTIONSREGELN.md`, Zweig `claude/trusting-rubin-ifm0hh`): verrücktestes Bild in Sekunde 0.
 
 - **Thema:** immer für alle da sein, nie um Hilfe bitten. Leitbild: Akku in der Brust, alle hängen am Kabel (4 % → 3 % → 1 % → wird geladen).
 - **Fassung:** `me013-four-percent-kurz.mp4`, 57 s, 36 Einstellungen, ohne Musik.

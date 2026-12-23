@@ -207,8 +207,10 @@ def fig(g, x, y=GY, s=1.25, flip=False, wear=None, dash=None, a=1, eyes=True, lo
     if tag is not None and wear == 'shirt':
         g.push(hip[0], hip[1], lean); price_tag(g, 46, -40, .42, tag); g.pop()
     # Kopf
+    liegt = abs(lean) > 30 and not wear                  # liegend: Hals direkt zur Schulter ziehen, sonst klafft eine Luecke
+    if liegt: q = math.atan2(sh[1] - hd[1], sh[0] - hd[0]); g.line([(hd[0] + 56 * math.cos(q), hd[1] + 56 * math.sin(q)), sh], lw, v)
     g.push(hd[0], hd[1], lean * .5 + P['tilt'])
-    if not dash and wear != 'hoodie': g.line([(0, 56), (0, 92)], lw, v)
+    if not dash and wear != 'hoodie' and not liegt: g.line([(0, 56), (0, 92)], lw, v)
     if hair == 'bun': g.circ(6, -72, 26, 0, 11, v)
     g.circ(0, 0, 56, None if dash else 0, 12, v, dash=dash)
     if hair == 'kid':
