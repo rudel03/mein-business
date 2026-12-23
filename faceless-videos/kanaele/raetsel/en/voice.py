@@ -8,5 +8,5 @@ for i, (n, t, txt) in enumerate(s['lines']):
     cap = int(float(sys.argv[3] if len(sys.argv) > 3 else .3) * sr); q = np.abs(a) > .012 * np.abs(a).max() + .002; loud = np.where(q)[0]; cut = [(x + cap // 2, y - cap // 2) for x, y in zip(loud[:-1], loud[1:]) if y - x > cap]
     for x, y in reversed(cut): a = np.concatenate([a[:x], a[y:]])  # Pausen im Satz höchstens 0,3 s (nur Stille wird gekürzt)
     a = a.copy(); a[-1200:] *= np.linspace(1, 0, 1200); sf.write(f'{ep}/voice/{n}.wav', a, sr)
-    d = len(a) / sr; nxt = s['lines'][i + 1][1] if i + 1 < len(s['lines']) else 60
+    d = len(a) / sr; nxt = s['lines'][i + 1][1] if i + 1 < len(s['lines']) else s.get('end', 60)
     print(f"{n:7s} {t:5.2f}–{t + d:5.2f}  Pause {nxt - t - d:5.2f}{'  <<< ÜBERLAPPT' if nxt - t - d < 0.12 else ''}")

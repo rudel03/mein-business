@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 und 07 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 08 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -24,3 +24,11 @@ def find(fake):           # gezeigter Ablauf für jede mögliche Fälschung
     return g[0] if x < y else g[1] if y < x else g[2]
 assert all(find(f) == f for f in range(1, 9))
 print('06 Lügner:', sol, '| 07 erste Wägung:', first, '| Ablauf findet jede der 8 Fälschungen')
+# 08: wahr → Suppe, gelogen → Kuchen; der Riese bricht seine Regel nie. Welche Sätze lassen ihm keine erlaubte Tat?
+rule = lambda wahr: 'soup' if wahr else 'pie'
+def erlaubt(satz):        # satz(tat, schmeckt_scheusslich) → Wahrheitswert; Taten, die zur Regel passen, je Weltzustand
+    return [{tat for tat in ('soup', 'pie') if rule(satz(tat, aw)) == tat} for aw in (True, False)]
+saetze = {'A I taste awful': lambda tat, aw: aw, "B You'll make me soup": lambda tat, aw: tat == 'soup', "C You'll make me pie": lambda tat, aw: tat == 'pie'}
+frei = [k for k, f in saetze.items() if all(not e for e in erlaubt(f))]; gekocht = [k for k, f in saetze.items() if all(e for e in erlaubt(f))]
+assert frei == ["C You'll make me pie"] and len(gekocht) == 2, (frei, gekocht)
+print('08 rettet:', frei, '| dem Riesen bleibt immer eine erlaubte Tat bei:', gekocht)

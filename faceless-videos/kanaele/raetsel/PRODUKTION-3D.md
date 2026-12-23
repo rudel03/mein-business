@@ -20,8 +20,11 @@ Vom Inhaber am 22.12.2026 als dauerhafter Standard vorgegeben. Ersetzt Sticker-S
 - Kein Gag verrät die Lösung, deutet auf die richtige Antwort oder verändert die Fakten des Rätsels (Phil hinterlässt z. B. keine Fußspuren). Niemand wird verletzt, keine Witze über Gruppen.
 - Schluss: Phil hat nichts gelernt; der Loop führt zurück in seine Verzweiflung.
 
-## Länge: etwas unter einer Minute (etwa 58–59 s), eine Version pro Folge
-Inhaber 22.12.2026, nachmittags; ersetzt „exakt 60 s“ aus dem ersten Auftrag und aus `ENGLISH.md`. Gebaut wird auf einer 60-s-Zeitleiste, `fast` in `script.json` kürzt Stellen ohne Sprache auf doppeltes Tempo. Nie Denkzeit oder Hinweise kürzen.
+## Länge: höchstens 58 s, eine Version pro Folge
+Regel des Inhabers für alle Kanäle (22.12.2026, `../../PRODUKTIONSREGELN.md` + `../../CLAUDE.md`), gemessen an der fertigen Datei. Ab 08 direkt so bauen: `script.json` → `"end": 57.8` (Ende) und `"count": 28.5` (Start des Countdowns). `fast` (doppeltes Tempo ohne Sprache) nur noch als Reserve. Nie Denkzeit oder Hinweise kürzen.
+
+## Format-Satz und erste Sekunde (ab 08)
+**Format:** Phil steckt in einer absurden Notlage, und nur ein Rätsel holt ihn heraus. Gleiche Low-Poly-Welt, gleicher Phil, gleiche Stimme; neu ist nur die Idee. Bild 0 zeigt die Notlage schon in Bewegung und ohne Ton verständlich (08: Riese salzt Phil im Suppentopf). Vor dem Rendern Standbilder bei 0,0 und 0,5 s prüfen.
 
 ## Copywriting: erst Neugier, dann Regeln (Inhaber 22.12.2026, verbindlich)
 Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. Deshalb gilt:
@@ -33,7 +36,7 @@ Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. De
 6. **Schluss führt wörtlich in den Hook zurück** („Phil got the cup back. So…“ → „Watch this cup.“), davor eine konkrete Frage an den Zuschauer.
 7. Kurze gesprochene Sätze, höchstens etwa 12 Wörter, Gegenwart. Prüffrage pro Satz: Warum bleibt man für den nächsten?
 
-## Ablauf (60-s-Zeitleiste)
+## Ablauf (ab 08: Countdown 28,5–38,5, Ende 57,8; Zeiten unten = alte 60-s-Zeitleiste von 06/07)
 0–5 Lage + offene Frage · 5–14 Einsatz, Verdächtige, Versprechen · 14–27 Regeln/Hinweise mit Wendung · 27–32 Frage · **32–42 Countdown (10 s, Ticken)** · 42–55 Lösung Schritt für Schritt · 55–60 Pointe + konkrete Frage + Loop. Kein Füllmaterial.
 
 ## Ton
@@ -52,7 +55,7 @@ Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. De
 - Beim Abtauchen hinter einer Wand `Phil.legs` ausblenden und ihn ganz unten unsichtbar schalten, sonst schaut er unter der Hütte heraus. `fast` nach jeder neuen Vertonung auf Sprechpausen legen.
 
 ## Prüfung vor jeder Übergabe
-Länge knapp unter 60 s, Bild und Ton gleich lang · Kontaktbogen aus dem **fertigen** Video · Kamera ohne Sprünge und Durchdringungen · Texte korrekt und nicht abgeschnitten · Spracherkennung gegen das Skript · keine Musik · Lösung korrekt animiert. Danach Zeile in `HQ-UEBERGABE.md` und Abruf des Links testen. Posten nur nach Freigabe.
+Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **fertigen** Video · Kamera ohne Sprünge und Durchdringungen · Texte korrekt und nicht abgeschnitten · Spracherkennung gegen das Skript · keine Musik · Lösung korrekt animiert. Danach Zeile in `HQ-UEBERGABE.md` und Abruf des Links testen. Posten nur nach Freigabe.
 
 ## Folgen
 | Nr. | Titel | Welt | Kategorie | Lösung |
@@ -60,3 +63,4 @@ Länge knapp unter 60 s, Bild und Ton gleich lang · Kontaktbogen aus dem **fert
 | 01–05 | siehe `exports/` | Schule, Pirateninsel, Raumstation, Süßigkeitenladen, Tresor | – | – |
 | 06 | Watch This Cup – Frozen Lodge | verschneite Berghütte | Detektiv | Fuchs: Glas liegt draußen, keine Fußspuren |
 | 07 | The Way Out Is Inside a Frog – Frog Temple | Dschungeltempel | Waage/Logik | zuerst 3 gegen 3 |
+| 08 | Phil Is About to Be Soup – Giant's Kitchen | Küche eines Riesen | Logik/Paradox | „You'll make me pie“: jede Tat bräche die Regel des Riesen |
