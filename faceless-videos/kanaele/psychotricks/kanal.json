@@ -1,35 +1,38 @@
 {
  "id": "psychotricks",
  "name": "Cracked Open (Arbeitstitel, Vorschlag – Inhaber entscheidet)",
- "status": "Stil „Goldener Faden“ und Stimme Sterling vom Inhaber am 22.12.2026 gewählt. pe001 + pe002 neu gebaut, warten auf Freigabe.",
+ "status": "Dritte Fassung (23.12.2026): Knet-Look mit Professor, Sterling mit Gefühl. pe001 + pe002 fertig, warten auf Freigabe.",
  "nische": "Psychologische Tricks im Umgang mit Menschen: Crush, Kennenlernen, Respekt, Freunde, Gruppen, Gespräche",
  "zielgruppe": "16–30, USA/UK und englischsprachige Welt",
- "ton": "Englisch. Weiser Erzähler, wie ein alter Psychologe am Kamin: ruhig, warm, kurze Sätze, kleine Bilder, nie belehrend, keine Kraftausdrücke.",
+ "ton": "Englisch. Weiser Psychologe mit Begeisterung: jeder Satz hat ein Gefühl (neugierig, entsetzt, flüsternd, lachend). Alltagssprache, keine Sinnbilder, nie belehrend, keine Kraftausdrücke.",
  "aufbau": [
-  "Hook = Satz, den jeder kennt, und dass die meisten ihn ruinieren",
-  "Typischer Fehler",
-  "„Look inside“: der große Kopf, innen formt der Faden das Bild für den Mechanismus",
-  "Studie in einem Satz (ehrlich, mit Grenzen in der Beschreibung)",
-  "Überraschung oder Wendung",
-  "Konkreter Satz zum Nachmachen",
-  "Grenze oder Merksatz (ein Nein bleibt ein Nein)",
-  "Schluss führt zum Hook zurück + Kommentar-Frage"
+  "Bild 0 = das Verrückteste der Folge, ohne Ton verständlich",
+  "Bekannter Satz und der typische Fehler",
+  "Folge des Fehlers, wörtlich gespielt",
+  "Eine Studie in ein bis zwei Sätzen (Grenzen in der Beschreibung)",
+  "Konkreter Satz zum Nachmachen, vorgespielt",
+  "Merksatz oder Grenze",
+  "Kommentar-Frage, die man selbst ausprobieren kann"
  ],
- "laenge_s": [45, 57],
+ "laenge_s": [
+  35,
+  57
+ ],
  "look": {
-  "engine": "engine_faden/ (Python, Skia, 0 Credits)",
-  "name": "Goldener Faden",
-  "farben": "Nachtblau/Petrol, Gold = Verbindung, Rot = Fehler, Hellblau = Leere",
+  "engine": "engine/knete.mjs + engine/scenes/psych_knete.js (three.js, 0 Credits)",
+  "name": "Knete mit Professor",
+  "format": "Ein Knet-Professor platzt in eine Alltagsszene, die gerade schiefgeht, und zeigt den einen Satz, der sie dreht.",
   "etiketten": false,
-  "extra": "Ein einziger leuchtender Faden formt sich ohne harte Schnitte von Bild zu Bild um; dunkle Profil-Silhouetten",
-  "qa_stil": "Ruhiges Zeichentrick-Kurzvideo: dunkle Profil-Silhouetten, ein leuchtender goldener Faden verwandelt sich absichtlich fließend von Figur zu Figur (kein Fehler), Symbole erscheinen absichtlich im Kopf"
+  "extra": "Jeder Satz wird wörtlich gespielt. Feste Figuren: Professor, du, Crush. Fingerspuren in der Knete.",
+  "qa_stil": "Knet-Animation (Claymation-Look, 3D): runde Knetfiguren spielen jeden Satz wörtlich und übertrieben; Sprechblasen, Denkblasen, Herzen und Schilder sind absichtliche Comic-Mittel"
  },
  "stimme": {
   "engine": "elevenlabs über Higgsfield text2speech_v2",
   "name": "Sterling (elevenlabs-Preset)",
   "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
-  "tempo": 1.0,
-  "tight": false
+  "tempo": 0.95,
+  "tight": false,
+  "ausdruck": "ElevenLabs-Regie-Tags vor jedem Satz ([excited], [whispers], [curious], [sighs], [laughs] …), ganze Erzählung in einem Auftrag"
  },
  "quellen_pflicht": "Studie oder Fachbuch pro Effekt; Grenzen und Gegenbefunde in skript.md und Beschreibung. Keine Pseudo-Psychologie.",
  "recht": "Keine echten Händler/Marken nennen oder zeigen (UWG/Markenrecht)",
@@ -50,7 +53,7 @@
  ],
  "videos_pro_woche": 3,
  "ki_label": true,
- "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "untertitel": "unteres Drittel, 1 bis 3 Wörter, Farbe je Sprecher, Schlüsselwörter orange-gelb",
  "text_oben_unten": false,
  "akzent_check": true,
  "sprache": "en (video.json \"lang\": \"en\")",

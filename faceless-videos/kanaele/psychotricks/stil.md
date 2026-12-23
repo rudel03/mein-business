@@ -7,21 +7,36 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 |---|---|---|---|
 | 01 | `referenzen/01-spielautomat-knapp` | Du-Schmerzpunkt, Sidekick, Aufbrechen-Szene, sehr schnelle Schnitte | `referenzen/01-spielautomat-knapp/ZUSAMMENFASSUNG.md` |
 
-## Stil „Goldener Faden“ (vom Inhaber am 22.12.2026 aus drei Mustern gewählt)
-- **Erkennungszeichen:** ein einziger leuchtender Faden. Er kommt aus dem Mund einer Figur und wird zu allem, was erzählt wird: Berg, Herz, Tür, Waage, Krone. Er verwandelt sich, es gibt keine harten Schnitte.
-- **Figuren:** zwei dunkle Profil-Silhouetten mit Lichtkante, links kurze Haare, rechts Dutt. Kein Gesicht, keine Mimik. „Look inside“ = Fahrt auf den großen Kopf, das Bild entsteht im Kopf.
-- **Farben haben Bedeutung:** Gold = Verbindung, Rot = Fehler, Hellblau = Leere oder verlorenes Interesse. Hintergrund wechselt dazu passend zwischen Petrol, Nachtblau, Glut und Goldbraun.
-- **Stimme:** Sterling, tiefer warmer Erzähler. Kurze Sätze, Pausen bis 0,55 s, keine Kraftausdrücke, keine Regie-Tags.
-- **Länge / Tempo:** 50–57 s, 150 bis 165 Wörter, 28 bis 29 Bilder. Jedes Bild beginnt auf seinem Wort und ist nach höchstens 0,8 s fertig verwandelt.
-- **Untertitel:** ein Wort, kursive Serifenschrift, unteres Drittel, Schlüsselwörter gold. Kein Text ganz oben oder ganz unten, sonst Text im Bild nur, wenn der Satz selbst das Motiv ist.
-- **Ton:** leise eigene Geräusche (Glas, Saite, Herzschlag, tiefer Ton), keine Musik, etwa −14 LUFS.
-- **Schluss:** zurück zum Hook, dann eine Frage für die Kommentare.
+## Format in einem Satz
+Ein Knet-Professor platzt in eine Alltagsszene, die gerade schiefgeht, und zeigt den einen Satz, der sie dreht. (Vorschlag vom 23.12.2026, Freigabe des Inhabers steht aus.)
+
+## Stil „Knete mit Professor“ (23.12.2026)
+Auslöser, Inhaber wörtlich: „versuch die stimme bisschen enthusiastischer zu machen mit Gefühlen hinter den Sätzen. nicht einfach langweilig erzählen. und versuch auch alles mehr wortwörtlicher zu animieren damit man das auch alles noch besser versteht was er meint. nehm ein anderen Stil“
+- **Wörtlich spielen:** Was der Satz sagt, passiert im Bild. „You stole the story“ = jemand reißt das Buch „My Story“ an sich. „Stuck a sign on your own head“ = das Schild sitzt auf dem Kopf. „Cut everything before the but“ = Schere schneidet die Sprechblase durch. Keine Sinnbilder, die man erst deuten muss.
+- **Feste Figuren:** Professor (weiße Locken, runde Brille, Tweed) spricht den Erzähler mit Lippenbewegung. „Du“ (türkiser Pulli) macht den Fehler und lernt daraus. Crush (rote Haare, Stirnband, pinker Pulli). Dazu Gäste.
+- **Abgrenzung zu Business Bruder:** gleiche Technik, aber eigene Figuren, sichtbare Fingerspuren, warme Orte (Café, Party, Berg, Labor), keine Preisschilder, keine Kraftausdrücke, Englisch.
+- **Stimme:** Sterling mit einem Gefühl pro Satz über Regie-Tags. Tonhöhen-Spanne 13 Halbtöne statt 10 in der langweiligen Fassung.
+- **Ein roter Faden, eine Studie.** Zweite Studien fliegen raus, dort wären alle Testzuschauer abgesprungen.
+- **Kamera:** Figur ganz im Bild, `shot(d ≥ 7,2)`, Zweierszenen etwa 10. Schnitt alle 1 bis 3 Sekunden.
+- **Untertitel:** 1 bis 3 Wörter im unteren Drittel, Farbe je Sprecher, Schlüsselwörter orange-gelb. Kein Text ganz oben oder unten.
+- **Ton:** leise eigene Geräusche passend zur Handlung, keine Musik, −14 LUFS.
 
 ## Abgelehnt
-- „Cracked Open“ (22.12.2026): bunter 2D-Cartoon mit aufklappendem Kopf und Wächter, dazu Frauenstimme Quinn. Inhaber: „ganz anderer Stil“, „männliche weise Erzähler Psychologen stimme“. Der Code dazu liegt nur noch im Git-Verlauf (Commit 3a47eb3).
+- „Goldener Faden“ (23.12.2026): dunkle Silhouetten und ein leuchtender Faden als Sinnbild. Zu schwer zu verstehen, Stimme zu eintönig. Code nur noch im Git-Verlauf (Commit af1d0df).
+- „Cracked Open“ (22.12.2026): bunter 2D-Cartoon mit aufklappendem Kopf, dazu Frauenstimme Quinn (Commit 3a47eb3).
 - Nicht gewählt: Papiertheater, altes Notizbuch; Stimmen Alistair und Arthur.
 
-## Umsetzung
-`engine_faden/` (Python + Skia, 0 Credits, etwa eine Minute Rechenzeit pro Video): `faden.py` Figuren (`BERG`, `HERZ`, `tuer`, `waage` …), Silhouetten, Leuchten, Verwandlung · `szenen/pe….py` eine Funktion pro Bild, gibt den Zustand zurück (`du`, `sie`, `fig`, `bg`, `f` Farbe, `z` Kamera, `vor`/`hinten` Beiwerk) + `PLAN` + `TON` · `geraeusche.py` · `bauen.py plan | bogen | video`. Neue Folge: Skript, Stimme nach `audio/voice.mp3`, neue Szenen-Datei, Bogen ansehen, rendern, `qa_check.py`.
-- Fallstrick: Figuren, die mit `von(mund(…))` am Mund hängen, müssen links unten beginnen, sonst läuft der Faden quer durch die Figur.
-- Fallstrick: bewegtes Bildkorn macht die Datei dreimal so groß, deshalb steht es still.
+## Umsetzung (0 Credits außer der Stimme, etwa 5 Minuten Rechenzeit pro Video)
+`engine/scenes/psych_knete.js` = Baukasten (Figuren, Frisuren, Orte `cafe party labor berg strasse buehne`, Requisiten, Kamera) · `engine/scenes/pe…_knete.js` = eine Zeile pro Einstellung.
+```
+(cd engine && npm ci)
+python3 -I pipeline/knet_plan.py skripte/<nr>/video.json     # Wortzeiten
+node engine/knete.mjs skripte/<nr>/_tmp/plan.json /tmp/bild --stills alle --size 360   # Standbilder ansehen
+python3 pipeline/knet_ton.py skripte/<nr>/video.json         # Stimme + Geräusche
+pipeline/knet_render.sh skripte/<nr>                         # Video
+python3 -I pipeline/qa_check.py skripte/<nr>/video.json
+```
+- Zeilen mit `"weg": true` sind in der Aufnahme, werden aber herausgeschnitten. So lässt sich kürzen, ohne neu zu vertonen.
+- Fallstrick: Ein offener Mund wirkt immer fröhlich. Traurig oder entsetzt: `mouth: 0, smile: -1, angry: .9`.
+- Fallstrick: Die gestapelte Grundfrisur aus `knete.js` sieht unschön aus, deshalb eigene Frisuren (`frisur`).
+- Fallstrick: Ungültige Glanzpunkte ergaben einen weißen Fleck, `sauber` in `knete()` fängt das ab.

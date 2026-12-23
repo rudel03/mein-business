@@ -63,14 +63,10 @@ def format_regeln(beats, dauer, kanal=None):
 
 # ---------- 2. Rechtschreibung ----------
 def bild_texte(scene):
-    py = os.path.join(ROOT, "engine_faden", "szenen", scene + ".py")
-    if os.path.exists(py):  # Look „Goldener Faden“: Texte im Bild stehen als wort(c, x, y, 'Text', …)
-        import ast
-        return sorted({a.value for n in ast.walk(ast.parse(open(py, encoding="utf-8").read())) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "wort" for a in n.args if isinstance(a, ast.Constant) and isinstance(a.value, str)})
     src = open(os.path.join(ROOT, "engine", "scenes", scene + ".js"), encoding="utf-8").read()
     t = re.findall(r"tag\(ctx, scene, '[^']+', '([^']+)'", src)
     t += re.findall(r"W\.tag\(['`]([^'`]+)['`]", src)
-    t += re.findall(r"(?:signBoard|sign|label|paper)\(['`]([^'`]{3,})['`]", src)
+    t += re.findall(r"(?:signBoard|sign|schild|blase|label|paper)\(['`]([^'`]{3,})['`]", src)
     return sorted(set(t))
 
 
@@ -84,6 +80,8 @@ def post_text(cfg_path):
 
 def subs_text(tmp):
     p = os.path.join(tmp, "subs.ass")
+    if not os.path.exists(p):  # Knet-Look: Untertitel zeichnet knete.html direkt aus plan.json
+        return " ".join(w[0] for l in json.load(open(os.path.join(tmp, "plan.json"), encoding="utf-8"))["lines"] for w in l["words"])
     lines = [l for l in open(p, encoding="utf-8") if l.startswith("Dialogue:")]
     clean = lambda l: re.sub(r"\{[^}]*\}", "", l.split(",", 9)[-1]).replace("\\N", " ").strip()
     build = [clean(l) for l in lines if l.startswith("Dialogue: 5,") and ",Build," in l]
@@ -192,8 +190,8 @@ def main():
     cfg_path = os.path.abspath(sys.argv[1]); base = os.path.dirname(cfg_path); cfg = json.load(open(cfg_path)); os.environ["VIDEO_LANG"] = cfg.get("lang", "de")
     kj = os.path.join(ROOT, "kanaele", cfg.get("kanal") or "geschaeftsmodelle", "kanal.json"); kanal = json.load(open(kj, encoding="utf-8")) if os.path.exists(kj) else {}
     stil = kanal.get("look", {}).get("qa_stil", "3D-animiertes Kurzvideo (Low-Poly, Comedy)")
-    beats = cfg["beats"]; tmp = os.path.join(base, "_tmp"); video = os.path.normpath(os.path.join(base, cfg["out"]))
-    plan = json.load(open(os.path.join(tmp, "plan.json"))); mit_gemini = "--ohne-gemini" not in sys.argv
+    beats = cfg.get("beats") or [l for l in cfg["lines"] if not l.get("weg")]; tmp = os.path.join(base, "_tmp"); video = os.path.normpath(os.path.join(base, cfg["out"]))
+    plan = json.load(open(os.path.join(tmp, "plan.json"))); plan.setdefault("shots", [{"start": l["start"], "dur": l["dur"]} for l in plan.get("lines", [])]); mit_gemini = "--ohne-gemini" not in sys.argv
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video], capture_output=True, text=True).stdout)
     rep = [f"# Endkontrolle {os.path.basename(base)}", f"Video: `{os.path.relpath(video, ROOT)}`", ""]
     rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer, kanal)], ""]

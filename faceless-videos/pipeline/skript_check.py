@@ -15,7 +15,7 @@ WPM = 175  # Sprechtempo Orion bei tempo 1.15 (gemessen ~ 166–190)
 
 def lade(pfad):
     if pfad.endswith(".json"):
-        cfg = json.load(open(pfad)); return [b["text"] for b in cfg["beats"]]
+        cfg = json.load(open(pfad)); return [b["text"] for b in cfg.get("beats") or [l for l in cfg["lines"] if not l.get("weg")]]
     return [l.strip() for l in open(pfad) if l.strip()]
 
 

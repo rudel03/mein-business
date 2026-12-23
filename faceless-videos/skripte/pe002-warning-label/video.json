@@ -1,74 +1,330 @@
 {
  "kanal": "psychotricks",
  "lang": "en",
- "titel": "I don't want to sound arrogant, but",
- "scene": "pe002",
+ "titel": "The sentence that makes you sound arrogant",
+ "scene": "pe002_knete",
  "out": "../../ausgabe/pe002-warning-label.mp4",
- "highlight": [
-  "arrogant",
-  "but",
-  "judge",
-  "opinion",
-  "proof",
-  "warning",
-  "lazy",
-  "less",
-  "shield",
-  "arrow",
-  "you",
-  "respect",
-  "delete",
-  "marathon",
-  "cried",
-  "label",
-  "announce",
-  "notice",
-  "comments"
- ],
- "beats": [
-  {
-   "text": "There is one sentence that makes you sound more arrogant. \"I don't want to sound arrogant, but...\"",
-   "shot": "hook"
-  },
-  {
-   "text": "Look inside the listener. The mind is a quiet judge. It had no opinion of you. Until you handed it one.",
-   "shot": "inside"
-  },
-  {
-   "text": "Now it listens for proof. And whoever looks for proof, finds it.",
-   "shot": "proof"
-  },
-  {
-   "text": "Psychologists tested this. The same arrogant line, with the warning and without. With it, the speaker seemed even more arrogant.",
-   "shot": "lab"
-  },
-  {
-   "text": "A second team tried, \"I don't mean to sound lazy.\" It did not help. People simply liked the speaker less.",
-   "shot": "lazy"
-  },
-  {
-   "text": "You thought you were holding a shield. It was an arrow. And it points at you.",
-   "shot": "shield"
-  },
-  {
-   "text": "So if you want respect when you meet someone new, say less. Delete everything before the \"but.\"",
-   "shot": "fix"
-  },
-  {
-   "text": "\"I ran a marathon. I cried at mile twenty.\" No warning. No label. Then ask about them.",
-   "shot": "marathon"
-  },
-  {
-   "text": "Respect is not what you announce. It is what others notice.",
-   "shot": "wise"
-  },
-  {
-   "text": "Which warning do you always use? Tell me in the comments.",
-   "shot": "loop"
-  }
- ],
  "voice": "audio/voice.mp3",
  "max_pause": 0.55,
- "tempo": 1.0,
- "ende": 0.9
+ "tempo": 0.95,
+ "ende": 0.7,
+ "lines": [
+  {
+   "s": "E",
+   "text": "Stop!",
+   "weg": true
+  },
+  {
+   "s": "E",
+   "text": "Never start with this sentence."
+  },
+  {
+   "s": "D",
+   "text": "\"I don't want to sound arrogant, but...\""
+  },
+  {
+   "s": "E",
+   "text": "You just stuck a sign on your own head. ARROGANT!"
+  },
+  {
+   "s": "E",
+   "text": "Nobody was thinking it. Now everybody is looking for it."
+  },
+  {
+   "s": "E",
+   "text": "Psychologists tested this. The same bragging sentence, once with the warning, once without."
+  },
+  {
+   "s": "E",
+   "text": "With it, the speaker seemed even MORE arrogant!"
+  },
+  {
+   "s": "E",
+   "text": "Another team tried,",
+   "weg": true
+  },
+  {
+   "s": "K",
+   "text": "\"I don't mean to sound lazy, but...\"",
+   "weg": true
+  },
+  {
+   "s": "E",
+   "text": "Didn't help. People just liked the speaker less.",
+   "weg": true
+  },
+  {
+   "s": "E",
+   "text": "Want respect? Cut everything before the \"but\"!"
+  },
+  {
+   "s": "E",
+   "text": "Just say it."
+  },
+  {
+   "s": "D",
+   "text": "\"I got the job! My knees were shaking.\""
+  },
+  {
+   "s": "E",
+   "text": "And then ask,"
+  },
+  {
+   "s": "D",
+   "text": "\"How was your week?\""
+  },
+  {
+   "s": "E",
+   "text": "Respect is not what you announce. It is what others notice."
+  },
+  {
+   "s": "E",
+   "text": "So, which warning do you always use? Tell me in the comments!"
+  }
+ ],
+ "ton": [
+  [
+   "rums",
+   0,
+   "",
+   0.12,
+   0.24
+  ],
+  [
+   "jubel",
+   0,
+   "",
+   0.2,
+   0.02
+  ],
+  [
+   "wusch",
+   0,
+   "this",
+   -0.12,
+   0.12
+  ],
+  [
+   "wusch",
+   1,
+   "",
+   -0.12,
+   0.09
+  ],
+  [
+   "pfeif",
+   2,
+   "stuck",
+   0,
+   0.06
+  ],
+  [
+   "rums",
+   2,
+   "arrogant",
+   -0.03,
+   0.26
+  ],
+  [
+   "plopp",
+   3,
+   "",
+   0.05,
+   0.1
+  ],
+  [
+   "plopp",
+   3,
+   "",
+   0.2,
+   0.1
+  ],
+  [
+   "wusch",
+   3,
+   "now",
+   -0.1,
+   0.13
+  ],
+  [
+   "quietsch",
+   3,
+   "everybody",
+   0,
+   0.05
+  ],
+  [
+   "wusch",
+   4,
+   "",
+   -0.12,
+   0.09
+  ],
+  [
+   "wusch",
+   4,
+   "the",
+   -0.12,
+   0.08
+  ],
+  [
+   "rums",
+   4,
+   "with",
+   0.02,
+   0.18
+  ],
+  [
+   "ding",
+   4,
+   "without",
+   0,
+   0.04
+  ],
+  [
+   "quietsch",
+   5,
+   "more",
+   0,
+   0.07
+  ],
+  [
+   "ding",
+   5,
+   "arrogant",
+   0.1,
+   0.06
+  ],
+  [
+   "wusch",
+   6,
+   "",
+   -0.12,
+   0.09
+  ],
+  [
+   "schnipp",
+   6,
+   "cut",
+   0.05,
+   0.13
+  ],
+  [
+   "schnipp",
+   6,
+   "everything",
+   0.1,
+   0.13
+  ],
+  [
+   "schnipp",
+   6,
+   "but",
+   -0.15,
+   0.2
+  ],
+  [
+   "rums",
+   6,
+   "but",
+   0.35,
+   0.12
+  ],
+  [
+   "wusch",
+   7,
+   "",
+   -0.12,
+   0.08
+  ],
+  [
+   "jubel",
+   8,
+   "",
+   0,
+   0.05
+  ],
+  [
+   "klatsch",
+   8,
+   "job",
+   0,
+   0.05
+  ],
+  [
+   "zitter",
+   8,
+   "knees",
+   0,
+   0.05
+  ],
+  [
+   "plopp",
+   10,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "wusch",
+   11,
+   "",
+   -0.12,
+   0.09
+  ],
+  [
+   "wusch",
+   11,
+   "it",
+   -0.12,
+   0.09
+  ],
+  [
+   "klatsch",
+   11,
+   "others",
+   -0.1,
+   0.05
+  ],
+  [
+   "plopp",
+   12,
+   "",
+   0,
+   0.09
+  ],
+  [
+   "plopp",
+   12,
+   "tell",
+   -0.05,
+   0.1
+  ]
+ ],
+ "raum": [
+  [
+   "party",
+   0,
+   4,
+   0.014
+  ],
+  [
+   "party",
+   7,
+   11,
+   0.014
+  ],
+  [
+   "park",
+   11,
+   12,
+   0.012
+  ],
+  [
+   "party",
+   12,
+   13,
+   0.014
+  ]
+ ]
 }
