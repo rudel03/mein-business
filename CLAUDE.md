@@ -24,6 +24,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 - Antworten an den Inhaber auf Deutsch, Schritt für Schritt, ohne Kleinigkeiten zu vergessen.
 
 ## Regeln für alle Projekte
+- **🔴 Kurzvideos, alle Kanäle und alle Sitzungen (Inhaber, 22.12.2026), ab der nächsten Produktion:** (1) Das **verrückteste Bild kommt in die erste Sekunde** und ist ohne Ton verständlich, die Auflösung kommt später. (2) **Ein festes Format je Kanal**, gleicher Look und gleiche Figur bzw. Stimme, jedes Mal eine neue Idee. (3) **20 Folgen, dann urteilen**; Treffer = 3× Median des Kanals → die nächsten 5 nach gleichem Rezept. Dazu: alle Videos unter 1 Minute. Vor jeder Produktion lesen: `faceless-videos/PRODUKTIONSREGELN.md`.
 - Content (Bilder, Anzeigen, Mockups) **mit Higgsfield** erstellen und verschiedene Stile ausprobieren.
 - Shopify: **Live-Theme nie direkt ändern.** Immer duplizieren und im Entwurf arbeiten, der Inhaber veröffentlicht selbst.
 - E-Books in DE: **Buchpreisbindung**, also Festpreise und keine Rabattcodes. Pakete als eigene Festpreis-Produkte.

@@ -15,10 +15,7 @@
   "Grenze oder Merksatz (ein Nein bleibt ein Nein)",
   "Schluss führt zum Hook zurück + Kommentar-Frage"
  ],
- "laenge_s": [
-  50,
-  57
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "engine_faden/ (Python, Skia, 0 Credits)",
   "name": "Goldener Faden",
