@@ -1,0 +1,300 @@
+{
+ "kanal": "warum-ist-das-so",
+ "lang": "en",
+ "engine": "2d",
+ "scene": "hypnic",
+ "status": "Probevideo, wartet auf Freigabe",
+ "audio_full": "audio/full_alden_v2.mp3",
+ "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a), ein Auftrag mit Regie-Tags",
+ "voice": {
+  "tempo": 1.12,
+  "pause": 0.22
+ },
+ "beats": [
+  {
+   "shot": "fall",
+   "text": "Why do you jerk awake right before falling asleep?"
+  },
+  {
+   "shot": "drift",
+   "text": "You know the one. You're drifting off, and suddenly, you're falling off a cliff."
+  },
+  {
+   "shot": "bed",
+   "text": "In your own bed."
+  },
+  {
+   "shot": "house",
+   "text": "Up to seven in ten people get this."
+  },
+  {
+   "shot": "science",
+   "text": "And science still isn't completely sure why. But here's the best answer we have."
+  },
+  {
+   "shot": "offswitch",
+   "text": "Your brain doesn't have an off switch."
+  },
+  {
+   "shot": "shift",
+   "text": "Falling asleep is more like a shift change. The day shift packs up. The night shift takes over."
+  },
+  {
+   "shot": "limp",
+   "text": "And one by one, your muscles go limp."
+  },
+  {
+   "shot": "misfire",
+   "text": "But sometimes, in the middle of that handover, one signal misfires."
+  },
+  {
+   "shot": "stem",
+   "text": "It starts deep in your brain stem, in the same part that makes you jump when something scares you."
+  },
+  {
+   "shot": "tunnel",
+   "text": "It shoots down to your muscles."
+  },
+  {
+   "shot": "kick",
+   "text": "And, bam! Your leg kicks."
+  },
+  {
+   "shot": "why",
+   "text": "So why does it feel like falling? One idea: your brain feels everything going limp, thinks you're actually dropping, and tries to catch you."
+  },
+  {
+   "shot": "trio",
+   "text": "Coffee, stress, and too little sleep can make it worse."
+  },
+  {
+   "shot": "calm",
+   "text": "But for most people, it's harmless. It's just your brain, saving you from a cliff that isn't there."
+  },
+  {
+   "shot": "outro",
+   "text": "So follow, and tell me: what should I answer next?"
+  }
+ ],
+ "sfx": [
+  [
+   "wind",
+   "Why do",
+   0,
+   -15
+  ],
+  [
+   "whoosh",
+   "suddenly",
+   0,
+   -9
+  ],
+  [
+   "wind",
+   "you're falling",
+   0,
+   -15
+  ],
+  [
+   "thud",
+   "In your own",
+   -0.1,
+   -8
+  ],
+  [
+   "whoosh",
+   "Up to",
+   -0.25,
+   -14
+  ],
+  [
+   "pops",
+   "Up to",
+   0.3,
+   -14
+  ],
+  [
+   "whoosh",
+   "And science",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "And science",
+   0,
+   -12
+  ],
+  [
+   "whoosh",
+   "Your brain doesn't",
+   -0.4,
+   -15
+  ],
+  [
+   "snap",
+   "off switch",
+   0.05,
+   -7
+  ],
+  [
+   "whoosh",
+   "Falling asleep is",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "shift change",
+   0,
+   -12
+  ],
+  [
+   "pop",
+   "the night shift",
+   0.25,
+   -12
+  ],
+  [
+   "down",
+   "one by",
+   0,
+   -15
+  ],
+  [
+   "whoosh",
+   "But sometimes",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "one signal",
+   0,
+   -10
+  ],
+  [
+   "zap",
+   "misfires",
+   0.5,
+   -15
+  ],
+  [
+   "whoosh",
+   "It starts",
+   -0.25,
+   -15
+  ],
+  [
+   "boing",
+   "jump when",
+   0,
+   -10
+  ],
+  [
+   "zap",
+   "It shoots",
+   0,
+   -13
+  ],
+  [
+   "whoosh",
+   "It shoots",
+   0.6,
+   -9
+  ],
+  [
+   "boom",
+   "bam",
+   -0.04,
+   -3
+  ],
+  [
+   "whoosh",
+   "So why",
+   -0.2,
+   -14
+  ],
+  [
+   "wind",
+   "So why",
+   0,
+   -19
+  ],
+  [
+   "pop",
+   "thinks you're",
+   0,
+   -12
+  ],
+  [
+   "whoosh",
+   "tries to",
+   -0.1,
+   -12
+  ],
+  [
+   "thud",
+   "catch you",
+   0.1,
+   -12
+  ],
+  [
+   "whoosh",
+   "Coffee",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "Coffee",
+   0,
+   -11
+  ],
+  [
+   "pop",
+   "stress",
+   0,
+   -11
+  ],
+  [
+   "pop",
+   "too little",
+   0,
+   -11
+  ],
+  [
+   "whoosh",
+   "But for",
+   -0.25,
+   -14
+  ],
+  [
+   "whoosh",
+   "saving you",
+   0,
+   -15
+  ],
+  [
+   "shine",
+   "isn't there",
+   -0.1,
+   -17
+  ],
+  [
+   "whoosh",
+   "So follow",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "So follow",
+   0,
+   -11
+  ]
+ ],
+ "musik": "keine – sucht der Inhaber aus",
+ "out": "../../ausgabe/e002-hypnic-jerk.mp4",
+ "hinweis_audio": "full_alden_v2 = full_alden bis „make it worse“ + neu gesprochener Schluss ab „But for most people“ (Schnitt in der Sprechpause)"
+}

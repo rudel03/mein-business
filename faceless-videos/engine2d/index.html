@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mont;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Mont;font-weight:900;src:url(fonts/montserrat-latin-900-normal.woff2)}
+body{margin:0;background:#000}</style></head><body><canvas id="c"></canvas><script type="module">
+import {setup,post} from './lib.js';
+window.init=async p=>{const c=document.getElementById('c');c.width=1080;c.height=1920;const g=c.getContext('2d',{alpha:false});
+ await document.fonts.load('900 40px Mont');await document.fonts.load('800 40px Mont');
+ const m=await import(`./scenes/${p.scene}.js`);setup(g,p);m.init?.(p);
+ window.frame=(t)=>{g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';m.draw(g,t);post(g,t);return c.toDataURL('image/jpeg',0.93)};window.ready=1}
+</script></body></html>

@@ -4,8 +4,20 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig (mit Nr.). Außer ▶ ist alles
 
 **Kanal ist Englisch:** Bei Straßen-, Strom- und Regelthemen immer prüfen, ob es in den USA/UK auch so ist (Stecker, Ampeln, Kreisverkehr).
 
-## Zuerst
-- ▶ **Zapfpistole:** Woher weiß sie, dass dein Tank voll ist? (e001, Skript fertig, Fakten geprüft)
+## Neue Hook-Regel (23.12.): Frage, die sich jeder stellt und auf die keiner eine Antwort hat
+Note der Testrunde (kleines Gemini-Modell, 2 Läufe), alles außer e002 noch ohne Quellenprüfung:
+- ▶ **Why do you jerk awake right before falling asleep?** 9,7 (e002, Probevideo fertig)
+- ☐ Why do you walk into a room and forget why? 8,8
+- ☐ Why can't you tickle yourself? 8,7
+- ☐ Why does a song get stuck in your head? 7,7
+- ☐ Why does your voice sound weird on recordings? 7,2
+- ☐ Why do your fingers get wrinkly in water? 6,5
+- ☐ Why is there a tiny hole in airplane windows? 6,2
+- ☐ Why is yawning contagious? 5,8
+- ☐ How does a gas pump know your tank is full? 5,8 (e001, altes Skript, nicht im neuen Stil)
+- ☐ Why does your stomach growl? 4,5
+
+## Ältere Ideen
 - ☐ **Rolltreppe:** Wofür sind die Bürsten an der Seite?
 - ☐ **Streichholz:** Warum brennt es an der Schachtel, aber nicht am Tisch?
 - ☐ **Thermoskanne:** Woher weiß sie, ob sie warm oder kalt halten soll?

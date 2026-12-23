@@ -1,36 +1,47 @@
 {
  "id": "warum-ist-das-so",
  "name": "Why It Clicks (Vorschlag, Inhaber entscheidet; intern: Warum ist das so?)",
- "status": "Profil angelegt (22.12.2026) – Kanal auf ENGLISCH (Inhaber 22.12.2026); Skript e001 englisch wartet auf Freigabe, Probevideo offen",
- "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist, wie es ist. Dinge, die jeder täglich sieht und nie hinterfragt, werden aufgeschnitten und von innen gezeigt",
- "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Körper/Gehirn; tier-fakten = Tiere. Hier: Alltag, Technik, Straße, Haus, Natur, Regeln",
+ "status": "Neuer Stil nach Referenz 01 (Inhaber 23.12.2026). Probevideo e002 „Why do you jerk awake“ fertig, wartet auf Freigabe (Stil, Stimme, Format-Satz)",
+ "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist. Fragen, die sich alle stellen, auf die aber kaum jemand die Antwort kennt; das Unsichtbare wird zur Zeichentrick-Figur",
+ "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Symptome/Medizin auf Deutsch; tier-fakten = Tiere. Hier: jede Alltagsfrage inkl. Körper, auf Englisch, als 2D-Trickfilm",
  "zielgruppe": "breit 12–50, englischsprachig (US/UK); familienfreundlich; US-Englisch (gas, nicht petrol)",
  "sprache": "en (Inhaber 22.12.2026: „Kanal auf Englisch“)",
- "ton": "neugierig, klar, trocken-witzig, wie ein Kumpel, der dir kurz was zeigt; für Leute ohne Vorwissen; KEINE Kraftausdrücke, keine Belehrung, Fachbegriff nur als Belohnung nach dem Aha",
+ "ton": "ruhiger, warmer Erzähler, neugierig, trocken-witzig; einfache Wörter; KEINE Kraftausdrücke, keine Belehrung, Fachwort nur wenn nötig",
  "aufbau": [
-  "Hook (≤ 12 Wörter): Alltagsding + echte Frage oder Widerspruch, Bild in Bewegung",
-  "Naheliegende Erklärung wegräumen (kein Sensor, keine Elektronik …)",
-  "Spur: ein Detail, das der Zuschauer selbst nachsehen kann",
-  "Aufschneiden: Querschnitt zeigt den Mechanismus, ein Schritt pro Satz, mit aber/deshalb verkettet",
-  "Alltagsvergleich (Strohhalm, La-Ola-Welle …)",
-  "Aha-Moment = Auflösung der Hook-Frage, frühestens nach der Hälfte",
-  "Nutzen: deshalb passiert dir X / das solltest du deshalb (nicht) tun",
-  "Bonus-Fakt als Pointe, stärker als die Mitte",
-  "Kurzer Aufruf: What should I cut open next?"
+  "Hook = die Frage selbst (≤ 12 Wörter): stellt sich jeder, kaum jemand kennt die Antwort (Inhaber 23.12.)",
+  "Wiedererkennen: die Situation in 1–2 Sätzen, verrücktestes Bild ab Bild 1",
+  "Eine große Zahl als Beleg, dass es allen so geht",
+  "Ehrlich sagen, wie sicher die Antwort ist",
+  "Antwort in 4–6 Schritten, jeder Schritt = eine Figur, die handelt",
+  "Zweite Frage aus der Antwort (Re-Hook)",
+  "Kurzer Nutzen",
+  "Trockene Pointe, die zum Anfangsbild zurückführt",
+  "Frage an die Zuschauer: What should I answer next?"
  ],
- "laenge_s": [60, 72],
+ "laenge_s": [
+  45,
+  59
+ ],
  "look": {
-  "engine": "3D-Low-Poly (eigene Three.js-Engine)",
-  "farben": "heller, aufgeräumter Hintergrund; Objekt groß; genau 1 Signalfarbe für das, was sich bewegt (Sprit, Luft, Strom, Kraft)",
-  "markenzeichen": "In jedem Video wird das Ding sichtbar aufgeschnitten (Querschnitt), danach läuft der Mechanismus in Zeitlupe",
-  "kamera": "ruhige Fahrten nach vorn, Bewegung passiert im Bild; Außenansicht → Schnitt → Nahaufnahme → wieder außen",
-  "etiketten": true
+  "engine": "2D-Trickfilm (engine2d/, pipeline/make_2d.py)",
+  "format": "1080×1920 hochkant (Inhaber 23.12.: „natürlich im hochformat“)",
+  "farben": "satte Verläufe Indigo/Magenta/Orange/Türkis, starkes Leuchten",
+  "markenzeichen": "Unsichtbares wird zur Figur mit großen Augen (Gehirn, Tagschicht, Nachtschicht, Funke)",
+  "etiketten": "kleine bunte Kästen mit 1–3 Wörtern bzw. großer Zahl, neben der Figur",
+  "uebergaenge": "Kreisblende, bunter Farbwisch, harter Schnitt auf Knall"
  },
  "stimme": {
-  "engine": "elevenlabs",
-  "name": "(offen: Max, Julian, Mark oder Brooks; englische Proben kanaele/_stimmtests/why_*.mp3; Inhaber wählt)",
-  "voice_id": null,
+  "engine": "elevenlabs (Higgsfield text2speech_v2)",
+  "name": "Alden (Vorschlag, wartet auf Freigabe); Ersatz: Alistair d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+  "voice_id": "fec5acae-d801-5761-8d2c-4c2c75db3e2a",
+  "abgelehnt": [
+   "Max",
+   "Julian",
+   "Mark",
+   "Brooks"
+  ],
   "tempo": 1.12,
+  "pause": 0.22,
   "tight": true
  },
  "quellen_pflicht": "Jede Aussage mit Quelle in skript.md, mindestens 2 unabhängige Quellen oder 1 Primärquelle (Norm, Behörde, Hersteller, Studie, Patent). Beliebte Internet-Erklärungen sind oft falsch: Mythos aktiv prüfen. Unsicheres mit 'soll' sprechen oder weglassen",
@@ -40,14 +51,25 @@
   "Keine Heilversprechen, keine Rechtsberatung",
   "Themenideen anderer Kanäle nur als Nachfrage-Signal; Skript, Bild und Recherche immer eigen"
  ],
- "plattformen": ["youtube_shorts", "instagram_reels", "tiktok"],
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
  "posten_ueber": "postiz",
  "freigabe": true,
- "accounts": {"youtube": null, "instagram": null, "tiktok": null},
- "posting_slots": ["18:00"],
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:00"
+ ],
  "videos_pro_woche": 4,
  "ki_label": true,
- "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "untertitel": "unteres Drittel, 2–3 Wörter, aktuelles Wort gelb",
  "text_oben_unten": false,
- "akzent_check": true
+ "akzent_check": true,
+ "format_satz": "Vorschlag: Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen."
 }

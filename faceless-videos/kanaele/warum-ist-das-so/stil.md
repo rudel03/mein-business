@@ -1,28 +1,27 @@
 # Stil – warum-ist-das-so
 
-Noch kein Referenzvideo vom Inhaber für diesen Kanal. Regel: Stil übernehmen, **nie** Inhalt, Texte, Figuren, Musik oder Stimme einer Vorlage.
+**Format-Satz (Vorschlag, Inhaber bestätigt):** Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen.
+
+Der frühere Startstil (3D-Low-Poly, Dinge aufschneiden) ist seit 23.12.2026 ersetzt.
 
 ## Referenzen
 | Nr | Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
-| – | (offen) | | |
+| 01 | drei 2D-Trickfilm-Erklärer | „stil der übernommen werden muss“ | `referenzen/01/ZUSAMMENFASSUNG.md` |
 
-Passende vorhandene Analysen aus anderen Kanälen:
-- `../geschaeftsmodelle/referenzen/01-stau-theoriefuchs/` – Erklärvideo: Frage-Hook → Mechanismus → Alltagsvergleich → Beweis → Lösung
-- `../wie-gemacht/referenzen/01-bunker-bauen/` – Querschnitt, Aber/deshalb-Kette, ein Bauteil pro Halbsatz
+## Regeln
+- **Hook = die Frage selbst**, höchstens 12 Wörter: stellt sich jeder, kaum jemand kennt die Antwort. Danach wird sie wirklich beantwortet.
+- **Bild 1 = verrücktestes Bild**, ohne Ton verständlich (Standbilder bei 0,0 s und 0,5 s ansehen).
+- **Hochformat 1080×1920**, unter 60 Sekunden.
+- **Feste Figuren:** Gehirn, Tagschicht (orange, Mütze, Koffer), Nachtschicht (blau, Schlafmütze, Laterne), der Schläfer mit grünen Haaren. Neue Themen bekommen neue Figuren im selben Look.
+- **Ein Satz = ein sichtbarer Schritt.** Spätestens alle 4 s neues Bild oder neuer Ausschnitt.
+- **Kästen** neben die Figur, nie über den Untertitel. Untertitel 2–3 Wörter im unteren Drittel, aktuelles Wort gelb.
+- **Soundeffekte** nie auf ein Schlüsselwort legen (e002: „misfires“ wurde vom Blitz verdeckt). Nach dem Mischen das fertige Video noch einmal abschreiben lassen und mit dem Skript vergleichen.
+- **Ehrlich bleiben:** Ist die Antwort nicht gesichert, sagt das Video das.
+- **Ende:** trockene Pointe, dann Folgen + Frage an die Zuschauer.
 
-## Startstil (Annahme bis zur ersten Freigabe)
-- **Hook:** Alltagsding in Bewegung + Frage. Kein „Hast du dich schon mal gefragt“.
-- **Markenzeichen Schnitt:** Das Objekt wird vor den Augen des Zuschauers aufgeschnitten (spätestens Sekunde 15).
-- **Eine Signalfarbe** für das, was fließt oder drückt. Alles andere bleibt ruhig.
-- **Ein Satz = ein sichtbarer Schritt.** Was man nicht zeigen kann, wird umformuliert.
-- **Einstellungen 3–5 s**, harte Schnitte, ruhige Fahrten nach vorn (gemessen an der Stau-Referenz, Ø 3,5 s).
-- **Ton:** Pop/Klick auf jeder mechanischen Bewegung, leise Musik (Inhaber sucht aus).
-- **Ende:** Bonus-Fakt als Pointe, dann kurzer Aufruf.
-
-## Themen-Test (alle 5 müssen ja sein)
-1. Hat es fast jeder schon gesehen oder benutzt?
-2. Glaubt man, die Antwort zu kennen – und liegt daneben?
-3. Kann man es aufschneiden oder sichtbar machen?
-4. Passt die Erklärung in 5 Schritte?
-5. Ist sie mit guter Quelle belegt?
+## Themen-Test (alle 4 müssen ja sein)
+1. Hat sich das fast jeder schon gefragt?
+2. Weiß es kaum jemand?
+3. Gibt es darin etwas Unsichtbares, das eine Figur spielen kann?
+4. Gibt es eine gute Quelle?
