@@ -15,14 +15,16 @@ def zahlwort(n):
     if n < 11: return [ZAHL[n]]
     if n < 20: return [T2[n - 11]]
     if n < 100: return [T[n // 10] + (ZAHL[n % 10] if n % 10 else "")]
+    if n >= 1000: return [ZAHL[n // 1000], "thousand"] + (zahlwort(n % 1000) if n % 1000 else [])
     return ([ZAHL[n // 100]] if n >= 200 else []) + ["hundred"] + (["and"] + zahlwort(n % 100) if n % 100 else [])
 def zahlen(ws):
     """'4%' -> four percent, '2' -> two, '730' -> seven hundred and thirty (Dauer nach Buchstaben verteilt)"""
     r = []
     for w, a, b in ws:
         if w.strip().strip('.,?!') == '%': r.append(('percent', a, b)); continue
+        if w.strip().strip('.?!') == ',000': r.append(('thousand', a, b)); continue
         z = re.sub(r"[^0-9%]", "", w)
-        if z.rstrip('%').isdigit() and int(z.rstrip('%')) < 1000:
+        if z.rstrip('%').isdigit() and int(z.rstrip('%')) < 10000:
             n = zahlwort(int(z.rstrip('%'))) + (['percent'] if '%' in z else []); g = sum(map(len, n)); t = a
             for q in n: e = t + (b - a) * len(q) / g; r.append((q, t, e)); t = e
         else: r.append((PL.rein(w), a, b))
