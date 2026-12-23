@@ -49,17 +49,21 @@ const walk = (ph, amp = 1, arms = 1) => { const s = Math.sin(ph), q = Math.cos(p
 // Gehen von vorn: nichts kreuzt vor dem Körper
 const front = ph => { const s = Math.sin(ph), l = cl(s), r = cl(-s); return { lean: s * 3, head: -s * 3, ll: [-9 - 20 * l, -5 + 26 * l], rl: [9 + 20 * r, 5 - 26 * r], la: [-20 - 12 * r, -8 + 16 * r], ra: [20 + 12 * l, 8 - 16 * l] }; };
 const D = Math.PI / 180, pt = (p, a, l) => [p[0] + Math.sin(a * D) * l, p[1] + Math.cos(a * D) * l];
-const FIT = { std: { top: '#fff3df', topD: '#d9c4a8', hose: '#2b1a47', hoseD: '#5a3d85' }, lila: { top: '#7d4bb5', topD: '#a97bdb', hose: '#fff3df', hoseD: '#d9c4a8', lang: 1, glanz: 1 }, gold: { top: '#ffc94d', topD: '#c98a1c', hose: '#2b1a47', hoseD: '#5a3d85', lang: 1, glanz: 1 }, tux: { top: '#17101f', topD: '#4b3d60', hose: '#17101f', hoseD: '#4b3d60', lang: 1, glanz: 1, stacheln: 1 } };
+const FIT = { std: { top: '#fff3df', topD: '#d9c4a8', hose: '#2b1a47', hoseD: '#5a3d85' }, lila: { top: '#7d4bb5', topD: '#a97bdb', hose: '#fff3df', hoseD: '#d9c4a8', lang: 1, glanz: 1 }, gold: { top: '#ffc94d', topD: '#c98a1c', hose: '#2b1a47', hoseD: '#5a3d85', lang: 1, glanz: 1 }, tux: { top: '#17101f', topD: '#4b3d60', hose: '#17101f', hoseD: '#4b3d60', lang: 1, glanz: 1, stacheln: 1 }, anzug: { top: '#38235e', topD: '#6a4a9c', hose: '#38235e', hoseD: '#6a4a9c', lang: 1, rolli: '#ff4f38', cape: '#ff4f38' } };
 const RO = 7.5;                                                     // Konturstärke
-function person(o) {
-  const { x, floor = 0, s = 1, look = 'plain', t = 0, turn = 0, talk = 0, sway = 0, lift = 0, ice = 0, flip = 1, rim = P.ink } = o, p = { ...STAND, ...o.pose }, G = look === 'gunna', F = FIT[o.fit || 'std'];
-  const hipL = [-17, 0], hipR = [17, 0], kL = pt(hipL, p.ll[0], 98), fL = pt(kL, p.ll[1], 98), kR = pt(hipR, p.rl[0], 98), fR = pt(kR, p.rl[1], 98);
+// Rapper: Hautton, Beinlänge, Standard-Outfit. Kopf = eigene Funktion (gunnaHead, thugHead)
+const STARS = { gunna: { skin: ['#6b3f28', '#4a2819', '#8a5638'], bein: 98, fit: 'std' }, thug: { skin: ['#4d2c1e', '#331a10', '#6f4430'], bein: 110, fit: 'anzug' } };
+function person(o) { const L = STARS[o.look]; if (!L) return figur(o); const alt = [P.skin, P.skinD, P.skinL]; [P.skin, P.skinD, P.skinL] = L.skin; const r = figur({ ...o, fit: o.fit || L.fit }); [P.skin, P.skinD, P.skinL] = alt; return r; }
+function figur(o) {
+  const { x, floor = 0, s = 1, look = 'plain', t = 0, turn = 0, talk = 0, sway = 0, lift = 0, ice = 0, flip = 1, rim = P.ink } = o, p = { ...STAND, ...o.pose }, G = !!STARS[look], F = FIT[o.fit || 'std'], BL = G ? STARS[look].bein : 98;
+  const hipL = [-17, 0], hipR = [17, 0], kL = pt(hipL, p.ll[0], BL), fL = pt(kL, p.ll[1], BL), kR = pt(hipR, p.rl[0], BL), fR = pt(kR, p.rl[1], BL);
   const neck = pt([0, 0], 180 - p.lean, 158), sd = Math.cos(p.lean * D), sn = Math.sin(p.lean * D), sw = G ? 42 : 30;
   const sL = [neck[0] - sw * sd, neck[1] + 20 - sw * sn], sR = [neck[0] + sw * sd, neck[1] + 20 + sw * sn], eL = pt(sL, p.la[0], 84), hL = pt(eL, p.la[1], 78), eR = pt(sR, p.ra[0], 84), hR = pt(eR, p.ra[1], 78);
   const Y = o.hipY ?? floor - (Math.max(fL[1], fR[1]) + 20) * s - lift, J = {}, W1 = '#fff3df';
   if (o.hipY == null && !o.rot && o.schatten !== 0) { c.save(); c.filter = 'blur(7px)'; c.beginPath(); c.ellipse(x, floor + 4 * s, 88 * s, 15 * s, 0, 0, 7); c.fillStyle = 'rgba(12,4,30,.5)'; c.fill(); c.restore(); }
   at(x, Y, [s * flip, s], (o.rot || 0) * D, () => {
     const duo = (pts, col, w) => { line(pts, rim, w + RO * 1.7); line(pts, col, w); };
+    if (F.cape) { const w = i => Math.sin(t * 4 + i) * 9 + sway; c.beginPath(); c.moveTo(neck[0] + 6, neck[1] + 4); c.lineTo(sR[0] + 16, sR[1] - 6); c.bezierCurveTo(sR[0] + 62, 0, 96 + w(0), 60, 92 + w(1), 140); c.quadraticCurveTo(62 + w(2), 124, 40 + w(3), 146); c.quadraticCurveTo(20, 60, 0, 0); c.closePath(); c.fillStyle = F.cape; c.fill(); c.strokeStyle = rim; c.lineWidth = RO; c.stroke(); line([[sR[0] + 26, sR[1] + 40], [70 + w(1), 118]], '#c4301f', 6); }
     // Beine + Schuhe
     if (!o.sitzt) for (const [h, k, f, a] of [[hipL, kL, fL, p.ll[1]], [hipR, kR, fR, p.rl[1]]]) {
       duo([h, k, f], G ? F.hose : W1, G ? 32 : 19); if (G) line([[h[0] - 8, h[1] + 24], [k[0] - 8, k[1]], [f[0] - 7, f[1] - 24]], F.hoseD, 5);
@@ -72,6 +76,9 @@ function person(o) {
       poly(T, rim, rim, 20 + RO); poly(T, F.top, F.top, 16); line([[36, 16], [sR[0] - 4, sR[1] + 26]], F.topD, 9); line([[-20, 14], [-24, -26]], F.topD, 5); line([[8, 16], [12, -14]], F.topD, 5);
       if (F.glanz) line([[sL[0] + 6, sL[1] + 14], [-28, -20]], 'rgba(255,255,255,.65)', 7);
       c.beginPath(); c.ellipse(neck[0], neck[1] - 2, 24, 14, 0, 0, Math.PI); c.fillStyle = P.skinD; c.fill(); c.strokeStyle = F.topD; c.lineWidth = 5; c.stroke();
+      if (F.rolli) { const u = neck[0], v = neck[1]; poly([[u - 20, v - 4], [u + 20, v - 4], [6, 20], [-6, 20]], F.rolli, P.ink, 5);
+        for (const q of [-1, 1]) poly([[u + q * 22, v - 8], [u + q * 40, v + 46], [q * 24, -58], [q * 6, 14]], F.top, F.topD, 4);
+        rr(u - 20, v - 34, 40, 34, 9); c.fillStyle = F.rolli; c.fill(); c.strokeStyle = P.ink; c.lineWidth = 5; c.stroke(); line([[u - 14, v - 18], [u + 14, v - 18]], '#c4301f', 4); }
       if (F.stacheln) for (let i = 0; i < 13; i++) { const a = Math.PI * (i / 12), q = [neck[0] + Math.cos(a) * 30, neck[1] - 6 + Math.sin(a) * 14]; poly([[q[0] - 4, q[1]], [q[0] + 4, q[1]], [neck[0] + Math.cos(a) * 62, neck[1] - 8 + Math.sin(a) * 40]], '#cfd6e4', P.ink, 2.5); }
     } else duo([[0, 0], neck, [neck[0] + sn * 24, neck[1] - 30]], W1, 21);
     const arm = (A, E, Hn, a, side) => {
@@ -87,8 +94,8 @@ function person(o) {
       if (F.stacheln) for (const r of [-1, 1]) for (const q of [46, 54]) poly([O(q - 4, r * 14), O(q + 4, r * 14), O(q, r * 32)], '#cfd6e4', P.ink, 2.5);
       const m = L(60); spark(m[0], m[1], 26, cl(Math.sin(t * 5 + side * 2)) * .9);
     };
-    const head = () => at(neck[0] + sn * 92, neck[1] - (G ? 92 : 72), G ? 1.42 : 1, (p.lean * .5 + p.head) * D, () => G ? gunnaHead(t, turn, talk, sway, o.mimik || 0) : plainHead(look, rim, o));
-    if (G) chains(neck, t, ice);
+    const head = () => at(neck[0] + sn * 92, neck[1] - (G ? 92 : 72), G ? 1.42 : 1, (p.lean * .5 + p.head) * D, () => look === 'gunna' ? gunnaHead(t, turn, talk, sway, o.mimik || 0) : look === 'thug' ? thugHead(t, turn, talk, sway, o.mimik || 0) : plainHead(look, rim, o));
+    if (G) chains(neck, t, ice, look);
     if (o.armsBack) { arm(sL, eL, hL, p.la[1], -1); arm(sR, eR, hR, p.ra[1], 1); }
     head(); if (!o.armsBack) { arm(sL, eL, hL, p.la[1], -1); arm(sR, eR, hR, p.ra[1], 1); }
     Object.assign(J, { hL, hR, neck });
@@ -102,17 +109,17 @@ function plainHead(look, rim, o = {}) {
   const m = o.mund ?? .2, bl = o.brille; if (bl) { rr(-34, -14, 30, 18, 5); c.fillStyle = P.ink; c.fill(); rr(4, -14, 30, 18, 5); c.fill(); line([[-34, -10], [34, -10]], P.ink, 5); } else { circ(-14, -6, 6, rim); circ(18, -6, 6, rim); }
   if (look === 'clown') circ(2, 8, 11, P.red); c.beginPath(); c.ellipse(2, 24, 13, 2 + m * 13, 0, 0, 7); c.fillStyle = look === 'clown' ? P.red : rim; c.fill();
 }
-function chains(n, t, ice) {
+function chains(n, t, ice, look) {
   const curve = (w, d, r, cnt) => { for (let q = 0; q < 2; q++) for (let i = 0; i <= cnt; i++) { const k = i / cnt * 2 - 1, X = n[0] + k * w, Yy = n[1] + 2 + d * (1 - k * k); circ(X, Yy, q ? r : r + 3, q ? (Math.sin(t * 9 + i * 2.3) > .3 ? '#fff' : '#cfe3f2') : P.ink); } };
-  c.save(); if (ice) { c.shadowColor = '#e6f6ff'; c.shadowBlur = ice * 60; } curve(27, 30, 3.8, 14); curve(32, 62, 4.6, 17);
-  at(n[0], n[1] + 82, 1, Math.sin(t * 4) * .1, () => { const M = [[-19, -13], [-10, 14], [0, -5], [10, 14], [19, -13]]; line(M, P.ink, 17); line(M, '#a9cbe2', 10); line(M, '#fff', 5); }); c.restore();
+  c.save(); if (ice) { c.shadowColor = '#e6f6ff'; c.shadowBlur = ice * 60; } if (look !== 'thug') curve(27, 30, 3.8, 14); curve(32, 62, 4.6, 17);
+  at(n[0], n[1] + 82, 1, Math.sin(t * 4) * .1, () => { if (look === 'thug') { for (const [col, w] of [[P.ink, 19], ['#a9cbe2', 12], ['#fff', 6]]) { line([[0, -14], [0, 26]], col, w); line([[-14, -2], [14, -2]], col, w); } return; } const M = [[-19, -13], [-10, 14], [0, -5], [10, 14], [19, -13]]; line(M, P.ink, 17); line(M, '#a9cbe2', 10); line(M, '#fff', 5); }); c.restore();
   for (let i = 0; i < 3; i++) spark(n[0] + (i - 1) * 24, n[1] + 40 + (i % 2) * 34, 22 + ice * 26, cl(Math.sin(t * 6 + i * 1.7)) * .9);
 }
 const HEX = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), mixC = (a, b, k) => { a = HEX(a); b = HEX(b); return `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], k)))})`; };
-function strand(x0, y0, x1, y1, bend, w, id, dark = 0) {              // dünner, geknoteter Loc: Ansatz dunkel, Spitze hell
-  const mx = (x0 + x1) / 2 + bend, my = (y0 + y1) / 2 - 8, n = 15, q = []; for (let i = 0; i <= n; i++) { const k = i / n, a = 1 - k, wob = Math.sin(k * 9 + id * 1.9) * 2.2 * k; q.push([a * a * x0 + 2 * a * k * mx + k * k * x1 + wob, a * a * y0 + 2 * a * k * my + k * k * y1, w / 2 * (1 + .17 * Math.sin(i * 2.1 + id)) * (k > .9 ? .75 : 1), k]); }
-  for (const p of q) circ(p[0], p[1], p[2] + 2.4, '#2f1208'); for (const p of q) circ(p[0], p[1], p[2], dark ? mixC('#5a240c', '#a4511d', p[3]) : p[3] < .35 ? mixC('#7d3a16', '#bb6229', p[3] / .35) : mixC('#bb6229', '#e29a55', (p[3] - .35) / .65));
-  if (!dark) for (let i = 1; i < n; i += 2) circ(q[i][0] - w * .16, q[i][1] - w * .1, w * .15, 'rgba(255,226,170,.75)');
+function strand(x0, y0, x1, y1, bend, w, id, dark = 0, F = ['#7d3a16', '#bb6229', '#e29a55', '#2f1208', '#5a240c', '#a4511d', 'rgba(255,226,170,.75)']) {              // dünner, geknoteter Loc: Ansatz dunkel, Spitze hell
+  const mx = (x0 + x1) / 2 + bend, my = (y0 + y1) / 2 - 8, n = F === BLOND ? Math.max(12, Math.round(Math.hypot(x1 - x0, y1 - y0) / 5.2)) : 15, q = []; for (let i = 0; i <= n; i++) { const k = i / n, a = 1 - k, wob = Math.sin(k * 9 + id * 1.9) * 2.2 * k; q.push([a * a * x0 + 2 * a * k * mx + k * k * x1 + wob, a * a * y0 + 2 * a * k * my + k * k * y1, w / 2 * (1 + .17 * Math.sin(i * 2.1 + id)) * (k > .9 ? .75 : 1), k]); }
+  for (const p of q) circ(p[0], p[1], p[2] + 2.4, F[3]); for (const p of q) circ(p[0], p[1], p[2], dark ? mixC(F[4], F[5], p[3]) : p[3] < .35 ? mixC(F[0], F[1], p[3] / .35) : mixC(F[1], F[2], (p[3] - .35) / .65));
+  if (!dark) for (let i = 1; i < n; i += F === BLOND ? 4 : 2) circ(q[i][0] - w * .16, q[i][1] - w * .1, w * .15, F[6]);
 }
 function gunnaHead(t, turn, talk, sway, mimik) {                     // nach dem WUNNA-Video 2020 gezeichnet
   const T = turn * 9, sw = i => Math.sin(t * 5 + i * .8) * 3.5 + sway * .7 * (1 + .25 * Math.sin(i * 2.1 + t * 11)), I = '#26110b';
@@ -141,6 +148,32 @@ function gunnaHead(t, turn, talk, sway, mimik) {                     // nach dem
   for (let i = 0; i < 18; i++) { const q = i % 2 ? 1 : -1, j = i >> 1, L = [58, 66, 50, 62, 44, 52, 30, 8, -16][j], X = q * [66, 61, 57, 53, 51, 48, 46, 44, 40][j]; strand(q * (4 + j * 1.5) + T * .3, -68 + (j % 3) * 3, X + sw(i) * (1 - j * .07), L, q * [34, 30, 27, 25, 22, 20, 17, 12, 8][j], 10.5, i); }
   strand(0, -70, T - 13 + sw(3) * .4, -40, -9, 9, 4); strand(3, -70, T + 15 + sw(6) * .4, -42, 9, 9, 7);
   for (const q of [-1, 1]) { circ(q * 46 + T * .3, 17, 6.5, P.ink); circ(q * 46 + T * .3, 17, 4.5, '#fff'); } spark(46 + T * .3, 17, 18, cl(Math.sin(t * 4)));
+}
+const BLOND = ['#5d3c1f', '#cf9f55', '#f6dc9c', '#3a210f', '#5d3c1f', '#b98a48', 'rgba(255,248,220,.8)'];
+function thugHead(t, turn, talk, sway, mimik) {                      // nach Fotos 2020: lange blonde Locs, schmale weiße Ovalbrille, Lippenpiercings
+  const T = turn * 9, sw = i => Math.sin(t * 4.4 + i * .8) * 4.5 + sway * .9 * (1 + .25 * Math.sin(i * 2.1 + t * 9)), I = '#1c0d07';
+  for (let i = 0; i < 14; i++) { const k = i / 13 * 2 - 1; if (Math.abs(k) < .42) continue; strand(k * 36, -40, k * 72 + sw(i), 108 + 20 * hash(i + 3), k * 22, 10, i, 1, BLOND); }
+  for (const q of [-1, 1]) { c.beginPath(); c.ellipse(q * 40 + T * .3, 4, 7, 13, 0, 0, 7); c.fillStyle = P.skinD; c.fill(); c.strokeStyle = I; c.lineWidth = 4; c.stroke(); }
+  // langes, schmales Gesicht: hohe Wangenknochen, spitzes Kinn
+  const face = () => { c.beginPath(); c.moveTo(-37, -36); c.bezierCurveTo(-42, -8, -42, 8, -35, 26); c.bezierCurveTo(-28, 48, -14, 73, 0, 73); c.bezierCurveTo(14, 73, 28, 48, 35, 26); c.bezierCurveTo(42, 8, 42, -8, 37, -36); c.bezierCurveTo(32, -78, -32, -78, -37, -36); c.closePath(); };
+  face(); c.fillStyle = P.skin; c.fill(); c.save(); c.clip(); c.fillStyle = P.skinD; c.beginPath(); c.ellipse(46 + T, 14, 24, 84, .16, 0, 7); c.fill(); poly([[-44, 24], [T - 24, 30], [T - 20, 56], [-40, 60]], P.skinD); c.fillStyle = 'rgba(160,104,74,.5)'; c.beginPath(); c.ellipse(T - 5, -44, 19, 10, -.1, 0, 7); c.fill(); c.beginPath(); c.ellipse(T - 25, 18, 9, 5, -.4, 0, 7); c.fill(); c.beginPath(); c.ellipse(T, 68, 10, 8, 0, 0, 7); c.fillStyle = '#140805'; c.fill(); c.restore(); face(); c.strokeStyle = I; c.lineWidth = 5; c.stroke();
+  // schmale, wache Augen
+  const bl = (t % 3.1) < .11 ? 1 : 0; for (const q of [-1, 1]) at(T + q * 17.5, -8, 1, q * -.06, () => { c.beginPath(); c.ellipse(0, 1, 9.5, 5.8, 0, 0, 7); c.fillStyle = '#fff6ea'; c.fill(); c.save(); c.clip(); circ(turn * 4, 1, 5, '#22100a'); circ(turn * 4 - 1.6, -1, 1.6, '#fff'); c.fillStyle = P.skinD; c.fillRect(-12, -9, 24, bl ? 20 : 5.5 - mimik * 3); c.restore(); line([[-10, bl ? 4 : -2.5 - mimik * 3], [10, bl ? 4 : -2.5 - mimik * 3]], I, 3); });
+  // Brille: kleine liegende Ovale, weiße Fassung
+  const oval = (w, col, g) => { for (const q of [-1, 1]) { c.beginPath(); c.ellipse(T + q * 18, -7, 15.5, 10.5, 0, 0, 7); if (g) { c.fillStyle = 'rgba(255,255,255,.14)'; c.fill(); } c.strokeStyle = col; c.lineWidth = w; c.stroke(); line([[T + q * 33.5, -9], [q * 41 + T * .3, -10]], col, w); } line([[T - 3, -9], [T + 3, -9]], col, w); }; oval(8.5, I, 1); oval(4.6, '#ffffff'); for (const q of [-1, 1]) line([[T + q * 18 - 8, -3], [T + q * 18 - 3, -13]], 'rgba(255,255,255,.6)', 2.5);
+  for (const q of [-1, 1]) line([[T + q * 9, -27 - mimik * 4], [T + q * 18, -28 - mimik * 6], [T + q * 29, -24 - mimik * 3]], '#160a05', 4);
+  c.beginPath(); c.moveTo(T - 4, 3); c.quadraticCurveTo(T - 14, 18, T - 11, 23); c.quadraticCurveTo(T - 5, 27, T, 24); c.quadraticCurveTo(T + 5, 27, T + 11, 23); c.quadraticCurveTo(T + 14, 18, T + 4, 3); c.fillStyle = '#40231a'; c.fill(); line([[T - 11, 21], [T - 8, 25], [T - 3, 24]], I, 3); line([[T + 11, 21], [T + 8, 25], [T + 3, 24]], I, 3); line([[T - 1, 6], [T - 1, 16]], P.skinL, 3.5);
+  line([[T - 16, 35], [T - 8, 32], [T, 33], [T + 8, 32], [T + 16, 35]], '#160a05', 2.6);
+  // Mund: breites Grinsen mit weißen Zähnen
+  const o = 2 + talk * 11; c.beginPath(); c.moveTo(T - 17, 42); c.quadraticCurveTo(T, 41 - o * .5, T + 18, 40); c.bezierCurveTo(T + 10, 46 + o * 1.1, T - 10, 46 + o * 1.1, T - 17, 42); c.fillStyle = '#2a0709'; c.fill(); if (talk > .08) { c.save(); c.clip(); c.fillStyle = '#fff'; c.fillRect(T - 14, 38 - o * .3, 28, 6 + o * .25); c.restore(); }
+  c.beginPath(); c.moveTo(T - 19, 42); c.quadraticCurveTo(T - 7, 35 - talk * 4, T, 38 - talk * 4); c.quadraticCurveTo(T + 7, 35 - talk * 4, T + 20, 40); c.quadraticCurveTo(T, 42 - o * .7, T - 19, 42); c.fillStyle = '#5a2d26'; c.fill(); c.strokeStyle = I; c.lineWidth = 2; c.stroke();
+  c.beginPath(); c.moveTo(T - 19, 42); c.bezierCurveTo(T - 10, 44 + o * 1.05, T + 10, 44 + o * 1.05, T + 20, 40); c.bezierCurveTo(T + 15, 53 + o, T + 7, 55 + o, T, 55 + o); c.bezierCurveTo(T - 7, 55 + o, T - 15, 53 + o, T - 19, 42); c.fillStyle = '#8a4a40'; c.fill(); c.stroke();
+  for (const q of [-1, 1]) { circ(T + q * 11, 55 + o * .8, 4, I); circ(T + q * 11, 55 + o * .8, 2.6, '#fff'); }
+  // Haar: dunkler Ansatz, blonde Locs bis auf die Brust
+  c.beginPath(); c.moveTo(-41, -28); c.bezierCurveTo(-52, -90, 52, -90, 41, -28); c.bezierCurveTo(34, -52, 16, -59, 0, -58); c.bezierCurveTo(-16, -59, -34, -52, -41, -28); c.closePath(); c.fillStyle = BLOND[0]; c.fill(); c.strokeStyle = BLOND[3]; c.lineWidth = 4; c.stroke();
+  for (let i = 0; i < 12; i++) { const q = i % 2 ? 1 : -1, j = i >> 1; strand(q * (2 + j * 2.4) + T * .3, -77 + j * 1.6, q * (47 - j * 2.2) + T * .2, -14 + j * 5, q * (30 - j * 3.5), 9, i + 40, 0, BLOND); }
+  for (let i = 0; i < 18; i++) { const q = i % 2 ? 1 : -1, j = i >> 1, L = [104, 122, 96, 114, 88, 100, 64, -18, -34][j], X = q * [66, 60, 56, 51, 48, 45, 43, 41, 38][j]; strand(q * (3 + j * 1.4) + T * .3, -72 + (j % 3) * 3, X + sw(i) * (1 - j * .06), L, q * [34, 30, 27, 24, 21, 18, 14, 10, 7][j], 9, i, 0, BLOND); }
+  for (const q of [-1, 1]) { circ(q * 41 + T * .3, 18, 6, P.ink); circ(q * 41 + T * .3, 18, 4.2, '#fff'); } spark(41 + T * .3, 18, 18, cl(Math.sin(t * 4)));
 }
 // ---------- Fahrzeuge (ohne Marken) ----------
 const wheel = (x, y, r, rot) => { circ(x, y, r + 5, P.ink); circ(x, y, r, '#1c1024'); circ(x, y, r * .66, '#c9c4c8'); at(x, y, 1, rot, () => { for (let i = 0; i < 5; i++) { c.rotate(Math.PI * 2 / 5); c.fillStyle = '#1a0c0f'; c.fillRect(-r * .1, r * .12, r * .2, r * .5); } }); circ(x, y, r * .15, P.red); };

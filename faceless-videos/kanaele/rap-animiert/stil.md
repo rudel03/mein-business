@@ -60,3 +60,7 @@ Kosten: 17 Bilder (Stiltest + Figur) ≈ 29 Credits. Neue Figur ≈ 12 Bilder �
 - Der Inhaber liefert den Text im Chat, er liegt nur lokal in `engine/flat2d/songs/<song>.text.txt` (nie committen). Eine Zeile = eine Szene, volle Zeile Wort für Wort, bis 3 Reihen, gerapptes Wort gold. Szenen ohne Textzeile am Ende entfallen.
 - Nach dem Eintreffen des Textes jede Szene gegen die ganze Zeile prüfen (bei MET GALA musste Szene 7 geändert werden).
 - Wortzeiten: nach Wortlänge über den Takt verteilt (1 Zeile = 1 Takt, BPM des Songs). **Vom Inhaber am echten Lied geprüft: „hat sehr gut funktioniert“ (MET GALA v4)** → Standard für neue Songs. Songdatei nur nötig, wenn ein Song nicht so gleichmäßig gerappt ist.
+
+## Figuren
+- `look: 'gunna'`, `look: 'thug'` in `rig.js` (`STARS`: Hautton, Beinlänge, Outfit). Prüfblatt: `node engine/flat2d/render.mjs figuren <ordner> --stills 0.4,1.0`.
+- **Young Thug** (nach Fotos, Grammy-Look 2020): lange blonde Locs mit dunklem Ansatz, schmales Gesicht, kleine weiße Ovalbrille, Lippenpiercings, roter Rollkragen, dunkelvioletter Anzug mit rotem Umhang, Kreuzkette, größer und schlanker als Gunna. Gesichtstattoos weggelassen, weil auf den Fotos nicht sicher erkennbar.
