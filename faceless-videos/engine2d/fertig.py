@@ -2,23 +2,47 @@
 python3 engine2d/fertig.py <szene> <stimme.wav> <ausgabe-ordner> <name> [--kurz 57] [--lang 64]
 Erkennt Wortzeiten (faster-whisper), gleicht sie mit dem SKRIPT ab, schneidet fuer die Kurzfassung ganze Saetze heraus,
 kuerzt lange Pausen, passt das Tempo an, rendert und legt NUR die Stimme darunter (keine Musik)."""
-import sys, os, json, subprocess, difflib, importlib, numpy as np
+import sys, os, re, json, subprocess, difflib, importlib, numpy as np
 sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.join(os.path.dirname(os.path.abspath(__file__)), 'szenen')]
 import plan as PL
 SR = 48000; HIER = os.path.dirname(os.path.abspath(__file__))
 
 def lade(p, sr=SR): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+ZAHL = "zero one two three four five six seven eight nine ten".split()
+def zahlen(ws):
+    """'4%' -> four percent, '2' -> two"""
+    r = []
+    for w, a, b in ws:
+        if w.strip().strip('.,?!') == '%': r.append(('percent', a, b)); continue
+        z = re.sub(r"[^0-9%]", "", w)
+        if z.rstrip('%').isdigit() and int(z.rstrip('%')) < 11:
+            n = ZAHL[int(z.rstrip('%'))]; m = a + (b - a) * .4
+            r += [(n, a, m), ('percent', m, b)] if '%' in z else [(n, a, b)]
+        else: r.append((PL.rein(w), a, b))
+    return r
 def abgleich(name, wav):
     from faster_whisper import WhisperModel
     M = importlib.import_module(name); soll = [PL.rein(w) for s in M.SKRIPT for w in PL.woerter(s[1])]
     seg, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(lade(wav, 16000), language="en", word_timestamps=True)
-    ist = [(PL.rein(w.word), w.start, w.end) for s in seg for w in s.words]; Z = [None] * len(soll)
+    ist = zahlen([(w.word, w.start, w.end) for s in seg for w in s.words]); Z = [None] * len(soll)
     for a, b, n in difflib.SequenceMatcher(None, soll, [x[0] for x in ist], autojunk=False).get_matching_blocks():
         for i in range(n): Z[a + i] = ist[b + i][1:]
     fehl = [i for i, z in enumerate(Z) if z is None]; print("nicht wortgenau erkannt:", [(i, soll[i]) for i in fehl])
     if len(fehl) > len(soll) * .08: sys.exit("Zu viele Abweichungen zwischen Stimme und Skript - Aufnahme anhoeren: " + " ".join(x[0] for x in ist))
     for i in fehl:                                     # Luecken gleichmaessig fuellen
         a = Z[i - 1][1] if i else 0; j = next((k for k in range(i, len(Z)) if Z[k]), None); b = Z[j][0] if j is not None else a + .3; n = (j - i) if j is not None else 1; Z[i] = (a, a + (b - a) / n)
+    # Whisper setzt Wortanfaenge nach Pausen oft in die Stille -> auf den hoerbaren Einsatz schieben
+    x = lade(wav, 16000); h = 160; e = np.sqrt([np.mean(x[i:i + 320] ** 2) for i in range(0, len(x) - 320, h)]); lim = np.percentile(e, 90) * .12
+    for i, (a, b) in enumerate(Z):
+        k = int(a * 100); m = int(b * 100) - 6
+        while k < min(m, len(e) - 1) and e[k:k + 3].max() < lim: k += 1
+        q = k; still = 0                               # Pause mitten im "Wort" -> es beginnt erst danach
+        while q < min(m, len(e)):
+            still = still + 1 if e[q] < lim else 0; q += 1
+            if still >= 20: 
+                while q < min(m, len(e)) and e[q] < lim: q += 1
+                k = q; still = 0
+        if k / 100 > a + .03: Z[i] = (k / 100, b)
     return M, Z
 
 def schnitt(M, x, Z, kurz, ziel, maxp=.42, ende=.55):
