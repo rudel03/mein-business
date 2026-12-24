@@ -28,7 +28,13 @@ def zahlen(ws):
             n = zahlwort(int(z.rstrip('%'))) + (['percent'] if '%' in z else []); g = sum(map(len, n)); t = a
             for q in n: e = t + (b - a) * len(q) / g; r.append((q, t, e)); t = e
         else: r.append((PL.rein(w), a, b))
-    return r
+    q = []                                              # Whisper-Eigenheiten: 'p','m' -> pm, 'u' -> you, 'couchu' -> couch you
+    for w, a, b in r:
+        if w == 'm' and q and q[-1][0] == 'p': q[-1] = ('pm', q[-1][1], b)
+        elif w == 'u': q.append(('you', a, b))
+        elif len(w) > 3 and w.endswith('chu'): m = a + (b - a) * .65; q += [(w[:-1], a, m), ('you', m, b)]
+        else: q.append((w, a, b))
+    return q
 def abgleich(name, wav):
     from faster_whisper import WhisperModel
     M = importlib.import_module(name); soll = [PL.rein(w) for s in M.SKRIPT for w in PL.woerter(s[1])]
@@ -81,7 +87,7 @@ if __name__ == '__main__':
     name, wav, od, nm = sys.argv[1:5]; A = sys.argv; os.makedirs(od, exist_ok=True); g = lambda k, d: float(A[A.index(k) + 1]) if k in A else d
     M, Z = abgleich(name, wav); x = lade(wav)
     # Regel seit 22.12.2026: alle Videos unter 60 s. Lange Fassung nur noch mit --lang <sek> auf ausdruecklichen Wunsch.
-    for art, ziel in ([("lang", g("--lang", 64.))] if "--lang" in A else []) + [("kurz", g("--kurz", 57.))]:
+    for art, ziel in ([("lang", g("--lang", 64.))] if "--lang" in A else []) + ([("kurz", g("--kurz", 57.))] if "--kurz" in A or "--lang" not in A else []):
         y, NZ, v = schnitt(M, x, Z, art == "kurz", ziel); print(art, f"Tempo x{v:.2f}")
         if not .85 <= v <= 1.45: print("  !! Tempo ausserhalb des natuerlichen Bereichs - Text anpassen")
         P = PL.bau(name, art == "kurz", NZ); b = os.path.join(od, f"{nm}-{art}"); json.dump(P, open(b + ".json", "w"))

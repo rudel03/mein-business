@@ -23,3 +23,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Abends scrollen = zweiter Job ohne Lohn, 730 Stunden im Jahr ✅ me014 „Second Job“ (23.12.2026, EN, zur Sichtung)
 - Jemand wird mit deiner Duschidee reich / Ideen sind gratis, bezahlt wird die Arbeit ✅ me015 „Shower Idea“ (23.12.2026, EN, zur Sichtung)
 - Gleiches Wasser, anderer Preis / Regal wechseln statt nur härter arbeiten, höhere Zahl nennen ✅ me016 „Airport Water“ (23.12.2026, EN, zur Sichtung)
+- Du teilst dich in zwei: Sofa oder Eimer, ein Jahr im Vergleich ✅ me017 „One Bucket Apart“ (24.12.2026, EN, **124 s** auf Wunsch, zur Sichtung)
