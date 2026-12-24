@@ -1,0 +1,32 @@
+{
+ "id": "rap-animiert",
+ "name": "Bars But Literal (Vorschlag, Handle @BarsButLiteral am 24.12.2026 frei; Inhaber hat Logo + Banner dazu bestellt)",
+ "status": "Gunna MET GALA v3 (eine Farbwelt, keine Erklärungen), v4 mit vollem Text (12 Szenen), Timing vom Inhaber bestätigt; ONE WATCH v1 und ALREADY v1 warten auf Feedback",
+ "sprache": "en",
+ "nische": "Ausschnitte bekannter englischsprachiger Rap-Songs, jede Zeile nach ihrer Bedeutung animiert; Hauptfigur ist eine Strichfigur mit den Erkennungsmerkmalen des Rappers",
+ "zielgruppe": "16-34, USA/UK, Rap-Fans",
+ "laenge_s": [
+  15,
+  30
+ ],
+ "aufbau": [
+  "Aktion ab Bild 1 (kein Intro)",
+  "1 Zeile = 1 Takt = 1 eigene Szene",
+  "jede Szene hat eine Wendung auf Schlag 3",
+  "Rapper ist in jeder Szene dabei"
+ ],
+ "look": {
+  "stil": "flaches 2D, eine Farbwelt Violett/Pfirsich/Gold; Rapper als Strichfigur mit genau gezeichnetem Kopf",
+  "text": "nur Songtext/Stichwörter, nie Erklärungen; ganzer Text nur über Textdatei des Inhabers",
+  "renderer": "engine/flat2d"
+ },
+ "ton": "Kein Song in der Datei, die hochgeladen wird; Inhaber fügt ihn in der App über die Musikbibliothek hinzu",
+ "ki_label": true,
+ "freigabe": true,
+ "plattformen": [
+  "youtube_shorts"
+ ],
+ "accounts": {
+  "youtube": null
+ }
+}

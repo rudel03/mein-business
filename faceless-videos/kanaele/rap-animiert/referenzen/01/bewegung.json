@@ -1,0 +1,81 @@
+{
+ "fps": 30.0,
+ "dauer": 19.667,
+ "schnitte": 1,
+ "uebergaenge": [
+  {
+   "t": 4.37,
+   "art": "harter Schnitt + Zoom-Kick"
+  }
+ ],
+ "einstellungen": [
+  {
+   "start": 0,
+   "dauer": 4.37,
+   "kamera": "Zoom/Fahrt rein + Drehung (Handkamera-Wackeln)",
+   "energie": 0.57
+  },
+  {
+   "start": 4.37,
+   "dauer": 15.33,
+   "kamera": "Schwenk nach rechts (Handkamera-Wackeln)",
+   "energie": 0.62
+  }
+ ],
+ "bewegung_pro_s": [
+  0.21,
+  0.83,
+  0.6,
+  0.72,
+  1.47,
+  1.07,
+  0.65,
+  0.33,
+  2.33,
+  0.32,
+  0.56,
+  0.41,
+  0.83,
+  0.63,
+  0.55,
+  0.28,
+  0.1,
+  0.47,
+  0.1,
+  0.0
+ ],
+ "rhythmus": "wird langsamer",
+ "ton": {
+  "bpm": 185,
+  "beats": 56,
+  "schnitte_auf_beat": 1,
+  "anteil_auf_beat": 1.0,
+  "lautheit_db_pro_s": [
+   -18.9,
+   -15.3,
+   -14.2,
+   -19.1,
+   -16.6,
+   -15.3,
+   -15.9,
+   -14.9,
+   -17.5,
+   -14.0,
+   -14.2,
+   -16.8,
+   -14.3,
+   -15.9,
+   -15.5,
+   -18.4,
+   -34.9,
+   -16.9,
+   -13.0
+  ]
+ },
+ "sprechtempo_wpm_je_5s": [
+  204,
+  168,
+  180,
+  0
+ ]
+}

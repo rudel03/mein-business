@@ -15,3 +15,6 @@ faceless-videos/ausgabe/*.mp4
 # Referenzvideos (fremde Videos nur zur Analyse, nicht ins Repository); Analysen + Kontaktbögen bleiben
 faceless-videos/kanaele/*/referenzen/**/*.mp4
 faceless-videos/kanaele/*/referenzen/**/*.mov
+# Fertige Rap-Videos und Render-Zwischenstände (gehen per Datei-Karte an den Inhaber)
+faceless-videos/ausgabe/kodak-*/*.mp4
+faceless-videos/ausgabe/kodak-*/*.mp4.txt

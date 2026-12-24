@@ -17,6 +17,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |
+| rap-animiert | Rap-Songs nach Bedeutung animiert (Englisch), Strichfigur mit Merkmalen des Rappers | – (Originalsong über App) | MET GALA v4 fertig, Timing bestätigt; ONE WATCH (Young Thug) v1 und ALREADY (Kodak Black) v1 warten auf Feedback; `recht.md` beachten |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.
