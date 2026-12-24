@@ -71,3 +71,6 @@ Kosten: 17 Bilder (Stiltest + Figur) ≈ 29 Credits. Neue Figur ≈ 12 Bilder �
 
 ## Startzeit im Song (seit 24.12.2026)
 Zuerst lrclib.net abfragen (kostenlos, ohne Schlüssel): `https://lrclib.net/api/search?track_name=…&artist_name=…`, Feld `syncedLyrics`. Nur die **Zeitmarken** zu einzelnen Stichwörtern ausgeben, den Songtext weder speichern noch ausgeben. Abstand der Zeilen gegen BPM prüfen (2 Takte pro Zeile möglich, z. B. ALREADY). Besser als YouTube-Untertitel.
+
+## Marke (24.12.2026)
+Name-Vorschlag **Bars But Literal** (`@BarsButLiteral`). `marke/logo.png` (800×800, für runden Zuschnitt), `marke/banner.png` (2560×1440, Text im sicheren Bereich 1546×423). Maskottchen: eigene Strichfigur mit oranger Kappe, Sonnenbrille, Goldkette, rappt in einen Goldbarren („bars“ wörtlich). Bewusst kein echter Rapper in Logo und Banner. Neu erzeugen: `node kanaele/rap-animiert/marke/rendern.cjs`.
