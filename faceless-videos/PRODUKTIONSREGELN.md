@@ -25,6 +25,10 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 - 20 bis 30 Folgen ohne Treffer: dem Inhaber eine neue **Idee** vorschlagen, nicht mehr posten oder andere Uhrzeiten.
 - Zahlen je Folge in `kanaele/<id>/lernen.md`, Abruf über Postiz `postAnalyticsTool`.
 
+## 4. Veröffentlichen über Postiz, immer ohne Musik (Inhaber, 24.12.2026)
+- „ich will wieder das du mit postiz anfängst ab jetzt und alles planst immer ohne musik“. Jedes fertige Video gleich in Postiz planen, Datei ohne Musik, keine Musik über Postiz anhängen, KI-Label an.
+- Vorher prüfen, ob das Video schon online oder geplant ist (`postsListTool` + öffentliche Kanalseite).
+
 ## Keine Zeit verschwenden mit
 Uhrzeit, Wochentag, perfekter Länge, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)
 
