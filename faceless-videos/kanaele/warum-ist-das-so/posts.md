@@ -15,3 +15,14 @@ Konten: in Postiz noch **nicht verbunden** (Stand 24.12.2026). Nach dem Verbinde
 > #shorts #explained #sleep #brain #why
 
 TikTok/Instagram: gleicher Text ohne #shorts; TikTok-Titel höchstens 90 Zeichen, `DIRECT_POST`, keine Musik auswählen.
+
+## e003 – Doorway (erste neue Folge; erst nach Freigabe planen)
+- Video: `ausgabe/e003-doorway.mp4` (≈ 50 s, ohne Musik), noch nicht in Postiz
+- YouTube-Titel: Why do you walk into a room and forget why? 🚪 #shorts
+- Tags: why, explained, memory, brain, doorway effect
+
+> You had one job. Get the scissors. Now you're staring at the fridge. 🚪
+> It's called the doorway effect. Your brain may treat a doorway like a cut in a movie. Newer studies suggest it mostly happens when your head is already full.
+> 💬 What did your last door steal?
+> Animated and voiced with the help of AI. For general information, not medical advice.
+> #shorts #explained #memory #brain #why
