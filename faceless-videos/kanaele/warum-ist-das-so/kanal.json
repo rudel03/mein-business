@@ -73,6 +73,6 @@
  "text_oben_unten": false,
  "akzent_check": true,
  "format_satz": "Vorschlag: Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen.",
- "name_status": "Vorschlag 24.12.2026, Inhaber hat danach Logo und Banner bestellt; @BrainAsksWhy bei YouTube und brainaskswhy.com am 24.12. unbesetzt; TikTok, Instagram, Markenrecht noch prüfen",
- "branding": "branding/logo-gelb.png (Empfehlung), logo-lila.png, banner.png (2560×1440). Neu bauen: node engine2d/branding.mjs kanaele/warum-ist-das-so/branding"
+ "name_status": "Name in Gebrauch seit 24.12.2026; @BrainAsksWhy bei YouTube und brainaskswhy.com am 24.12. unbesetzt; TikTok, Instagram, Markenrecht noch prüfen",
+ "branding": "Logo: branding/logo-lila.png (Inhaber 24.12.2026: „Lila Logo“), Banner: branding/banner.png (2560×1440). logo-gelb.png = nicht gewählt. Neu bauen: node engine2d/branding.mjs kanaele/warum-ist-das-so/branding"
 }
