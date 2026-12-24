@@ -13,3 +13,5 @@ Wer hängt an dir, bei 4 %? → wer weiß davon? Niemand → sie halten dich fü
 **Titel (unter 100 Zeichen):** You're at 4% and everyone's still plugged in 🔋 #motivation #selfworth #shorts
 **Beschreibung:** You're not the outlet. You're allowed to need one. Animated and voiced with the help of AI. #motivation #selfworth #mindset
 **Kommentar:** What percent are you at right now? 👇
+
+**Postiz:** YouTube RiseAgainClub, geplant 26.12.2026, 17:00 Uhr, ohne Musik.
