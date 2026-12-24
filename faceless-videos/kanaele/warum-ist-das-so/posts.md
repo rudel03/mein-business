@@ -1,7 +1,7 @@
 # Brain Asks Why: Posts für Postiz
 
 Regel (Inhaber 24.12.2026): alles über Postiz planen, **immer ohne Musik**. **Nur Videos, die ab dem 24.12.2026 abends neu entstehen, keine alten** (Inhaber: „nein ab jz neu erstellte keine alten“). 1 Folge pro Tag, 18:00 Uhr deutsche Zeit. KI-Label an, nicht „für Kinder“.
-Konten: in Postiz noch **nicht verbunden** (Stand 24.12.2026). Nach dem Verbinden `integrationList` abrufen, ID hier eintragen, dann planen.
+Konten: YouTube „Brain Asks Why“ **verbunden** (geprüft 24.12.2026), Integration-ID `cmy22sgio0ddtp606fveqgus9`. TikTok/Instagram noch nicht verbunden.
 
 ## e002 – Hypnic jerk (älteres Video: NICHT planen, außer der Inhaber sagt es ausdrücklich)
 - Video in Postiz: https://uploads.postiz.com/zSiPTiMQ35.mp4 (57,9 s, ohne Musik)
