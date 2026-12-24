@@ -7,7 +7,7 @@ Der frühere Startstil (3D-Low-Poly, Dinge aufschneiden) ist seit 23.12.2026 ers
 ## Referenzen
 | Nr | Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
-| 01 | drei 2D-Trickfilm-Erklärer | „stil der übernommen werden muss“; 24.12. zur ersten Fassung: „soll smoother animiert werden und detailreicher sein so wie von kurzgesagt die videos“ | `referenzen/01/ZUSAMMENFASSUNG.md` |
+| 01 | drei 2D-Trickfilm-Erklärer | „stil der übernommen werden muss“; 24.12. zur ersten Fassung: „soll smoother animiert werden und detailreicher sein so wie von kurzgesagt die videos“, danach: „das ist zu viel detail. mach weniger und smoother“ | `referenzen/01/ZUSAMMENFASSUNG.md` |
 
 ## Regeln
 - **Hook = die Frage selbst**, höchstens 12 Wörter: stellt sich jeder, kaum jemand kennt die Antwort. Danach wird sie wirklich beantwortet.
@@ -20,15 +20,15 @@ Der frühere Startstil (3D-Low-Poly, Dinge aufschneiden) ist seit 23.12.2026 ers
 - **Ehrlich bleiben:** Ist die Antwort nicht gesichert, sagt das Video das.
 - **Ende:** trockene Pointe, dann Folgen + Frage an die Zuschauer.
 
-## Flüssig und detailreich (Inhaber 24.12.2026)
-- **60 Bilder/s mit Bewegungsunschärfe** (5 Zwischenbilder je Bild, 16 in Übergängen, macht `engine2d/lib.js` selbst).
-- **Nichts springt:** Gesichter und Haltungen laufen über `kf()` ineinander, Bewegungen über Federn `spr()` mit leichtem Nachschwingen. Jede Figur atmet, blinzelt, hat Restbewegung.
-- **Kamera immer leicht in Bewegung.** Übergang = Hineinzoomen, Herauszoomen oder Schwenk. Harter Schnitt nur auf einen Knall oder ein Erschrecken.
-- **Bild bis unten ausgestaltet:** mindestens Hintergrund, Mittelgrund, Figur und kleine schwebende Dinge. Keine leere Hälfte.
-- **Licht:** Verlauf, Kantenlicht und Schatten auf jeder Form (`edge()`), Leuchten bei Lichtquellen.
-- **Prüfen:** Standbild je Szene, dazu Bilder mitten in jedem Übergang (dort waren die Fehler: sichtbare Bildkanten, Doppelbilder).
-- Bausteine wiederverwenden: Figuren in `engine2d/figuren.js`, Kulissen in `engine2d/kulissen.js`.
-- Eigene Figuren und Texte. Nur die Machart ist Vorbild, nie Figuren oder Logo der Vorlage.
+## Ruhig und weich (Inhaber 24.12.2026, aktuelle Regel)
+Zuerst „smoother und detailreicher wie Kurzgesagt“, zur Fassung 2 dann: **„das ist zu viel detail. mach weniger und smoother“**. Es gilt das Letzte.
+- **Eine Sache pro Bild.** Hintergrund = Verlauf + höchstens 2–3 große, glatte Formen. Keine Muster, Texturen, schwebenden Teilchen, Lichterketten, Nebenfiguren.
+- **Etiketten nur, wenn sie etwas zeigen, das man sonst nicht sieht** (e002: „7 in 10“, „no off switch“, „brain stem“).
+- **Langsam und gleichmäßig:** kein Zittern, kein Kamerawackeln, wenig Nachfedern. Die Kamera schiebt sich nur langsam heran.
+- **Übergänge** 0,6–0,95 s als eine durchgehende Kamerafahrt (Zoom oder Schwenk). Kurz (0,3–0,4 s) nur bei Aufwachen und „bam“. Wo der Ort gleich bleibt, gar kein Übergang.
+- **60 Bilder/s mit Bewegungsunschärfe**, Gesichter und Haltungen laufen über `kf()` weich ineinander.
+- **Prüfen:** Standbild je Szene und Bilder mitten in den Übergängen ansehen.
+- Bausteine: Figuren in `engine2d/figuren.js`, Kulissen in `engine2d/kulissen.js`. Eigene Figuren und Texte, nur die Machart ist Vorbild.
 
 ## Themen-Test (alle 4 müssen ja sein)
 1. Hat sich das fast jeder schon gefragt?

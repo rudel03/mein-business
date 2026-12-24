@@ -1,6 +1,6 @@
 # e002 – Why do you jerk awake right before falling asleep?
 
-Status: Fassung 2 (24.12., flüssiger und detailreicher, Szenen in `engine2d/scenes/hypnic.js`), **wartet auf Freigabe**. Text und Einstellungen: `video.json`. Bauen: `python3 pipeline/make_2d.py skripte/e002-hypnic-jerk/video.json` → `ausgabe/e002-hypnic-jerk.mp4` (≈ 58 s, nicht im Repository).
+Status: Fassung 3 (24.12., weniger Detail und ruhiger, Szenen in `engine2d/scenes/hypnic.js`), **wartet auf Freigabe**. Text und Einstellungen: `video.json`. Bauen: `python3 pipeline/make_2d.py skripte/e002-hypnic-jerk/video.json` → `ausgabe/e002-hypnic-jerk.mp4` (≈ 58 s, nicht im Repository).
 
 ## Hook-Test
 - Vergleich von 10 Fragen („Hast du dich das schon gefragt, weißt du die Antwort nicht?“): diese Frage **9,7/10**, Platz 1.

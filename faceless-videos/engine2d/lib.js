@@ -6,12 +6,12 @@ export const {sin,cos,abs,min,max,floor,PI,exp,hypot,atan2,sqrt}=Math;
 export const c01=x=>max(0,min(1,x)),lerp=(a,b,k)=>a+(b-a)*k,seg=(t,a,b)=>c01((t-a)/(b-a)),mod=(a,n)=>((a%n)+n)%n;
 export const eio=k=>{k=c01(k);return k<.5?4*k*k*k:1-(-2*k+2)**3/2},eo=k=>1-(1-c01(k))**3,ei=k=>c01(k)**3,ss=k=>{k=c01(k);return k*k*k*(k*(6*k-15)+10)};
 // gedämpfte Feder 0→1 (f = Schwingungen/s, d = Dämpfung): weiches Überschwingen statt harter Stopps
-export const spr=(t,t0,f=2.2,d=7)=>{const x=t-t0;if(x<=0)return 0;const w=TAU*f;return 1-exp(-d*x)*(cos(w*x)+d/w*sin(w*x))};
-export const wob=(t,t0,f=3,d=4)=>{const x=t-t0;return x<=0?0:exp(-d*x)*sin(TAU*f*x)};
+export const spr=(t,t0,f=2.2,d=7)=>{const x=t-t0;if(x<=0)return 0;const w=TAU*f*.5;d*=.9;return 1-exp(-d*x)*(cos(w*x)+d/w*sin(w*x))};
+export const wob=(t,t0,f=3,d=4)=>{const x=t-t0;return x<=0?0:exp(-d*x)*sin(TAU*f*.6*x)*.45};
 export const rnd=i=>{const x=sin(i*127.1+311.7)*43758.5453;return x-floor(x)};
-export const noise=(t,s=0)=>(sin(t*1.3+s*7.1)+sin(t*2.17+s*3.3)*.6+sin(t*3.71+s*1.7)*.3)/1.9;
+export const noise=(t,s=0)=>(sin(t*.62+s*7.1)+sin(t*.97+s*3.3)*.45)/1.6; // nur langsame Wellen, kein Zittern
 // Schlüsselbilder [[zeit,wert,dauer?],…]: Wert (Zahl oder Objekt) wird ab zeit in dauer Sekunden weich erreicht
-export function kf(t,ks,dur=.3){let v=ks[0][1];for(let i=1;i<ks.length;i++){const[a,b,d=dur]=ks[i];if(t<=a)break;const k=ss((t-a)/d);v=mix(v,b,k)}return v}
+export function kf(t,ks,dur=.3){let v=ks[0][1];for(let i=1;i<ks.length;i++){const[a,b,d=dur]=ks[i];if(t<=a)break;const k=ss((t-a)/(d*1.5));v=mix(v,b,k)}return v}
 export const mix=(a,b,k)=>typeof b==='number'?lerp(a,b,k):Object.fromEntries([...new Set([...Object.keys(a),...Object.keys(b)])].map(q=>[q,lerp(a[q]??b[q],b[q]??a[q],k)]));
 const hx=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
 export const mc=(a,b,k)=>{const A=hx(a),B=hx(b);return'#'+A.map((v,i)=>Math.round(lerp(v,B[i],c01(k))).toString(16).padStart(2,'0')).join('')};
@@ -52,28 +52,27 @@ export function rays(x,y,r,n,c,rot){g.save();g.translate(x,y);g.rotate(rot);g.fi
 export const dust=(n,t,x0,y0,w,h,c='#fff',a=.5,v=18,sd=0,sz=1)=>{for(let i=0;i<n;i++){const s=i+sd*53,x=x0+mod(rnd(s)*w+sin(t*.5+s)*40+t*v*.3,w),y=y0+mod(rnd(s+.3)*h-t*v*(.4+rnd(s+7)),h),r=(1.5+rnd(s+2)*4)*sz;el2(x,y,r,r,al(c,a*(.3+.7*rnd(s+5))*(.6+.4*sin(t*2+s))))}};
 export function text(s,x,y,z,c='#fff',{w=900,al='center',st,sw=0,ls=0}={}){g.font=`${w} ${z}px Mont`;g.textAlign=al;g.textBaseline='middle';g.letterSpacing=ls+'px';if(st){g.lineJoin='round';g.strokeStyle=st;g.lineWidth=sw;g.strokeText(s,x,y)}g.fillStyle=c;g.fillText(s,x,y);g.letterSpacing='0px'}
 // Etikett: Kasten wischt auf, Buchstaben steigen nacheinander ein
-export function label(s,x,y,t,t0,{z=70,c='#12b5a6',t1=1e9}={}){if(t<t0||t>t1+.25)return;const k=eo((t-t0)/.35)*(1-ei((t-t1)/.22)),f=1+.012*sin(t*3);if(k<=0)return;g.font=`900 ${z}px Mont`;const w=g.measureText(s).width+z*1.1,h=z*1.6;g.save();g.translate(x,y);g.rotate(-.02);g.scale(f,f);g.beginPath();g.rect(-w/2-20,-h,(w+40)*k,h*2);g.clip();rr(-w/2+9,-h/2+12,w,h,16,'rgba(10,0,40,.38)');rr(-w/2,-h/2,w,h,16,lin(0,-h/2,0,h/2,mc(c,'#ffffff',.14),c));rr(-w/2+8,-h/2+6,w-16,5,3,'rgba(255,255,255,.35)');
- let xx=-(w-z*1.1)/2;[...s].forEach((q,i)=>{const a=spr(t,t0+.08+i*.022,2.4,11),ww=g.measureText(s.slice(0,i+1)).width-g.measureText(s.slice(0,i)).width;g.globalAlpha=c01(a*2);text(q,xx,4+(1-a)*z*.7,z,'#fff',{al:'left'});xx+=ww});g.restore()}
-export const shake=(t,t0,a=26,d=5)=>{const x=t-t0;if(x<0)return[0,0,0];const k=exp(-d*x)*a;return[sin(x*61)*k,cos(x*53+.6)*k,sin(x*47)*k*.0007]};
+export function label(s,x,y,t,t0,{z=70,c='#12b5a6',t1=1e9}={}){const k=ss((t-t0)/.45)*(1-ss((t-t1)/.35));if(k<=0)return;g.save();g.font=`900 ${z}px Mont`;const w=g.measureText(s).width+z*1.2,h=z*1.7;g.globalAlpha*=k;g.translate(x,y+(1-k)*24);rr(-w/2,-h/2,w,h,h/2,c);text(s,0,4,z);g.restore()}
+export const shake=(t,t0,a=26,d=5)=>{const x=t-t0;if(x<0)return[0,0,0];const k=exp(-d*x)*a*.35;return[0,sin(x*20)*k,0]};
 // ---- Wörter ----
 const norm=w=>w.toLowerCase().replace(/[^a-z0-9]/g,'');
 export function at(ph,n=0){const a=ph.split(' ').map(norm),w=P.words.map(x=>norm(x[2]));for(let i=0;i<=w.length-a.length;i++)if(a.every((x,j)=>w[i+j]===x)&&n--===0)return P.words[i][0];throw Error('Wort nicht gefunden: '+ph)}
 let chunks;
 function caption(t){if(!chunks){chunks=[];let c=[];const w=P.words;w.forEach((x,i)=>{c.push(x);const n=w[i+1],l=c.map(q=>q[2]).join(' ').length;if(!n||/[.?!,:]$/.test(x[2])||c.length>=3||l+n[2].length>16){chunks.push(c);c=[]}})}
  const i=chunks.findIndex((c,i)=>t>=c[0][0]&&t<(chunks[i+1]?.[0][0]??1e9));if(i<0)return;const c=chunks[i],end=c.at(-1)[1]+.6,o=1-c01((t-end)/.15);if(o<=0)return;
- const s=c.map(x=>x[2].replace(/[.,:]$/,'')),z=80;g.font=`900 ${z}px Mont`;const sp=22,ws=s.map(x=>g.measureText(x).width),tot=ws.reduce((a,b)=>a+b)+sp*(s.length-1),f=min(1,900/tot);
- g.save();g.globalAlpha=o;g.translate(W/2,1490);g.scale(f,f);let x=-tot/2;s.forEach((q,j)=>{const a=c[0][0]<.05?1:spr(t,c[0][0]-.03+j*.035,2.2,12),on=c01((t-c[j][0])/.07)*(j===c.length-1?1:1-c01((t-c[j+1][0])/.07));g.save();g.globalAlpha=o*c01(a*1.6);g.translate(x+ws[j]/2,(1-a)*34);const k=1+.07*on;g.scale(k,k);text(q,0,5,z,'rgba(15,5,45,.55)',{st:'rgba(15,5,45,.55)',sw:24});text(q,0,0,z,mc('#ffffff','#ffd43b',on),{st:'#1a0a40',sw:20});g.restore();x+=ws[j]+sp});g.restore()}
+ const s=c.map(x=>x[2].replace(/[.,:]$/,'')),z=78,q0=c[0][0]<.05?1:ss((t-c[0][0]+.05)/.16);g.font=`900 ${z}px Mont`;const sp=22,ws=s.map(x=>g.measureText(x).width),tot=ws.reduce((a,b)=>a+b)+sp*(s.length-1),f=min(1,900/tot);
+ g.save();g.globalAlpha=o*q0;g.translate(W/2,1490);g.scale(f,f);let x=-tot/2;s.forEach((q,j)=>{const on=ss((t-c[j][0]+.04)/.16)*(j===c.length-1?1:1-ss((t-c[j+1][0]+.04)/.16));text(q,x+ws[j]/2,0,z,mc('#ffffff','#ffd43b',on),{st:'#1a0a40',sw:18});x+=ws[j]+sp});g.restore()}
 // ---- Bildabschluss: Bewegungsunschärfe, Leuchten, Randabdunklung, Untertitel, Korn ----
 let cA,cB,sm,sm2,grain,vig,out;const mk=(w,h,o)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d',o)]};
 export function setup(c,p){P=p;c.width=W;c.height=H;out=c.getContext('2d',{alpha:false,willReadFrequently:true});cA=mk(W,H,{alpha:false,willReadFrequently:true});sm=mk(135,240);sm2=mk(135,240);g=cA[1];
  grain=mk(256,256);const d=grain[1].createImageData(256,256);for(let i=0;i<65536;i++){const v=rnd(i)*255;d.data.set([v,v,v,9],i*4)}grain[1].putImageData(d,0,0);
- vig=mk(W,H);const r=vig[1].createRadialGradient(W/2,H*.46,520,W/2,H*.46,1300);r.addColorStop(0,'rgba(8,0,30,0)');r.addColorStop(1,'rgba(8,0,30,.32)');vig[1].fillStyle=r;vig[1].fillRect(0,0,W,H)}
+ vig=mk(W,H);const r=vig[1].createRadialGradient(W/2,H*.46,520,W/2,H*.46,1300);r.addColorStop(0,'rgba(8,0,30,0)');r.addColorStop(1,'rgba(8,0,30,.16)');vig[1].fillStyle=r;vig[1].fillRect(0,0,W,H)}
 const zero=c=>{c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.filter='none'};
 let FT=0,UE=false,UK='';
 export function frame(t,draw,n=1,shutter=1/110){zero(out);FT=t;UE=false;UK='';for(let i=0;i<n;i++){const s=n>1?t+((i+.5)/n-.5)*shutter:t;g=cA[1];zero(g);draw(max(0,s));if(!i&&n>1&&UE)n=16;out.globalAlpha=1/(i+1);out.drawImage(cA[0],0,0)}zero(out);
  const a=sm[1],b=sm2[1];zero(a);a.filter='brightness(.82) contrast(1.9)';a.drawImage(out.canvas,0,0,135,240);zero(b);b.filter='blur(5px)';b.drawImage(sm[0],0,0);
- out.globalCompositeOperation='screen';out.globalAlpha=.3;out.imageSmoothingQuality='high';out.drawImage(sm2[0],0,0,W,H);zero(out);out.drawImage(vig[0],0,0);
- g=out;caption(t);zero(out);out.globalCompositeOperation='overlay';const f=floor(t*24),ox=-floor(rnd(f)*256),oy=-floor(rnd(f+9)*256);for(let x=ox;x<W;x+=256)for(let y=oy;y<H;y+=256)out.drawImage(grain[0],x,y);zero(out);g=cA[1]}
+ out.globalCompositeOperation='screen';out.globalAlpha=.14;out.imageSmoothingQuality='high';out.drawImage(sm2[0],0,0,W,H);zero(out);out.drawImage(vig[0],0,0);
+ g=out;caption(t);zero(out);g=cA[1]}
 // ---- Szenenfolge mit fließenden Übergängen ----
 // S: [[start,zeichne(t,u,dauer),{typ:'zoom'|'raus'|'wisch'|'schnitt',d,fx,fy,dx,dy}], …]; Übergang liegt mittig auf dem Start der Szene
 const tmp={};
@@ -82,7 +81,6 @@ export function folge(S,t,end){let i=S.length-1;while(i&&t<S[i][0])i--;const run
  for(const j of[i,i+1]){const n=S[j];if(!j||!n||!n[2]||n[2].typ==='schnitt')continue;const o=n[2],d=o.d??.5,k=(t-n[0])/d+.5;if(k<=0||k>=1)continue;
   UE=true;const ky=FT+'|'+j;if(UK!==ky){off('a',()=>run(j-1,FT));off('b',()=>run(j,FT));UK=ky}const A=tmp.a[0],B=tmp.b[0],e=ss(k),fx=o.fx??540,fy=o.fy??900,pic=(c,s,x,y,a,px=fx,py=fy)=>{g.save();g.globalAlpha=a;g.translate(px+x,py+y);g.scale(s,s);if(s<1)for(const X of[-1,0,1])for(const Y of[-1,0,1]){if(!X&&!Y)continue;g.save();g.translate(-px+(X?(X<0?0:2*W):0),-py+(Y?(Y<0?0:2*H):0));g.scale(X?-1:1,Y?-1:1);g.drawImage(c,0,0);g.restore()}g.drawImage(c,-px,-py);g.restore()};
   if(o.typ==='wisch'){const dx=o.dx??0,dy=o.dy??0;pic(A,1,-dx*e,-dy*e,1);pic(B,1,dx*(1-e),dy*(1-e),1)}
-  else if(o.typ==='raus'){pic(B,lerp(2.6,1,eo(k)),0,0,1);const a=1-c01((k-.12)/.4);pic(A,lerp(1,.38,e),0,0,a)}
-  else{const q=o.z??5;pic(A,lerp(1,q,ei(k*1.05)),0,0,1);pic(B,lerp(.62,1,eo(k)),0,0,ss((k-.32)/.4),540,900)}
+  else{const q=o.typ==='raus'?1/(o.z??1.28):o.z??1.28;pic(A,q**e,0,0,1);pic(B,q**(e-1),0,0,ss((e-.3)/.4))} // eine durchgehende Kamerafahrt: Tempo reißt am Wechsel nicht ab
   return}
  run(i,t)}
