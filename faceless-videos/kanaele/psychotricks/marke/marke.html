@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Mont;src:url(../../../engine/fonts/Montserrat-900.woff2);font-weight:900}</style></head><body><script type="module">
+// Logo und Banner „People Cheat Codes“, gezeichnet mit dem Baukasten der Shorts (kopf.js). Aufruf: render.mjs
+import { FARBE as F, kopf, figur, kreis, kasten, linie, text, breite, herz, elefant, pizza, katze, torte, in_ } from '../../../engine/scenes/kopf.js';
+const TAU = Math.PI * 2;
+// Gamepad in Kopf-Einheiten (Rand des Kopfes = 1)
+function gamepad(g, c = F.gelb) {
+  g.fillStyle = c; g.beginPath(); g.moveTo(-.36, -.34); g.lineTo(.36, -.34); g.bezierCurveTo(.66, -.34, .74, .02, .75, .3); g.bezierCurveTo(.76, .56, .5, .58, .38, .38); g.quadraticCurveTo(.31, .24, .2, .24); g.lineTo(-.2, .24);
+  g.quadraticCurveTo(-.31, .24, -.38, .38); g.bezierCurveTo(-.5, .58, -.76, .56, -.75, .3); g.bezierCurveTo(-.74, .02, -.66, -.34, -.36, -.34); g.fill();
+  kasten(g, -.33, -.06, .32, .11, .025, F.nacht); kasten(g, -.33, -.06, .11, .32, .025, F.nacht);
+  kreis(g, .33, -.17, .068, F.rot); kreis(g, .33, .05, .068, F.nacht); kreis(g, .22, -.06, .068, F.nacht); kreis(g, .44, -.06, .068, F.nacht);
+}
+function grund(g, W, H, schritt, r) { g.fillStyle = F.nacht; g.fillRect(0, 0, W, H); g.fillStyle = F.raster; for (let x = schritt / 2; x < W; x += schritt) for (let y = schritt / 2; y < H; y += schritt) { g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); } }
+function schein(g, x, y, r, c, a) { const v = g.createRadialGradient(x, y, 0, x, y, r); v.addColorStop(0, c + a); v.addColorStop(1, c + '00'); g.fillStyle = v; g.fillRect(x - r, y - r, 2 * r, 2 * r); }
+function kegel(g, x, unten, b, c) { const v = g.createLinearGradient(0, 0, 0, unten); v.addColorStop(0, c + '05'); v.addColorStop(.3, c + '30'); v.addColorStop(1, c + '16'); g.fillStyle = v; g.beginPath(); g.moveTo(x - 80, 0); g.lineTo(x + 80, 0); g.lineTo(x + b, unten); g.lineTo(x - b, unten); g.fill(); }
+function leuchten(C, g, blur, a) { const L = new OffscreenCanvas(C.width / 4, C.height / 4), l = L.getContext('2d'); l.drawImage(C, 0, 0, L.width, L.height); l.globalCompositeOperation = 'multiply'; l.drawImage(C, 0, 0, L.width, L.height); g.save(); g.globalCompositeOperation = 'lighter'; g.filter = `blur(${blur}px)`; g.globalAlpha = a; g.drawImage(L, 0, 0, C.width, C.height); g.restore(); }
+const B = {
+  logo(C, g) { C.width = C.height = 1600; g.scale(2, 2); g.fillStyle = '#1d1740'; g.fillRect(0, 0, 800, 800); schein(g, 400, 350, 480, '#6d55d6', 'aa');
+    g.fillStyle = F.weiss; g.beginPath(); g.roundRect(170, 636, 460, 300, 150); g.fill();
+    kopf(g, 400, 355, 262, { inhalt: q => in_(q, 0, .02, 1.04, 0, gamepad), licht: .9, rand: 34 }); g.setTransform(1, 0, 0, 1, 0, 0); leuchten(C, g, 34, .3); },
+  banner(C, g) { C.width = 2560; C.height = 1440; const M = 1280, BO = 1150; grund(g, 2560, 1440, 58, 3.2); kegel(g, 690, BO, 330, '#cfc6ff'); kegel(g, 1870, BO, 330, '#ffb9ad'); schein(g, M, 720, 760, '#6d55d6', '44');
+    g.setLineDash([26, 19]); g.strokeStyle = '#5b5680'; g.lineWidth = 5; g.beginPath(); g.moveTo(0, BO); g.lineTo(2560, BO); g.stroke(); g.setLineDash([]);
+    figur(g, 690, { y: BO, s: 1.22, kopfr: 112, atmen: 0, arme: [14, 30], inhalt: q => in_(q, 0, .02, 1.04, 0, gamepad), licht: .8 });
+    figur(g, 1870, { y: BO, s: 1.22, kopfr: 112, atmen: 0, arme: [30, 14], c: F.koralle, inhalt: q => in_(q, 0, .04, .8, 0, x => herz(x, F.gelb)), licht: .9 });
+    // Gedanken in Glaskugeln, außerhalb des sicheren Bereichs
+    const T = (x, y, r, f, s = .82) => kopf(g, x, y, r, { c: '#8d88a8', inhalt: q => in_(q, 0, 0, s, 0, z => f(z, .3)), licht: .35, rand: 7 });
+    T(385, 640, 88, elefant); T(170, 790, 74, pizza, .95); T(2175, 640, 88, katze, 1); T(2390, 790, 74, torte, .85);
+    text(g, 'PEOPLE', M, 618, 150, F.weiss); const h = 150 * Math.min(1, 790 / breite(g, 'CHEAT CODES', 150)); text(g, 'CHEAT CODES', M, 758, h, F.gelb);
+    text(g, 'Watch one sentence change a mind.', M, 866, 40, '#cfc9e6'); leuchten(C, g, 26, .28); },
+};
+window.mal = async n => { await document.fonts.load('900 80px Mont'); const C = document.createElement('canvas'); C.width = C.height = 1; const g = C.getContext('2d'); B[n](C, g); return C.toDataURL('image/png'); };
+</script></body></html>
