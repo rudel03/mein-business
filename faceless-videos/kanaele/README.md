@@ -13,7 +13,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | tier-fakten | Krasse Tier-Fakten | Zoe oder Skye (Test ok) | Profil, Probevideo offen |
 | medizin-phaenomene | Krasse Körper-Phänomene | Sterling oder Gideon (Test) | Profil angelegt 15.12., Probevideo offen |
 | true-crime | True Crime in 60 Sekunden | Sterling, Gideon oder Andre (Test) | Profil angelegt 15.12., Probevideo offen; vorher Anwalt (Persönlichkeitsrechte) |
-| psychotricks | People Cheat Codes (Englisch) | Sterling (Englisch) | pe001 + pe002 im 2D-Stil „Kopfkino“ fertig (Fassung 4), warten auf Freigabe |
+| psychotricks | People Cheat Codes (Englisch) | Sterling (Englisch) | 2D-Stil „Kopfkino“: pe001 + pe002 am 24.12. veröffentlicht, pe003 für 26.12. in Postiz geplant |
 | wahre-storys | Wahre Geschichten im Thriller-Stil | Sterling oder Gideon | Profil, Start nach den ersten 2 Kanälen |
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |

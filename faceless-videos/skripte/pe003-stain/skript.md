@@ -16,7 +16,7 @@ Titel, Beschreibung und angehefteter Kommentar: `beschreibung.txt`.
 10. **Du:** "One... two... wait."
 11. **Erzähler:** Nope. He's looking at the cake behind you! That leaves one.
 12. **Erzähler:** And that spotlight? You were holding it yourself.
-13. **Erzähler:** So, which embarrassing moment can you still not forget?
+13. **Erzähler:** So, which embarrassing moment can you not forget?
 14. **Erzähler:** Tell me in the comments! I promise, nobody else remembers it.
 
 ## Belege

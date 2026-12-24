@@ -9,5 +9,8 @@
 
 | Video | Postiz-Datei | Termin | Stand |
 |---|---|---|---|
-| pe001 Crush | https://uploads.postiz.com/D7jS8fwqgD.mp4 | Vorschlag 25.12.2026, 18:30 | hochgeladen, NICHT geplant, wartet auf Freigabe |
-| pe002 Respekt | https://uploads.postiz.com/mrMKkUiNkQ.mp4 | Vorschlag 27.12.2026, 18:30 | hochgeladen, NICHT geplant, wartet auf Freigabe |
+| pe001 Crush | https://uploads.postiz.com/D7jS8fwqgD.mp4 | 24.12.2026, 23:14 | sofort veröffentlicht auf Wunsch des Inhabers (Post `cmy24bcsb11rgpc08j4m6tlto`) |
+| pe002 Respekt | https://uploads.postiz.com/mrMKkUiNkQ.mp4 | 24.12.2026, 23:14 | sofort veröffentlicht auf Wunsch des Inhabers (Post `cmy24bcsp11rhpc08vhpwcfuq`) |
+| pe003 Fleck | https://uploads.postiz.com/oEQSaqSPL9.mp4 | 26.12.2026, 18:30 | geplant (Post `cmy24bct811ripc08zspzw3se`) |
+
+Nächster freier Termin: 27.12.2026, 18:30 Uhr.

@@ -6,6 +6,7 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 ## Fertig
 - ✅ pe001 Crush: die Nachfrage zählt (belegt, `skripte/pe001-follow-up`)
 - ✅ pe002 Respekt: „I don't want to sound arrogant, but…“ (belegt, `skripte/pe002-warning-label`)
+- ✅ pe003 Fleck: alle starren dich an? Der Scheinwerfer-Effekt (belegt, `skripte/pe003-stain`)
 
 ## Crush und Dating
 - ☐ They like you more than you think: nach dem ersten Gespräch unterschätzen wir, wie sehr wir gemocht wurden („liking gap“, Boothby u. a. 2018, zu prüfen)
