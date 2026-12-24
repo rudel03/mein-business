@@ -1,7 +1,7 @@
 {
  "id": "warum-ist-das-so",
  "name": "Why It Clicks (Vorschlag, Inhaber entscheidet; intern: Warum ist das so?)",
- "status": "Neuer Stil nach Referenz 01 (Inhaber 23.12.2026). Probevideo e002 „Why do you jerk awake“ fertig, wartet auf Freigabe (Stil, Stimme, Format-Satz)",
+ "status": "Stil nach Referenz 01, Fassung 2 flüssiger und detailreicher (Inhaber 24.12.2026). Probevideo e002 wartet auf Freigabe (Stil, Stimme, Format-Satz)",
  "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist. Fragen, die sich alle stellen, auf die aber kaum jemand die Antwort kennt; das Unsichtbare wird zur Zeichentrick-Figur",
  "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Symptome/Medizin auf Deutsch; tier-fakten = Tiere. Hier: jede Alltagsfrage inkl. Körper, auf Englisch, als 2D-Trickfilm",
  "zielgruppe": "breit 12–50, englischsprachig (US/UK); familienfreundlich; US-Englisch (gas, nicht petrol)",
@@ -28,7 +28,8 @@
   "farben": "satte Verläufe Indigo/Magenta/Orange/Türkis, starkes Leuchten",
   "markenzeichen": "Unsichtbares wird zur Figur mit großen Augen (Gehirn, Tagschicht, Nachtschicht, Funke)",
   "etiketten": "kleine bunte Kästen mit 1–3 Wörtern bzw. großer Zahl, neben der Figur",
-  "uebergaenge": "Kreisblende, bunter Farbwisch, harter Schnitt auf Knall"
+  "uebergaenge": "Kamera zoomt hinein/heraus oder schwenkt; harter Schnitt nur auf Knall",
+  "bewegung": "60 Bilder/s, Bewegungsunschärfe, Federn, weiche Gesichter"
  },
  "stimme": {
   "engine": "elevenlabs (Higgsfield text2speech_v2)",

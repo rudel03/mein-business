@@ -54,7 +54,7 @@ def sfx(k):
 
 v = cfg["voice"]; wav = os.path.join(T, "stimme.wav")
 sh("ffmpeg", "-y", "-v", "error", "-i", os.path.join(B, cfg["audio_full"]), "-af", f"silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration={v['pause'] + .04}:stop_silence={v['pause']}:stop_threshold=-34dB,atempo={v['tempo']},loudnorm=I=-16:TP=-2,apad=pad_dur=0.9", "-ar", str(SR), wav)
-st = pcm(wav); W = zeiten(wav); total = len(st) / SR; json.dump({"scene": cfg["scene"], "fps": 30, "total": round(total, 3), "words": W}, open(os.path.join(T, "plan.json"), "w"), ensure_ascii=False)
+st = pcm(wav); W = zeiten(wav); total = len(st) / SR; json.dump({"scene": cfg["scene"], "fps": cfg.get("fps", 60), "total": round(total, 3), "words": W}, open(os.path.join(T, "plan.json"), "w"), ensure_ascii=False)
 def at(ph):
     a = [norm(x) for x in ph.split()]; w = [norm(x[2]) for x in W]
     return next(W[i][0] for i in range(len(w)) if w[i:i + len(a)] == a)
