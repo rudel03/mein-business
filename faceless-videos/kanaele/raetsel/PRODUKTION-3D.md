@@ -23,6 +23,8 @@ Vom Inhaber am 22.12.2026 als dauerhafter Standard vorgegeben. Ersetzt Sticker-S
 ## Länge: höchstens 58 s, eine Version pro Folge
 Regel des Inhabers für alle Kanäle (22.12.2026, `../../PRODUKTIONSREGELN.md` + `../../CLAUDE.md`), gemessen an der fertigen Datei. Ab 08 direkt so bauen: `script.json` → `"end": 57.8` (Ende) und `"count": 28.5` (Start des Countdowns). `fast` (doppeltes Tempo ohne Sprache) nur noch als Reserve. Nie Denkzeit oder Hinweise kürzen.
 
+**Lange Folge (09, 24.12.2026):** Der Inhaber wollte diese eine Folge ausdrücklich „mindestens 2 Minuten lang“ (122 s). Ohne neue Ansage gilt für die nächsten Folgen wieder höchstens 58 s. Aufbau für lange Folgen: Notlage 0–11 · Figuren einzeln mit Gag 11–30 · Regeln einzeln vorgeführt 31–43 · naheliegender Plan läuft und scheitert sichtbar 43–61 · Frage + Countdown 62–76 · Hinweis vor der Lösung 77–86 · Lösung Zug um Zug mit laufender Anzeige 87–111 · Pointe + Loop. Shorts nehmen höchstens 3 Minuten.
+
 ## Format-Satz und erste Sekunde (ab 08)
 **Format:** Phil steckt in einer absurden Notlage, und nur ein Rätsel holt ihn heraus. Gleiche Low-Poly-Welt, gleicher Phil, gleiche Stimme; neu ist nur die Idee. Bild 0 zeigt die Notlage schon in Bewegung und ohne Ton verständlich (08: Riese salzt Phil im Suppentopf). Vor dem Rendern Standbilder bei 0,0 und 0,5 s prüfen.
 
@@ -64,3 +66,4 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 06 | Watch This Cup – Frozen Lodge | verschneite Berghütte | Detektiv | Fuchs: Glas liegt draußen, keine Fußspuren |
 | 07 | The Way Out Is Inside a Frog – Frog Temple | Dschungeltempel | Waage/Logik | zuerst 3 gegen 3 |
 | 08 | Phil Is About to Be Soup – Giant's Kitchen | Küche eines Riesen | Logik/Paradox | „You'll make me pie“: jede Tat bräche die Regel des Riesen |
+| 09 | Phil, a Bear and a Fridge – Lava Bridge (122 s) | Vulkan mit Hängebrücke | Planung | Eule und Bär gehen zusammen, und der Fuchs holt die Laterne zurück (17 statt 19 Minuten) |

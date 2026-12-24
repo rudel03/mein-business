@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 08 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 09 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -32,3 +32,18 @@ saetze = {'A I taste awful': lambda tat, aw: aw, "B You'll make me soup": lambda
 frei = [k for k, f in saetze.items() if all(not e for e in erlaubt(f))]; gekocht = [k for k, f in saetze.items() if all(e for e in erlaubt(f))]
 assert frei == ["C You'll make me pie"] and len(gekocht) == 2, (frei, gekocht)
 print('08 rettet:', frei, '| dem Riesen bleibt immer eine erlaubte Tat bei:', gekocht)
+# 09: Brücke 1/2/5/10 Minuten, höchstens zwei, Laterne immer dabei: kürzeste Zeit und alle besten Abläufe
+from itertools import combinations
+Z = {'Phil': 1, 'Fox': 2, 'Owl': 5, 'Bear': 10}
+def wege(grenze):
+    def geh(hier, z, plan):
+        for n in (1, 2):
+            for hin in combinations(sorted(hier), n):
+                t = z + max(Z[x] for x in hin); rest = hier - set(hin)
+                if t > grenze: continue
+                if not rest: yield t, plan + [hin]; continue
+                for rueck in set(Z) - rest:
+                    if t + Z[rueck] <= grenze: yield from geh(rest | {rueck}, t + Z[rueck], plan + [hin, (rueck,)])
+    return list(geh(frozenset(Z), 0, []))
+assert not wege(16); best = wege(17); video = [('Fox', 'Phil'), ('Phil',), ('Bear', 'Owl'), ('Fox',), ('Fox', 'Phil')]; assert video in [p for _, p in best]
+naiv = 2 + 1 + 5 + 1 + 10; assert naiv == 19; print('09: unter 17 unmöglich, 17 geht auf', len(best), 'Arten (nur vertauschte Rückwege), Phils Plan braucht', naiv)
