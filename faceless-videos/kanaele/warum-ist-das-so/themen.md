@@ -7,7 +7,7 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig (mit Nr.). Außer ▶ ist alles
 ## Neue Hook-Regel (23.12.): Frage, die sich jeder stellt und auf die keiner eine Antwort hat
 Note der Testrunde (kleines Gemini-Modell, 2 Läufe), alles außer e002/e003 noch ohne Quellenprüfung:
 - ▶ **Why do you jerk awake right before falling asleep?** 9,7 (e002, Probevideo fertig)
-- ▶ Why do you walk into a room and forget why? 8,8 (e003, fertig, wartet auf Freigabe)
+- ▶ Why do you walk into a room and forget why? 8,8 (e003, freigegeben, geplant 25.12. 18 Uhr)
 - ☐ Why can't you tickle yourself? 8,7
 - ☐ Why does a song get stuck in your head? 7,7
 - ☐ Why does your voice sound weird on recordings? 7,2

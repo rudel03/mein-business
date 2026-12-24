@@ -16,8 +16,8 @@ Konten: YouTube „Brain Asks Why“ **verbunden** (geprüft 24.12.2026), Integr
 
 TikTok/Instagram: gleicher Text ohne #shorts; TikTok-Titel höchstens 90 Zeichen, `DIRECT_POST`, keine Musik auswählen.
 
-## e003 – Doorway (erste neue Folge; erst nach Freigabe planen)
-- Video: `ausgabe/e003-doorway.mp4` (≈ 50 s, ohne Musik), noch nicht in Postiz
+## e003 – Doorway (freigegeben 24.12.; ✅ **geplant: 25.12.2026, 18:00 Uhr**, YouTube, Post-ID `cmy23g7ac1105p407eukjzhnw`)
+- Video: https://uploads.postiz.com/0IhHnfTmb6.mp4 (≈ 50 s, ohne Musik)
 - YouTube-Titel: Why do you walk into a room and forget why? 🚪 #shorts
 - Tags: why, explained, memory, brain, doorway effect
 
