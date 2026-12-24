@@ -24,4 +24,4 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Jemand wird mit deiner Duschidee reich / Ideen sind gratis, bezahlt wird die Arbeit ✅ me015 „Shower Idea“ (23.12.2026, EN, zur Sichtung)
 - Gleiches Wasser, anderer Preis / Regal wechseln statt nur härter arbeiten, höhere Zahl nennen ✅ me016 „Airport Water“ (23.12.2026, EN, zur Sichtung)
 - Du teilst dich in zwei: Sofa oder Eimer, ein Jahr im Vergleich ✅ me017 „One Bucket Apart“ (24.12.2026, EN, **124 s** auf Wunsch, zur Sichtung)
-- Beerdigung für deinen Lohn: jeder Dollar ist ein Mitarbeiter, den du freitags entlässt ✅ me018 „Payday Funeral“ (24.12.2026, EN, 53,5 s, geplant 25.12.)
+- Beerdigung für deinen Lohn: jeder Dollar ist ein Mitarbeiter, den du freitags entlässt ✅ me018 „Payday Funeral“ (24.12.2026, EN, 53,5 s, veröffentlicht 25.12.)
