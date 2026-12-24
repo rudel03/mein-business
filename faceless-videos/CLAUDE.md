@@ -6,6 +6,9 @@ Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: 
 
 > **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
 
+## 🆕 Neuer Kanal `duestere-fakten` (24.12.2026)
+Inhaber: „noch eine niche … düstere Fakten wo man Gänsehaut bekommt“. Profil, Themen und Skript 01 in `kanaele/duestere-fakten/`. Vorschlag: feste Figur „Nachtwächter mit Laterne“, ein wahrer Fakt je Folge. **Offen (Inhaber):** Format-Satz bestätigen, Sprache (Empfehlung Englisch), Probevideo. Fallstrick: YouTube lehnt Schock ohne Geschichte und zusammengewürfelte KI-Clips ab. Marktzahlen fehlen, weil vidIQ-Credits leer sind (neu ab 15.01.2027).
+
 ## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)
 Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst“, dazu: **keine Musik, mindestens 1 Minute, fragwürdiger Hook, Dopamin-Schleifen, zum Mitmachen animieren, krank absurdes Ende direkt vor der Antwort auf eine wichtige Frage.** Umsetzung = Folge **034** (`skripte/034-eiswuerfel-pinguine/`, wartet auf Freigabe).
 - Technik: eigener Baukasten `engine/knete.js` (Figuren `person`/`penguin`, Mimik, Requisiten), Seite `engine/knete.html` (Untertitel, Schilder oben), Renderer `engine/knete.mjs`, Szenen `engine/scenes/eis_knete.js`. Unabhängig von `index.html`.

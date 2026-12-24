@@ -1,0 +1,55 @@
+{
+ "id": "duestere-fakten",
+ "name": "Der Nachtwächter / The Night Watchman (Arbeitstitel, Verfügbarkeit nicht geprüft)",
+ "status": "Profil angelegt (24.12.2026) – Format, Sprache und Probevideo offen",
+ "nische": "Düstere, wahre Fakten mit Gänsehaut: Geschichte, Orte, Natur, vergessene Berufe und Gegenstände. Grusel durch die Wahrheit, nicht durch Blut.",
+ "abgrenzung": "true-crime = Kriminalfälle; medizin-phaenomene = Körper/Gehirn; wahre-storys = Coups und Hochstapler. Hier: keine Täter-Fälle, keine Krankheiten.",
+ "format_satz": "Der Nachtwächter leuchtet mit seiner Laterne auf etwas Unheimliches, und die wahre Erklärung ist schlimmer als jede Geistergeschichte.",
+ "sprache": "offen – Empfehlung Englisch (wie motivation)",
+ "zielgruppe": "16–40, Grusel-, Mystery- und Geschichtsfans",
+ "ton": "leise, nah, ruhig, fast freundlich; trocken statt reißerisch; keine Kraftausdrücke, kein Humor über Tote",
+ "aufbau": [
+  "0–1 s: das unheimlichste Bild im Laternenlicht, in Bewegung, ohne Ton verständlich",
+  "Hook-Satz: was hier nicht stimmt",
+  "Ort + Jahr, ein Satz (macht klar: das ist echt)",
+  "Naheliegende Erklärung – und warum sie falsch ist",
+  "Die wahre Erklärung, Schritt für Schritt",
+  "Gänsehaut-Satz: das Detail, das hängen bleibt",
+  "Laterne geht aus (festes Schlusszeichen)"
+ ],
+ "laenge_s": [45, 57],
+ "look": {
+  "engine": "3D-Low-Poly (Annahme bis zur ersten Referenz)",
+  "himmel": "night, Nebel",
+  "farben": "fast schwarz-blau, einziges warmes Licht = Laterne (Orange)",
+  "etiketten": true,
+  "extra": "Figur immer gleich: langer Mantel, Hut, Gesicht im Schatten, Laterne; langsame Kamerafahrten; Tote nur als Umriss, Tuch oder Schatten"
+ },
+ "musik": "../_allgemein/musik/spannung/ (Long Note Four; CC BY 4.0, Namensnennung in der Beschreibung)",
+ "stimme": {
+  "engine": "elevenlabs",
+  "name": "(Test: Gideon oder Sterling – tief, leise, nah)",
+  "voice_id": null,
+  "tempo": 1.0,
+  "tight": false
+ },
+ "quellen_pflicht": "Mindestens 2 unabhängige seriöse Quellen je Aussage in skript.md (Museum, Universität, Behörde, Fachartikel). Umstrittenes im Video als umstritten nennen. Legenden nie als Fakt.",
+ "recht": [
+  "YouTube 'Unsatisfying or Off-putting Content': kein Schock nur für Aufrufe, keine zusammengewürfelten KI-Clips; jede Folge braucht eine zusammenhängende Geschichte und Erkenntnis",
+  "YouTube 'Inauthentic Content': kein austauschbares Listen-/Vorlagenformat ('5 gruselige Fakten')",
+  "Kein Blut, keine entstellten Körper, keine leidenden Kinder (Werbeeinnahmen)",
+  "Kein Suizid als Thema, keine lebenden oder identifizierbaren Privatpersonen",
+  "Bei Katastrophen mit lebenden Angehörigen sachlich bleiben, keine Pointe über die Opfer",
+  "KI-Label setzen"
+ ],
+ "plattformen": ["youtube_shorts", "instagram_reels", "tiktok"],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {"youtube": null, "instagram": null, "tiktok": null},
+ "posting_slots": ["21:00"],
+ "videos_pro_woche": 3,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 1 Wort, Highlight Laternen-Orange",
+ "text_oben_unten": false,
+ "akzent_check": true
+}
