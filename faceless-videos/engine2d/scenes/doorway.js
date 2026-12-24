@@ -6,7 +6,7 @@ const T={};let S,END;
 export function init(p){END=p.total;const a=(k,ph,n)=>T[k]=at(ph,n);
  a('forget','forget why');a('had','You had');a('get','Get the');a('now',"Now you're");a('star','staring at');a('here',"Here's the");a('door','the door');a('sci','Scientists had');a('carry','carry things');a('then','then quizzed');a('after','After a');a('forgot','forgot more');a('same','the same');a('one','one room');a('best','The best');a('scenes','in scenes');a('and','And a');a('cut','a cut');a('room','New room');a('scene','new scene');a('so','So your');a('packs','packs up');a('space','make space');a('sch','And the scissors');a('too','Packed up');a('just','So just');a('lab','In the');a('help',"didn't help");a('newer','And newer');a('mostly','it mostly');a('full','already full');a('prob',"So it's");a('tidy',"It's just");a('follow','So follow');a('what','what did');a('steal','door steal');
  const z=(o={})=>({typ:'zoom',d:.8,...o}),r={typ:'raus',d:.8},w={typ:'wisch',dx:W,dy:0,d:.95};
- S=[[0,frisst],[T.had-.15,kueche,w],[T.here-.12,verdacht,w],[T.sci-.15,versuch,r],[T.best-.15,film,w],[T.and-.1,schnitt,w],[T.so-.05,packen,z()],[T.just+.05,zurueck,{...w,d:.8}],[T.newer-.12,voll,{typ:'wisch',dx:0,dy:H,d:.95}],[T.prob-.12,ordnung,{typ:'wisch',dx:0,dy:-H,d:.95}],[T.follow-.15,schluss,w]]}
+ S=[[0,frisst],[T.had-.15,kueche,w],[T.here-.12,verdacht,w],[T.sci-.15,versuch,r],[T.best-.15,film,w],[T.and-.1,schnitt,w],[T.so-.05,packen,w],[T.just+.05,zurueck,{...w,d:.8}],[T.newer-.12,voll,{typ:'wisch',dx:0,dy:H,d:.95}],[T.prob-.12,ordnung,{typ:'wisch',dx:0,dy:-H,d:.95}],[T.follow-.15,schluss,w]]}
 export const draw=t=>folge(S,t,END);
 const fl=c=>{g.fillStyle=c;g.fillRect(-210,-90,1500,2100)},san=(u,d)=>ss(c01(u/d));
 // ---- Bausteine ----
@@ -51,7 +51,7 @@ function versuch(t,u){const z=ss(seg(t,T.after+1.0,T.same+.35));K.wl('lab',()=>f
 function bildfeld(i,x,t){tf(x,0,1,0,()=>{const C=[['#5a3fc0','#8d6be0'],['#ff9a5c','#ffc77a'],['#2fae9f','#7fdcc0']][i],p=rrp(-190,-160,380,320,26);path(p,lin(0,-160,0,160,...C));clip(p,()=>{if(i===0)K.wecker(0,0,1.05,.08*sin(t*2));else if(i===1){path('M-84 -60 H84 L70 66 C64 92 40 96 0 96 C-40 96 -64 92 -70 66Z','#fff');ring(92,8,34,18,'#fff',-1.4,1.4);el2(0,-60,84,20,'#6b3320')}else schere(0,14,1.05,.4)})})}
 function streifen(y,ver,t,s=1){tf(540,y,s,-.03,()=>{rr(-1000,-222,2000,444,0,'#1a1040');for(let i=-9;i<10;i++)for(const d of[-1,1])rr(i*96-28-(ver%96),d*191-15,56,30,8,'#efe6ff');for(let i=0;i<6;i++)bildfeld(i%3,(i-1)*440-ver,t)})}
 function film(t,u){const k=ss(seg(t,T.scenes-.9,T.scenes));cam(540,900,lerp(1,1.05,san(u,4)),0,()=>{K.hirnraum(t);K.wl('fb',()=>path('M-210 1400 C200 1355 880 1355 1290 1400 V2010 H-210Z','#7a2f7c'));
- g.save();g.translate((1-k)*1300,0);streifen(500,ss(seg(t,T.scenes-.3,T.and+.6))*440,t);g.restore();
+ g.save();g.translate((1-k)*1700,0);streifen(500,ss(seg(t,T.scenes-.3,T.and+.6))*440,t);g.restore();
  hirn(540,1080,1.28,t,kf(t,[[0,mi('froh',{ly:-.2})],[T.scenes-.6,mi('froh',{ly:-.8,mo:.3}),.4]]),{arme:[[-236,lerp(90,-120,k)],[236,lerp(90,-120,k)]],rim:'#ffffff'})})}
 // ---- 6 / 8 Zwei Zimmer mit Türrahmen ----
 const zwei=()=>{K.wl('zwei',()=>{fl('#6a48cc');g.fillStyle='#f28a5e';g.fillRect(540,-90,800,2100);g.fillStyle='#3d2494';g.fillRect(-210,1330,750,700);g.fillStyle='#b8485e';g.fillRect(540,1330,800,700);path('M580 600 L790 566 V1392 L580 1340Z','#2fc6b4');path('M770 569 L790 566 V1392 L770 1387Z','#178a96');el2(728,990,17,20,'#ffc94f');rr(486,560,108,790,18,'#ffe2b8');g.fillStyle='rgba(120,60,20,.16)';g.fillRect(560,560,34,772)})};
