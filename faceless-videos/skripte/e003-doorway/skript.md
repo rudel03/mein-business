@@ -1,6 +1,6 @@
 # e003 – Why do you walk into a room and forget why?
 
-Status: **freigegeben 24.12.2026**, geplant 25.12.2026 18:00 Uhr (YouTube). Text und Einstellungen: `video.json`, Szenen: `engine2d/scenes/doorway.js`. Bauen: `python3 pipeline/make_2d.py skripte/e003-doorway/video.json` → `ausgabe/e003-doorway.mp4` (≈ 50 s, nicht im Repository).
+Status: **freigegeben 24.12.2026**, veröffentlicht 25.12.2026 00:10 Uhr (YouTube). Text und Einstellungen: `video.json`, Szenen: `engine2d/scenes/doorway.js`. Bauen: `python3 pipeline/make_2d.py skripte/e003-doorway/video.json` → `ausgabe/e003-doorway.mp4` (≈ 50 s, nicht im Repository).
 
 ## Idee
 - Erstes Bild: Eine Tür mit Gesicht frisst den Gedanken (Schere in der Denkblase) des Jungen. Ohne Ton verständlich.
