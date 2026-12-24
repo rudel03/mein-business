@@ -27,6 +27,7 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 
 ## 4. Veröffentlichen über Postiz, immer ohne Musik (Inhaber, 24.12.2026)
 - „ich will wieder das du mit postiz anfängst ab jetzt und alles planst immer ohne musik“. Jedes fertige Video gleich in Postiz planen, Datei ohne Musik, keine Musik über Postiz anhängen, KI-Label an.
+- Nur neu erstellte Videos planen, keine alten nachholen (Inhaber, 24.12.2026: „ab jz neu erstellte keine alten“).
 - Vorher prüfen, ob das Video schon online oder geplant ist (`postsListTool` + öffentliche Kanalseite).
 
 ## Keine Zeit verschwenden mit
