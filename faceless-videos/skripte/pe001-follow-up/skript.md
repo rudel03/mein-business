@@ -3,7 +3,7 @@
 Stand 23.12.2026 · Kanal `psychotricks` · wartet auf Freigabe des Inhabers, nichts gepostet.
 Titel, Beschreibung und angehefteter Kommentar: `beschreibung.txt`.
 
-## Sprechtext (Fassung 4, Stimme wird noch aufgenommen)
+## Sprechtext (Fassung 4)
 1. **Erzähler:** Your crush just let you into their head.
 2. **Erzähler:** And you slammed the door!
 3. **Erzähler:** They tell you,

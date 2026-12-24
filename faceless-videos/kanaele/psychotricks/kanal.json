@@ -1,7 +1,7 @@
 {
  "id": "psychotricks",
  "name": "Cracked Open (Arbeitstitel, Vorschlag – Inhaber entscheidet)",
- "status": "Vierte Fassung (23.12.2026): 2D-Look „Kopfkino“ mit Glasköpfen, einfach erzählt. Bilder für pe001 + pe002 fertig, neue Stimme und Freigabe offen.",
+ "status": "Vierte Fassung (24.12.2026): 2D-Look „Kopfkino“ mit Glasköpfen, einfach erzählt, Sterling mit Gefühl. pe001 (45 s) + pe002 (43 s) fertig, warten auf Freigabe.",
  "nische": "Psychologische Tricks im Umgang mit Menschen: Crush, Kennenlernen, Respekt, Freunde, Gruppen, Gespräche",
  "zielgruppe": "16–30, USA/UK und englischsprachige Welt",
  "ton": "Englisch. Weiser Erzähler mit Begeisterung, erzählt einfach eine Szene: jeder Satz hat ein Gefühl (neugierig, entsetzt, flüsternd, lachend). Alltagssprache, keine Sinnbilder, nie belehrend, keine Kraftausdrücke.",
@@ -30,7 +30,7 @@
   "engine": "elevenlabs über Higgsfield text2speech_v2",
   "name": "Sterling (elevenlabs-Preset)",
   "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
-  "tempo": 1.0,
+  "tempo": 0.96,
   "tight": false,
   "ausdruck": "ElevenLabs-Regie-Tags vor jedem Satz ([excited], [whispers], [curious], [sighs], [laughs] …), ganze Erzählung in einem Auftrag"
  },

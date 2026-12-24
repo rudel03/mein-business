@@ -3,7 +3,7 @@
 Stand 23.12.2026 · Kanal `psychotricks` · wartet auf Freigabe des Inhabers, nichts gepostet.
 Titel, Beschreibung und angehefteter Kommentar: `beschreibung.txt`.
 
-## Sprechtext (Fassung 4, Stimme wird noch aufgenommen)
+## Sprechtext (Fassung 4)
 1. **Erzähler:** Don't think of a pink elephant.
 2. **Erzähler:** Too late! It's already in your head.
 3. **Erzähler:** And you do this to people all the time.

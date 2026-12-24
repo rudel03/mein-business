@@ -83,12 +83,12 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - Stimmtests 14.12. (Akzent-Check, match/Sicherheit): Marcus 0.97/0.95, Julian 0.95/0.94, Max 0.97/0.93, Caspian 0.89 (verschluckt „Zuckersirup“), Zoe 0.90/0.95, Skye 0.90/0.94, Sterling 1.00/0.97, Gideon 1.00/0.97, Andre 1.00/0.94, Knox 0.90 („Broder“). Datei für den Inhaber: `kanaele/_stimmtests/stimmproben-alle-kanaele.mp3`.
 - Higgsfield-Credits 14.12.: 159,6 (≈ 26 Videos à 6 Credits).
 
-## 🧠 Kanal psychotricks: Stil „Knete mit Professor“ (23.12.2026, Videos warten auf Freigabe)
+## 🧠 Kanal psychotricks: 2D-Stil „Kopfkino“ (24.12.2026, Videos warten auf Freigabe)
 - **Richtung:** Englisch, Psychologie im Umgang mit Menschen (Crush, Respekt, Kennenlernen, Freunde). Profil, Themen, Stil: `kanaele/psychotricks/`.
 - **Inhaber 23.12.:** Stimme enthusiastischer mit Gefühl hinter jedem Satz, alles wörtlicher animieren, anderer Stil. Davor abgelehnt: 2D-Cartoon + Quinn (22.12.), „Goldener Faden“ (23.12.).
-- **Inhaber 23.12. (nachmittags):** weniger Quellen, einfach erzählen, 2D ähnlich den Motivations-Shorts, aber eigen → Fassung 4 „Kopfkino“ (`engine/kopf.html`, `engine/scenes/kopf.js`), Knete abgelehnt. Stimme muss noch neu aufgenommen werden (`skripte/pe…/audio/voice.mp3` passt noch zur alten Fassung).
-- **Jetzt:** Knetfiguren spielen jeden Satz wörtlich, ein Professor erklärt (Stimme Sterling mit Regie-Tags). Baukasten `engine/scenes/psych_knete.js`, Ablauf `knet_plan.py` → Standbilder → `knet_ton.py` → `knet_render.sh` → `qa_check.py`, Einzelheiten in `stil.md`.
-- **pe001 Crush** und **pe002 Respekt**: Fassung 3 fertig (38 s und 37 s), Belege und Grenzen in `skript.md`. Kürzer als das Ziel 45 s, weil nur eine Studie je Folge bleibt.
+- **Inhaber 23.12. (nachmittags):** weniger Quellen, einfach erzählen, 2D ähnlich den Motivations-Shorts, aber eigen → Fassung 4 „Kopfkino“ (`engine/kopf.html`, `engine/scenes/kopf.js`), Knete abgelehnt.
+- **Jetzt:** flache Figuren mit Glasköpfen, man sieht im Kopf, was ein Satz auslöst. Keine Studien im Sprechtext, Belege und Grenzen nur in `skript.md` und Beschreibung. Ablauf `knet_plan.py` → Standbilder → `knet_ton.py` → `knet_render.sh` → `qa_check.py`, Einzelheiten in `stil.md`.
+- **pe001 Crush** (45 s) und **pe002 Respekt** (43 s): Fassung 4 fertig, Stimme Sterling neu aufgenommen (5,4 Credits, freigegeben). Beide Prüfungen ohne Fehler.
 - **Offen:** Freigabe beider Videos, Kanalname, Musik ja/nein, Konten.
 
 ## 🔬 Tiefenrecherche 15.12.2026 – Entscheidungen

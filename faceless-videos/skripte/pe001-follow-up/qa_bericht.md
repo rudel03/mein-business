@@ -3,20 +3,15 @@ Video: `ausgabe/pe001-follow-up.mp4`
 
 ## 1. Format-Regeln
 - ✅ Aufruf am Ende vorhanden
-- ✅ Länge 37.9 s (Soll 35–57 s)
+- ✅ Länge 45.1 s (Soll 35–57 s)
 
-## 2. Rechtschreibung + Grammatik (gemini-3-flash-preview)
-Hier sind die Fehler in den vorliegenden Texten:
+## 2. Rechtschreibung + Grammatik (gemini-flash-latest)
+KEINE FEHLER
 
-*   **Sprechtext & Untertitel** – your crush → Your crush – Großschreibung am Satzanfang (bzw. Beginn des narrativen Blocks) erforderlich.
-*   **Etiketten im Bild** – first chats, 15 minutes → FIRST CHATS, 15 MINUTES – Laut Anweisung sollen Etiketten im Bild einheitlich in Großbuchstaben (Capitals) verfasst sein.
+## 3. Sprache (Whisper, Übereinstimmung 100%)
+-   8.1 s – soll „oh“ · gehört „“
 
-*Hinweis: Die Angabe „almost four hundred“ (fast 400) im Text und „398“ im Etikett stellt keinen Fehler dar, da das Etikett die präzise Zahl nennt, während der Sprechtext sie für den Redefluss natürlich rundet.*
-
-## 3. Sprache (Whisper, Übereinstimmung 96%)
--  11.9 s – soll „let“ · gehört „led“
-
-Unsichere Wörter (Akzent/Betonung prüfen):   5.0 s „Oh,“ (0.10),  27.3 s „And“ (0.28),  33.5 s „I“ (0.20)
+Unsichere Wörter (Akzent/Betonung prüfen):   8.1 s „me“ (0.25),  28.9 s „And“ (0.20),  40.8 s „I“ (0.21)
 
 ## 4. Animation automatisch
 - Schwarze Bilder: ✅ keine
@@ -25,11 +20,5 @@ Unsichere Wörter (Akzent/Betonung prüfen):   5.0 s „Oh,“ (0.10),  27.3 s �
 ## 5. Kontaktbogen (4 Bilder je Einstellung, Zeilen = 2 Einstellungen)
 `skripte/pe001-follow-up/qa_kontaktbogen.jpg` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?
 
-## 6. Animation + Logik (gemini-3-flash-preview)
-Hier ist die Mängelliste für die vorliegende Knet-Animation:
-
-* **00:05 – Clipping-Fehler –** Der rechte Fuß des Jungen (vom Zuschauer aus links) verschwindet im roten Haarknoten des Mädchens, anstatt darauf zu stehen. **Vorschlag:** Die Fuß-Position leicht nach oben versetzen oder die Knet-Verformung des Haares physikalisch korrekt an die Sohle anpassen.
-* **00:21 – Clipping-Fehler –** Die Finger des Jungen greifen beim ersten Kontakt durch die Geometrie des „CLIMBING“-Schildes hindurch. **Vorschlag:** Die Hand-Pose so korrigieren, dass die Finger das Schild am Rand umschließen, anstatt die Oberfläche zu durchdringen.
-* **00:34 – Clipping-Fehler –** Während die Torte erscheint, stecken beide Hände des Mädchens tief im Mesh der mittleren und unteren Tortenschicht. **Vorschlag:** Die Arm-Animation so timen, dass sie die Hände beim Erscheinen der Torte nach außen oder oben bewegt, um den Kontakt zu vermeiden.
-
-Ansonsten ist der übertriebene Knet-Stil und der Einsatz der Comic-Elemente (Schilder, Sprechblasen) konsequent und fehlerfrei umgesetzt.
+## 6. Animation + Logik (gemini-flash-latest)
+* 00:33 – **Text-Skalierungsfehler / Pop-in:** Der Punktestand „CLEVER LINES USED 0“ wird oberhalb der Figur zunächst für einen kurzen Moment winzig klein und unleserlich angezeigt, bevor er bei 00:34 abrupt auf die korrekte Größe springt (fehlerhaftes Keyframing/ungewollter Ausgangszustand). – Das Element direkt in voller Größe einblenden (Fade-in) oder die Skalierungs-Animation ab Frame 1 des Szenenwechsels sauber starten, sodass keine unleserliche Miniaturversion zu sehen ist.

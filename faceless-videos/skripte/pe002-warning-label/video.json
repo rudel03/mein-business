@@ -5,8 +5,8 @@
  "scene": "pe002_kopf",
  "out": "../../ausgabe/pe002-warning-label.mp4",
  "voice": "audio/voice.mp3",
- "max_pause": 0.42,
- "tempo": 1.0,
+ "max_pause": 0.5,
+ "tempo": 0.96,
  "ende": 0.7,
  "lines": [
   {
