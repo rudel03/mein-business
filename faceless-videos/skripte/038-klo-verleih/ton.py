@@ -1,0 +1,31 @@
+"""Ton-Mix ohne Musik: Stimmen + Effekte. Aufruf im Arbeitsordner (plan.json, voice.f32, ../sfx/*.wav) -> ton.wav"""
+s=open(__file__.replace("038-klo-verleih","034-eiswuerfel-pinguine")).read()
+exec(s[:s.index('bed("raum",0')])   # Werkzeuge load/put/bed/w/e aus Folge 034
+def cut(n,a,b): x=load(n)[int(a*SR):int(b*SR)].copy(); f=min(len(x)//4,1200); x[-f:]*=np.linspace(1,0,f); return x/max(1e-6,np.abs(x).max())
+KI=cut("kipp",.2,1.1); SP=cut("splash",.75,2.3); FL=cut("flush",0,4.5); P1=cut("poempel",0,.6); P2=cut("poempel",3.6,5.1); P3=cut("poempel",14.6,16.2); BE=cut("bell",0,1.4); ST=cut("strudel",2.4,8.4); TU=cut("tuer",.3,1.5); SCH=cut("schritt",0,.9); TK=cut("tklapp",0,.35)
+ziehst2=w(9,"ziehst",2); plopp=w(9,"und",2)+.3
+bed("festival",0,e(6),-31); bed("raum",e(6),e(9),-36); bed("raum",e(13),e(16),-36); bed("festival",w(16,"schreib"),T,-33)
+put(TU,0,-12,.5,1.3); put("whoosh",.12,-10,.5); put(KI,.47,-3); put("boom",.48,-6); put(SP,.5,-5); put(KI,.72,-13,None,1.2)                                  # Hook
+for a in [w(0,"100"),w(0,"blöd"),e(1),e(2),w(2,"1000"),e(3),w(3,"und"),e(4),e(5),e(6),w(6,"da",2),e(7),e(8),e(9),e(10),e(12),e(14),e(15),w(15,"und"),e(16),w(16,"schreib"),w(16,"sonst")]: put("whoosh",a-.12,-18,.6)
+for a in [w(0,"100"),w(0,"kevin"),w(2,"zehn"),w(3,"zwölf"),w(3,"keiner"),w(8,"zimmer"),w(14,"dunkel"),w(16,"wer")]: put("pop",a,-14)
+put("kasse",w(0,"100"),-13); put(cut("splash",1.4,2.2),w(0,"blöd")+.1,-19)
+put(P1,e(1),-12); put(cut("splash",1.2,2.4),e(1)+.1,-17)
+for i in range(10): put(TK,e(2)+.05+i*.1+.2,-10-(i%3),None,.85+(i%4)*.08)
+for i in range(5): put("boom",e(2)+.27+i*.2,-19,.4)
+put("kasse",w(2,"1000"),-10); put("jubel",w(2,"1000"),-19,1.5)
+for i in range(5): put(TK,e(3)+.35+i*.45,-13,None,1.15); put("plopp",e(3)+.5+i*.45,-17,None,1+i*.06)
+put("aus",w(3,"keiner")-.05,-16,1.1)
+put("klopf",e(4)+.05,-14,.7)
+put(TU,e(5)-.05,-9); put(TU,e(6)+.05,-11,.9,.85); put("boom",w(6,"da",2)-.05,-8); put(BE,w(6,"hotel"),-13)
+put(BE,e(8)+.05,-9); put(BE,e(8)+.4,-12); put("pop",w(8,"zimmer")+.05,-16)
+for a,r in [(e(9)+.2,1),(w(9,"ziehst")+.1,1.1),(ziehst2+.05,.9),(ziehst2+.45,1)]: put(P2,a,-11,.7,r)
+put("plopp",plopp-.03,-2,None,.6); put("boom",plopp,-6); put(P3,plopp+.05,-10); put(SP,plopp+.08,-7)
+put(SP,e(10)+.1,-13); put(FL,e(11)-.1,-6,None); bed("strudel",e(10),e(13),-19); put("wind",e(11),-16,2)
+put(BE,e(12)+.25,-12); put(BE,L[12]["start"]+L[12]["dur"]-.1,-15)
+put("pfeife",e(13)-.02,-14,max(.3,w(13,"riesigen")-e(13)+.1)); put(SP,w(13,"riesigen")-.05,-5); put("boom",w(13,"riesigen"),-9)
+put(SCH,e(14)+.1,-10); put(SCH,e(14)+.85,-7)
+put(SCH,e(15),-5); put(SCH,e(15)+.75,-5,None,.9); put("boom",w(15,"hinsetzt"),-6); put(TU,w(15,"und"),-15,.8,.7); put("scratch",e(16)-.08,-15); put("stopp",e(16)-.02,-9)
+put(TU,w(16,"sonst")+.1,-13,None,.7); put("wind",w(16,"sonst"),-20,1.2); put("boom",L[16]["start"]+L[16]["dur"]-.02,-9)
+en=np.sqrt(np.convolve(v**2,np.ones(2400)/2400,"same")); g=1-.4*np.clip(en/.08,0,1); y=v+(fx[:N]*g+amb*g)*.9
+y.astype(np.float32).tofile("mix.f32")
+subprocess.run("ffmpeg -y -v error -f f32le -ar 48000 -ac 1 -i mix.f32 -af loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000 -ac 2 ton.wav",shell=True,check=True)

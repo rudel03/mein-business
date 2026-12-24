@@ -30,7 +30,7 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 - ⭐ ✅ (013) **Hüpfburg-Vermietung** · Hook: „Dieser Typ verdient am Wochenende mit Luft.“ · Miete pro Tag, Anschaffung einmalig, Lieferung + Aufbau extra · Ding hält jahrelang · Plotwist: Hüpfburg zu prall aufgepumpt, hebt mit Kindergeburtstag ab, landet auf Mallorca – Anfahrt wird trotzdem berechnet.
 
 ### Weitere
-- ☐ ⭐ **Dixi-Klo-Verleih** (Baustellen, Festivals, Miete + Leerung) · Wendung: siehe Vorschlag 24.12. in `CLAUDE.md`.
+- ✅ **Klo-Verleih** (038, Baustellen und Festivals)
 - ☐ **Taubenabwehr** (Spikes, Netze, pro Meter) · Plotwist: Die Tauben gründen eine Gegenfirma – Menschenabwehr-Spikes auf Parkbänken.
 - ✅ **Kaugummi-Entfernung für Städte** (022) (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
 - ☐ **Weihnachtsbaum-Verkauf** (4 Wochen Saison, Einkauf vs. Verkauf pro Meter) · Plotwist: Im Januar kauft er die alten Bäume zurück, klebt Nadeln dran und verkauft sie im Dezember wieder.
