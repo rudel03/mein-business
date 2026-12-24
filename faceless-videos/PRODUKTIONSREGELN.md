@@ -15,7 +15,7 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 
 | Kanal | Format |
 |---|---|
-| Business Bruder | Du machst einen absurden Job, und er schlägt auf dich zurück. Gleiche Hauptfigur, Knet-Look. |
+| Business Bruder | Du machst einen absurden Job, und er schlägt auf dich zurück. Gleiche Hauptfigur, Knet-Look. **Seit 24.12.2026 (Inhaber: „eher auch realistischere geschäfte“): bevorzugt echte Geschäfte, die man wirklich machen kann, mit recherchiertem, üblichem Preis. Absurd wird erst das, was dabei passiert.** Reine Fantasie-Jobs (Fürze, Nasebohren) nur noch ab und zu. |
 | andere Kanäle | vom Inhaber freigegebener Stil des Kanals bleibt, Format-Satz ergänzen |
 
 ## 3. 20 Folgen, dann urteilen
