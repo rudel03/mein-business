@@ -24,6 +24,7 @@ Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst
 - **🔴 Feedback 24.12.2026 nach 037 (Inhaber): „eher auch realistischere geschäfte“.** Ab 038 bevorzugt echte Geschäfte mit üblichem Preis (vorher recherchieren, Quelle ins Skript), das Absurde kommt aus der Handlung. Vorgeschlagen: Dixi-Klo-Verleih, Hundehaufen-Service, Hühner vermieten, Waschsalon, Taubenabwehr.
 - **038 „Klo-Verleih“** (24.12.2026) = Folge 4 von 20, erstes echtes Geschäft nach dem Feedback, v2 53 s (Schock-Satz + 22 s echtes Geschäft), wartet auf Abnahme: `skripte/038-klo-verleih/`, Szenen `engine/scenes/klo_knete.js`. Wiederverwendbar: `klo` (Kabine mit Tür), Festivalwiese, Hotel-Lobby, Bad, Strudel, Riesenklo, `sitz` (Figur sitzt), `platsch` (Wasserspritzer), Kevin, Olga, Baustelle (`bau`, mit Helmen), Saugwagen „Kacke-Express“ + Schlauch (`rohr`), Gestank (`qualm`), Feld mit 50 Klos (`feld`).
 - **🔴 Feedback 24.12.2026 nach 038 (Inhaber):** „soll auch schon bisschen länger ums geschäft gehen und dann erst das absurde lustige ende. anfang gerne noch schokende wörter rein packen die man nicht erwartet“. → 038 v2 so umgebaut, gilt für alle weiteren Folgen (Aufbau steht in `PRODUKTIONSREGELN.md`).
+- **🔴 Feedback 24.12.2026 nach 038 v2 (Inhaber):** „in den nächsten videos nur die positiven sachen erwähnen also nicht das es 2000€ pro klo kostet“. → Ab 039 im Geschäftsteil keine Kosten oder Nachteile, nur was reinkommt und wer zahlt; „Beispiel“ am Geld und der Hinweis in den Texten bleiben.
 
 ## Business Bruder · Neugier bis zur Pointe
 
