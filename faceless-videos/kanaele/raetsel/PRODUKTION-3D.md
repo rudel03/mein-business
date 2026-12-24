@@ -53,7 +53,7 @@ Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. De
 - `voice.py <episode> <mp3-ordner> .26` kürzt nur Stille und meldet Überlappungen; Pausen zwischen den Zeilen mindestens 0,12 s.
 - Kokoro (Reserve) in neuer Sitzung: `pip install kokoro-onnx`; `kokoro-v1.0.onnx` + `voices-v1.0.bin` aus dem GitHub-Release `thewh1teagle/kokoro-onnx`, Tag `model-files-v1.0` (große Datei in Teilen laden, ein einzelner Abruf brach ab). Danach Python immer mit `-I`.
 - Die ursprüngliche Codex-Engine lag nur in dessen Arbeitsbereich und fehlt hier; diese Engine ist eine eigene Umsetzung.
-- **Fallstricke:** Boden unter Innenräumen absenken, sonst ragt Schnee herein. Scherben am Rahmen unregelmäßig setzen, sonst sehen sie wie Zähne aus. Pegelspitzen per Lautstärke absenken, nicht verformen. „At ten“ wird undeutlich gesprochen → „At ten o'clock“. Flug und Ruhelage von Teilchen aus **einer** Formel berechnen. Keine Szene verrät die Lösung vor dem Countdown (Glasbruch deshalb im Dunkeln).
+- **Fallstricke:** Boden unter Innenräumen absenken, sonst ragt Schnee herein. Scherben am Rahmen unregelmäßig setzen, sonst sehen sie wie Zähne aus. Pegelspitzen per Lautstärke absenken, nicht verformen. „At ten“ wird undeutlich gesprochen → „At ten o'clock“. Flug und Ruhelage von Teilchen aus **einer** Formel berechnen. Keine Szene verrät die Lösung vor dem Countdown (Glasbruch deshalb im Dunkeln). Viele gleiche Dinge (10: Enten) als `InstancedMesh`, nur sichtbare Schichten setzen; kleine Mengen zum Mitzählen einzeln in Reihen stellen. Wichtige Gegenstände (Türgriff) farblich vom Hintergrund absetzen.
 - Beim Abtauchen hinter einer Wand `Phil.legs` ausblenden und ihn ganz unten unsichtbar schalten, sonst schaut er unter der Hütte heraus. `fast` nach jeder neuen Vertonung auf Sprechpausen legen.
 
 ## Prüfung vor jeder Übergabe
@@ -67,3 +67,4 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 07 | The Way Out Is Inside a Frog – Frog Temple | Dschungeltempel | Waage/Logik | zuerst 3 gegen 3 |
 | 08 | Phil Is About to Be Soup – Giant's Kitchen | Küche eines Riesen | Logik/Paradox | „You'll make me pie“: jede Tat bräche die Regel des Riesen |
 | 09 | Phil, a Bear and a Fridge – Lava Bridge (122 s) | Vulkan mit Hängebrücke | Planung | Eule und Bär gehen zusammen, und der Fuchs holt die Laterne zurück (17 statt 19 Minuten) |
+| 10 | Phil Is Drowning in Rubber Ducks – Duck Flood | aufgeschnittenes Haus, Bad voller Gummienten | Denkfalle | halb voll nach 11 Minuten, nicht 6: Verdopplung jede Minute, voll nach 12 (4096 Enten füllen genau dieses Bad) |

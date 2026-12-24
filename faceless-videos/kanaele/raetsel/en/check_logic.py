@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 09 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 10 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -47,3 +47,7 @@ def wege(grenze):
     return list(geh(frozenset(Z), 0, []))
 assert not wege(16); best = wege(17); video = [('Fox', 'Phil'), ('Phil',), ('Bear', 'Owl'), ('Fox',), ('Fox', 'Phil')]; assert video in [p for _, p in best]
 naiv = 2 + 1 + 5 + 1 + 10; assert naiv == 19; print('09: unter 17 unmöglich, 17 geht auf', len(best), 'Arten (nur vertauschte Rückwege), Phils Plan braucht', naiv)
+# 10: eine Ente, Verdopplung je Minute, nach 12 Minuten voll. Wann genau halb voll? Passt die Zahl in das gezeigte Bad (3,5 × 2,56 × 2,45 m, Raster 17,5 cm = 20 × 14 Enten je Lage)?
+E10 = [2 ** m for m in range(13)]; voll = E10[12]; assert [m for m, n in enumerate(E10) if 2 * n == voll] == [11] and E10[6] == 64
+assert abs(voll / (20 * 14) * .175 - 2.56) < .01 and abs(E10[11] / (20 * 14) * .175 - 1.28) < .01
+print('10: halb voll nach 11 Minuten,', voll, 'Enten am Ende, nach 6 Minuten', E10[6], '=', f'{100 * E10[6] / voll:.1f} % (6 und 9 falsch; 9 =', f'{100 * E10[9] / voll:.1f} %)')
