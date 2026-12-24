@@ -3,28 +3,28 @@ import sys,json,subprocess,os
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 from faster_whisper import WhisperModel
 from render_blocks import word_times,dur,load16k
-T=[("E","Du vermietest Klos. 100 Euro pro Stück! Blöd nur: Kevin sitzt noch drin.",0),
+T=[("E","Fremde Leute scheißen. Und du kassierst!",0),
 ("K","Ey! Ich war noch nicht fertig!","h1"),
-("E","Zehn Klos aufs Festival. 1000 Euro am Wochenende!",1),
-("E","Doch in Klo sieben gehen zwölf Leute rein. Und keiner kommt raus!",2),
-("D","Hallo? Alles okay da drin?",3),
-("O","Schuhe aus! Ich hab frisch gewischt!","h5"),
-("E","Da ist kein Klo mehr. Da ist ein verficktes Hotel!",4),
-("D","Das ist mein Klo!",5),
+("E","Du vermietest Klos. Neu kostet eins bis zu 2000 Euro!",1),
+("E","Aber Baustellen brauchen ein Klo. Das ist Gesetz! Also zahlen sie dir 100 Euro. Jeden Monat.",2),
+("E","Und Festivals zahlen das für ein einziges Wochenende!",3),
+("E","Fünfzig Klos, 5000 Euro. Warum macht das nicht jeder?",4),
+("E","Weil einer die ganze Scheiße absaugen muss. Und zwar du!",5),
+("D","Boah! Was habt ihr gegessen?",6),
+("E","Doch in Klo sieben gehen zwölf Leute rein. Und keiner kommt raus!",7),
+("E","Da drin ist ein verficktes Hotel!",8),
 ("O","Endlich, der Klomann! Zimmer sieben ist verstopft!","h8"),
-("E","Also ziehst du. Und ziehst. Und…",6),
+("E","Also ziehst du. Und ziehst. Und…",9),
 ("K","Nicht schon wieder!","h10"),
-("E","Das ganze Hotel wird runtergespült!",7),
-("O","Frühstück ist bis zehn!","h12"),
-("E","Du landest in einer riesigen Schüssel.",8),
-("D","Warum wird’s hier so dunkel?",9),
-("E","Weil sich da oben einer hinsetzt! Und das ist…",10),
-("E","Halt! Wer? Schreib’s drunter und folg uns, sonst kippen wir dein Klo um!",11)]
+("E","Alles wird runtergespült! Direkt in eine riesige Schüssel.",10),
+("D","Warum wird’s hier so dunkel?",11),
+("E","Weil sich da oben einer hinsetzt! Und das ist…",12),
+("E","Halt! Wer? Schreib’s drunter und folg uns, sonst kippen wir dein Klo um!",13)]
 if "--text" in sys.argv: print(json.dumps([dict(speakerName=s,text=x.replace("…"," …")) for s,x,q in T if isinstance(q,int)],ensure_ascii=False),sum(len(x) for s,x,q in T if isinstance(q,int))); sys.exit()
 PROBE=not os.path.exists(H+"/stimmen/raw.mp3")   # ohne Erzähler-Aufnahme: stille Platzhalter mit geschätzter Länge
 Z=json.load(open(H+"/stimmen/zeiten.json")) if not PROBE else [(0,.065*len(x)) for s,x,q in T if isinstance(q,int)]
 TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.08
-P={0:.1,1:.2,2:.2,3:.25,4:.2,5:.25,6:.18,7:.15,8:.2,9:.42,10:.2,11:.15,12:.2,13:.2,14:.2,15:.4}
+P={0:.12,1:.2,2:.22,3:.2,4:.2,5:.22,6:.2,7:.25,8:.25,9:.2,10:.18,11:.42,12:.15,13:.2,14:.2,15:.38}
 m=WhisperModel("small",compute_type="int8",cpu_threads=4); t=0; L=[]
 tr="silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
 for i,(s,x,q) in enumerate(T):
