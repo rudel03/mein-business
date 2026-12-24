@@ -22,4 +22,4 @@ Status: Fassung 3 (24.12., weniger Detail und ruhiger, Szenen in `engine2d/scene
 - „tries to catch you“ ist unser Bild für „reagiert mit einem Zucken“, keine Aussage der Quelle.
 
 ## Stimme
-Alden (Jury aus 8 Stimmen: Alden Ø 8,5 · Alistair Ø 8 · Max Ø 5). Ersatzaufnahme: `audio/full_alistair.mp3`. Musik: keine, sucht der Inhaber aus. Soundeffekte: selbst erzeugt.
+Alden (Jury aus 8 Stimmen: Alden Ø 8,5 · Alistair Ø 8 · Max Ø 5). Ersatzaufnahme: `audio/full_alistair.mp3`. Musik: keine (Inhaber 24.12.: immer ohne Musik). Soundeffekte: selbst erzeugt.
