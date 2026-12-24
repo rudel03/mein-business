@@ -16,5 +16,5 @@ if (st) { const p = await open(); for (const t of st.split(',')) fs.writeFileSyn
 else { const a = Math.round((arg('--from') || 0) * fps), b = Math.round((arg('--to') || plan.total) * fps), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'r2d-')); let n = a; const t0 = Date.now();
   await Promise.all(Array.from({ length: 4 }, async () => { const p = await open(); while (n < b) { const f = n++; fs.writeFileSync(path.join(dir, String(f - a).padStart(5, '0') + '.jpg'), await shot(p, f / fps)); } }));
   console.error(`${b - a} Bilder in ${((Date.now() - t0) / 1000).toFixed(0)} s`);
-  spawnSync('ffmpeg', ['-y', '-v', 'error', '-framerate', String(fps), '-i', path.join(dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', 'fast', '-crf', '22', '-pix_fmt', 'yuv420p', out], { stdio: 'inherit' }); fs.rmSync(dir, { recursive: true }); }
+  spawnSync('ffmpeg', ['-y', '-v', 'error', '-framerate', String(fps), '-i', path.join(dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', 'fast', '-crf', '24', '-pix_fmt', 'yuv420p', out], { stdio: 'inherit' }); fs.rmSync(dir, { recursive: true }); }
 await br.close(); srv.close();

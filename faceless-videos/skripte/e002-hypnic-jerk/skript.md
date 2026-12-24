@@ -16,7 +16,10 @@ Status: Fassung 2 (24.12., flüssiger und detailreicher, Szenen in `engine2d/sce
 | Kaffee, Stress, Schlafmangel; meist harmlos | https://www.sleepfoundation.org/sleep-faqs/hypnic-jerks |
 | Gehirn deutet Entspannung als Fallen: nur eine Idee, deshalb „One idea“ | https://www.mentalfloss.com/science/health/causes-of-hypnic-jerk-during-sleep |
 
-Geprüft über Such-Zusammenfassungen, die Seiten selbst wurden noch nicht ganz gelesen. **Vor dem Posten nachholen.**
+**Geprüft am 24.12.2026** (Sleep Foundation und Mental Floss ganz gelesen; PubMed und AASM ließen sich nicht abrufen):
+- Belegt: bis 70 %, Ursache nicht sicher, meist harmlos, Kaffee/Stress/Schlafmangel (Quellen sagen „wahrscheinlicher“, wir sagen „can make it worse“).
+- Nur vermutet: Fehlzündung, Hirnstamm, „Gehirn glaubt zu fallen“. Im Text deshalb „isn't completely sure“, „the best answer we have“ und „One idea“. Diese drei Einschränkungen nie herauskürzen.
+- „tries to catch you“ ist unser Bild für „reagiert mit einem Zucken“, keine Aussage der Quelle.
 
 ## Stimme
 Alden (Jury aus 8 Stimmen: Alden Ø 8,5 · Alistair Ø 8 · Max Ø 5). Ersatzaufnahme: `audio/full_alistair.mp3`. Musik: keine, sucht der Inhaber aus. Soundeffekte: selbst erzeugt.
