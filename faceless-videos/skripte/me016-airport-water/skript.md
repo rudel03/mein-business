@@ -13,4 +13,4 @@ Stand 23.12.2026: **zur Sichtung, nicht geplant, nicht veröffentlicht, noch nic
 **Beschreibung:** Hard isn't what gets paid. Change shelves. Animated and voiced with the help of AI. #hustle #money #motivation
 **Kommentar:** What's your airport? 👇
 
-**Postiz:** YouTube RiseAgainClub, geplant 29.12.2026, 17:00 Uhr, ohne Musik.
+**Postiz:** nicht einplanen (Inhaber 24.12.: nur neu erstellte Videos).

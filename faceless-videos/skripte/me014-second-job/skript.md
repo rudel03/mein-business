@@ -13,4 +13,4 @@ Stand 23.12.2026: **zur Sichtung, nicht geplant, nicht veröffentlicht, noch nic
 **Beschreibung:** Two hours a night is 730 hours a year. Start working for you. Animated and voiced with the help of AI. #hustle #sidehustle #motivation
 **Kommentar:** What would you build with 730 hours? 👇
 
-**Postiz:** YouTube RiseAgainClub, geplant 27.12.2026, 17:00 Uhr, ohne Musik.
+**Postiz:** nicht einplanen (Inhaber 24.12.: nur neu erstellte Videos).

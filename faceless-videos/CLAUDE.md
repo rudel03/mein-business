@@ -40,8 +40,8 @@ Regeln: **`kanaele/motivation/PRODUKTIONSSTANDARD.md`**. Sie haben Vorrang vor a
 - Postiz kann Termine nicht verschieben → neu anlegen, dann alten löschen.
 
 ## 📅 Postiz-Plan Rise Again Club (Motivation EN, Stand 24.12.2026, 17:00 Uhr = 16:00 UTC)
-- 🔴 **Neue Regel (Inhaber 24.12.: „ich will wieder das du mit postiz anfängst ab jetzt und alles planst immer ohne musik“):** Jedes fertige, geprüfte Video wird direkt in Postiz geplant, 1 pro Tag, 17:00 Uhr, nächster freier Tag, **immer ohne Musik**. Ersetzt „Inhaber lädt selbst hoch“. Nur planen (`schedule`), nie sofort veröffentlichen.
-- **Geplant auf YouTube (ohne Musik, öffentlich, KI-Label, Frage in der Beschreibung statt Kommentar):** me012 25.12. (cmy22b98a10lsp407u2edo6rf, Media v1L1mzoi4t), me013 26.12. (cmy22b99110ltp407ql6yzat7, NdeKHY41tp), me014 27.12. (cmy22b99q10lup407auflgmyj, 1mtu6DdqN6), me015 28.12. (cmy22b9af10lvp407na6r1tvk, oAdqL1IyTG), me016 29.12. (cmy22b9bd10lwp40771hep8wb, o6EzzSvl9N), me017 30.12. (cmy22b9cg10lxp407rmpepxjx, nDRCTWJujz). → **Nächstes Video ab 31.12.**
+- 🔴 **Neue Regel (Inhaber 24.12.: „ich will wieder das du mit postiz anfängst ab jetzt und alles planst immer ohne musik“, dann: „nein ab jz neu erstellte keine alten“):** Jedes **ab jetzt neu erstellte**, geprüfte Video wird direkt in Postiz geplant, 1 pro Tag, 17:00 Uhr, nächster freier Tag, **immer ohne Musik**. **Keine alten Videos (bis me017) einplanen.** Nur planen (`schedule`), nie sofort veröffentlichen.
+- me012–me017 waren am 24.12. kurz geplant und sind auf Wunsch des Inhabers wieder gelöscht. Rise Again Club hat nichts geplant → **erstes neues Video: me018, ab 25.12.**
 - me011 „Stay“ (22.12.) war am 24.12. nicht mehr in Postiz (nicht von dieser Sitzung gelöscht); lag dort nur mit Musik.
 - Hochladen: Adressen aus `media_upload` per Skript aus dem Sitzungsprotokoll lesen (sehr lang), `curl -T` mit Header `If-None-Match: *`, danach Dateigröße bei `uploads.postiz.com` vergleichen.
 

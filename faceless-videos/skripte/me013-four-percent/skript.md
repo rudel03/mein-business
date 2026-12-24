@@ -14,4 +14,4 @@ Wer hängt an dir, bei 4 %? → wer weiß davon? Niemand → sie halten dich fü
 **Beschreibung:** You're not the outlet. You're allowed to need one. Animated and voiced with the help of AI. #motivation #selfworth #mindset
 **Kommentar:** What percent are you at right now? 👇
 
-**Postiz:** YouTube RiseAgainClub, geplant 26.12.2026, 17:00 Uhr, ohne Musik.
+**Postiz:** nicht einplanen (Inhaber 24.12.: nur neu erstellte Videos).

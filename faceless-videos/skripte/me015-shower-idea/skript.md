@@ -13,4 +13,4 @@ Stand 23.12.2026: **zur Sichtung, nicht geplant, nicht veröffentlicht, noch nic
 **Beschreibung:** Ideas are free. You get paid for the ugly part. Animated and voiced with the help of AI. #hustle #sidehustle #motivation
 **Kommentar:** What idea are you still sitting on? 👇
 
-**Postiz:** YouTube RiseAgainClub, geplant 28.12.2026, 17:00 Uhr, ohne Musik.
+**Postiz:** nicht einplanen (Inhaber 24.12.: nur neu erstellte Videos).

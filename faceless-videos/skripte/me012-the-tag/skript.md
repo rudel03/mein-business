@@ -20,4 +20,4 @@ KI-Label beim Posten einschalten.
 - Vom Inhaber freigegeben am 22.12.2026 („perfekt“). Drive-Ordner `RiseAgainClub` (`1syzIy3WANreeMekx_ATZwHnC2j4N7P8J`): Textdatei mit Titel und Beschreibung liegt dort. Video dort als `012-Cut-The-Tag-ohne-musik-57s.mp4` (HEVC, 6,9 MB, SSIM 0,99; Grenze der Drive-Verbindung ca. 7 MB, `base64Content` = `sha256:<hash>:<Pfad>`). Der Master (115 MB) ging per Datei-Karte an den Inhaber.
 - Master in bester Qualität: `CRF=12 python3 engine2d/render.py ausgabe/me012-cut-the-tag-kurz.json ausgabe/hq/stumm.mp4`, dann `me012-cut-the-tag-kurz.wav` mit AAC 320k darunterlegen.
 
-**Postiz:** YouTube RiseAgainClub, geplant 25.12.2026, 17:00 Uhr, ohne Musik.
+**Postiz:** nicht einplanen (Inhaber 24.12.: nur neu erstellte Videos).
