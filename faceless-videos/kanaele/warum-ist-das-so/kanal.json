@@ -1,6 +1,6 @@
 {
  "id": "warum-ist-das-so",
- "name": "Why It Clicks (Vorschlag, Inhaber entscheidet; intern: Warum ist das so?)",
+ "name": "Brain Asks Why",
  "status": "Stil nach Referenz 01, Fassung 3 ruhig und reduziert (Inhaber 24.12.2026: „weniger und smoother“). Probevideo e002 wartet auf Freigabe (Stil, Stimme, Format-Satz)",
  "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist. Fragen, die sich alle stellen, auf die aber kaum jemand die Antwort kennt; das Unsichtbare wird zur Zeichentrick-Figur",
  "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Symptome/Medizin auf Deutsch; tier-fakten = Tiere. Hier: jede Alltagsfrage inkl. Körper, auf Englisch, als 2D-Trickfilm",
@@ -72,5 +72,7 @@
  "untertitel": "unteres Drittel, 2–3 Wörter, aktuelles Wort gelb",
  "text_oben_unten": false,
  "akzent_check": true,
- "format_satz": "Vorschlag: Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen."
+ "format_satz": "Vorschlag: Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen.",
+ "name_status": "Vorschlag 24.12.2026, Inhaber hat danach Logo und Banner bestellt; @BrainAsksWhy bei YouTube und brainaskswhy.com am 24.12. unbesetzt; TikTok, Instagram, Markenrecht noch prüfen",
+ "branding": "branding/logo-gelb.png (Empfehlung), logo-lila.png, banner.png (2560×1440). Neu bauen: node engine2d/branding.mjs kanaele/warum-ist-das-so/branding"
 }

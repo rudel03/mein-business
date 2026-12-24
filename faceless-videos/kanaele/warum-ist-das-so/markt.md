@@ -14,7 +14,7 @@
 - „How You Invented …“ gehört erkennbar zu Hidden Mechanic und wird schon kopiert → **nicht** übernehmen. Unser Merkmal bleibt das Aufschneiden.
 - Durchsichtige/aufgeschnittene Technik gibt es auf Englisch schon (SeeThroughWorks). Der Schnitt allein reicht nicht; Geschichte und Pointe müssen es tragen.
 
-**Name:** Vorschlag „Why It Clicks“: @whyitclicks und @why_it_clicks haben keine YouTube-Seite (22.12.). Vergeben: @whyitclick, @howitclicks, @cutitopen, @slicedopen, @insidewhy. TikTok, Instagram, Markenrecht ungeprüft.
+**Name (24.12.): „Brain Asks Why“**, @BrainAsksWhy und brainaskswhy.com unbesetzt. Früher: Vorschlag „Why It Clicks“: @whyitclicks und @why_it_clicks haben keine YouTube-Seite (22.12.). Vergeben: @whyitclick, @howitclicks, @cutitopen, @slicedopen, @insidewhy. TikTok, Instagram, Markenrecht ungeprüft.
 
 ---
 # Deutsch (22.12.2026, vidIQ) – nur noch zum Vergleich

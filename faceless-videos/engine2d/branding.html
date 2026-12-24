@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Mont;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}@font-face{font-family:Mont;font-weight:900;src:url(fonts/montserrat-latin-900-normal.woff2)}</style><canvas id="c"></canvas><script type="module">
+import {setCtx,lin,glow,text,tf,el2,g} from './lib.js';import {mi,hirn,tag,nacht,funke} from './figuren.js';
+const T=.9; // Zeitpunkt ohne Blinzeln
+const D={
+ logo(c,v){c.width=c.height=1024;const gelb=v==='gelb';g.fillStyle=gelb?lin(0,0,0,1024,'#ffdc5e','#ffb52e'):lin(0,0,0,1024,'#3a1f9c','#7a3cc0');g.fillRect(0,0,1024,1024);
+  el2(512,560,430,430,gelb?'rgba(255,255,255,.22)':'rgba(255,255,255,.07)');
+  text('?',512,232,350,gelb?'#4a22a8':'#ffd24a');
+  hirn(512,650,1.68,T,mi('froh',{lx:0,ly:-.75}),{arme:[],beine:0,rim:'#ffffff',gl:gelb?0:.5})},
+ banner(c){c.width=2560;c.height=1440;g.fillStyle=lin(0,0,0,1440,'#23135f','#4a2596','#7a3cae');g.fillRect(0,0,2560,1440);
+  el2(1280,720,1500,1150,'rgba(255,255,255,.035)');el2(1280,720,1050,780,'rgba(255,255,255,.04)');
+  g.fillStyle='#35c4ae';g.fillRect(0,908,2560,14);g.fillStyle='#2c1874';g.fillRect(0,922,2560,518);
+  tag(250,766,.72,T,mi('lachen',{lx:.5}),{koffer:0});nacht(2310,766,.72,T,mi('froh',{o:.62,lx:-.6}),{lat:0});
+  text('?',712,592,128,'#ffd24a');
+  hirn(712,762,.7,T,mi('froh',{lx:.35,ly:-.7}),{arme:[[-222,-60],[222,-60]],rim:'#ffffff'});
+  g.font='900 126px Mont';text('Brain Asks ',940,690,126,'#fff',{al:'left'});g.font='900 126px Mont';const w=g.measureText('Brain Asks ').width;text('Why',940+w,690,126,'#ffd24a',{al:'left'});
+  text('Questions everyone has. Answers in a minute.',944,796,43,'#e4dcff',{w:800,al:'left'});return 940+w+g.measureText('Why').width}};
+window.mal=async(n,v,q)=>{await document.fonts.load('900 40px Mont');await document.fonts.load('800 40px Mont');const c=document.getElementById('c');setCtx(c.getContext('2d'));D[n](c,v);D[n](c,v);return c.toDataURL('image/png')};
+</script>
