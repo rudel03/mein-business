@@ -35,6 +35,7 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 - ✅ **Kaugummi-Entfernung für Städte** (022) (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
 - ☐ **Weihnachtsbaum-Verkauf** (4 Wochen Saison, Einkauf vs. Verkauf pro Meter) · Plotwist: Im Januar kauft er die alten Bäume zurück, klebt Nadeln dran und verkauft sie im Dezember wieder.
 - ☐ **Ringfinder mit Metalldetektor** (Leute zahlen Finderlohn/Pauschale für verlorene Eheringe am Strand) · Plotwist: Er findet so viele Ringe, dass er alle Leute am Strand gleichzeitig neu verheiratet.
+- 🔨 **Wutraum** (040, Leute zahlen fürs Kaputtschlagen, in Arbeit)
 - ❌ (039, abgelehnt 24.12.: „keine gute idee“) **Hühner vermieten** (Rent-a-Huhn: Stall + Hühner für ein paar Wochen) · Plotwist: Die Hühner legen so viele Eier, dass der Kunde einen Eierstand aufmacht und den Vermieter pleitemacht.
 - ❌ (015, abgelehnt 15.12.: verwirrend) **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
 - ☐ **Eiswürfel-Lieferant** (Gastro, Festivals, Sommer) · Plotwist: Stammkunde wird ein Eisbär aus dem Zoo – zahlt in Fisch.
