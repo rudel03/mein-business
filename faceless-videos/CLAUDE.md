@@ -89,7 +89,8 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - **Inhaber 23.12. (nachmittags):** weniger Quellen, einfach erzählen, 2D ähnlich den Motivations-Shorts, aber eigen → Fassung 4 „Kopfkino“ (`engine/kopf.html`, `engine/scenes/kopf.js`), Knete abgelehnt.
 - **Jetzt:** flache Figuren mit Glasköpfen, man sieht im Kopf, was ein Satz auslöst. Keine Studien im Sprechtext, Belege und Grenzen nur in `skript.md` und Beschreibung. Ablauf `knet_plan.py` → Standbilder → `knet_ton.py` → `knet_render.sh` → `qa_check.py`, Einzelheiten in `stil.md`.
 - **pe001 Crush** (45 s) und **pe002 Respekt** (43 s): Fassung 4 fertig, Stimme Sterling neu aufgenommen (5,4 Credits, freigegeben). Beide Prüfungen ohne Fehler.
-- **Offen:** Freigabe beider Videos, Kanalname, Musik ja/nein, Konten.
+- **Kanalname (Inhaber, 24.12.2026): People Cheat Codes.** `@peoplecheatcodes` hatte bei YouTube am 24.12. keinen Kanal; TikTok, Instagram und Markenrechte ungeprüft. Ähnliche Kanäle: „Social Cheat Codes“, „Human Cheat Codes“.
+- **Offen:** Freigabe beider Videos, Musik ja/nein, Konten anlegen.
 
 ## 🔬 Tiefenrecherche 15.12.2026 – Entscheidungen
 - Bericht: `reports/Kurzvideo Copywriting und Branche.md`, Notizen `research_notes/…`. Regelwerk übernommen in `COPYWRITING.md` §9–12.
