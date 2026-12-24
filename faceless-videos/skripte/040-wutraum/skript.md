@@ -49,4 +49,4 @@ Wutraum = alte Sachen kaputt schlagen gegen Geld → ab 117 € pro Buchung → 
 - 10 Buchungen × 117 € = 1.170 € ist eine Beispielrechnung. „Glücklich“ ist Erzählung, keine Aussage über eine Wirkung auf die Gesundheit.
 
 ## Technik
-Stimmen: alles über Higgsfield, Erzähler Orion und Du Kevin (`stimmen/e*.mp3`), Nebenrollen `stimmen/h*.mp3`, Tempo 1,015. Szenen `engine/scenes/wut_knete.js`, Ton `ton.py`.
+Stimmen: Erzähler Ben + Du Otto über vidIQ-Dialog (18 Credits), Nebenrollen über Higgsfield (`stimmen/h*.mp3`), Tempo 1,08. Szenen `engine/scenes/wut_knete.js`, Ton `ton.py`.
