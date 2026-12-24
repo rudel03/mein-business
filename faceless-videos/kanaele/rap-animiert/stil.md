@@ -67,3 +67,7 @@ Kosten: 17 Bilder (Stiltest + Figur) ≈ 29 Credits. Neue Figur ≈ 12 Bilder �
 - Zwischenrufe in Klammern am Zeilenende erscheinen klein und gold unter der Zeile. Bilder erst ab y ≈ 740 (darüber Text).
 - Wiederholte Songzeilen bekommen ein neues, gesteigertes Bild, nie dieselbe Szene zweimal. Mund zu = `zip: 0…1` (nur `thug`).
 - BPM prüfen: Bei schnellen Angaben (über 140) gilt meist das halbe Tempo als Takt.
+- **Kodak Black** (`look: 'kodak'`, nach Bühnenfoto): abstehende dicke Wicks, rundes Gesicht, rechteckige Goldbrille, Goldzähne, Kreuz auf der Stirn, kleines Zeichen unterm Auge (vereinfacht), orangefarbener Overall mit Reißverschluss, Medaillon; kleiner als Gunna.
+
+## Startzeit im Song (seit 24.12.2026)
+Zuerst lrclib.net abfragen (kostenlos, ohne Schlüssel): `https://lrclib.net/api/search?track_name=…&artist_name=…`, Feld `syncedLyrics`. Nur die **Zeitmarken** zu einzelnen Stichwörtern ausgeben, den Songtext weder speichern noch ausgeben. Abstand der Zeilen gegen BPM prüfen (2 Takte pro Zeile möglich, z. B. ALREADY). Besser als YouTube-Untertitel.

@@ -50,10 +50,11 @@ const walk = (ph, amp = 1, arms = 1) => { const s = Math.sin(ph), q = Math.cos(p
 const front = ph => { const s = Math.sin(ph), l = cl(s), r = cl(-s); return { lean: s * 3, head: -s * 3, ll: [-9 - 20 * l, -5 + 26 * l], rl: [9 + 20 * r, 5 - 26 * r], la: [-20 - 12 * r, -8 + 16 * r], ra: [20 + 12 * l, 8 - 16 * l] }; };
 const D = Math.PI / 180, pt = (p, a, l) => [p[0] + Math.sin(a * D) * l, p[1] + Math.cos(a * D) * l];
 const FIT = { std: { top: '#fff3df', topD: '#d9c4a8', hose: '#2b1a47', hoseD: '#5a3d85' }, lila: { top: '#7d4bb5', topD: '#a97bdb', hose: '#fff3df', hoseD: '#d9c4a8', lang: 1, glanz: 1 }, gold: { top: '#ffc94d', topD: '#c98a1c', hose: '#2b1a47', hoseD: '#5a3d85', lang: 1, glanz: 1 }, tux: { top: '#17101f', topD: '#4b3d60', hose: '#17101f', hoseD: '#4b3d60', lang: 1, glanz: 1, stacheln: 1 }, anzug: { top: '#38235e', topD: '#6a4a9c', hose: '#38235e', hoseD: '#6a4a9c', lang: 1, rolli: '#ff4f38', cape: '#ff4f38' } };
+FIT.orange = { top: '#ff8a3d', topD: '#d9602a', hose: '#2b1a47', hoseD: '#5a3d85', zipper: 1 };
 const RO = 7.5;                                                     // Konturstärke
 // Rapper: Hautton, Beinlänge, Standard-Outfit. Kopf = eigene Funktion (gunnaHead, thugHead)
 let ZIP = 0;
-const STARS = { gunna: { skin: ['#6b3f28', '#4a2819', '#8a5638'], bein: 98, fit: 'std' }, thug: { skin: ['#4d2c1e', '#331a10', '#6f4430'], bein: 110, fit: 'anzug' } };
+const STARS = { gunna: { skin: ['#6b3f28', '#4a2819', '#8a5638'], bein: 98, fit: 'std' }, thug: { skin: ['#4d2c1e', '#331a10', '#6f4430'], bein: 110, fit: 'anzug' }, kodak: { skin: ['#55311f', '#3a2013', '#7a4a32'], bein: 84, fit: 'orange' } };
 function person(o) { const L = STARS[o.look]; if (!L) return figur(o); const alt = [P.skin, P.skinD, P.skinL]; [P.skin, P.skinD, P.skinL] = L.skin; ZIP = o.zip || 0; const r = figur({ ...o, fit: o.fit || L.fit }); [P.skin, P.skinD, P.skinL] = alt; return r; }
 function figur(o) {
   const { x, floor = 0, s = 1, look = 'plain', t = 0, turn = 0, talk = 0, sway = 0, lift = 0, ice = 0, flip = 1, rim = P.ink } = o, p = { ...STAND, ...o.pose }, G = !!STARS[look], F = FIT[o.fit || 'std'], BL = G ? STARS[look].bein : 98;
@@ -77,6 +78,7 @@ function figur(o) {
       poly(T, rim, rim, 20 + RO); poly(T, F.top, F.top, 16); line([[36, 16], [sR[0] - 4, sR[1] + 26]], F.topD, 9); line([[-20, 14], [-24, -26]], F.topD, 5); line([[8, 16], [12, -14]], F.topD, 5);
       if (F.glanz) line([[sL[0] + 6, sL[1] + 14], [-28, -20]], 'rgba(255,255,255,.65)', 7);
       c.beginPath(); c.ellipse(neck[0], neck[1] - 2, 24, 14, 0, 0, Math.PI); c.fillStyle = P.skinD; c.fill(); c.strokeStyle = F.topD; c.lineWidth = 5; c.stroke();
+      if (F.zipper) { const u = neck[0], v = neck[1]; line([[u, v + 10], [0, 26]], P.ink, 15); line([[u, v + 10], [0, 26]], '#5a3d85', 7); for (const q of [-1, 1]) { poly([[u + q * 4, v + 12], [u + q * 34, v - 12], [u + q * 38, v + 14], [u + q * 16, v + 34]], F.top, P.ink, 5); rr(q * 26 - 14, -78, 28, 26, 4); c.strokeStyle = F.topD; c.lineWidth = 5; c.stroke(); } }
       if (F.rolli) { const u = neck[0], v = neck[1]; poly([[u - 20, v - 4], [u + 20, v - 4], [6, 20], [-6, 20]], F.rolli, P.ink, 5);
         for (const q of [-1, 1]) poly([[u + q * 22, v - 8], [u + q * 40, v + 46], [q * 24, -58], [q * 6, 14]], F.top, F.topD, 4);
         rr(u - 20, v - 34, 40, 34, 9); c.fillStyle = F.rolli; c.fill(); c.strokeStyle = P.ink; c.lineWidth = 5; c.stroke(); line([[u - 14, v - 18], [u + 14, v - 18]], '#c4301f', 4); }
@@ -95,7 +97,7 @@ function figur(o) {
       if (F.stacheln) for (const r of [-1, 1]) for (const q of [46, 54]) poly([O(q - 4, r * 14), O(q + 4, r * 14), O(q, r * 32)], '#cfd6e4', P.ink, 2.5);
       const m = L(60); spark(m[0], m[1], 26, cl(Math.sin(t * 5 + side * 2)) * .9);
     };
-    const head = () => at(neck[0] + sn * 92, neck[1] - (G ? 92 : 72), G ? 1.42 : 1, (p.lean * .5 + p.head) * D, () => look === 'gunna' ? gunnaHead(t, turn, talk, sway, o.mimik || 0) : look === 'thug' ? thugHead(t, turn, talk, sway, o.mimik || 0) : plainHead(look, rim, o));
+    const head = () => at(neck[0] + sn * 92, neck[1] - (G ? 92 : 72), G ? 1.42 : 1, (p.lean * .5 + p.head) * D, () => look === 'gunna' ? gunnaHead(t, turn, talk, sway, o.mimik || 0) : look === 'thug' ? thugHead(t, turn, talk, sway, o.mimik || 0) : look === 'kodak' ? kodakHead(t, turn, talk, sway, o.mimik || 0) : plainHead(look, rim, o));
     if (G) chains(neck, t, ice, look);
     if (o.armsBack) { arm(sL, eL, hL, p.la[1], -1); arm(sR, eR, hR, p.ra[1], 1); }
     head(); if (!o.armsBack) { arm(sL, eL, hL, p.la[1], -1); arm(sR, eR, hR, p.ra[1], 1); }
@@ -110,10 +112,11 @@ function plainHead(look, rim, o = {}) {
   const m = o.mund ?? .2, bl = o.brille; if (bl) { rr(-34, -14, 30, 18, 5); c.fillStyle = P.ink; c.fill(); rr(4, -14, 30, 18, 5); c.fill(); line([[-34, -10], [34, -10]], P.ink, 5); } else { circ(-14, -6, 6, rim); circ(18, -6, 6, rim); }
   if (look === 'clown') circ(2, 8, 11, P.red); c.beginPath(); c.ellipse(2, 24, 13, 2 + m * 13, 0, 0, 7); c.fillStyle = look === 'clown' ? P.red : rim; c.fill();
 }
+const stern = (x, y, r, col) => poly(Array.from({ length: 10 }, (_, i) => { const a = i * Math.PI / 5 - Math.PI / 2, q = i % 2 ? r * .45 : r; return [x + Math.cos(a) * q, y + Math.sin(a) * q]; }), col);
 function chains(n, t, ice, look) {
   const curve = (w, d, r, cnt) => { for (let q = 0; q < 2; q++) for (let i = 0; i <= cnt; i++) { const k = i / cnt * 2 - 1, X = n[0] + k * w, Yy = n[1] + 2 + d * (1 - k * k); circ(X, Yy, q ? r : r + 3, q ? (Math.sin(t * 9 + i * 2.3) > .3 ? '#fff' : '#cfe3f2') : P.ink); } };
   c.save(); if (ice) { c.shadowColor = '#e6f6ff'; c.shadowBlur = ice * 60; } if (look !== 'thug') curve(27, 30, 3.8, 14); curve(32, 62, 4.6, 17);
-  at(n[0], n[1] + 82, 1, Math.sin(t * 4) * .1, () => { if (look === 'thug') { for (const [col, w] of [[P.ink, 19], ['#a9cbe2', 12], ['#fff', 6]]) { line([[0, -14], [0, 26]], col, w); line([[-14, -2], [14, -2]], col, w); } return; } const M = [[-19, -13], [-10, 14], [0, -5], [10, 14], [19, -13]]; line(M, P.ink, 17); line(M, '#a9cbe2', 10); line(M, '#fff', 5); }); c.restore();
+  at(n[0], n[1] + 82, 1, Math.sin(t * 4) * .1, () => { if (look === 'kodak') { circ(0, 6, 27, P.ink); circ(0, 6, 22, '#ffc94d'); circ(0, 6, 14, '#fff3df'); stern(0, 6, 12, '#ff6a3d'); return; } if (look === 'thug') { for (const [col, w] of [[P.ink, 19], ['#a9cbe2', 12], ['#fff', 6]]) { line([[0, -14], [0, 26]], col, w); line([[-14, -2], [14, -2]], col, w); } return; } const M = [[-19, -13], [-10, 14], [0, -5], [10, 14], [19, -13]]; line(M, P.ink, 17); line(M, '#a9cbe2', 10); line(M, '#fff', 5); }); c.restore();
   for (let i = 0; i < 3; i++) spark(n[0] + (i - 1) * 24, n[1] + 40 + (i % 2) * 34, 22 + ice * 26, cl(Math.sin(t * 6 + i * 1.7)) * .9);
 }
 const HEX = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), mixC = (a, b, k) => { a = HEX(a); b = HEX(b); return `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], k)))})`; };
@@ -176,6 +179,28 @@ function thugHead(t, turn, talk, sway, mimik) {                      // nach Fot
   for (let i = 0; i < 12; i++) { const q = i % 2 ? 1 : -1, j = i >> 1; strand(q * (2 + j * 2.4) + T * .3, -77 + j * 1.6, q * (47 - j * 2.2) + T * .2, -14 + j * 5, q * (30 - j * 3.5), 9, i + 40, 0, BLOND); }
   for (let i = 0; i < 18; i++) { const q = i % 2 ? 1 : -1, j = i >> 1, L = [104, 122, 96, 114, 88, 100, 64, -18, -34][j], X = q * [66, 60, 56, 51, 48, 45, 43, 41, 38][j]; strand(q * (3 + j * 1.4) + T * .3, -72 + (j % 3) * 3, X + sw(i) * (1 - j * .06), L, q * [34, 30, 27, 24, 21, 18, 14, 10, 7][j], 9, i, 0, BLOND); }
   for (const q of [-1, 1]) { circ(q * 41 + T * .3, 18, 6, P.ink); circ(q * 41 + T * .3, 18, 4.2, '#fff'); } spark(41 + T * .3, 18, 18, cl(Math.sin(t * 4)));
+}
+function kodakHead(t, turn, talk, sway, mimik) {                     // nach Bühnenfoto: abstehende dicke Wicks, randlose Brille, Kreuz auf der Stirn, Goldzähne
+  const T = turn * 9, I = '#170b06', wick = (a, l, w, i) => { const A = (a + Math.sin(t * 5 + i * 1.7) * 3 + sway * .5) * D, x0 = Math.cos(A) * 34, y0 = -34 + Math.sin(A) * 30, B = A + Math.sin(i * 2.3) * .22, n = 8; const q = []; for (let k = 0; k <= n; k++) { const e = k / n; q.push([x0 + Math.cos(lerp(A, B, e)) * l * e, y0 + Math.sin(lerp(A, B, e)) * l * e, w / 2 * (1 - .28 * e) * (1 + .09 * Math.sin(k * 2.4 + i))]); } for (const p of q) circ(p[0], p[1], p[2] + 3.5, '#0f0704'); for (const p of q) circ(p[0], p[1], p[2], '#3a2218'); for (let k = 1; k < n; k += 2) line([[q[k][0] - 5, q[k][1] - 4], [q[k][0] + 3, q[k][1] - 6]], '#7a4f38', 3); };
+  [[168, 46, 25], [12, 46, 25], [195, 54, 27], [-15, 54, 27], [218, 50, 26], [-38, 50, 26], [148, 34, 22], [32, 34, 22]].forEach((q, i) => wick(...q, i));
+  for (const q of [-1, 1]) { c.beginPath(); c.ellipse(q * 49 + T * .3, 4, 9, 14, 0, 0, 7); c.fillStyle = P.skinD; c.fill(); c.strokeStyle = I; c.lineWidth = 4; c.stroke(); circ(q * 50 + T * .3, 16, 6, P.ink); circ(q * 50 + T * .3, 16, 4.2, '#fff'); }
+  // rundes, volles Gesicht
+  const face = () => { c.beginPath(); c.moveTo(-46, -30); c.bezierCurveTo(-52, -4, -52, 22, -42, 38); c.bezierCurveTo(-32, 56, -16, 64, 0, 64); c.bezierCurveTo(16, 64, 32, 56, 42, 38); c.bezierCurveTo(52, 22, 52, -4, 46, -30); c.bezierCurveTo(40, -72, -40, -72, -46, -30); c.closePath(); };
+  face(); c.fillStyle = P.skin; c.fill(); c.save(); c.clip(); c.fillStyle = P.skinD; c.beginPath(); c.ellipse(57 + T, 10, 26, 80, .1, 0, 7); c.fill(); c.fillStyle = 'rgba(160,104,74,.5)'; c.beginPath(); c.ellipse(T - 22, -36, 15, 8, -.2, 0, 7); c.fill(); for (const q of [-1, 1]) { c.beginPath(); c.ellipse(T + q * 30, 20, 11, 7, q * -.3, 0, 7); c.fill(); } line([[T - 9, 60], [T + 9, 60]], '#170b06', 7); c.restore(); face(); c.strokeStyle = I; c.lineWidth = 5; c.stroke();
+  // Haaransatz + vordere Wicks
+  c.beginPath(); c.moveTo(-48, -26); c.bezierCurveTo(-52, -88, 52, -88, 48, -26); c.bezierCurveTo(42, -46, 22, -53, 0, -52); c.bezierCurveTo(-22, -53, -42, -46, -48, -26); c.closePath(); c.fillStyle = '#2a170f'; c.fill(); c.strokeStyle = '#0f0704'; c.lineWidth = 4; c.stroke();
+  [[242, 52, 27], [-62, 52, 27], [264, 40, 25], [-86, 42, 25]].forEach((q, i) => wick(...q, i + 10));
+  // Tattoos: Kreuz auf der Stirn, kleines Zeichen unterm Auge
+  line([[T, -47], [T, -31]], '#150a06', 3.6); line([[T - 5.5, -42], [T + 5.5, -42]], '#150a06', 3.6); line([[T - 33, 12], [T - 29, 17]], '#150a06', 3); line([[T - 29, 12], [T - 33, 17]], '#150a06', 3);
+  const bl = (t % 2.9) < .11 ? 1 : 0; for (const q of [-1, 1]) at(T + q * 20, -7, 1, q * .08, () => { c.beginPath(); c.ellipse(0, 1, 11, 7, 0, 0, 7); c.fillStyle = '#fff6ea'; c.fill(); c.save(); c.clip(); circ(turn * 4, 2, 6, '#22100a'); circ(turn * 4 - 2, 0, 1.8, '#fff'); c.fillStyle = P.skinD; c.fillRect(-14, -10, 28, bl ? 22 : 8 - mimik * 4); c.restore(); line([[-12, bl ? 5 : -2 - mimik * 4], [12, bl ? 5 : -2 - mimik * 4]], I, 3.5); });
+  // randlose Rechteckbrille mit Goldbügeln
+  for (const q of [-1, 1]) { rr(T + q * 21 - 17, -17, 34, 21, 7); c.fillStyle = 'rgba(255,226,170,.2)'; c.fill(); c.strokeStyle = I; c.lineWidth = 5.5; c.stroke(); c.strokeStyle = '#ffd98a'; c.lineWidth = 2.6; c.stroke(); line([[T + q * 38, -11], [q * 49 + T * .3, -10]], '#0f0704', 7); line([[T + q * 38, -11], [q * 49 + T * .3, -10]], '#ffc94d', 3.6); line([[T + q * 21 - 8, 0], [T + q * 21, -13]], 'rgba(255,255,255,.55)', 2.5); } line([[T - 5, -9], [T + 5, -9]], '#ffc94d', 4);
+  for (const q of [-1, 1]) line([[T + q * 9, -25 - mimik * 4], [T + q * 22, -29 - mimik * 6], [T + q * 34, -24 - mimik * 3]], '#120805', 5);
+  // breite Nase
+  c.beginPath(); c.moveTo(T - 6, 3); c.quadraticCurveTo(T - 19, 17, T - 14, 22); c.quadraticCurveTo(T - 6, 26, T, 23); c.quadraticCurveTo(T + 6, 26, T + 14, 22); c.quadraticCurveTo(T + 19, 17, T + 6, 3); c.fillStyle = '#472717'; c.fill(); line([[T - 14, 20], [T - 10, 24], [T - 3, 23]], I, 3); line([[T + 14, 20], [T + 10, 24], [T + 3, 23]], I, 3); line([[T - 1, 6], [T - 1, 15]], P.skinL, 4);
+  // breites Grinsen mit Goldzähnen
+  const o = 4 + talk * 11, M = () => { c.beginPath(); c.moveTo(T - 23, 35); c.quadraticCurveTo(T, 39 - o * .2, T + 23, 35); c.bezierCurveTo(T + 16, 42 + o * 1.15, T - 16, 42 + o * 1.15, T - 23, 35); c.closePath(); }; line([[T - 23, 35], [T - 27, 32]], I, 4); line([[T + 23, 35], [T + 27, 32]], I, 4);
+  M(); c.lineJoin = 'round'; c.strokeStyle = I; c.lineWidth = 14; c.stroke(); c.strokeStyle = '#8a4a3c'; c.lineWidth = 9; c.stroke(); c.fillStyle = '#2a0709'; c.fill(); c.save(); M(); c.clip(); c.fillStyle = '#ffc94d'; c.fillRect(T - 24, 30, 48, 12.5); for (let i = -3; i <= 3; i++) line([[T + i * 7, 32], [T + i * 7, 42]], '#a86f00', 1.8); line([[T - 18, 37.5], [T + 16, 37.5]], '#fff1b8', 2.4); c.restore(); spark(T + 10, 38, 17, cl(Math.sin(t * 4.3)));
 }
 // ---------- Fahrzeuge (ohne Marken) ----------
 const wheel = (x, y, r, rot) => { circ(x, y, r + 5, P.ink); circ(x, y, r, '#1c1024'); circ(x, y, r * .66, '#c9c4c8'); at(x, y, 1, rot, () => { for (let i = 0; i < 5; i++) { c.rotate(Math.PI * 2 / 5); c.fillStyle = '#1a0c0f'; c.fillRect(-r * .1, r * .12, r * .2, r * .5); } }); circ(x, y, r * .15, P.red); };

@@ -1,4 +1,4 @@
-// Gunna – ONE WATCH feat. Young Thug (WUNNA Deluxe, 2020), Hook 2 von Young Thug. 163 BPM = 81,5 im halben Tempo, 1 Zeile = 1 Takt (2,94 s). Start im Song ca. 1:24 (aus Untertiteln geschätzt).
+// Gunna – ONE WATCH feat. Young Thug (WUNNA Deluxe, 2020), Hook 2 von Young Thug. 163 BPM = 81,5 im halben Tempo, 1 Zeile = 1 Takt (2,94 s). Start im Song ca. 1:22 (Zeitmarken lrclib).
 // Ganzer Songtext nur lokal in songs/gunna-one-watch.text.txt. Deutung: kanaele/rap-animiert/bedeutung/gunna-one-watch.md
 const R = P.red, Y = P.yel, N = '#fff3df', K = P.ink, tk = t => cl(.45 + .6 * Math.sin(t * 24.5) * (.5 + hash(Math.floor(t * 7.8)))), bob = t => Math.sin(t * 163 / 60 * Math.PI);
 const T = o => person({ look: 'thug', talk: o.zip ? 0 : tk(o.t), ...o, pose: { head: bob(o.t) * 4, ...o.pose } }), G = o => person({ look: 'gunna', ...o }), M = o => person({ ...o });
