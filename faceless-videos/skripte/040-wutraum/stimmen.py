@@ -37,14 +37,15 @@ T=[("E","Diese Oma zahlt dir 117 Euro. Fürs Prügeln!",0),
 ("E","Auf dem Foto bist du! Und du machst gerade…",22),
 ("E","Halt! Was hast du Oma angetan? Schreib’s drunter und folg uns. Sonst steht sie morgen vor deiner Tür!",23)]
 if "--text" in sys.argv: print(json.dumps([dict(speakerName=s,text=x.replace("…"," …")) for s,x,q in T if isinstance(q,int)],ensure_ascii=False),sum(len(x) for s,x,q in T if isinstance(q,int))); sys.exit()
-PROBE=not os.path.exists(H+"/stimmen/raw.mp3")   # ohne Erzähler-Aufnahme: stille Platzhalter mit geschätzter Länge
-Z=json.load(open(H+"/stimmen/zeiten.json")) if not PROBE else [(0,.0605*len(x)) for s,x,q in T if isinstance(q,int)]
+EINZEL=os.path.exists(H+"/stimmen/e00.mp3")   # Erzähler + Du als Einzeldateien (Higgsfield) statt vidIQ-Dialog
+PROBE=not EINZEL and not os.path.exists(H+"/stimmen/raw.mp3")   # ohne Erzähler-Aufnahme: stille Platzhalter mit geschätzter Länge
+Z=json.load(open(H+"/stimmen/zeiten.json")) if not PROBE and not EINZEL else [(0,.0605*len(x)) for s,x,q in T if isinstance(q,int)]
 TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.08
 P={0:0.12,1:0.25,2:0.22,3:0.22,4:0.22,5:0.12,6:0.28,7:0.15,8:0.25,9:0.15,10:0.2,11:0.28,12:0.22,13:0.2,14:0.4,15:0.25,16:0.25,17:0.3,18:0.25,19:0.25,20:0.15,21:0.3,22:0.15,23:0.35,24:0.25,25:0.6,26:0.3,27:0.25,28:0.3,29:0.25,30:0.25,31:0.3}
 m=WhisperModel("small",compute_type="int8",cpu_threads=4); t=0; L=[]
 tr="silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
 for i,(s,x,q) in enumerate(T):
-    f=f"t{i:02d}.wav"; src=["-ss",str(Z[q][0]),"-t",str(Z[q][1]),"-i",H+"/stimmen/raw.mp3"] if isinstance(q,int) else ["-i",f"{H}/stimmen/{q}.mp3"]
+    f=f"t{i:02d}.wav"; src=["-i",f"{H}/stimmen/e{i:02d}.mp3"] if isinstance(q,int) and EINZEL else ["-ss",str(Z[q][0]),"-t",str(Z[q][1]),"-i",H+"/stimmen/raw.mp3"] if isinstance(q,int) else ["-i",f"{H}/stimmen/{q}.mp3"]
     base=f"silenceremove=stop_periods=-1:stop_duration=0.23:stop_threshold=-40dB:stop_silence=0.16,atempo={TEMPO},{tr},aresample=48000"
     if isinstance(q,int) and PROBE:
         dd=Z[q][1]; subprocess.run(["ffmpeg","-y","-v","error","-f","lavfi","-i","anullsrc=r=48000:cl=mono","-t",str(dd),f],check=True); ws=x.split(); n=sum(len(k)+1 for k in ws); c=0; w=[]
