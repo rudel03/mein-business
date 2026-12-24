@@ -36,7 +36,7 @@ def regeln(beats, business=True, lang="de"):
         nonlocal rot, gelb
         sym = "🟢" if ok else ("🟡" if warn else "🔴"); rot += sym == "🔴"; gelb += sym == "🟡"; out.append(f"{sym} {msg}")
     ampel(hw <= 12, hw <= 18, f"Erster Satz {hw} Wörter: „{h}“ (Ziel ≤ 12)")
-    ampel(40 <= dauer <= 75, 30 <= dauer <= 90, f"Geschätzte Länge {dauer:.0f} s bei {WPM} Wörtern/min")
+    ampel(40 <= dauer <= 57, 30 <= dauer <= 59, f"Geschätzte Länge {dauer:.0f} s bei {WPM} Wörtern/min")
     zu_lang = [s for s in alle if len(s.split()) > 16]
     ampel(not zu_lang, len(zu_lang) <= 2, f"{len(zu_lang)} Sätze über 16 Wörter" + (f": „{zu_lang[0][:70]}…“" if zu_lang else ""))
     kurz = sum(1 for s in alle if len(s.split()) <= 3)
@@ -165,8 +165,8 @@ def main():
     urteil = "✅ bereit für die Stimme" if rot == 0 else "❌ erst überarbeiten"
     if business:
         offen = []
-        if not 60 <= dauer <= 75:
-            offen.append("Längenschätzung außerhalb 60–75 s, Laufzeit vor der Vertonung klären")
+        if not 40 <= dauer <= 57:
+            offen.append("Längenschätzung außerhalb 40–57 s, Laufzeit vor der Vertonung klären")
         if len(noten) != len(PERSONEN):
             offen.append("drei vollständige Testurteile fehlen")
         elif sum(noten) / len(noten) < 7:

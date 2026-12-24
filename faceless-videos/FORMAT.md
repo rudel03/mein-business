@@ -1,5 +1,9 @@
 # FREIGEGEBENER STIL – „Geschäftsmodelle, auf die keiner kommt“
 
+> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept.
+
+> **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
+
 **Vom Inhaber freigegeben am 26.11.2026: „Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhalten.“**
 **Referenzvideo: `ausgabe/005-umzug-v2.mp4`** · Skript/Config: `skripte/005-umzug/video_v2.json` · Szenen: `engine/scenes/umzug.js`
 

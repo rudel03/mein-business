@@ -13,10 +13,7 @@
   "Wie du dich wehrst (Mehrwert)",
   "Pointe"
  ],
- "laenge_s": [
-  45,
-  60
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "3D-Low-Poly",
   "himmel": "indoor/night",
