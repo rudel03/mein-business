@@ -1,9 +1,9 @@
 # Brain Asks Why: Posts für Postiz
 
-Regel (Inhaber 24.12.2026): alles über Postiz planen, **immer ohne Musik**. 1 Folge pro Tag, 18:00 Uhr deutsche Zeit. KI-Label an, nicht „für Kinder“.
+Regel (Inhaber 24.12.2026): alles über Postiz planen, **immer ohne Musik**. **Nur Videos, die ab dem 24.12.2026 abends neu entstehen, keine alten** (Inhaber: „nein ab jz neu erstellte keine alten“). 1 Folge pro Tag, 18:00 Uhr deutsche Zeit. KI-Label an, nicht „für Kinder“.
 Konten: in Postiz noch **nicht verbunden** (Stand 24.12.2026). Nach dem Verbinden `integrationList` abrufen, ID hier eintragen, dann planen.
 
-## e002 – Hypnic jerk (nicht geplant, wartet auf Konto)
+## e002 – Hypnic jerk (älteres Video: NICHT planen, außer der Inhaber sagt es ausdrücklich)
 - Video in Postiz: https://uploads.postiz.com/zSiPTiMQ35.mp4 (57,9 s, ohne Musik)
 - YouTube-Titel: Why do you jerk awake right before falling asleep? 😳 #shorts
 - Tags: why, explained, sleep, brain, human body
