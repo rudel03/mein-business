@@ -29,7 +29,7 @@ pipeline/knet_render.sh skripte/<nr>                         # Video
 ```
 
 ## Logo und Banner (24.12.2026, Freigabe steht aus)
-Weißer Glaskopf mit gelbem Gamepad („Cheat Codes“), Banner mit beiden Figuren und „Watch one sentence change a mind.“ Gezeichnet mit dem Baukasten, 0 Credits: `NODE_PATH=$(npm root -g) node kanaele/psychotricks/marke/render.mjs <Ziel>` → `logo.png` (1600²), `banner.png` (2560×1440, alles Wichtige in der Mitte 1546×423). Fertige Dateien liegen im Drive-Ordner „PeopleCheatCodes“.
+Fassung 2: Kopf im Profil als weiße Leuchtlinie mit goldenem Schlüsselloch, schwarzer Raum, ein Goldakzent wie bei den Motivations-Shorts; Banner mit Name und „Watch one sentence change a mind.“ **Abgelehnt:** Fassung 1 mit Gamepad und bunten Figuren („sieht aus wie ein gaming Channel … muss weniger spielerischer sein mehr wie der Stil von Motivations-Shorts“). Gezeichnet mit dem Baukasten, 0 Credits: `NODE_PATH=$(npm root -g) node kanaele/psychotricks/marke/render.mjs <Ziel>` → `logo.png` (1600²), `banner.png` (2560×1440, alles Wichtige in der Mitte 1546×423). Fertige Dateien liegen im Drive-Ordner „PeopleCheatCodes“.
 
 ## Abgelehnt
 - „Knete mit Professor“ (23.12.2026): 3D-Knetfiguren, Studien im Sprechtext. Zu quellenlastig, Inhaber will 2D. Code: `engine/scenes/psych_knete.js`, `pe…_knete.js`.
