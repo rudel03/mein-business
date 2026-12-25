@@ -32,3 +32,12 @@ TikTok/Instagram: gleicher Text ohne #shorts; TikTok-Titel höchstens 90 Zeichen
 - YouTube-Titel: Why can't you tickle yourself? 🪶 #shorts
 - Tags: why, explained, brain, tickle, science
 - Beschreibung mit Studienquelle (Blakemore, Frith & Wolpert 1999) und KI-Hinweis, siehe Postiz.
+
+## e005 – Face (✅ **veröffentlicht: 25.12.2026, 18:36 Uhr** deutsche Zeit; YouTube, Post-ID `cmy39vq3d1gkjp4077nrw99up`)
+- Anlass: Inhaber 25.12., Sitzung „BusinessBruder“: „heute soll noch überall das 2. video gepostet werden“.
+- Video: https://uploads.postiz.com/b9NW8xY2xt.mp4 (38 s, schnellere Stimme, ohne Musik, Stil nach Referenz 02)
+- YouTube-Titel: What if you've never seen your own face? 🪞 #shorts
+- Tags: what if, mirror, face, psychology, explained
+
+## Rhythmus seit 25.12.2026
+2 Videos am Tag, 12:00 und 17:00 Uhr deutscher Zeit, geplante Aufgabe täglich 20:11 Uhr. Eine Folge kostet rund 115 Higgsfield-Credits; die Aufgabe verlangt ab 20 Credits eine Rückfrage beim Inhaber.
