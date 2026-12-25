@@ -37,6 +37,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 - `themeFilesUpsert`: TEXT-Typ nutzen (der URL-Typ scheitert still), Schema-Namen höchstens 25 Zeichen.
 - **Digital Downloads App:** keine API, 1 Datei pro Variante. Dateien lädt der Inhaber selbst hoch.
 - **Higgsfield:** `gpt_image_2_5` als Standard, ungefähr 8 Jobs pro Batch (sonst Fehler 429), `jobs_wait` nimmt höchstens 12 Jobs. Referenzbilder mit Rolle `image_references`.
+- **Stimmen (alle Videokanäle):** ElevenLabs direkt über `api.elevenlabs.io` (Creator-Abo, Schlüssel als Network Secret, kommt automatisch über den Proxy), Skript `faceless-videos/werkzeuge/elevenlabs_dialog.py`.
 - **Meta-Anzeigen** laufen über den Windsor.ai-Connector.
 - Domains prüfen per RDAP: `rdap.denic.de/domain/<name>.de`; 404 bedeutet frei.
 
