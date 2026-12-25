@@ -4,6 +4,12 @@
 
 Der frühere Startstil (3D-Low-Poly, Dinge aufschneiden) ist seit 23.12.2026 ersetzt.
 
+## 🔴 Look abgelehnt (Inhaber 25.12.2026): „Stil muss komplett geändert werden das sieht echt kacke aus“
+Gemeint ist der programmierte 2D-Trickfilm (`engine2d/`, e002/e003). **Keine neue Folge mehr in diesem Look.** Alles unten zu Figuren, Kulissen und „Ruhig und weich“ ist überholt; Hook-, Längen-, Untertitel- und Faktenregeln gelten weiter.
+- Stiltest vom 25.12. (gleiches Motiv „kitzeln“, `gpt_image_2_5`, 0,25 Credits je Bild): 1 3D-Kinofilm · 2 Knetfiguren · 3 Echter Film, absurd · 4 Papierwelt · 5 Anime · 6 Grafik, düster · 7 Alte Gravur · 8 Glaskörper. **Auswahl des Inhabers offen.**
+- Bewegung (Higgsfield, abgefragt 25.12., je Sekunde): `grok_video_v15_lite` 720p 1 Credit · `minimax_h3` 2K 2 · `magi_2` 1080p 2,5 · Seedance 2.5/2.6 720p 7. 50 s ≈ 50 / 100 / 125 / 350 Credits. Guthaben ≈ 775.
+- Ablauf: Stil wählen → kurzer bewegter Test → Freigabe → erst dann ganze Folge.
+
 ## Referenzen
 | Nr | Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
