@@ -42,7 +42,8 @@ Regeln: **`kanaele/motivation/PRODUKTIONSSTANDARD.md`**. Sie haben Vorrang vor a
 ## 📅 Postiz-Plan Rise Again Club (Motivation EN, Stand 24.12.2026, 17:00 Uhr = 16:00 UTC)
 - 🔴 **Neue Regel (Inhaber 24.12.: „ich will wieder das du mit postiz anfängst ab jetzt und alles planst immer ohne musik“, dann: „nein ab jz neu erstellte keine alten“):** Jedes **ab jetzt neu erstellte**, geprüfte Video wird direkt in Postiz geplant, 1 pro Tag, 17:00 Uhr, nächster freier Tag, **immer ohne Musik**. **Keine alten Videos (bis me017) einplanen.** Nur planen (`schedule`), nie sofort veröffentlichen.
 - me012–me017 waren am 24.12. kurz geplant und sind auf Wunsch des Inhabers wieder gelöscht. 
-- ✅ **me018 „Payday Funeral“ (53,5 s, ohne Musik): veröffentlicht 25.12.2026, 00:09 Uhr (Inhaber: „am besten jetzt einfach“), Postiz `cmy23rbqx113sp407qq7vkd88`.** Details `skripte/me018-payday-funeral/skript.md`. → **Nächstes neues Video: me019, ab 26.12.**
+- ✅ **me018 „Payday Funeral“ (53,5 s, ohne Musik): veröffentlicht 25.12.2026, 00:09 Uhr (Inhaber: „am besten jetzt einfach“), Postiz `cmy23rbqx113sp407qq7vkd88`.** Details `skripte/me018-payday-funeral/skript.md`. 
+- ✅ **me019 „Paid in No“ (56 s, ohne Musik): geplant 25.12.2026, 12:00 Uhr (11:00 UTC, Wunsch „heute mittag“), Postiz `cmy2ev7sh151cp407ii1hnmu6`.** Details `skripte/me019-paid-in-no/skript.md`. → **Nächstes neues Video: me020, ab 26.12.**
 - me011 „Stay“ (22.12.) war am 24.12. nicht mehr in Postiz (nicht von dieser Sitzung gelöscht); lag dort nur mit Musik.
 - Hochladen: Adressen aus `media_upload` per Skript aus dem Sitzungsprotokoll lesen (sehr lang), `curl -T` mit Header `If-None-Match: *`, danach Dateigröße bei `uploads.postiz.com` vergleichen.
 
