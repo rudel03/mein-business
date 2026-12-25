@@ -39,7 +39,7 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 - ❌ (039, abgelehnt 24.12.: „keine gute idee“) **Hühner vermieten** (Rent-a-Huhn: Stall + Hühner für ein paar Wochen) · Plotwist: Die Hühner legen so viele Eier, dass der Kunde einen Eierstand aufmacht und den Vermieter pleitemacht.
 - ❌ (015, abgelehnt 15.12.: verwirrend) **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
 - ☐ **Eiswürfel-Lieferant** (Gastro, Festivals, Sommer) · Plotwist: Stammkunde wird ein Eisbär aus dem Zoo – zahlt in Fisch.
-- ☐ **Hundekot-Service im Garten** (Abo pro Woche) · Plotwist: Er ist so gut, dass die Hunde ihn selbst anrufen.
+- ✅ (043) **Hundekot-Service im Garten** (Abo pro Woche) · Plotwist: Er ist so gut, dass die Hunde ihn selbst anrufen.
 - ☐ **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
 - ☐ **Werbung auf Toilettentüren** (Clubs, Raststätten, Preis pro Fläche/Monat) · Plotwist: Die Werbung ist so gut, dass keiner mehr das Klo verlässt.
 - ✅ **Winterdienst (019) / Schneeräumen** (Saisonpauschale, egal ob's schneit) · Plotwist: Er räumt so gründlich, dass er den Winter abbestellt – Pauschale kassiert er trotzdem.
