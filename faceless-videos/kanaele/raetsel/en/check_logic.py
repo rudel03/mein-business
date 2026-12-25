@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 10 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 11 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -51,3 +51,14 @@ naiv = 2 + 1 + 5 + 1 + 10; assert naiv == 19; print('09: unter 17 unmöglich, 17
 E10 = [2 ** m for m in range(13)]; voll = E10[12]; assert [m for m, n in enumerate(E10) if 2 * n == voll] == [11] and E10[6] == 64
 assert abs(voll / (20 * 14) * .175 - 2.56) < .01 and abs(E10[11] / (20 * 14) * .175 - 1.28) < .01
 print('10: halb voll nach 11 Minuten,', voll, 'Enten am Ende, nach 6 Minuten', E10[6], '=', f'{100 * E10[6] / voll:.1f} % (6 und 9 falsch; 9 =', f'{100 * E10[9] / voll:.1f} %)')
+# 11: drei Geschenke (Kekse, Kohle, beides), alle Etiketten falsch, ein Griff. Aus welchem Etikett findet man immer die reine Keksbox?
+from itertools import permutations
+L11 = ('cookies', 'coal', 'both'); welt = [dict(zip(L11, p)) for p in permutations(L11) if all(a != b for a, b in zip(L11, p))]
+def reicht(offen):
+    for ding in ('cookies', 'coal'):
+        passt = [w for w in welt if w[offen] in (ding, 'both')]
+        if len({k for w in passt for k in L11 if w[k] == 'cookies'}) > 1: return False
+    return True
+assert len(welt) == 2 and [k for k in L11 if reicht(k)] == ['both']
+assert [w for w in welt if w['both'] == 'coal'] == [{'cookies': 'both', 'coal': 'cookies', 'both': 'coal'}]
+print('11: nur das Etikett BOTH reicht immer; gezeigter Fall: BOTH = Kohle, COOKIES = gemischt, COAL = Kekse')
