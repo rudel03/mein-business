@@ -40,4 +40,6 @@ for k, teil in enumerate(teile):
 ein = [x for k in range(len(teile)) for x in ("-i", f"{tmp}/{k}.mp3")]
 subprocess.run(["ffmpeg", "-y", "-v", "error", *ein, "-filter_complex", "".join(f"[{k}:a]" for k in range(len(teile))) + f"concat=n={len(teile)}:v=0:a=1", "-b:a", "128k", ziel + "/raw.mp3"], check=True)
 Z = pausen(ziel + "/raw.mp3", Z)
+eng = [i for i, (z, d) in enumerate(zip(T, Z)) if d[1] < .035 * len(z["text"])]
+if eng: print("ACHTUNG: Zeilengrenzen verrutscht bei Zeile", eng, "-> zeiten.json nach Whisper-Wortzeiten von raw.mp3 setzen")
 json.dump(Z, open(ziel + "/zeiten.json", "w")); print(len(Z), "Zeilen,", round(t0, 1), "s,", sum(len(z["text"]) for z in T), "Zeichen")
