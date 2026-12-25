@@ -1,0 +1,158 @@
+{
+ "kanal": "warum-ist-das-so",
+ "lang": "en",
+ "engine": "clips",
+ "status": "fertig 25.12.2026, wartet auf Freigabe des Inhabers",
+ "audio_full": "audio/full_alden.mp3",
+ "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a)",
+ "voice": {
+  "tempo": 0.97,
+  "pause": 0.36
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "text": "What if you've never actually seen your own face? Think about it."
+  },
+  {
+   "shot": "mirror",
+   "text": "Every morning, you look in the mirror and think, yep, that's me.",
+   "blende": 0.33
+  },
+  {
+   "shot": "flip",
+   "text": "But that face is flipped. Your hair, your crooked smile, everything is on the wrong side.",
+   "blende": 0.33
+  },
+  {
+   "shot": "split",
+   "text": "And when I look at you, I see the other version. The one your mirror never shows you.",
+   "blende": 0.33
+  },
+  {
+   "shot": "photo",
+   "text": "That's one reason photos of you can look so weird. You think, is that really my face? And I think, what do you mean? That's just you.",
+   "blende": 0.33
+  },
+  {
+   "shot": "lab",
+   "text": "In one study, scientists showed people two pictures of themselves. The real one, and the mirror one.",
+   "blende": 0.33
+  },
+  {
+   "shot": "vote",
+   "text": "Most people liked the mirror one better. But the people who loved them picked the real one.",
+   "blende": 0.33
+  },
+  {
+   "shot": "sunset",
+   "text": "So the next time you take a selfie with someone, think about this. You're both looking at the same face.",
+   "blende": 0.33
+  },
+  {
+   "shot": "end",
+   "text": "But which one of you is really seeing it?",
+   "blende": 0.25
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh:1.2",
+   "Every morning",
+   -0.35,
+   -22
+  ],
+  [
+   "whoosh:1.2",
+   "But that",
+   -0.35,
+   -22
+  ],
+  [
+   "magic:2.2",
+   "But that",
+   0.2,
+   -24
+  ],
+  [
+   "whoosh:1.2",
+   "And when",
+   -0.35,
+   -22
+  ],
+  [
+   "whoosh:1.2",
+   "That's one",
+   -0.35,
+   -22
+  ],
+  [
+   "click",
+   "photos of",
+   0,
+   -17
+  ],
+  [
+   "whoosh:1.2",
+   "In one",
+   -0.35,
+   -22
+  ],
+  [
+   "pop",
+   "The real",
+   0,
+   -18
+  ],
+  [
+   "pop",
+   "and the mirror",
+   0,
+   -18
+  ],
+  [
+   "whoosh:1.2",
+   "Most people",
+   -0.35,
+   -22
+  ],
+  [
+   "whoosh:1.2",
+   "So the",
+   -0.35,
+   -22
+  ],
+  [
+   "click",
+   "selfie with",
+   0.3,
+   -18
+  ]
+ ],
+ "musik": "keine (Inhaber 24.12.2026: immer ohne Musik)",
+ "out": "../../ausgabe/e005-face.mp4",
+ "caption_stil": "weiss",
+ "caption_size": 92,
+ "caption_margin": 560,
+ "bett": [
+  [
+   "park",
+   null,
+   "In one study",
+   -30
+  ],
+  [
+   "sea",
+   "So the next",
+   null,
+   -26
+  ]
+ ],
+ "sound_ids": {
+  "park": "epidemic_sound:0dfe0078-4495-4c93-b475-6a5c10010fe3",
+  "whoosh": "epidemic_sound:f040a2a4-0570-4a43-bcdb-d0afee3ccdc5",
+  "click": "epidemic_sound:a0d92bb8-0faf-43c2-9bca-e2b4cad169ba",
+  "magic": "epidemic_sound:ec863bd3-4878-4ca6-9224-c8fd644a3a12",
+  "sea": "epidemic_sound:f72a68b7-ff7f-470f-b7d3-f03feb50bc00"
+ }
+}

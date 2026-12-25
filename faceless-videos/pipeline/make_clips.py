@@ -1,6 +1,8 @@
 """Video aus fertigen KI-Clips: fertige Stimme → Pausen kürzen → Wortzeiten → Clips je Satz zuschneiden → Untertitel → Soundeffekte → MP4.
 Aufruf: python3 pipeline/make_clips.py skripte/<nr>/video.json [--zeiten]   (--zeiten: nur Schnittplan ausgeben)
-Beat-Felder: shot (Clip-Name in _tmp/clips/<shot>.mp4), start (Sekunde im Clip, ab der er läuft), tempo (Abspielgeschwindigkeit).
+Beat-Felder: shot (Clip-Name in _tmp/clips/<shot>.mp4), start (Sekunde im Clip, ab der er läuft), tempo (Abspielgeschwindigkeit),
+blende (Sekunden Überblendung vom vorigen Clip in diesen, der vorige braucht so viel Reserve).
+video.json: caption_stil "weiss" = 1–2 Wörter, weiß, ohne Gelb; bett = [[Name, ab Satzanfang|null, bis Satzanfang|null, dB]] leise Umgebungsgeräusche.
 """
 import json, os, re, subprocess, sys
 import numpy as np
@@ -20,8 +22,11 @@ print(f"gesamt {total:.2f} s"); json.dump(W, open(os.path.join(T, "words.json"),
 if "--zeiten" in sys.argv: sys.exit()
 
 
+def blende(k): return round(cfg["beats"][k].get("blende", 0) * FPS) if 0 < k < len(cfg["beats"]) else 0
+
+
 def teil(k):
-    b = cfg["beats"][k]; n = cuts[k + 1] - cuts[k]; o = os.path.join(T, f"teil_{k:02}.mp4"); s = b.get("tempo", 1)
+    b = cfg["beats"][k]; n = cuts[k + 1] - cuts[k] + blende(k + 1); o = os.path.join(T, f"teil_{k:02}.mp4"); s = b.get("tempo", 1)
     vf = f"setpts=(PTS-STARTPTS)/{s},fps={FPS},scale={WI}:{HE}:force_original_aspect_ratio=increase:flags=lanczos,crop={WI}:{HE},setsar=1,format=yuv420p"
     sh("ffmpeg", "-y", "-v", "error", "-ss", str(b.get("start", 0)), "-i", os.path.join(T, "clips", b["shot"] + ".mp4"), "-an", "-vf", vf, "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", o)
     got = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", o], capture_output=True, text=True).stdout.strip().strip(","))
@@ -30,19 +35,21 @@ def teil(k):
 
 
 with ThreadPoolExecutor(3) as ex: teile = list(ex.map(teil, range(len(cfg["beats"]))))
-open(os.path.join(T, "liste.txt"), "w").write("".join(f"file '{t}'\n" for t in teile))
+fg, lab = [f"[{k}:v]fps={FPS},settb=AVTB,setpts=PTS-STARTPTS[c{k}]" for k in range(len(teile))], "[c0]"  # Clips aneinanderhängen: harter Schnitt oder Überblendung
+for k in range(1, len(teile)):
+    d = blende(k); fg.append(f"{lab}[c{k}]" + (f"xfade=transition=fade:duration={d / FPS}:offset={cuts[k] / FPS}" if d else "concat=n=2:v=1") + f",fps={FPS},settb=AVTB[v{k}]"); lab = f"[v{k}]"
 # Untertitel: 1–3 Wörter, aktuelles Wort gelb
 ts = lambda x: f"{int(x // 3600)}:{int(x // 60 % 60):02}:{x % 60:05.2f}"
-grp, c = [], []
+grp, c, WEISS = [], [], cfg.get("caption_stil") == "weiss"
 for j, w in enumerate(W):
     c.append(w); nx = W[j + 1] if j + 1 < len(W) else None
-    if not nx or re.search(r"[.?!,:]$", w[2]) or len(c) >= 3 or len(" ".join(q[2] for q in c + [nx])) > 17: grp.append(c); c = []
+    if not nx or re.search(r"[.?!,:]$", w[2]) or len(c) >= (2 if WEISS else 3) or len(" ".join(q[2] for q in c + [nx])) > (12 if WEISS else 17): grp.append(c); c = []
 ev = []
 for gi, c in enumerate(grp):
     ende = min(grp[gi + 1][0][0], c[-1][1] + .35) if gi + 1 < len(grp) else c[-1][1] + .4
     for j, w in enumerate(c):
         a = 0 if gi == 0 and j == 0 else w[0]; e = c[j + 1][0] if j + 1 < len(c) else ende
-        txt = " ".join((r"{\c&H2FD8FF&}" if q is w else r"{\c&HFFFFFF&}") + re.sub(r"[.,:]$", "", q[2]) for q in c)
+        txt = " ".join((r"{\c&H2FD8FF&}" if q is w and not WEISS else r"{\c&HFFFFFF&}") + re.sub(r"[.,:]$", "", q[2]) for q in c)
         ev.append(f"Dialogue: 0,{ts(a)},{ts(e)},W,,0,0,0,,{txt}")
 fonts = os.path.join(T, "fonts"); os.makedirs(fonts, exist_ok=True)
 from fontTools.ttLib import TTFont  # pip install fonttools brotli
@@ -59,7 +66,10 @@ def laut(k):  # Datei aus sound/<name>.mp3 (Epidemic Sound) oder selbst erzeugte
     n = min(len(x), int(.15 * SR)); x[-n:] *= np.linspace(1, 0, n); return x / np.abs(x).max()
 for k, ph, off, db in cfg.get("sfx", []):
     x = laut(k) * pk * 10 ** (db / 20); a = max(0, int((at(ph) + off) * SR)); n = min(len(x), len(mix) - a); mix[a:a + n] += x[:n]
+for k, von, bis, db in cfg.get("bett", []):
+    x = laut(k); a = int((at(von) if von else 0) * SR); e = int(at(bis) * SR) if bis else len(mix); x = np.resize(x, e - a); f = min(int(.5 * SR), len(x) // 2)
+    x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); mix[a:e] += x * pk * 10 ** (db / 20)
 (st + mix).astype(np.float32).tofile(os.path.join(T, "mix.f32"))
 out = os.path.normpath(os.path.join(B, cfg["out"]))
-sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(T, "liste.txt"), "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", os.path.join(T, "mix.f32"), "-vf", f"ass={ass}:fontsdir={fonts}", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out)
+sh("ffmpeg", "-y", "-v", "error", *[q for t in teile for q in ("-i", t)], "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", os.path.join(T, "mix.f32"), "-filter_complex", ";".join(fg + [f"{lab}ass={ass}:fontsdir={fonts}[out]"]), "-map", "[out]", "-map", f"{len(teile)}:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out)
 print("fertig:", out)

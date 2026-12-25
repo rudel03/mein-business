@@ -1,9 +1,9 @@
 {
  "id": "warum-ist-das-so",
  "name": "Brain Asks Why",
- "status": "2D-Trickfilm am 25.12.2026 vom Inhaber abgelehnt. Neuer Look 3D-Kinofilm ab e004, Reaktion des Inhabers offen",
+ "status": "2D-Trickfilm am 25.12.2026 vom Inhaber abgelehnt. Seit e005 Comicfiguren in echter 3D-Welt nach Referenz 02 (Inhaber: „genau so ein stil gestaltung und script“)",
  "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist. Fragen, die sich alle stellen, auf die aber kaum jemand die Antwort kennt; das Unsichtbare wird zur Zeichentrick-Figur",
- "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Symptome/Medizin auf Deutsch; tier-fakten = Tiere. Hier: jede Alltagsfrage inkl. Körper, auf Englisch, als 3D-Kinofilm",
+ "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Symptome/Medizin auf Deutsch; tier-fakten = Tiere. Hier: jede Alltagsfrage inkl. Körper, auf Englisch, als „What if“-Gedankenspiel mit Comicfiguren in 3D-Welt",
  "zielgruppe": "breit 12–50, englischsprachig (US/UK); familienfreundlich; US-Englisch (gas, nicht petrol)",
  "sprache": "en (Inhaber 22.12.2026: „Kanal auf Englisch“)",
  "ton": "ruhiger, warmer Erzähler, neugierig, trocken-witzig; einfache Wörter; KEINE Kraftausdrücke, keine Belehrung, Fachwort nur wenn nötig",
@@ -23,7 +23,7 @@
   59
  ],
  "look": {
-  "engine": "3D-Kinofilm (Higgsfield gpt_image_2_5 + minimax_h3, pipeline/make_clips.py), Regeln in stil.md",
+  "engine": "Comicfiguren in echter 3D-Welt (Higgsfield gpt_image_2_5 + minimax_h3, pipeline/make_clips.py), Regeln in stil.md",
   "format": "1080×1920 hochkant (Inhaber 23.12.: „natürlich im hochformat“)",
   "farben": "satte Verläufe Indigo/Magenta/Orange/Türkis, starkes Leuchten",
   "markenzeichen": "Unsichtbares wird zur Figur mit großen Augen (Gehirn, Tagschicht, Nachtschicht, Funke)",
