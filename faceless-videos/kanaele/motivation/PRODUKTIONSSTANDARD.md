@@ -2,6 +2,18 @@
 
 **Gilt seit 22.12.2026 (Inhaber). Hat Vorrang vor allen älteren, widersprüchlichen Regeln in `stil.md`, `kanal.json` und `../../CLAUDE.md`.**
 
+## 🔴 Neu seit 25.12.2026 (ab me020) – geht allem Folgenden vor
+**Thema (Inhaber):** „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“
+
+1. Bild 0 zeigt schon, was schiefgeht (nicht den Moment davor), Schmerz oder Panik im Gesicht.
+2. „you/your“ steht im ersten Satz.
+3. Jeder Satz hat eine eigene Bewegung, keine reinen Erklärsätze.
+4. Länge 40–50 s, höchstens 58 s.
+5. Am Ende kein Aufruf zum Speichern, Kommentieren oder Folgen. Die Frage steht nur in der Beschreibung.
+6. Themen aus Momenten, die der Zuschauer selbst kennt (sich selbst ausgetrickst). Nach 20 Folgen anhand der Zahlen neu bewerten.
+
+Die sechs Regeln stammen aus der Sitzung auf `claude/trusting-rubin-ifm0hh` (`PRODUKTIONSREGELN.md`) und ersetzen die Speichern/Kommentieren-Pflicht vom 16.12.
+
 ## 0. Maßstab und Namen (nicht verwechseln!)
 - **Qualitätsmaßstab = Folge 02 „Step Eight“ und Folge 03 „The Other Chair“.** Gemeint sind die Folgen aus der Content-HQ-Liste (`../../HQ-UEBERGABE.md`, Branch `codex/content-hq-pilot`), produziert in einer anderen Sitzung mit einer eigenen Python-2D-Pipeline. **Nicht** `referenzen/02` und `referenzen/03` (das sind fremde TikTok-Vorlagen).
 - Folge 01 „Left on Read“ liegt zur Sichtung vor. **Folge 04 „The Wrong Train“ und 05 „The Cake“ wurden abgelehnt** und dürfen nicht als Vorlage dienen.

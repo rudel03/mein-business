@@ -119,7 +119,8 @@ Inhaber zu m006: „Die Bühne ist immer gleich … es soll dynamisch sein, Szen
 - Finale: Szene wird zur leuchtenden Kurve (lange flach, dann steil) + Merksatz in gesperrten Großbuchstaben.
 - Hypothese (1 Referenz): ruhige Bildsprache ohne Neon wirkt hochwertiger; mit m002-Feedback „weniger Neon“ konsistent.
 
-## 🔴 Regel seit 16.12.2026 (Inhaber): dicker Mehrwert + Speichern/Kommentieren
+## Regel seit 16.12.2026 (Inhaber): dicker Mehrwert + Speichern/Kommentieren
+> **Seit 25.12.2026 (me020) entfallen die zwei Aufrufe am Ende.** Die Frage steht nur noch in der Beschreibung. Siehe `PRODUKTIONSSTANDARD.md`.
 - **Mehrwert:** Jedes Video gibt etwas Anwendbares mit (Methode, 3 Regeln, Schritt-Liste, belegte Zahl). Motivation allein reicht nicht. Test: „Kann der Zuschauer heute etwas anders machen?“
 - **Ende immer mit 2 Aufrufen:** Speichern mit konkretem Grund (z. B. „Speicher dir das für Tag 22“) + Kommentar-Frage, die leicht zu beantworten ist und persönlich macht („Welche Gewohnheit startest du heute?“). Im Bild: Lesezeichen füllt sich, Kommentar-Blase mit Beispiel-Antwort. Frage auch in Beschreibung + angepinntem Kommentar.
 - Erstes Video nach dieser Regel: **m003 „66 Tage“** (Gewohnheiten: Lally 2010 + Gollwitzer & Sheeran 2006, 3 Regeln), Spielstand-Look aus Referenz 08.

@@ -1,5 +1,5 @@
 # me019 – Paid in No (Rise Again Club, EN)
-Stand 25.12.2026: **fertig, in Postiz geplant für 25.12.2026, 12:00 Uhr (Wunsch des Inhabers: „heute mittag“).**
+Stand 25.12.2026: **veröffentlicht am 25.12.2026, 12:00 Uhr (Wunsch des Inhabers: „heute mittag“).**
 
 - **Idee:** Ein Ja bringt 200 $, dafür brauchst du 50 Versuche. Also ist jedes Nein 4 $ wert. Ein Nein ist kein Stoppschild, sondern ein Kassenzettel.
 - **Bogen:** Bild 1: Tür knallt zu, ein riesiges NO fliegt dir ins Gesicht. Schluss: gleiche Tür, du verbeugst dich, der Briefschlitz spuckt Geld.

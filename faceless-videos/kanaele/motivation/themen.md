@@ -25,4 +25,8 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Gleiches Wasser, anderer Preis / Regal wechseln statt nur härter arbeiten, höhere Zahl nennen ✅ me016 „Airport Water“ (23.12.2026, EN, zur Sichtung)
 - Du teilst dich in zwei: Sofa oder Eimer, ein Jahr im Vergleich ✅ me017 „One Bucket Apart“ (24.12.2026, EN, **124 s** auf Wunsch, zur Sichtung)
 - Beerdigung für deinen Lohn: jeder Dollar ist ein Mitarbeiter, den du freitags entlässt ✅ me018 „Payday Funeral“ (24.12.2026, EN, 53,5 s, veröffentlicht 25.12.)
-- Jedes Nein ist Geld wert: 50 Versuche für 200 $ = 4 $ pro Nein, Nein als Kassenzettel ✅ me019 „Paid in No“ (25.12.2026, EN, 56 s, geplant 25.12. 12:00)
+- Jedes Nein ist Geld wert: 50 Versuche für 200 $ = 4 $ pro Nein, Nein als Kassenzettel ✅ me019 „Paid in No“ (25.12.2026, EN, 56 s, veröffentlicht 25.12. 12:00)
+
+## Richtung seit 25.12.2026: was aus dem Leben machen (nicht mehr Geld)
+Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“
+- Die Couch frisst dich: erst Schuhe, dann Gym, Freunde, Samstage, gute Laune. Die Lust kommt erst zehn Minuten nach dem Losgehen ✅ me020 „Hungry Couch“ (EN, 44,5 s, geplant 26.12. 12:00)
