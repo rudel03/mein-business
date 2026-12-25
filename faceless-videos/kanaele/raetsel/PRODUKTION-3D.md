@@ -42,6 +42,7 @@ Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. De
 0–5 Lage + offene Frage · 5–14 Einsatz, Verdächtige, Versprechen · 14–27 Regeln/Hinweise mit Wendung · 27–32 Frage · **32–42 Countdown (10 s, Ticken)** · 42–55 Lösung Schritt für Schritt · 55–60 Pointe + konkrete Frage + Loop. Kein Füllmaterial.
 
 ## Ton
+- **⚠️ Stimmwechsel gemeldet (25.12., aus der Sitzung „BusinessBruder“, dort laut Meldung vom Inhaber gewählt): ab Folge 11 Aiden statt Kevin**, ElevenLabs direkt, voice_id `4zVVKJJRwoOAAeUwtCQ1`, Modell `eleven_v3`, 1 Credit je Zeichen, Schlüssel setzt der Proxy ein (nie in Dateien schreiben). Vor Folge 11 vom Inhaber in dieser Sitzung bestätigen lassen. Folgen bis 10 bleiben bei Kevin. Hörproben-Liste: Zweig `claude/trusting-rubin-ifm0hh`, `faceless-videos/kanaele/_stimmtests/elevenlabs-2026-12-25.md`.
 - Stimme **Kevin** (jung, lebhaft, reines US-Englisch; vom Inhaber bestätigt): Higgsfield `text2speech_v2`, `variant: elevenlabs`, voice_id `f1373f24-3b96-433f-9a68-e595810ef608`, eine MP3 pro Zeile, etwa 0,3 Credits je Zeile, höchstens 6 Aufträge gleichzeitig. **Dylan ist abgelehnt** („katastrophal“, Akzent). Neue Stimmen immer mit `en/accent.py` messen. Trocken und mittig: kein Hall, kein Echo, keine Dopplung. Nie Hintergrundmusik, auch keine Zweitfassung. Dezente, synchrone Geräusche.
 
 ## Rätsel
