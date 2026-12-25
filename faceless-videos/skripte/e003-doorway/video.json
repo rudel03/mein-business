@@ -1,0 +1,223 @@
+{
+ "kanal": "warum-ist-das-so",
+ "lang": "en",
+ "engine": "2d",
+ "scene": "doorway",
+ "status": "freigegeben, veröffentlicht 25.12.2026",
+ "audio_full": "audio/full_alden.mp3",
+ "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a)",
+ "voice": {
+  "tempo": 1.12,
+  "pause": 0.22
+ },
+ "beats": [
+  {
+   "shot": "door",
+   "text": "Why do you walk into a room and forget why?"
+  },
+  {
+   "shot": "fridge",
+   "text": "You had one job. Get the scissors. Now you're just standing there, staring at the fridge."
+  },
+  {
+   "shot": "suspect",
+   "text": "Here's the strange part. It might be the door."
+  },
+  {
+   "shot": "study",
+   "text": "Scientists had people carry things from room to room, then quizzed them. After a doorway, they forgot more than after the same walk inside one room."
+  },
+  {
+   "shot": "movie",
+   "text": "The best explanation? Your brain saves your day in scenes, like a movie."
+  },
+  {
+   "shot": "cut",
+   "text": "And a doorway looks like a cut. New room, new scene."
+  },
+  {
+   "shot": "pack",
+   "text": "So your brain packs up the old scene to make space."
+  },
+  {
+   "shot": "scissors",
+   "text": "And the scissors? Packed up, too."
+  },
+  {
+   "shot": "back",
+   "text": "So just walk back, right? In the lab, that didn't help."
+  },
+  {
+   "shot": "full",
+   "text": "And newer tests say it mostly happens when your head is already full."
+  },
+  {
+   "shot": "tidy",
+   "text": "So it's probably not a bad memory. It's just a very tidy brain."
+  },
+  {
+   "shot": "outro",
+   "text": "So follow, and tell me: what did your last door steal?"
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   "Why do",
+   0,
+   -13
+  ],
+  [
+   "pop",
+   "and forget",
+   0.2,
+   -10
+  ],
+  [
+   "whoosh",
+   "You had",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "Get the",
+   0,
+   -12
+  ],
+  [
+   "down",
+   "staring at",
+   0,
+   -15
+  ],
+  [
+   "whoosh",
+   "Here's the",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "the door",
+   0,
+   -10
+  ],
+  [
+   "whoosh",
+   "Scientists had",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "After a",
+   0,
+   -12
+  ],
+  [
+   "whoosh",
+   "The best",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "in scenes",
+   0,
+   -12
+  ],
+  [
+   "whoosh",
+   "And a doorway",
+   -0.25,
+   -14
+  ],
+  [
+   "snap",
+   "a cut",
+   0.05,
+   -8
+  ],
+  [
+   "pop",
+   "new scene",
+   0,
+   -12
+  ],
+  [
+   "whoosh",
+   "So your",
+   -0.25,
+   -14
+  ],
+  [
+   "pop",
+   "make space",
+   0,
+   -13
+  ],
+  [
+   "pop",
+   "And the scissors",
+   0,
+   -12
+  ],
+  [
+   "thud",
+   "Packed up",
+   0.05,
+   -9
+  ],
+  [
+   "whoosh",
+   "So just",
+   -0.25,
+   -14
+  ],
+  [
+   "down",
+   "that didn't",
+   0,
+   -15
+  ],
+  [
+   "whoosh",
+   "And newer",
+   -0.25,
+   -14
+  ],
+  [
+   "pops",
+   "already full",
+   -0.7,
+   -15
+  ],
+  [
+   "whoosh",
+   "So it's",
+   -0.25,
+   -14
+  ],
+  [
+   "shine",
+   "tidy brain",
+   0,
+   -17
+  ],
+  [
+   "whoosh",
+   "So follow",
+   -0.25,
+   -14
+  ],
+  [
+   "boing",
+   "door steal",
+   0,
+   -14
+  ]
+ ],
+ "musik": "keine (Inhaber 24.12.2026: immer ohne Musik)",
+ "out": "../../ausgabe/e003-doorway.mp4"
+}

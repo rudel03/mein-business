@@ -1,0 +1,79 @@
+{
+ "id": "warum-ist-das-so",
+ "name": "Brain Asks Why",
+ "status": "2D-Trickfilm am 25.12.2026 vom Inhaber abgelehnt. Seit e005 Comicfiguren in echter 3D-Welt nach Referenz 02 (Inhaber: „genau so ein stil gestaltung und script“)",
+ "nische": "Erklärungen für alles: wie etwas funktioniert und warum es so ist. Fragen, die sich alle stellen, auf die aber kaum jemand die Antwort kennt; das Unsichtbare wird zur Zeichentrick-Figur",
+ "abgrenzung": "wie-gemacht = Herstellung in der Fabrik; psychotricks = Tricks an dir; medizin-phaenomene = Symptome/Medizin auf Deutsch; tier-fakten = Tiere. Hier: jede Alltagsfrage inkl. Körper, auf Englisch, als „What if“-Gedankenspiel mit Comicfiguren in 3D-Welt",
+ "zielgruppe": "breit 12–50, englischsprachig (US/UK); familienfreundlich; US-Englisch (gas, nicht petrol)",
+ "sprache": "en (Inhaber 22.12.2026: „Kanal auf Englisch“)",
+ "ton": "ruhiger, warmer Erzähler, neugierig, trocken-witzig; einfache Wörter; KEINE Kraftausdrücke, keine Belehrung, Fachwort nur wenn nötig",
+ "aufbau": [
+  "Hook = die Frage selbst (≤ 12 Wörter): stellt sich jeder, kaum jemand kennt die Antwort (Inhaber 23.12.)",
+  "Wiedererkennen: die Situation in 1–2 Sätzen, verrücktestes Bild ab Bild 1",
+  "Eine große Zahl als Beleg, dass es allen so geht",
+  "Ehrlich sagen, wie sicher die Antwort ist",
+  "Antwort in 4–6 Schritten, jeder Schritt = eine Figur, die handelt",
+  "Zweite Frage aus der Antwort (Re-Hook)",
+  "Kurzer Nutzen",
+  "Trockene Pointe, die zum Anfangsbild zurückführt",
+  "Frage an die Zuschauer: What should I answer next?"
+ ],
+ "laenge_s": [
+  45,
+  59
+ ],
+ "look": {
+  "engine": "Comicfiguren in echter 3D-Welt (Higgsfield gpt_image_2_5 + minimax_h3, pipeline/make_clips.py), Regeln in stil.md",
+  "format": "1080×1920 hochkant (Inhaber 23.12.: „natürlich im hochformat“)",
+  "farben": "satte Verläufe Indigo/Magenta/Orange/Türkis, starkes Leuchten",
+  "markenzeichen": "Unsichtbares wird zur Figur mit großen Augen (Gehirn, Tagschicht, Nachtschicht, Funke)",
+  "etiketten": "kleine bunte Kästen mit 1–3 Wörtern bzw. großer Zahl, neben der Figur",
+  "uebergaenge": "durchgehende langsame Kamerafahrt; kurz nur auf Knall",
+  "bewegung": "60 Bilder/s, langsam, kein Zittern, eine Sache pro Bild, glatte Flächen"
+ },
+ "stimme": {
+  "engine": "elevenlabs (Higgsfield text2speech_v2)",
+  "name": "Alden (Vorschlag, wartet auf Freigabe); Ersatz: Alistair d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+  "voice_id": "fec5acae-d801-5761-8d2c-4c2c75db3e2a",
+  "abgelehnt": [
+   "Max",
+   "Julian",
+   "Mark",
+   "Brooks"
+  ],
+  "tempo": 1.12,
+  "pause": 0.22,
+  "tight": true
+ },
+ "quellen_pflicht": "Jede Aussage mit Quelle in skript.md, mindestens 2 unabhängige Quellen oder 1 Primärquelle (Norm, Behörde, Hersteller, Studie, Patent). Beliebte Internet-Erklärungen sind oft falsch: Mythos aktiv prüfen. Unsicheres mit 'soll' sprechen oder weglassen",
+ "recht": [
+  "Keine Logos/Marken im Bild",
+  "Keine Anleitungen, die gefährlich sind (Strom, Gas, Chemie) – erklären ja, nachmachen nein",
+  "Keine Heilversprechen, keine Rechtsberatung",
+  "Themenideen anderer Kanäle nur als Nachfrage-Signal; Skript, Bild und Recherche immer eigen"
+ ],
+ "plattformen": [
+  "youtube_shorts",
+  "instagram_reels",
+  "tiktok"
+ ],
+ "posten_ueber": "postiz",
+ "freigabe": true,
+ "accounts": {
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null
+ },
+ "posting_slots": [
+  "18:00"
+ ],
+ "videos_pro_woche": 4,
+ "ki_label": true,
+ "untertitel": "unteres Drittel, 2–3 Wörter, aktuelles Wort gelb",
+ "text_oben_unten": false,
+ "akzent_check": true,
+ "format_satz": "Vorschlag: Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen.",
+ "name_status": "Name in Gebrauch seit 24.12.2026; @BrainAsksWhy bei YouTube und brainaskswhy.com am 24.12. unbesetzt; TikTok, Instagram, Markenrecht noch prüfen",
+ "branding": "Logo: branding/logo-lila.png (Inhaber 24.12.2026: „Lila Logo“), Banner: branding/banner.png (2560×1440). logo-gelb.png = nicht gewählt. Neu bauen: node engine2d/branding.mjs kanaele/warum-ist-das-so/branding",
+ "musik": "keine (Inhaber 24.12.2026: „alles planst immer ohne musik“)"
+}

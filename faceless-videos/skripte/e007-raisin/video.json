@@ -1,0 +1,156 @@
+{
+ "kanal": "warum-ist-das-so",
+ "lang": "en",
+ "engine": "clips",
+ "status": "in Arbeit 25.12.2026",
+ "audio_full": "audio/full_alden.mp3",
+ "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a)",
+ "voice": {
+  "tempo": 1.14,
+  "pause": 0.24
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "text": "Your fingers just turned into raisins.",
+   "tempo": 1.17
+  },
+  {
+   "shot": "sponge",
+   "text": "And you think your skin soaked up the water, like a sponge.",
+   "tempo": 1.15,
+   "blende": 0.33
+  },
+  {
+   "shot": "lab",
+   "text": "But here's the weird part. If the nerve in a finger is damaged, it can sit in the same water, and stay smooth.",
+   "tempo": 1.17,
+   "blende": 0.33
+  },
+  {
+   "shot": "inside",
+   "text": "So it's not just the water. It's you. Your own nerves squeeze the tiny blood vessels in your fingertips, and pull the skin in.",
+   "tempo": 1.1,
+   "blende": 0.33
+  },
+  {
+   "shot": "fish",
+   "text": "But why would your body do that? Maybe, for grip. In one study, wrinkled fingers needed less force to hold on to wet things.",
+   "tempo": 1.1,
+   "blende": 0.33
+  },
+  {
+   "shot": "tires",
+   "text": "Like tires in the rain. Scientists still argue about it.",
+   "tempo": 1.1,
+   "blende": 0.33
+  },
+  {
+   "shot": "sunset",
+   "text": "But the next time you turn into a raisin, think about this. You're not dissolving. You're changing your tires.",
+   "tempo": 1.17,
+   "blende": 0.33
+  }
+ ],
+ "sfx": [
+  [
+   "splash:1.5",
+   "Your fingers",
+   0.1,
+   -24
+  ],
+  [
+   "whoosh:1.2",
+   "And you",
+   -0.35,
+   -22
+  ],
+  [
+   "splash",
+   "like a",
+   0.1,
+   -22
+  ],
+  [
+   "whoosh:1.2",
+   "But here's",
+   -0.35,
+   -22
+  ],
+  [
+   "whoosh:1.2",
+   "So it's",
+   -0.35,
+   -22
+  ],
+  [
+   "squeak:1.2",
+   "tiny blood",
+   0,
+   -26
+  ],
+  [
+   "whoosh:1.2",
+   "But why",
+   -0.35,
+   -22
+  ],
+  [
+   "splash",
+   "wet things",
+   0.2,
+   -20
+  ],
+  [
+   "whoosh:1.2",
+   "Like tires",
+   -0.35,
+   -22
+  ],
+  [
+   "whoosh:1.2",
+   "But the",
+   -0.35,
+   -22
+  ]
+ ],
+ "musik": "keine (Inhaber 24.12.2026: immer ohne Musik)",
+ "out": "../../ausgabe/e007-raisin.mp4",
+ "caption_stil": "weiss",
+ "caption_size": 92,
+ "caption_margin": 560,
+ "bett": [
+  [
+   "park",
+   null,
+   "But here's",
+   -31
+  ],
+  [
+   "rain",
+   "But why",
+   "Like tires",
+   -34
+  ],
+  [
+   "rain",
+   "Like tires",
+   "But the next",
+   -26
+  ],
+  [
+   "sea",
+   "But the next",
+   null,
+   -27
+  ]
+ ],
+ "sound_ids": {
+  "whoosh": "epidemic_sound:f040a2a4-0570-4a43-bcdb-d0afee3ccdc5",
+  "splash": "epidemic_sound:1a4b1a27-5b70-4fa5-95a6-2aeb87565bab",
+  "squeak": "epidemic_sound:0414509d-43c1-46e1-97d0-4a9648d4223d",
+  "rain": "epidemic_sound:94a56db2-f5f5-4221-9f32-28ed330f24a2",
+  "sea": "epidemic_sound:f72a68b7-ff7f-470f-b7d3-f03feb50bc00",
+  "park": "epidemic_sound:0dfe0078-4495-4c93-b475-6a5c10010fe3"
+ }
+}
