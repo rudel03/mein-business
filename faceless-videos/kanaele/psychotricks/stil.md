@@ -8,12 +8,14 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 | 01 | `referenzen/01-spielautomat-knapp` | Du-Schmerzpunkt, Sidekick, Aufbrechen-Szene, sehr schnelle Schnitte | `referenzen/01-spielautomat-knapp/ZUSAMMENFASSUNG.md` |
 
 ## Format in einem Satz
-Zwei einfache Figuren mit Glasköpfen reden miteinander, und man sieht live, was ein einziger Satz im Kopf des anderen anrichtet. (Vorschlag vom 23.12.2026, Freigabe des Inhabers steht aus.)
+Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedankenblase erscheint nur, wenn man einen Gedanken wirklich sehen muss.
+
+> **🔴 Seit 25.12.2026 keine Glasköpfe mehr.** Inhaber: „die köpfe sollen nicht aus glas sein es soll wenn dann eher eine gedankenblase erscheinen wenn nötig. der rest soll anders dargestellt werden“. Umsetzung: `figur(…, { gesicht: { dx, dy, lid, weit, mund, braue, haar } })` = voller Kopf mit Augen; `denkblase(…)` sparsam (höchstens zwei bis drei Szenen pro Video). Alles andere als echte Szene, Rückblende, Aufkleber oder Gegenstand zeigen. Du = weiß ohne Haare, andere mit eigener Farbe und Frisur. Vorlagen: `pe003_kopf.js`, `pe004_kopf.js`. Glaskopf-Code bleibt nur für pe001/pe002.
 
 ## Stil „Kopfkino“ (2D, 23.12.2026)
 Auslöser, Inhaber wörtlich: „bisschen weniger quellen passiert. erzähl es einfach. und bitte 2d ähnlich wie die motivstions Shorts aber schon eigen. mehr auf Psychologie bezogen“
-- **Verwandt mit dem 2D-Flach-Look der Motivations-Shorts** (`me011`): dunkler Raum, Punkt-Raster, Lichtkegel, gestrichelter Boden, flache leuchtende Figuren ohne Gesicht.
-- **Eigen:** Köpfe aus Glas mit sichtbaren Gedanken, Nachtviolett statt Schwarz, jede Person hat eine Farbe (du = weiß, Crush = koralle), Gelb = gutes Gefühl, Rot = falscher Satz.
+- **Verwandt mit dem 2D-Flach-Look der Motivations-Shorts** (`me011`): dunkler Raum, Punkt-Raster, Lichtkegel, gestrichelter Boden, flache leuchtende Figuren.
+- **Eigen:** volle Köpfe mit großen Augen, Nachtviolett statt Schwarz, jede Person hat eine Farbe (du = weiß, Crush = koralle), Gelb = gutes Gefühl, Rot = falscher Satz.
 - **Erzählen statt belegen:** Kein „Studien zeigen“, keine Universität, keine Zahl im Sprechtext. Eine Szene, ein Fehler, ein Dreh, eine Frage. Belege und Grenzen stehen weiter in `skript.md` und in der Beschreibung.
 - **Wörtlich spielen:** „slammed the door“ = Tür im Kopf knallt zu, „grab their last word“ = die Hand greift das Wort aus der Sprechblase.
 - **Stimme:** Sterling, ein Gefühl pro Satz über Regie-Tags.
@@ -32,6 +34,7 @@ pipeline/knet_render.sh skripte/<nr>                         # Video
 Fassung 2: Kopf im Profil als weiße Leuchtlinie mit goldenem Schlüsselloch, schwarzer Raum, ein Goldakzent wie bei den Motivations-Shorts; Banner mit Name und „Watch one sentence change a mind.“ **Abgelehnt:** Fassung 1 mit Gamepad und bunten Figuren („sieht aus wie ein gaming Channel … muss weniger spielerischer sein mehr wie der Stil von Motivations-Shorts“). Gezeichnet mit dem Baukasten, 0 Credits: `NODE_PATH=$(npm root -g) node kanaele/psychotricks/marke/render.mjs <Ziel>` → `logo.png` (1600²), `banner.png` (2560×1440, alles Wichtige in der Mitte 1546×423). Fertige Dateien liegen im Drive-Ordner „PeopleCheatCodes“.
 
 ## Abgelehnt
+- **Glasköpfe** (25.12.2026), siehe Kasten oben.
 - „Knete mit Professor“ (23.12.2026): 3D-Knetfiguren, Studien im Sprechtext. Zu quellenlastig, Inhaber will 2D. Code: `engine/scenes/psych_knete.js`, `pe…_knete.js`.
 - „Goldener Faden“ (23.12.2026): dunkle Silhouetten und ein leuchtender Faden als Sinnbild. Zu schwer zu verstehen, Stimme zu eintönig. Code nur noch im Git-Verlauf (Commit af1d0df).
 - „Cracked Open“ (22.12.2026): bunter 2D-Cartoon mit aufklappendem Kopf, dazu Frauenstimme Quinn (Commit 3a47eb3).
