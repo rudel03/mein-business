@@ -2,7 +2,7 @@
 
 Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: `../CLAUDE.md`. Gesamtplan: `PLAN.md`.
 
-> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept.
+> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept. (4) **Neu 25.12.2026:** Bild 0 = das, was schiefgeht · erster Satz zieht den Zuschauer hinein · kein Satz ohne eigene Bewegung · kein Aufruf am Ende · eine Themen-Spur je Kanal.
 
 > **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
 
@@ -63,9 +63,9 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 ## 🔴 PFLICHT-REGELN SEIT 16.12.2026 (Inhaber: „mach es als Regel, damit ich mich nicht wiederholen muss“)
 1. **Endkontrolle jedes Videos auf jede Art Fehler** (Sprachfehler, Rechtschreibung, Animation): `pipeline/qa_check.py <video.json>` → `qa_bericht.md` + `qa_kontaktbogen.jpg` (selbst ansehen). Funde beheben, neu rendern, erneut prüfen. Ohne ✅ kein Upload.
 2. **Du = Unternehmer:** Der Zuschauer macht das Geschäft selbst, nicht „dieser Typ macht's und du zahlst“. Beispielsätze in `FORMAT.md` (Kasten ganz oben). UWG: weiterhin Beispielrechnung + ehrliche Kosten, kein Einkommensversprechen.
-3. **Aufruf am Ende:** letzter Satz = Kommentar-Frage + Folgen (jedes Mal anders formuliert), Etikett im Bild.
+3. **Kein Aufruf am Ende** (Inhaber, 25.12.2026, ersetzt die alte Regel): Das Video endet mit der Geschichte, die Frage steht in der Beschreibung.
 4. **Animation wie in echt:** nichts fliegt/schwebt/teleportiert. Anlass: 021 – Auto „flog“ auf den Abschleppwagen → jetzt `_auto.js` `towLoad` (Plateau fährt aus + kippt, Seilwinde zieht, Plateau zurück); Zeitraffer-Szene 021 „samstag“ holt Autos nacheinander ab statt sie verschwinden zu lassen; 021 „voll“ ohne fallende Autos; 021 „rechnung“ Abschleppwagen auf zweitem Abschleppwagen statt schwebend.
-- `skript_check.py` prüft Perspektive + Aufruf schon vor der Vertonung (rot, wenn es fehlt).
+- `skript_check.py` prüft das schon vor der Vertonung. **Fertige MP4 jedes Kanals:** `python3 pipeline/shorts_check.py <ausgabe-ordner> <video.mp4>` (0 Credits, ≈ 30 s je Video, höchstens 2 gleichzeitig): erste Bilder, Anrede, Stillstand, Aufruf, Länge.
 - **021–024 bleiben unverändert wie in Postiz geplant** (Inhaber 16.12.: „so lassen … merk dir das ab jetzt für die Zukunft“). Neue Regeln gelten **ab Video 025**. Die verbesserte Abschlepp-Animation liegt im Code, 021 wird nicht neu gerendert.
 
 ## 🔊 Sounds (seit 15.12.2026, Inhaber: „existierende Beats, die andere Creator nutzen – Rad nicht neu erfinden“)

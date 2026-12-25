@@ -2,6 +2,8 @@
 
 Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktionen das auch so übernehmen für die nächsten produktionen“. Gilt ab der **nächsten** Folge jedes Kanals; fertige Videos bleiben, wie sie sind. Bei Widerspruch geht diese Datei älteren Angaben zu Einstieg und Format vor. Grundlage: `wissen/youtube-video-3098-shorts-2026-12-22.md` (Muster aus 3.098 Shorts, kein Beweis).
 
+**Erweitert am 25.12.2026** um §5–§9 (Inhaber: „analysiere das und setze es um um bessere ergebnisse zu bekommen. für jede niche muss das umgesetzt werden“). Grundlage: `wissen/video-261k-in-22-stunden-2026-12-25.md`. Ab der nächsten Folge jedes Kanals. **Damit ungültig:** jede ältere Vorgabe, am Ende zum Kommentieren, Speichern oder Folgen aufzurufen (z. B. `kanaele/motivation/kanal.json` + `stil.md`, `kanaele/raetsel/kanal.json`, „Ende: … dann Folgen + Frage“ bei Brain Asks Why, „eine Frage“ am Schluss bei People Cheat Codes).
+
 ## 1. Das verrückteste Bild kommt in die erste Sekunde
 - Bild 0 zeigt schon das Ungewöhnliche der Folge, in Bewegung. Nicht erst eine Figur, die gleich etwas tut.
 - **Test ohne Ton:** Standbilder bei 0,0 s und 0,5 s ansehen. Versteht man ohne Ton, was los ist und was daran seltsam ist? Wenn nein: neuer Einstieg, vor dem Rendern.
@@ -30,11 +32,55 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 - Nur neu erstellte Videos planen, keine alten nachholen (Inhaber, 24.12.2026: „ab jz neu erstellte keine alten“).
 - Vorher prüfen, ob das Video schon online oder geplant ist (`postsListTool` + öffentliche Kanalseite).
 
+## 5. Bild 0 = der Moment, in dem es schiefgeht
+- Schärfer als §1: Das erste Bild zeigt nicht den Moment **davor** (Tür geht auf, jemand lächelt), sondern den Schaden selbst. In der Vorlage kam das Schlimme eine Sekunde zu spät, und nach zwei Sekunden waren 30 Prozentpunkte der Zuschauer weg.
+- Das Gesicht zeigt den Schmerz: Panik, Ekel, Schreck. Kein freundliches Lächeln in Bild 0.
+
+## 6. Der erste Satz handelt vom Zuschauer
+- „Du/you“ steht im ersten Satz und beschreibt etwas, das er kennt oder am eigenen Körper spürt. Kein Eigenname, den niemand kennt, kein Thema, keine Überschrift.
+- Feste Figuren (Phil, das Gehirn) sind in Bild 0 zu sehen, ihr **Name** kommt frühestens in Satz 2.
+
+## 7. Nichts steht still, und Schluss ist, wenn die Geschichte endet
+- **Jeder Satz bekommt eine eigene Einstellung, in der etwas passiert.** Vor dem Bauen eine Tabelle schreiben: Satz → Einstellung → was bewegt sich. Bleibt die dritte Spalte leer, fehlt eine Idee.
+- **Sätze, die nur erklären, fliegen raus.** Eine nötige Erklärung wird gespielt, nicht gesagt.
+- **Kein Aufruf am Ende.** Kein „Schreib's drunter“, kein „Follow for more“, kein Schild „COMMENT“. Die Frage steht nur in der Beschreibung (Rätsel: die Denkfrage vor dem Countdown bleibt, sie ist das Rätsel).
+- Der letzte Satz gehört zur Geschichte. Das offene Ende bei Business Bruder bleibt: Schnitt direkt vor der Antwort, ohne danach noch etwas zu sagen.
+- **Richtwert 40–50 s** statt „so lang wie erlaubt“ (Obergrenze bleibt 58 s). Unsere Zuschauer blieben zuletzt im Schnitt rund 34 s: Bei 65 s ist das die Hälfte, bei 45 s wären es drei Viertel.
+
+## 8. Eine Themen-Spur je Kanal: Dinge, die der Zuschauer selbst schon erlebt hat
+Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist mir das selbst schon passiert, oder könnte es heute Abend passieren?** Dazu, wo es passt: ein Fehler, den fast jeder macht. Die Spuren sind Vorschläge und gelten, bis der Inhaber etwas anderes sagt.
+
+| Kanal | Spur in einem Satz | Erster Satz + Bild 0 (Muster) | Schluss | Nächste Ideen (vor dem Skript prüfen und belegen) |
+|---|---|---|---|---|
+| **Business Bruder** | Du verdienst Geld mit dem, was anderen gerade peinlich, eklig oder zu viel ist | „In deinem Abfluss wohnt was. Und einer kriegt X Euro dafür.“ · haariges Monster klettert aus der Dusche | Schnitt vor der Antwort, letzter Satz ist Teil der Szene („Drei! Zwei!“) | Rohrreiniger · Hundekot-Abholdienst · Bettwanzen-Spürhund |
+| **People Cheat Codes** | Der kleine Satz, mit dem du dich gerade selbst blamierst | „You just said sorry to a chair.“ · Figur verbeugt sich vor einem Stuhl, alle starren | die neue Reaktion klappt, Pointe, aus | zu oft „sorry“ sagen · zu schnell zurückschreiben · Namen sofort vergessen |
+| **Brain Asks Why** | Das Seltsame, das dein Körper heute schon gemacht hat | „Your brain is playing that song again. You hate that song.“ · Gehirn mit Megafon im Schlafzimmer | das Gehirn hat das letzte Wort | Ohrwurm · eigene Stimme auf Aufnahmen · Schrumpelfinger |
+| **OneMinuteRiddle** | Du bist der Einzige, der Phil noch rausholen kann | „You have one guess. Then the bear gets him.“ · Phil kopfüber im Kamin | Lösung, Phils Fehler, zurück ins erste Bild | nur Notlagen mit Alltagsdingen (Aufzug, Waschmaschine, Kühlschrank) |
+| **Rise Again Club** | Der Moment, in dem du dich heute selbst reingelegt hast | „You opened your phone for one second. It's 2 a.m.“ · Bett versinkt im Bildschirm | ein starker Satz, aus | Wecker auf Schlummern · „ab Montag“ · Geld weg drei Tage nach dem Lohn |
+| **Bars But Literal** | Die Zeile, die du mitsingst, ohne zu merken, was sie sagt | Bild 0 = die Zeile schon wörtlich passiert | letzte Zeile wörtlich, aus | Rechtsregeln des Kanals gelten weiter |
+| **Düstere Fakten** | Das Unheimliche an Dingen, die du zu Hause hast oder heute anfasst | „You just woke up in …“-Lage, eigene Formulierung | letzter Fakt sitzt, aus | keine Gewalt, keine erfundenen Fakten |
+| **Körper-Phänomene · Psychotricks · Gesetze · Fabrik · Tiere · True Crime · Wahre Storys** (noch nicht gestartet) | erst die Spur in einem Satz festlegen, dann Folge 1 | „Du …“ + das, was gerade schiefgeht | Geschichte zu Ende, aus | Gesundheit: keine Diagnose, kein Heilversprechen |
+
+## 9. Zwei Zahlen je Folge, sonst ist alles geraten
+1. **Angesehen statt weggewischt** (YouTube Studio → Video → Reichweite) = die erste Sekunde. In der Vorlage: 75 % → 26.000 Aufrufe, 67 % → 10.000, 63 % → 1.200.
+2. **Durchschnittlich angesehen in Prozent** = der Rest des Videos. In der Vorlage kamen alle 5 Videos ab 79 % über 3.000 Aufrufe, von 11 darunter nur 2. Unser Ziel: **75 % und mehr**. Unser Stand (Tageswerte 18.–22.12.): Business Bruder rund 52 %, Rise Again Club rund 53 %.
+- Zahl 1 niedrig → Bild 0 und erster Satz ändern. Zahl 2 niedrig → kürzen, Stillstand und Erklärsätze raus. Beides gut, trotzdem wenig Aufrufe → anderes Thema in der Spur.
+- Eintragen in `kanaele/<id>/lernen.md`. Postiz liefert nur Aufrufe, Likes und Kommentare je Video, Zahl 1 kommt nur aus YouTube Studio (Bildschirmfoto vom Inhaber).
+- **Das sind Muster aus 16 Videos eines einzigen Kanals mit einem großen Treffer, kein Gesetz.** Deshalb nach 20 Folgen urteilen (§3).
+
 ## Keine Zeit verschwenden mit
-Uhrzeit, Wochentag, perfekter Länge, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)
+Uhrzeit, Wochentag, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)
 
 ## Haken vor jedem Rendern
 - [ ] Bild bei 0,0 s ungewöhnlich und ohne Ton verständlich
 - [ ] Auflösung nicht vorweggenommen
 - [ ] passt zum Format-Satz des Kanals
 - [ ] Idee neu, nicht schon in den letzten 20 Folgen
+- [ ] Bild 0 zeigt das, was schiefgeht, nicht den Moment davor
+- [ ] „Du/you“ im ersten Satz, kein unbekannter Name
+- [ ] Tabelle Satz → Einstellung → Bewegung ist lückenlos, kein reiner Erklärsatz
+- [ ] Thema liegt in der Spur des Kanals
+
+## Haken nach jedem Rendern
+- [ ] `python3 pipeline/shorts_check.py <ausgabe-ordner> <video.mp4>` ohne ❌ (kostet keine Credits); `<name>_check.jpg` selbst ansehen
+- [ ] Kein Aufruf am Ende, weder gesprochen noch als Schild; Frage steht in der Beschreibung
