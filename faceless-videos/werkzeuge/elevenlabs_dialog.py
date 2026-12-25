@@ -4,7 +4,18 @@ Eingabe: JSON-Liste [{"speakerName","text"}, …] (Text dahinter wird ignoriert)
 Standard: E = Ben, D = Otto (Business Bruder). Kosten: 1 Credit je Zeichen. Schlüssel: Network Secret der Umgebung für api.elevenlabs.io,
 der Proxy setzt ihn selbst ein -> nie einen Schlüssel in Code oder Dateien schreiben."""
 import base64, json, os, subprocess, sys, tempfile
-V = dict(E="aTTiK3YzK3dXETpuDE2h", D="FTNCalFNG5bRnkkaP5Ug"); V.update(a.split("=", 1) for a in sys.argv[2:])
+V = dict(E="aTTiK3YzK3dXETpuDE2h", D="FTNCalFNG5bRnkkaP5Ug"); V.update(a.split("=", 1) for a in sys.argv[2:] if "=" in a)
+def pausen(mp3, Z):
+    """Die Zeilengrenzen der API laufen bis zu 1 s vor (gemessen 25.12.2026) -> auf die längste Sprechpause in der Nähe legen."""
+    r = subprocess.run(["ffmpeg", "-i", mp3, "-af", "silencedetect=n=-38dB:d=0.12", "-f", "null", "-"], capture_output=True, text=True).stderr
+    a = [float(x.split()[0]) for x in r.split("silence_start: ")[1:]]; b = [float(x.split()[0]) for x in r.split("silence_end: ")[1:]]
+    g, ende = [0.0], float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3]))
+    for s, _ in Z[1:]:
+        k = [(y - x - .15 * abs((x + y) / 2 - s), (x + y) / 2) for x, y in zip(a, b) if s - .4 < (x + y) / 2 < s + 1.3 and (x + y) / 2 > g[-1] + .4]
+        g.append(max(k)[1] if k else s)
+    return [[round(x, 3), round(y - x, 3)] for x, y in zip(g, g[1:] + [ende])]
+if sys.argv[1] == "--pausen":   # vorhandene Aufnahme nachträglich korrigieren
+    z = sys.argv[2] + "/zeiten.json"; json.dump(pausen(sys.argv[2] + "/raw.mp3", json.load(open(z))), open(z, "w")); sys.exit()
 ziel = sys.argv[1]; T = json.JSONDecoder().raw_decode(sys.stdin.read().strip())[0]
 # je Anfrage höchstens rund 1.800 Zeichen, damit lange Folgen nicht am Zeichenlimit scheitern
 teile, n = [[]], 0
@@ -28,4 +39,5 @@ for k, teil in enumerate(teile):
     t0 += float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3]))
 ein = [x for k in range(len(teile)) for x in ("-i", f"{tmp}/{k}.mp3")]
 subprocess.run(["ffmpeg", "-y", "-v", "error", *ein, "-filter_complex", "".join(f"[{k}:a]" for k in range(len(teile))) + f"concat=n={len(teile)}:v=0:a=1", "-b:a", "128k", ziel + "/raw.mp3"], check=True)
+Z = pausen(ziel + "/raw.mp3", Z)
 json.dump(Z, open(ziel + "/zeiten.json", "w")); print(len(Z), "Zeilen,", round(t0, 1), "s,", sum(len(z["text"]) for z in T), "Zeichen")
