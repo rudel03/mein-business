@@ -1,0 +1,199 @@
+{
+ "kanal": "warum-ist-das-so",
+ "lang": "en",
+ "engine": "clips",
+ "status": "geplant 25.12.2026, 12:00 Uhr deutscher Zeit",
+ "audio_full": "audio/full_alden.mp3",
+ "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a)",
+ "voice": {
+  "tempo": 1.1,
+  "pause": 0.22
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "text": "Why can't you tickle yourself? Same foot. Same feather. Nothing."
+  },
+  {
+   "shot": "other",
+   "text": "But when someone else does it? You completely lose it.",
+   "start": 0.3
+  },
+  {
+   "shot": "spoil",
+   "text": "Here's why: your brain spoils the surprise."
+  },
+  {
+   "shot": "predict",
+   "text": "Every time you move, it predicts what you're about to feel.",
+   "start": 0.9
+  },
+  {
+   "shot": "knob",
+   "text": "And anything it saw coming, it turns way down.",
+   "start": 0.4
+  },
+  {
+   "shot": "socks",
+   "text": "Handy. Otherwise, your own socks would be a jump scare.",
+   "start": 0.35
+  },
+  {
+   "shot": "robot",
+   "text": "So scientists built a tickle robot. You move one arm, and the robot strokes your hand."
+  },
+  {
+   "shot": "bored",
+   "text": "Copying you instantly? Barely a tickle."
+  },
+  {
+   "shot": "delay",
+   "text": "But add a tiny delay, just a fifth of a second? Suddenly, it tickles more."
+  },
+  {
+   "shot": "missed",
+   "text": "Same robot. Same hand. Your brain just didn't see it coming."
+  },
+  {
+   "shot": "sneak",
+   "text": "So you can't tickle yourself, because you can't sneak up on you."
+  },
+  {
+   "shot": "outro",
+   "text": "Follow for more, and tell me: where are you the most ticklish?"
+  }
+ ],
+ "caption_size": 108,
+ "caption_margin": 420,
+ "sfx": [
+  [
+   "swoosh:0.8",
+   "But when",
+   -0.3,
+   -17
+  ],
+  [
+   "laugh:2.6",
+   "You completely",
+   -0.6,
+   -17
+  ],
+  [
+   "swoosh:0.8",
+   "Here's why",
+   -0.3,
+   -18
+  ],
+  [
+   "pop",
+   "spoils the",
+   0,
+   -13
+  ],
+  [
+   "swoosh:0.8",
+   "Every time",
+   -0.3,
+   -18
+  ],
+  [
+   "swoosh:0.8",
+   "And anything",
+   -0.3,
+   -18
+  ],
+  [
+   "down",
+   "way down",
+   -0.1,
+   -14
+  ],
+  [
+   "swoosh:0.8",
+   "Handy",
+   -0.3,
+   -18
+  ],
+  [
+   "scream:0.5",
+   "jump scare",
+   0.42,
+   -9
+  ],
+  [
+   "swoosh:0.8",
+   "So scientists",
+   -0.3,
+   -18
+  ],
+  [
+   "servo:3",
+   "You move",
+   0,
+   -22
+  ],
+  [
+   "swoosh:0.8",
+   "Copying you",
+   -0.3,
+   -18
+  ],
+  [
+   "swoosh:0.8",
+   "But add",
+   -0.3,
+   -18
+  ],
+  [
+   "laugh:2.4",
+   "it tickles",
+   0,
+   -17
+  ],
+  [
+   "swoosh:0.8",
+   "Same robot",
+   -0.3,
+   -18
+  ],
+  [
+   "alarm:2",
+   "Same hand",
+   0,
+   -25
+  ],
+  [
+   "swoosh:0.8",
+   "So you",
+   -0.3,
+   -18
+  ],
+  [
+   "pop",
+   "sneak up",
+   0,
+   -14
+  ],
+  [
+   "swoosh:0.8",
+   "Follow for",
+   -0.3,
+   -18
+  ],
+  [
+   "laugh:3",
+   "where are",
+   0,
+   -21
+  ]
+ ],
+ "musik": "keine (Inhaber 24.12.2026: immer ohne Musik)",
+ "out": "../../ausgabe/e004-tickle.mp4",
+ "sound_ids": {
+  "laugh": "epidemic_sound:e5c90009-23c2-4891-b925-22658f5f1227",
+  "scream": "epidemic_sound:59d26ffa-063a-41ac-b421-39c17fc050bc",
+  "servo": "epidemic_sound:e4ca812a-3df8-4626-8c61-07397e46a3c5",
+  "swoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "alarm": "epidemic_sound:5a7bdd15-359e-429d-b935-9677d49aadfa"
+ }
+}

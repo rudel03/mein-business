@@ -1,14 +1,21 @@
 # Stil – warum-ist-das-so
 
-**Format-Satz (Vorschlag, Inhaber bestätigt):** Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute mit Zeichentrick-Figuren, die das Unsichtbare spielen.
+**Format-Satz (Vorschlag, Inhaber bestätigt):** Eine Frage, die sich jeder stellt und kaum jemand beantworten kann, beantwortet in unter 1 Minute von einem jungen Mann und seinem Gehirn (Wachmann) im 3D-Kinofilm-Look.
 
 Der frühere Startstil (3D-Low-Poly, Dinge aufschneiden) ist seit 23.12.2026 ersetzt.
 
 ## 🔴 Look abgelehnt (Inhaber 25.12.2026): „Stil muss komplett geändert werden das sieht echt kacke aus“
 Gemeint ist der programmierte 2D-Trickfilm (`engine2d/`, e002/e003). **Keine neue Folge mehr in diesem Look.** Alles unten zu Figuren, Kulissen und „Ruhig und weich“ ist überholt; Hook-, Längen-, Untertitel- und Faktenregeln gelten weiter.
-- Stiltest vom 25.12. (gleiches Motiv „kitzeln“, `gpt_image_2_5`, 0,25 Credits je Bild): 1 3D-Kinofilm · 2 Knetfiguren · 3 Echter Film, absurd · 4 Papierwelt · 5 Anime · 6 Grafik, düster · 7 Alte Gravur · 8 Glaskörper. **Auswahl des Inhabers offen.**
+- Stiltest vom 25.12. (gleiches Motiv „kitzeln“, `gpt_image_2_5`, 0,25 Credits je Bild): 1 3D-Kinofilm · 2 Knetfiguren · 3 Echter Film, absurd · 4 Papierwelt · 5 Anime · 6 Grafik, düster · 7 Alte Gravur · 8 Glaskörper. Genommen: Stil 1.
 - Bewegung (Higgsfield, abgefragt 25.12., je Sekunde): `grok_video_v15_lite` 720p 1 Credit · `minimax_h3` 2K 2 · `magi_2` 1080p 2,5 · Seedance 2.5/2.6 720p 7. 50 s ≈ 50 / 100 / 125 / 350 Credits. Guthaben ≈ 775.
-- Ablauf: Stil wählen → kurzer bewegter Test → Freigabe → erst dann ganze Folge.
+
+## 🎬 Neuer Look: 3D-Kinofilm (seit e004, 25.12.2026; Reaktion des Inhabers auf das fertige Video offen)
+Inhaber nannte keine Nummer, sondern: „erstelle ein video und plane es für heute mittag“ → Empfehlung Stil 1 genommen.
+- **Feste Figuren:** junger Mann (gelber Hoodie, Jeans, braune Wuschelhaare, dicke Augenbrauen) und sein **Gehirn als Wachmann** (rosa, Mütze mit Stern, Gürtel, dunkle Hose). Warmes Licht links, Türkis rechts. Stilbild = Job `0529325b-fd18-4e49-a903-21dd0171d684`, bei jedem neuen Bild als `image_references` mitgeben.
+- **Ablauf:** Skript → Stimme → `make_clips.py --zeiten` (Satzlängen) → je Satz 1 Startbild → ansehen, Fehler neu → `minimax_h3` mit `start_image`, 1 s länger als der Satz → Clips ansehen → `pipeline/make_clips.py`.
+- **Kosten:** rund 110 Credits je Folge von 45 s, Rechnen der Clips 2–4 Minuten.
+- **Prüfen:** Hände, Füße, Monitore (e004: Mischung aus Fuß und Hand auf den Bildschirmen), Gehirn immer mit Hose. Ton der Clips nie verwenden (kann Musik enthalten).
+- Unteres Viertel im Bild ruhig halten, dort stehen die Untertitel (108 px, 420 px vom Rand). 24 Bilder/s wie die Clips.
 
 ## Referenzen
 | Nr | Vorlage | Was dem Inhaber daran gefällt | Analyse |

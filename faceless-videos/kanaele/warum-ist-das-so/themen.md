@@ -8,7 +8,7 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig (mit Nr.). Außer ▶ ist alles
 Note der Testrunde (kleines Gemini-Modell, 2 Läufe), alles außer e002/e003 noch ohne Quellenprüfung:
 - ▶ **Why do you jerk awake right before falling asleep?** 9,7 (e002, Probevideo fertig)
 - ✅ Why do you walk into a room and forget why? 8,8 (e003, veröffentlicht 25.12.)
-- ☐ Why can't you tickle yourself? 8,7
+- ☑ Why can't you tickle yourself? 8,7 (e004)
 - ☐ Why does a song get stuck in your head? 7,7
 - ☐ Why does your voice sound weird on recordings? 7,2
 - ☐ Why do your fingers get wrinkly in water? 6,5
