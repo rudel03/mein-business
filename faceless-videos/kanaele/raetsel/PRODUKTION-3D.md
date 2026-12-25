@@ -28,6 +28,15 @@ Regel des Inhabers für alle Kanäle (22.12.2026, `../../PRODUKTIONSREGELN.md` +
 ## Format-Satz und erste Sekunde (ab 08)
 **Format:** Phil steckt in einer absurden Notlage, und nur ein Rätsel holt ihn heraus. Gleiche Low-Poly-Welt, gleicher Phil, gleiche Stimme; neu ist nur die Idee. Bild 0 zeigt die Notlage schon in Bewegung und ohne Ton verständlich (08: Riese salzt Phil im Suppentopf). Vor dem Rendern Standbilder bei 0,0 und 0,5 s prüfen.
 
+## Neu ab Folge 12 (Regeln für alle Kanäle, 25.12.2026)
+Quelle: `faceless-videos/PRODUKTIONSREGELN.md` §5–§9, bis zum Zusammenführen nur im Zweig `claude/trusting-rubin-ifm0hh` (Inhaber laut Sitzung „BusinessBruder“: „für jede niche muss das umgesetzt werden“). **Vor Folge 12 dort nachlesen.** Bei Widerspruch gehen diese Punkte den älteren unten vor:
+- **Bild 0 = das, was schiefgeht**, mit Phil in Panik (wie 10 und 11).
+- **„You“ im ersten Satz, Phils Name erst ab Satz 2** (Muster: „You have one guess. Then the bear gets him.“).
+- Vor dem Bauen Tabelle Satz → Einstellung → Bewegung; kein Satz ohne eigene Bewegung, kein reiner Erklärsatz.
+- **Kein Aufruf am Ende**, auch keine Frage wie „Which one did you pick?“. Die Denkfrage vor dem Countdown bleibt. Schluss: Lösung, Phils Fehler, zurück ins erste Bild.
+- Richtwert 40–50 s, Obergrenze bleibt 58 s. Notlagen mit Alltagsdingen bevorzugen (Aufzug, Waschmaschine, Kühlschrank; Vorschlag).
+- Nach dem Rendern `pipeline/shorts_check.py` (gleicher Zweig).
+
 ## Copywriting: erst Neugier, dann Regeln (Inhaber 22.12.2026, verbindlich)
 Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. Deshalb gilt:
 1. **Der Hook ist eine Lage, kein Rätseltext.** In Satz 1 ist Phil schon in Schwierigkeiten oder der Zuschauer wird selbst hineingezogen („Watch this cup. Don't blink.“ / „Phil's been trapped in here since Tuesday.“). Verboten am Anfang: Anzahl, Gewichte, Regeln, „Can you solve …“.
