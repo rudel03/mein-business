@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 11 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 12 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -62,3 +62,7 @@ def reicht(offen):
 assert len(welt) == 2 and [k for k in L11 if reicht(k)] == ['both']
 assert [w for w in welt if w['both'] == 'coal'] == [{'cookies': 'both', 'coal': 'cookies', 'both': 'coal'}]
 print('11: nur das Etikett BOTH reicht immer; gezeigter Fall: BOTH = Kohle, COOKIES = gemischt, COAL = Kekse')
+# 12: ein Knopf öffnet die Tür. Rot: „ich öffne“, Blau: „ich nicht“, Grün: „Rot nicht“. Genau eine Aussage ist wahr.
+A12 = {k: {'red': k == 'red', 'blue': k != 'blue', 'green': k != 'red'} for k in ('red', 'blue', 'green')}
+assert [k for k, a in A12.items() if sum(a.values()) == 1] == ['blue'] and A12['blue'] == {'red': False, 'blue': False, 'green': True}
+print('12: nur Blau möglich;', {k: sum(a.values()) for k, a in A12.items()}, 'wahre Aussagen je Annahme')

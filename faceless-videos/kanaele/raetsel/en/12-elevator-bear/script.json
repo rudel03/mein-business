@@ -1,0 +1,18 @@
+{"title":"Stuck in an Elevator With a Bear – One True Button",
+"end":53.4, "count":23.0,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're stuck in an elevator. With a hungry bear."],
+["snap", 3.5, "And the cable just snapped!"],
+["btn", 5.3, "Three buttons. One opens the door. The other two drop Phil."],
+["red", 10.45, "Red says: I open the door."],
+["blue", 13.0, "Blue says: I don't."],
+["green", 14.95, "Green says: red doesn't."],
+["truth", 17.6, "But only one of them is telling the truth."],
+["ask", 20.6, "So which button opens the door? Go!"],
+["ans", 33.15, "Blue! The one that says it won't."],
+["why1", 36.0, "If it's red, then red and blue are both honest. That's two."],
+["why2", 40.85, "If it's green, blue and green are honest. Two again."],
+["why3", 44.6, "But if it's blue? Only green is honest. One!"],
+["open", 48.15, "The door opens! Oh... more bears."],
+["shut", 51.3, "So Phil shuts it again."]]}
