@@ -16,7 +16,7 @@ Idee: Was man über andere sagt, bleibt an einem selbst kleben, Schlechtes wie G
 
 ## Entscheidungen
 - 25.12., Inhaber: PRODUKTIONSREGELN §5–§9 (Zweig `claude/trusting-rubin-ifm0hh`) gelten ab dieser Folge, kein „Tell me in the comments“ am Ende. Geändert: Bild 0 zeigt Panik und Schlangenschwanz statt Lästern davor; „someone“ statt „Dave“ im ersten Satz; Kommentar-Zeile gestrichen; Ende ist die Pointe mit der Suppe; rund 40 s.
-- Stimme: Alex (ElevenLabs, feste Stimme laut `_stimmtests/elevenlabs-2026-12-25.md` im selben Zweig) oder Sterling, Freigabe angefragt.
+- Stimme: Alex (ElevenLabs, feste Stimme laut `_stimmtests/elevenlabs-2026-12-25.md` im selben Zweig) aufgenommen 25.12., 678 Zeichen (Inhaber: „mit der festen Stimme“). Regel-Hinweis: `qa_check.py` meldet noch „Kein Aufruf am Ende“ als ❌, das ist seit §7 richtig so; maßgeblich ist `shorts_check.py`.
 
 | Satz | Einstellung | was sich bewegt |
 |---|---|---|

@@ -12,6 +12,6 @@
 | pe001 Crush | https://uploads.postiz.com/D7jS8fwqgD.mp4 | 24.12.2026, 23:14 | sofort veröffentlicht auf Wunsch des Inhabers (Post `cmy24bcsb11rgpc08j4m6tlto`) |
 | pe002 Respekt | https://uploads.postiz.com/mrMKkUiNkQ.mp4 | 24.12.2026, 23:14 | sofort veröffentlicht auf Wunsch des Inhabers (Post `cmy24bcsp11rhpc08vhpwcfuq`) |
 | pe003 Fleck, Fassung 2 ohne Glasköpfe | https://uploads.postiz.com/sDpls3XiCc.mp4 | 25.12.2026, 12:00 | veröffentlicht 12:01, https://www.youtube.com/shorts/-ZJrdGAbabg |
-| pe004 Dave/Snake | – | 26.12.2026, 12:00 vorgesehen | Skript und Szenen nach §5–§9 angepasst, wartet auf Stimmwahl |
+| pe004 Dave/Snake | https://uploads.postiz.com/lLjR4yBor7.mp4 | 26.12.2026, 12:00 | geplant (Post `cmy373zn11fr3pc08ll4tt7gl`), 36 s, Stimme Alex |
 
 Alte pe003-Fassung mit Glasköpfen (Post `cmy24bct811ripc08zspzw3se`) am 25.12. gelöscht.

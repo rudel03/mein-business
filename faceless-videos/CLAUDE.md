@@ -91,7 +91,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 - **Jetzt:** flache Figuren mit vollen Köpfen und Augen, jeder Satz als Szene gespielt. Keine Studien im Sprechtext, Belege und Grenzen nur in `skript.md` und Beschreibung. Ablauf `knet_plan.py` → Standbilder → `knet_ton.py` → `knet_render.sh` → `qa_check.py`, Einzelheiten in `stil.md`.
 - **pe001 Crush** (45 s) und **pe002 Respekt** (43 s): Fassung 4 fertig, Stimme Sterling neu aufgenommen (5,4 Credits, freigegeben). Beide Prüfungen ohne Fehler. Am 24.12. auf Wunsch des Inhabers sofort veröffentlicht.
 - **pe003 Fleck** (48 s, Scheinwerfer-Effekt): Szenen `engine/scenes/pe003_kopf.js`, 2,7 Credits; am 25.12. ohne Glasköpfe umgebaut. Termine in `kanaele/psychotricks/postiz.md`.
-- **pe004 Dave/Snake** (Lästern färbt ab): Skript und Szenen `engine/scenes/pe004_kopf.js` fertig, Stimme wartet auf Freigabe.
+- **pe004 Dave/Snake** (Lästern färbt ab): Skript und Szenen `engine/scenes/pe004_kopf.js` fertig, 36 s, erste Folge nach §5–§9 mit Stimme Alex (`skripte/pe004-snake/stimmen.py`), geplant für 26.12., 12:00. **Vorlage für neue Folgen.**
 - **Kanalname (Inhaber, 24.12.2026): People Cheat Codes.** `@peoplecheatcodes` hatte bei YouTube am 24.12. keinen Kanal; TikTok, Instagram und Markenrechte ungeprüft. Ähnliche Kanäle: „Social Cheat Codes“, „Human Cheat Codes“.
 - **Neue Videos dieses Kanals immer in Postiz einplanen** (Inhaber 24.12.2026), Plan und IDs: `kanaele/psychotricks/postiz.md`.
 - **Offen:** Freigabe Logo/Banner, Musik ja/nein, TikTok/Instagram.
