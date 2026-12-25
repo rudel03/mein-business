@@ -20,11 +20,11 @@
  ],
  "look": {
   "engine": "engine/kopf.html + engine/scenes/kopf.js (2D-Canvas, 0 Credits)",
-  "name": "Kopfkino (2D, Glasköpfe)",
-  "format": "Zwei einfache Figuren mit Glasköpfen reden miteinander, und man sieht live, was ein einziger Satz im Kopf des anderen anrichtet.",
+  "name": "Kopfkino (2D, volle Köpfe mit Augen)",
+  "format": "Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedankenblase erscheint nur, wenn man einen Gedanken wirklich sehen muss.",
   "etiketten": false,
   "extra": "Jeder Satz wird wörtlich gespielt. Du = weiß, Crush = koralle, andere bunt. Gelb = gutes Gefühl, Rot = falscher Satz. Keine Studien im Sprechtext.",
-  "qa_stil": "2D-Flachanimation auf dunklem Grund: Figuren ohne Gesicht mit durchsichtigen Glasköpfen, in denen man Gedanken als kleine Bilder sieht; Schilder, Sprechblasen und Übertreibung sind Absicht"
+  "qa_stil": "2D-Flachanimation auf dunklem Grund: einfache Figuren mit vollen Köpfen und großen Augen, manchmal eine Gedankenblase; Schilder, Sprechblasen und Übertreibung sind Absicht"
  },
  "stimme": {
   "engine": "elevenlabs über Higgsfield text2speech_v2",

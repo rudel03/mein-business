@@ -1,5 +1,5 @@
 // Baukasten 2D-Look „Kopfkino“ (Kanal psychotricks, 23.12.2026). Verwandt mit dem 2D-Flach-Look der Motivations-Shorts (flach.js):
-// dunkler Raum, Punkt-Raster, Lichtkegel, flache leuchtende Figuren ohne Gesicht. Eigen: Die Köpfe sind aus Glas, man sieht, was ein Satz darin auslöst.
+// dunkler Raum, Punkt-Raster, Lichtkegel, flache leuchtende Figuren. Seit 25.12.2026 volle Köpfe mit Augen, Gedanken nur als Gedankenblase (denkblase); Glasköpfe hat der Inhaber abgelehnt.
 // Koordinaten: 1080 × 1920, Boden bei BODEN, Untertitel bei y = 1500. Alles wird pro Bild neu gezeichnet und hängt nur von t ab.
 export const FARBE = { nacht: '#0b0915', raster: '#2b2844', weiss: '#f5f2ec', grau: '#8d88a8', dunkel: '#1b1830', koralle: '#ff7f6e', gelb: '#ffd24a', rot: '#ff4a5a', minz: '#63e2ba', pink: '#ff7ab8', blau: '#7fb4ff' };
 const F = FARBE; export const BODEN = 1300;
@@ -31,9 +31,30 @@ export function raum(g, { licht = [540], hell = 1, farbe = '#cfc6ff', boden = tr
 // Kamera: Punkt (x, y) rückt in die Bildmitte, z = Vergrößerung
 export function kamera(g, x, y, z, f) { g.save(); g.translate(540, 860); g.scale(z, z); g.translate(-x, -y); f(g); g.restore(); }
 
-// ---------- Kopf aus Glas ----------
+// ---------- Voller Kopf mit Augen ---------- Standard seit 25.12.2026 (Inhaber: keine Glasköpfe mehr). Über figur(…, { gesicht: {…} }).
+// dx, dy = Blick −1 bis 1 · lid 0–1 = Augen zu · weit = Augengröße · mund: 'ruhig' | 'froh' | 'o' | 'weh' · braue −1 (böse) bis 1 (ängstlich) · haar: 'dutt' | 'kurz' | 'locken' | 'lang' · haarc
+export function vollkopf(g, x, y, r, c, { dx = 0, dy = 0, lid = 0, weit = 1, mund = 'ruhig', braue, iris = F.nacht, haar, haarc = '#3a2f5c' } = {}) {
+  in_(g, x, y, r, 0, () => { const D = '#17122b', ax = dx * .2, ay = dy * .14 - .02;
+    if (haar === 'dutt') kreis(g, 0, -1.12, .36, haarc); if (haar === 'lang') { g.fillStyle = haarc; g.beginPath(); g.roundRect(-1.12, -1.08, 2.24, 2.25, [1.1, 1.1, .35, .35]); g.fill(); } if (haar === 'locken') for (let i = 0; i < 9; i++) kreis(g, Math.cos(Math.PI + i * Math.PI / 8) * .92, Math.sin(Math.PI + i * Math.PI / 8) * .92 - .08, .36, haarc);
+    kreis(g, 0, 0, 1, c);
+    if (haar) { g.save(); g.beginPath(); g.arc(0, 0, 1.02, 0, TAU); g.clip(); g.fillStyle = haarc; g.beginPath(); g.ellipse(-.12, -1.02, 1.25, .6, -.12, 0, TAU); g.fill(); g.restore(); }
+    for (const q of [-1, 1]) { const ex = q * .36 + ax, ey = ay + .06, e = .27 * weit; g.save(); g.beginPath(); g.ellipse(ex, ey, e, Math.max(.02, e * 1.16 * (1 - lid)), 0, 0, TAU); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = D; g.lineWidth = .07; g.stroke(); g.clip();
+      const px = ex + dx * e * .42, py = ey + dy * e * .42; kreis(g, px, py, e * .56, iris); if (iris !== F.nacht) kreis(g, px, py, e * .3, D); kreis(g, px - e * .18, py - e * .22, e * .15, '#fff'); g.restore();
+      if (braue !== undefined) linie(g, [[ex - q * .2, ey - e * 1.2 - .16 - braue * .1], [ex + q * .22, ey - e * 1.2 - .16 + braue * .1]], .09, D); }
+    const mx = ax * 1.2, my = .58 + ay * .6; g.strokeStyle = D; g.lineWidth = .08; g.lineCap = 'round'; g.beginPath();
+    if (mund === 'o') { g.fillStyle = D; g.ellipse(mx, my, .12, .16, 0, 0, TAU); g.fill(); } else { if (mund === 'froh') g.arc(mx, my - .14, .26, .35, Math.PI - .35); else if (mund === 'weh') g.arc(mx, my + .2, .22, Math.PI + .45, -.45); else { g.moveTo(mx - .13, my); g.lineTo(mx + .13, my); } g.stroke(); } });
+}
+// ---------- Gedankenblase ---------- nur, wo ein Gedanke wirklich gezeigt werden muss. von = Punkt am Kopf; inhalt(g) zeichnet um (0, 0) in Pixeln und wird an der Wolke abgeschnitten
+export function denkblase(g, x, y, w, h, k, von, inhalt, { rand = F.weiss, innen = '#221d42', dicke = 12 } = {}) {
+  if (k <= .01) return; const pts = Array.from({ length: 12 }, (_, i) => [Math.cos(i / 12 * TAU) * w * .37, Math.sin(i / 12 * TAU) * h * .35, Math.min(w, h) * (.15 + .035 * (i % 2))]);
+  const wolke = d => { const p = new Path2D(); p.ellipse(0, 0, w * .4 + d, h * .38 + d, 0, 0, TAU); for (const [a, b, r] of pts) { p.moveTo(a + r + d, b); p.arc(a, b, r + d, 0, TAU); } return p; };
+  if (von) { const ty = y + Math.sign(von[1] - y) * h * .5, tx = x + (von[0] - x) * .55; for (const [q, r] of [[.85, 13], [.5, 20], [.12, 28]]) { const a = lerp(tx, von[0], q), b = lerp(ty, von[1], q), m = Math.min(1, k * 1.3); kreis(g, a, b, r * m, rand); kreis(g, a, b, (r - 6) * m, innen); } }
+  in_(g, x, y, k, 0, () => { g.fillStyle = rand; g.fill(wolke(dicke)); g.fillStyle = innen; const p = wolke(0); g.fill(p); g.save(); g.clip(p); inhalt?.(g); g.restore(); });
+}
+// ---------- Kopf aus Glas ---------- ABGELEHNT vom Inhaber am 25.12.2026, nur noch für pe001/pe002
 // inhalt(g) zeichnet in Einheiten: Kopfmitte (0, 0), Rand bei 1. licht 0–1 = wie wach der Kopf ist.
-export function kopf(g, x, y, r, { c = F.weiss, inhalt, licht = .5, lichtfarbe = F.gelb, rand } = {}) {
+export function kopf(g, x, y, r, { c = F.weiss, inhalt, licht = .5, lichtfarbe = F.gelb, rand, gesicht } = {}) {
+  if (gesicht) return vollkopf(g, x, y, r, c, gesicht);
   g.save(); g.beginPath(); g.arc(x, y, r, 0, TAU); g.clip(); const v = g.createRadialGradient(x, y - r * .2, r * .1, x, y, r); v.addColorStop(0, '#2d2752'); v.addColorStop(1, '#15112a'); g.fillStyle = v; g.fillRect(x - r, y - r, 2 * r, 2 * r);
   if (licht > 0) { const l = g.createRadialGradient(x, y, 0, x, y, r); l.addColorStop(0, lichtfarbe + '66'); l.addColorStop(1, lichtfarbe + '00'); g.globalAlpha = licht; g.fillStyle = l; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.globalAlpha = 1; }
   if (inhalt) { g.save(); g.translate(x, y); g.scale(r, r); inhalt(g); g.restore(); }
@@ -41,11 +62,11 @@ export function kopf(g, x, y, r, { c = F.weiss, inhalt, licht = .5, lichtfarbe =
   g.strokeStyle = 'rgba(255,255,255,.5)'; g.lineWidth = r * .055; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, r * .8, -2.65, -2.05); g.stroke();
 }
 // ---------- Figur ---------- Rückgabe: Kopfmitte, Hände (Weltkoordinaten ohne Neigung). arme: [links, rechts] in Grad, 0 = hängt, 90 = waagerecht, 180 = hoch
-export function figur(g, x, { y = BODEN, s = 1, c = F.weiss, arme = [12, 12], neig = 0, hoch = 0, geh, knie = 0, t = 0, kopfr = 92, atmen = 1, ...k } = {}) {
+export function figur(g, x, { y = BODEN, s = 1, c = F.weiss, arme = [12, 12], neig = 0, hoch = 0, geh, knie = 0, t = 0, kopfr = 92, atmen = 1, beine = true, ...k } = {}) {
   const A = Math.sin(t * 2.6 + x) * 4 * atmen, P = geh === undefined ? 0 : geh * TAU, H = { kopf: [x, y - (355 + kopfr - 92 + A) * s - hoch], r: kopfr * s }; H.hand = arme.map((a, i) => { const q = (i ? 1 : -1), w = a * Math.PI / 180; return [x + q * (66 + Math.sin(w) * 128) * s, y - hoch - (218 - Math.cos(w) * 128) * s]; });
   if (hoch < 200) { g.setLineDash([12, 9]); g.strokeStyle = '#6f6a94'; g.lineWidth = 3; g.beginPath(); g.ellipse(x, y + 4, 105 * s, 17 * s, 0, 0, TAU); g.stroke(); g.setLineDash([]); }
   g.save(); g.translate(x, y - hoch - Math.abs(Math.sin(P)) * 9 * s); g.scale(s, s); g.rotate(neig);
-  for (const q of [-1, 1]) { const sw = Math.sin(P + (q > 0 ? Math.PI : 0)) * 26, z = knie * Math.sin(t * 46 + q) * 13; linie(g, [[q * 30, -78], [q * 30 + sw * .5 + z, -40], [q * 32 + sw, -12 - Math.max(0, Math.cos(P + (q > 0 ? Math.PI : 0))) * (geh === undefined ? 0 : 14)]], 34, c); }
+  if (beine) for (const q of [-1, 1]) { const sw = Math.sin(P + (q > 0 ? Math.PI : 0)) * 26, z = knie * Math.sin(t * 46 + q) * 13; linie(g, [[q * 30, -78], [q * 30 + sw * .5 + z, -40], [q * 32 + sw, -12 - Math.max(0, Math.cos(P + (q > 0 ? Math.PI : 0))) * (geh === undefined ? 0 : 14)]], 34, c); }
   const arm = q => { const w = arme[q ? 1 : 0] * Math.PI / 180, z = q ? 1 : -1; linie(g, [[z * 62, -218], [z * (62 + Math.sin(w) * 62), -218 + Math.cos(w) * 66 + 6], [z * (66 + Math.sin(w) * 128), -218 + Math.cos(w) * 128]], 37, c); };
   g.fillStyle = c; g.beginPath(); g.roundRect(-80, -252 - A, 160, 192 + A, [70, 70, 30, 30]); g.fill(); arm(0); arm(1);
   kopf(g, 0, -355 - (kopfr - 92) - A, kopfr, { c, ...k }); g.restore(); return H;
