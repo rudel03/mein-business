@@ -7,6 +7,8 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 - ✅ pe001 Crush: die Nachfrage zählt (belegt, `skripte/pe001-follow-up`)
 - ✅ pe002 Respekt: „I don't want to sound arrogant, but…“ (belegt, `skripte/pe002-warning-label`)
 - ✅ pe003 Fleck: alle starren dich an? Der Scheinwerfer-Effekt (belegt, `skripte/pe003-stain`)
+- ✅ pe004 Dave/Snake: Lästern färbt auf dich ab (belegt, `skripte/pe004-snake`)
+- ✅ pe005 Sorry zum Stuhl: „Thank you for waiting“ statt dreimal Sorry (belegt an Kunden, `skripte/pe005-sorry-chair`)
 
 ## Crush und Dating
 - ☐ They like you more than you think: nach dem ersten Gespräch unterschätzen wir, wie sehr wir gemocht wurden („liking gap“, Boothby u. a. 2018, zu prüfen)
@@ -17,7 +19,6 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 - ☐ Nobody noticed your stain: andere achten viel weniger auf uns, als wir denken (Spotlight-Effekt, Gilovich u. a. 2000, zu prüfen)
 - ☐ Say what your friend is good at: wer andere beschreibt, wird selbst so gesehen (spontane Merkmalsübertragung, Skowronski u. a. 1998, zu prüfen)
 - ☐ Big words make you sound less smart: unnötig schwere Wörter schaden (Oppenheimer 2006, zu prüfen)
-- ☐ Stop saying sorry for existing: wann Entschuldigungen wirken und wann nicht (Quelle suchen)
 
 ## Freunde und Gruppen
 - ☐ Send the text: über eine unerwartete Nachricht freuen sich Leute mehr, als wir denken (Liu u. a. 2023, zu prüfen)
