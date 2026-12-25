@@ -2,7 +2,7 @@
  "kanal": "warum-ist-das-so",
  "lang": "en",
  "engine": "clips",
- "status": "in Arbeit 25.12.2026",
+ "status": "geplant 26.12.2026, 12:00 Uhr deutscher Zeit",
  "audio_full": "audio/full_alden.mp3",
  "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a)",
  "voice": {
@@ -18,7 +18,7 @@
   {
    "shot": "loud",
    "text": "It's three a.m. You beg it to stop. It turns the volume up.",
-   "tempo": 1.1,
+   "tempo": 1.15,
    "blende": 0.33
   },
   {

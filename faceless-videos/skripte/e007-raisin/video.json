@@ -2,7 +2,7 @@
  "kanal": "warum-ist-das-so",
  "lang": "en",
  "engine": "clips",
- "status": "in Arbeit 25.12.2026",
+ "status": "geplant 26.12.2026, 17:00 Uhr deutscher Zeit",
  "audio_full": "audio/full_alden.mp3",
  "voice_info": "Alden (ElevenLabs über Higgsfield, fec5acae-d801-5761-8d2c-4c2c75db3e2a)",
  "voice": {
@@ -30,8 +30,9 @@
   {
    "shot": "inside",
    "text": "So it's not just the water. It's you. Your own nerves squeeze the tiny blood vessels in your fingertips, and pull the skin in.",
-   "tempo": 1.1,
-   "blende": 0.33
+   "tempo": 0.92,
+   "blende": 0.33,
+   "start": 1.9
   },
   {
    "shot": "fish",

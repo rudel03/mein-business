@@ -17,6 +17,8 @@ Ersetzt den 3D-Kinofilm-Look darunter. Details: `referenzen/02/ZUSAMMENFASSUNG.m
 - **Skript-Muster:** „What if …“ an dich → „Think about it.“ → Alltag → die Wendung → du und ich sehen es verschieden → Wissenschaft in zwei Sätzen → „So the next time you … with someone, think about this.“ → offene Frage. Kein Folgen-Aufruf. Rund 38–45 s.
 - **Sprechtempo (Inhaber 25.12. zur ersten Fassung von e005: „schneller reden“):** Alden mit `tempo` 1.14, `pause` 0.24 (vorher 0.97 / 0.36 = zu langsam). Clips mit `tempo` 1.17 mitziehen.
 - **Schnitt:** lange Fahrten, ein Ort je Gedanke, Überblendung 0,33 s (`blende`). **Untertitel** 1–2 Wörter, ganz weiß (`caption_stil: weiss`, Größe 92, Rand 560). Leise Umgebungsgeräusche (`bett`), keine Musik.
+- **Gehirn (feste Nebenfigur seit e006):** rosa, gelbe Kopfhörer, weiße Turnschuhe, goldenes Mikrofon, selbstgefälliger Blick. Vorlage als `image_references`: Job `c800d827-fc90-4136-94f8-d4a262e8030d`.
+- **Zeitpunkt prüfen (e006/e007):** Die Handlung im Clip muss auf ihr Wort fallen (Knall auf „up“, Drücken auf „squeeze“) → Beat-Felder `start` und `tempo`. Zahlen im Satz im Bild nachzählen (neun von zehn).
 - **Bewegung im Prompt** immer mit „flat 2D cartoon characters stay flat … inside the photorealistic 3D world“, `minimax_h3`, `start_image`.
 
 ## (überholt) 3D-Kinofilm, nur e004
