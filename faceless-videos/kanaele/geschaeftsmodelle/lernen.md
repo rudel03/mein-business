@@ -11,7 +11,7 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 | 25.12.2026 | 041 Läuse-Salon (55 s) | Schock-Satz | Auf diesem Kopf wohnen 200 Scheißviecher. | – | fehlt (Studio) | fehlt | – | 0 Kommentare, 7 Likes, 418 Aufrufe (2 h) |
 | 26.12.2026 | 042 Rohrreiniger (35 s, Kurz-Test, ohne Aufruf, neue Du-Stimme) | Schock-Bild + Schock-Wort | Scheiße, in deinem Abfluss wohnt was! | – | fehlt (Studio) | fehlt | – | – |
 | 25.12.2026, 18:31 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | **36,4 %** (nach rund 3 h) ❌ | fehlt | – | 868 Aufrufe, davon 406 „engaged“; Kurve nach 2 h flach → `PRODUKTIONSREGELN.md` §0 |
-| 26.12.2026, 17:00 Uhr | 044 Fußpflege (41 s, Test 40–50 s, ohne Aufruf) | v2: Falsches am falschen Ort + Frage (alter Einstieg im Blindtest durchgefallen) | Scheiße, die Leute fressen Opas Hornhaut! Und du bist schuld! | – | fehlt (Studio) | fehlt | – | – |
+| 26.12.2026, 17:00 Uhr | 044 Fußpflege (41 s, Test 40–50 s, ohne Aufruf) | v4: Verwechslung (zwei ältere Einstiege im Blindtest durchgefallen) | Oh! Parmesan! – Halt, du Idiot! Das ist Opas Hornhaut! | – | fehlt (Studio) | fehlt | – | – |
 
 ### Aus Referenz `kanaele/geschaeftsmodelle/referenzen/01-stau-theoriefuchs` (2026-12-15)
 - Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.

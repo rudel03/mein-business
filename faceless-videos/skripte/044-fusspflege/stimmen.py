@@ -3,29 +3,30 @@ import sys,json,subprocess,os
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 from faster_whisper import WhisperModel
 from render_blocks import word_times,dur,load16k
-T=[("E","Scheiße, die Leute fressen Opas Hornhaut! Und du bist schuld!","k0"),   # v2; Zeile 0 in raw.mp3 ist der alte Einstieg
+T=[("C","Oh! Parmesan!","k9"),   # v4; Zeile 0 in raw.mp3 ist der alte Einstieg
+("D","Halt, du Idiot! Das ist Opas Hornhaut!","k16"),
+("E","Scheiße! Und du bist schuld!","k17"),
 ("K","Warte! Das war erst der linke!","k1"),
 ("E","Den Job gibt’s wirklich: Du fährst zu den Leuten nach Hause und machst ihre Füße!",1),
 ("E","Du hobelst die Hornhaut runter, bis es schneit!",2),
 ("E","Sechs Kunden am Tag, 210 Euro!",3),
-("E","Und das Geile: Jeder Mensch hat zwei davon!",4),
 ("D","Her mit den Scheißfüßen!",5),
 ("E","Abends schleppst du einen ganzen Eimer Hornhaut heim.",6),
 ("E","Da kommt der Koch von nebenan.",7),
-("C","Oh! Parmesan!","k9"),
 ("D","Halt! Das ist kein verfickter Käse!",8),
 ("E","Zu spät. Liegt schon auf den Nudeln.",9),
 ("E","Und die Gäste rasten komplett aus!",10),
 ("E","Drei Sterne! Die Schlange geht bis zur Autobahn!",11),
 ("F","Himmlisch! Von welchem Tier ist dieser Käse?","k14"),
-("D","Ach du Scheiße. Äh, also, der ist von…",12)]
+("D","Ach du Scheiße. Äh, also, der ist von…",12),
+("K","Von mir! Der rechte ist noch frisch!","k15")]
 G={0:"[excited] Scheiße, der Käsefuß klebt dir im Gesicht! Und du kriegst 35 Euro dafür!",5:"[excited] [shouting] Her mit den Scheißfüßen!",8:"[panicked] [shouting] HALT! Das ist kein verfickter Käse!",12:"[scared] Ach du Scheiße. [nervous] Äh... also... der ist von..."}   # Regie
 if "--text" in sys.argv: print(json.dumps([dict(speakerName=s,text=G.get(q,x).replace("…"," …")) for s,x,q in T if isinstance(q,int)],ensure_ascii=False),sum(len(x) for s,x,q in T if isinstance(q,int))); sys.exit()
 EINZEL=os.path.exists(H+"/stimmen/e00.mp3")   # Erzähler + Du als Einzeldateien (Higgsfield) statt vidIQ-Dialog
 PROBE=not EINZEL and not os.path.exists(H+"/stimmen/raw.mp3")   # ohne Erzähler-Aufnahme: stille Platzhalter mit geschätzter Länge
 Z=json.load(open(H+"/stimmen/zeiten.json")) if not PROBE and not EINZEL else [(0,.0605*len(x)) for s,x,q in T if isinstance(q,int)]
 TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.08
-P={0:.04,1:.14,2:.1,3:.1,4:.1,5:.08,6:.12,7:.1,8:.06,9:.06,10:.1,11:.12,12:.1,13:.14,14:.12}
+P={0:.05,1:.08,2:.12,3:.14,4:.1,5:.1,6:.06,7:.12,8:.1,9:.05,10:.1,11:.12,12:.1,13:.14,14:.12,15:.04}
 m=WhisperModel("small",compute_type="int8",cpu_threads=4); t=0; L=[]
 tr="silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
 for i,(s,x,q) in enumerate(T):
