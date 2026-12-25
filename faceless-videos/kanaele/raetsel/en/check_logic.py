@@ -1,0 +1,73 @@
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 14 durch vollständiges Durchprobieren."""
+from itertools import product, permutations
+# 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
+sol = set()
+for liar, broken_from, someone_entered in product(('Bear', 'Owl', 'Fox'), ('inside', 'outside'), (True, False)):
+    glass_side = 'outside' if broken_from == 'inside' else 'inside'      # Scherben fallen von der Schlagseite weg
+    footprints = someone_entered                                         # Sturm vorbei: wer kommt, hinterlässt Spuren
+    if glass_side != 'outside' or footprints: continue                   # sichtbare Spuren
+    fox_true = broken_from == 'outside' and someone_entered              # "A burglar smashed the window and climbed in"
+    if (liar == 'Fox') == (not fox_true): sol.add(liar)
+assert sol == {'Fox'}, sol
+# 07: 8 Frösche, einer leichter, 2 Wägungen. Welche erste Aufteilung k gegen k garantiert den Fund?
+def solvable(c, w):       # c Verdächtige (genau einer leichter), w Wägungen; genug echte Frösche egal, da k gegen k
+    if c <= 1: return True
+    if w == 0: return False
+    return any(solvable(k, w - 1) and solvable(c - 2 * k, w - 1) for k in range(1, c // 2 + 1))
+first = [k for k in range(1, 5) if solvable(k, 1) and solvable(8 - 2 * k, 1)]
+assert first == [3], first
+def find(fake):           # gezeigter Ablauf für jede mögliche Fälschung
+    w = lambda i: 9 if i == fake else 10
+    L, R = [1, 2, 3], [4, 5, 6]; a, b = sum(map(w, L)), sum(map(w, R))
+    g = L if a < b else R if b < a else [7, 8]
+    x, y = w(g[0]), w(g[1])
+    return g[0] if x < y else g[1] if y < x else g[2]
+assert all(find(f) == f for f in range(1, 9))
+print('06 Lügner:', sol, '| 07 erste Wägung:', first, '| Ablauf findet jede der 8 Fälschungen')
+# 08: wahr → Suppe, gelogen → Kuchen; der Riese bricht seine Regel nie. Welche Sätze lassen ihm keine erlaubte Tat?
+rule = lambda wahr: 'soup' if wahr else 'pie'
+def erlaubt(satz):        # satz(tat, schmeckt_scheusslich) → Wahrheitswert; Taten, die zur Regel passen, je Weltzustand
+    return [{tat for tat in ('soup', 'pie') if rule(satz(tat, aw)) == tat} for aw in (True, False)]
+saetze = {'A I taste awful': lambda tat, aw: aw, "B You'll make me soup": lambda tat, aw: tat == 'soup', "C You'll make me pie": lambda tat, aw: tat == 'pie'}
+frei = [k for k, f in saetze.items() if all(not e for e in erlaubt(f))]; gekocht = [k for k, f in saetze.items() if all(e for e in erlaubt(f))]
+assert frei == ["C You'll make me pie"] and len(gekocht) == 2, (frei, gekocht)
+print('08 rettet:', frei, '| dem Riesen bleibt immer eine erlaubte Tat bei:', gekocht)
+# 09: Brücke 1/2/5/10 Minuten, höchstens zwei, Laterne immer dabei: kürzeste Zeit und alle besten Abläufe
+from itertools import combinations
+Z = {'Phil': 1, 'Fox': 2, 'Owl': 5, 'Bear': 10}
+def wege(grenze):
+    def geh(hier, z, plan):
+        for n in (1, 2):
+            for hin in combinations(sorted(hier), n):
+                t = z + max(Z[x] for x in hin); rest = hier - set(hin)
+                if t > grenze: continue
+                if not rest: yield t, plan + [hin]; continue
+                for rueck in set(Z) - rest:
+                    if t + Z[rueck] <= grenze: yield from geh(rest | {rueck}, t + Z[rueck], plan + [hin, (rueck,)])
+    return list(geh(frozenset(Z), 0, []))
+assert not wege(16); best = wege(17); video = [('Fox', 'Phil'), ('Phil',), ('Bear', 'Owl'), ('Fox',), ('Fox', 'Phil')]; assert video in [p for _, p in best]
+naiv = 2 + 1 + 5 + 1 + 10; assert naiv == 19; print('09: unter 17 unmöglich, 17 geht auf', len(best), 'Arten (nur vertauschte Rückwege), Phils Plan braucht', naiv)
+# 10: eine Ente, Verdopplung je Minute, nach 12 Minuten voll. Wann genau halb voll? Passt die Zahl in das gezeigte Bad (3,5 × 2,56 × 2,45 m, Raster 17,5 cm = 20 × 14 Enten je Lage)?
+E10 = [2 ** m for m in range(13)]; voll = E10[12]; assert [m for m, n in enumerate(E10) if 2 * n == voll] == [11] and E10[6] == 64
+assert abs(voll / (20 * 14) * .175 - 2.56) < .01 and abs(E10[11] / (20 * 14) * .175 - 1.28) < .01
+print('10: halb voll nach 11 Minuten,', voll, 'Enten am Ende, nach 6 Minuten', E10[6], '=', f'{100 * E10[6] / voll:.1f} % (6 und 9 falsch; 9 =', f'{100 * E10[9] / voll:.1f} %)')
+# 11: drei Geschenke (Kekse, Kohle, beides), alle Etiketten falsch, ein Griff. Aus welchem Etikett findet man immer die reine Keksbox?
+from itertools import permutations
+L11 = ('cookies', 'coal', 'both'); welt = [dict(zip(L11, p)) for p in permutations(L11) if all(a != b for a, b in zip(L11, p))]
+def reicht(offen):
+    for ding in ('cookies', 'coal'):
+        passt = [w for w in welt if w[offen] in (ding, 'both')]
+        if len({k for w in passt for k in L11 if w[k] == 'cookies'}) > 1: return False
+    return True
+assert len(welt) == 2 and [k for k in L11 if reicht(k)] == ['both']
+assert [w for w in welt if w['both'] == 'coal'] == [{'cookies': 'both', 'coal': 'cookies', 'both': 'coal'}]
+print('11: nur das Etikett BOTH reicht immer; gezeigter Fall: BOTH = Kohle, COOKIES = gemischt, COAL = Kekse')
+# 12: ein Knopf öffnet die Tür. Rot: „ich öffne“, Blau: „ich nicht“, Grün: „Rot nicht“. Genau eine Aussage ist wahr.
+A12 = {k: {'red': k == 'red', 'blue': k != 'blue', 'green': k != 'red'} for k in ('red', 'blue', 'green')}
+assert [k for k, a in A12.items() if sum(a.values()) == 1] == ['blue'] and A12['blue'] == {'red': False, 'blue': False, 'green': True}
+print('12: nur Blau möglich;', {k: sum(a.values()) for k, a in A12.items()}, 'wahre Aussagen je Annahme')
+# 13: 10 rote + 10 blaue Socken, blind ziehen. Kleinste Zahl, bei der in JEDER Ziehung zwei gleiche dabei sind?
+S13 = min(n for n in range(1, 21) if all(max(r, n - r) >= 2 for r in range(max(0, n - 10), min(10, n) + 1)))
+assert S13 == 3; print('13: sicheres Paar ab', S13, 'Socken (2 reichen nicht: rot + blau)')
+# 14: Tür zu → Licht aus. Welche Aussage braucht Licht? Nur die des Eis („I saw“).
+A14 = {'milk': 'asleep', 'pickles': 'heard', 'egg': 'saw'}; assert [k for k, v in A14.items() if v == 'saw'] == ['egg']; print('14: nur das Ei behauptet, im Dunkeln etwas gesehen zu haben')

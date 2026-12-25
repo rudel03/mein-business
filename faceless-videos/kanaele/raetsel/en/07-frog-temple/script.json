@@ -1,0 +1,17 @@
+{"title":"The Way Out Is Inside a Frog – Frog Temple",
+"fast":[[43.3, 43.9], [46.9, 47.9], [50.5, 51.3]],
+"lines":[
+["hook", 0.15, "Phil's been trapped in here since Tuesday."],
+["way", 2.6, "And the only way out is inside a frog."],
+["eight", 5.2, "One of these eight swallowed the key."],
+["wrong", 7.45, "Pick the wrong one, and that door never opens again."],
+["tease", 10.45, "There is a way to find it every time. But Phil's first guess? Wrong."],
+["rule1", 14.4, "The frog with the key is hollow, so it's lighter. And the lighter side goes up."],
+["rule2", 19.0, "Same weight? Nothing moves."],
+["twice", 21.2, "One problem. This scale is falling apart. It only works two more times."],
+["ask", 25.6, "So how many frogs go on each side first? Four, three, or two? Ten seconds. Go!"],
+["ans", 42.2, "Three on each side!"],
+["up", 44.1, "One side goes up? The key is in one of those three."],
+["lvl", 48.0, "Nothing moves? It's one of the two you left out."],
+["second", 51.4, "Last try: one against one. If they match, it's the third."],
+["cta", 55.4, "Got it! Phil guessed four. Did you? Uh, Phil... the door!"]]}

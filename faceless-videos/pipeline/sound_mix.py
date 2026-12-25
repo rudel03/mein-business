@@ -7,6 +7,10 @@
   "music": "sound/music.mp3",     # Beat, geloopt, unter der Stimme abgesenkt (Ducking)
   "ambience": "sound/atmo.mp3",   # Hintergrund-Atmo zum Thema
   "boom": "sound/boom.mp3",       # tiefer Einschlag auf dem Plotwist ("boom_beats", Standard vorletzte Zeile)
+  "tick": "sound/tick.mp3",       # Rätsel: Ticken während jeder Denkpause ("pause"-Beat mit Countdown)
+  "ding": "sound/ding.mp3",       # Rätsel: "Zeit um" am Ende des Countdowns
+  "wrong": "sound/wrong.mp3", "wrong_words": ["falsch"],   # Buzzer auf Wörtern
+  "right": "sound/right.mp3", "right_words": ["richtig"],  # Richtig-Klang auf Wörtern
   "db": {"whoosh": -12, "pop": -10, "kaching": -7, "music": -18, "ambience": -22}  # relativ zur Stimme
 }
 Die Sounddateien stammen aus dem Epidemic-Sound-Katalog (über Higgsfield), Lizenz je Video.
@@ -16,7 +20,7 @@ import os, re, subprocess
 import numpy as np
 
 SR = 48000
-DB = {"boom": -6, "whoosh": -12, "pop": -10, "kaching": -7, "music": -18, "ambience": -22}
+DB = {"tick": -14, "ding": -8, "wrong": -9, "right": -8, "boom": -6, "whoosh": -12, "pop": -10, "kaching": -7, "music": -18, "ambience": -22}
 
 
 def load(path):
@@ -50,7 +54,7 @@ def loop_to(x, n, start=0.0):
     return np.tile(out, (int(np.ceil(n / len(out))), 1))[:n]
 
 
-def build(cfg, P, tmp, total, cut_times, words, narr, beat_starts=()):
+def build(cfg, P, tmp, total, cut_times, words, narr, beat_starts=(), countdowns=()):
     db = {**DB, **cfg.get("db", {})}
     voice = load(narr)
     v_rms, v_peak = rms(voice[np.abs(voice).max(axis=1) > 0.02]), float(np.abs(voice).max())
@@ -76,6 +80,22 @@ def build(cfg, P, tmp, total, cut_times, words, narr, beat_starts=()):
         for bi in cfg.get("boom_beats", [len(beat_starts) - 1]):
             if 1 <= bi <= len(beat_starts):
                 place(sfx, bm, beat_starts[bi - 1] - 0.05, 1.0)
+    if cfg.get("tick"):  # Ticken über die ganze Denkpause (Datei geloopt), sauber ein-/ausgeblendet
+        tk = clip("tick")
+        for s0, cd in countdowns:
+            seg = loop_to(tk, int(cd * SR)); f = int(0.05 * SR)
+            seg[:f] *= np.linspace(0, 1, f)[:, None]; seg[-f:] *= np.linspace(1, 0, f)[:, None]
+            place(sfx, seg, s0, 1.0)
+    if cfg.get("ding"):
+        dg = clip("ding")
+        for s0, cd in countdowns:
+            place(sfx, dg, s0 + cd - 0.02, 1.0)
+    for key in ("wrong", "right"):  # Buzzer / Richtig-Klang auf bestimmten Wörtern
+        if cfg.get(key):
+            c, ws = clip(key), {w.lower() for w in cfg.get(key + "_words", [])}
+            for t, w, _ in words:
+                if w.lower().strip(",.:!?") in ws:
+                    place(sfx, c, t - 0.03, 1.0)
     if cfg.get("whoosh"):
         wh = clip("whoosh")  # auf den lautesten Moment zuschneiden (≈ 0,35 s davor, 0,45 s danach), Spitze genau auf den Schnitt
         env = np.convolve(np.abs(wh).max(axis=1), np.ones(480) / 480, mode="same"); pk = int(np.argmax(env))

@@ -44,7 +44,7 @@ def load16k(p):
 
 
 def norm(w):
-    return re.sub(r"[^\wäöüß]", "", w.lower())
+    return re.sub(r"[^\wäöüß]", "", w.lower().replace("’", "").replace("'", ""))
 
 
 def word_times(model, voice, text):
