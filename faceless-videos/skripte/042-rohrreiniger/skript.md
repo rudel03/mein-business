@@ -1,19 +1,19 @@
 # 042 Rohrreiniger (Business Bruder, Knet-Look)
 
-25.12.2026, Folge 7 von 20. **Erster Kurz-Test** (32 s) und erste Folge ganz ohne Aufruf am Ende. Ohne Musik.
+25.12.2026, Folge 7 von 20. **Erster Kurz-Test** (35 s) und erste Folge ganz ohne Aufruf am Ende. Ohne Musik.
 
 ## Text
-1. **Erzähler**: In deinem Abfluss wohnt was! Zieh’s raus, und du kassierst 150 Euro!
+1. **Erzähler**: Scheiße, in deinem Abfluss wohnt was! Zieh’s raus, und du kassierst 150 Euro!
 2. **Haarmonster**: Tür zu! Ich dusche!
 3. **Erzähler**: Den Job gibt’s wirklich: Rohrreiniger! Vier verstopfte Duschen am Tag, 600 Euro!
 4. **Erzähler**: Und das Geile: Haare wachsen immer nach!
-5. **Du**: Ekelhaft. Ich liebe es!
+5. **Du**: Boah, scheiße, ist das ekelhaft! Ich liebe es!
 6. **Erzähler**: Doch in der fünften Dusche zieht einer zurück!
 7. **Du**: Äh, hallo?
 8. **Erzähler**: Und schwupp, steckst du selbst im verfickten Rohr!
 9. **Erzähler**: Oben setzt das Monster deine Mütze auf und klaut dir den Job.
 10. **Haarmonster**: Guten Tag! In Ihrem Abfluss wohnt was!
-11. **Du**: Nicht ziehen! Ich bin’s doch!
+11. **Du**: Verfickte Scheiße, nicht ziehen! Ich bin’s doch!
 12. **Haarmonster**: Das sagen sie alle!
 
 ## Roter Faden
@@ -31,4 +31,4 @@ KI-animiert, Geschichte frei erfunden, Preise sind Beispiele (Umsatz, kein Gewin
 #shorts #lustig #business #geschäftsidee #rohrreiniger #handwerk #animation #businessbruder
 
 ## Technik
-Ben + Otto über `werkzeuge/elevenlabs_dialog.py`, Haarmonster = Captain Comedy, tiefer gestimmt (`nebenrollen.py`). Tempo 1,1. Szenen `engine/scenes/haar_knete.js`, Ton `ton.py`.
+Ben + **Basti Boom** (neue Stimme fürs Du, Wahl des Inhabers) über `werkzeuge/elevenlabs_dialog.py`, Haarmonster = Captain Comedy, tiefer gestimmt (`nebenrollen.py`). Tempo 1,1. v1 mit Otto und nur einem Schockwort am 25.12.2026 ersetzt. Szenen `engine/scenes/haar_knete.js`, Ton `ton.py`.

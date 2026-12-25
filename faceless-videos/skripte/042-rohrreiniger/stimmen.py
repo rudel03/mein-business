@@ -3,19 +3,21 @@ import sys,json,subprocess,os
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 from faster_whisper import WhisperModel
 from render_blocks import word_times,dur,load16k
-T=[("E","In deinem Abfluss wohnt was! Zieh’s raus, und du kassierst 150 Euro!",0),
+# h2 = bessere Aufnahme derselben Erzähler-Zeile (raw.mp3 enthält an Stelle 1 die undeutliche)
+T=[("E","Scheiße, in deinem Abfluss wohnt was! Zieh’s raus, und du kassierst 150 Euro!",0),
 ("H","Tür zu! Ich dusche!","h1"),
-("E","Den Job gibt’s wirklich: Rohrreiniger! Vier verstopfte Duschen am Tag, 600 Euro!",1),
+("E","Den Job gibt’s wirklich: Rohrreiniger! Vier verstopfte Duschen am Tag, 600 Euro!","h2"),
 ("E","Und das Geile: Haare wachsen immer nach!",2),
-("D","Ekelhaft. Ich liebe es!",3),
+("D","Boah, scheiße, ist das ekelhaft! Ich liebe es!",3),
 ("E","Doch in der fünften Dusche zieht einer zurück!",4),
 ("D","Äh, hallo?",5),
 ("E","Und schwupp, steckst du selbst im verfickten Rohr!",6),
 ("E","Oben setzt das Monster deine Mütze auf und klaut dir den Job.",7),
 ("H","Guten Tag! In Ihrem Abfluss wohnt was!","h9"),
-("D","Nicht ziehen! Ich bin’s doch!",8),
+("D","Verfickte Scheiße, nicht ziehen! Ich bin’s doch!",8),
 ("H","Das sagen sie alle!","h11")]
-if "--text" in sys.argv: print(json.dumps([dict(speakerName=s,text=x.replace("…"," …")) for s,x,q in T if isinstance(q,int)],ensure_ascii=False),sum(len(x) for s,x,q in T if isinstance(q,int))); sys.exit()
+G={3:"[disgusted] Boah, scheiße, ist das ekelhaft! [laughs] Ich LIEBE es!",5:"[confused] Äh... hallo?!",8:"[panicked] [shouting] Verfickte Scheiße, NICHT ziehen! Ich bin’s doch!"}   # Regie für das Du
+if "--text" in sys.argv: print(json.dumps([dict(speakerName=s,text=G.get(q,x).replace("…"," …")) for s,x,q in T if isinstance(q,int)],ensure_ascii=False),sum(len(x) for s,x,q in T if isinstance(q,int))); sys.exit()
 EINZEL=os.path.exists(H+"/stimmen/e00.mp3")   # Erzähler + Du als Einzeldateien (Higgsfield) statt vidIQ-Dialog
 PROBE=not EINZEL and not os.path.exists(H+"/stimmen/raw.mp3")   # ohne Erzähler-Aufnahme: stille Platzhalter mit geschätzter Länge
 Z=json.load(open(H+"/stimmen/zeiten.json")) if not PROBE and not EINZEL else [(0,.0605*len(x)) for s,x,q in T if isinstance(q,int)]
