@@ -14,7 +14,8 @@ Ersetzt den 3D-Kinofilm-Look darunter. Details: `referenzen/02/ZUSAMMENFASSUNG.m
 - **Figuren (fest):** SIE = schwarzer Bob, rote Haarspange, orange Latzhose, weißes Shirt, weiße Turnschuhe. ER = groß und dünn, rote Locken, runde Brille, blaugrüner Kapuzenpulli, dunkle Hose, weiße Turnschuhe. Flach gezeichnet, dicke dunkle Kontur, cremeweiße Haut.
 - **Welt:** fast echt, Mittagssonne, Blattschatten auf dem Boden, tiefblauer Himmel, riesige weiße Wolken, Weitwinkel, knallige Farben. Dazu ein dunkles Labor (Wissenschaft) und ein Sonnenuntergang (Schluss).
 - **Stilbild** für jedes neue Bild als `image_references`: Job `19a26d3c-46bb-4837-9dfb-5b54c384a892`.
-- **Skript-Muster:** „What if …“ an dich → „Think about it.“ → Alltag → die Wendung → du und ich sehen es verschieden → Wissenschaft in zwei Sätzen → „So the next time you … with someone, think about this.“ → offene Frage. Kein Folgen-Aufruf. Ruhig, rund 45 s.
+- **Skript-Muster:** „What if …“ an dich → „Think about it.“ → Alltag → die Wendung → du und ich sehen es verschieden → Wissenschaft in zwei Sätzen → „So the next time you … with someone, think about this.“ → offene Frage. Kein Folgen-Aufruf. Rund 38–45 s.
+- **Sprechtempo (Inhaber 25.12. zur ersten Fassung von e005: „schneller reden“):** Alden mit `tempo` 1.14, `pause` 0.24 (vorher 0.97 / 0.36 = zu langsam). Clips mit `tempo` 1.17 mitziehen.
 - **Schnitt:** lange Fahrten, ein Ort je Gedanke, Überblendung 0,33 s (`blende`). **Untertitel** 1–2 Wörter, ganz weiß (`caption_stil: weiss`, Größe 92, Rand 560). Leise Umgebungsgeräusche (`bett`), keine Musik.
 - **Bewegung im Prompt** immer mit „flat 2D cartoon characters stay flat … inside the photorealistic 3D world“, `minimax_h3`, `start_image`.
 
