@@ -23,7 +23,9 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 ## 3. 20 Folgen, dann urteilen
 - Vor 20 Folgen im gleichen Format weder Look noch Format wechseln, außer der Inhaber will es.
 - **Normalwert** = Median der letzten 20 Folgen des Kanals. **Treffer** = mindestens das 3-Fache.
-- Nach einem Treffer: die nächsten 5 Folgen nach demselben Rezept (Format, erste Sekunde, Art der Idee), mit neuem Dreh.
+- Nach einem Treffer: die nächsten 5 Folgen nach demselben Rezept (Format, erste Sekunde, Art der Idee), mit neuem Dreh. **Trifft davon noch eine, 10 weitere Varianten** (Tipp vom Inhaber, 25.12.2026).
+- **Jeden Treffer zerlegen** und in `kanaele/<id>/lernen.md` festhalten: Was war der erste Satz? Wie lang? Wo kam die Wendung? Wie war das Ende?
+- Ein paar schwache Folgen hintereinander sind normal und kein Grund, alles zu ändern. Lieber die nächste Folge machen als eine dreimal überdenken. Die Prüfung vor dem Hochladen bleibt trotzdem Pflicht.
 - 20 bis 30 Folgen ohne Treffer: dem Inhaber eine neue **Idee** vorschlagen, nicht mehr posten oder andere Uhrzeiten.
 - Zahlen je Folge in `kanaele/<id>/lernen.md`, Abruf über Postiz `postAnalyticsTool`.
 
@@ -48,6 +50,8 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 - Beleg aus unseren Kurven: Beim Wort „Schreib's drunter“ gehen bei Oma zwei Drittel der Verbliebenen, beim Klo-Verleih fast ein Drittel. Davor war die Kurve flach.
 - Der letzte Satz gehört zur Geschichte. Das offene Ende bei Business Bruder bleibt: Schnitt direkt vor der Antwort, ohne danach noch etwas zu sagen.
 - **Richtwert 40–50 s** statt „so lang wie erlaubt“ (Obergrenze bleibt 58 s). Unsere Zuschauer blieben zuletzt im Schnitt rund 34 s: Bei 65 s ist das die Hälfte, bei 45 s wären es drei Viertel.
+- **Kurz-Test (Tipp vom Inhaber, 25.12.2026):** Von den nächsten 4 Folgen je Kanal **2 mit 25–35 s** und 2 mit 40–50 s. Kurz heißt: ein Knall, ein Geschäft bzw. eine Idee, eine Wendung, aus. Danach zuerst **Aufrufe** und „Geblieben“ vergleichen. „Ø angesehen in Prozent“ ist bei kurzen Videos immer höher und beweist allein nichts. Rätsel mit Countdown nur, wenn die Denkzeit reicht.
+- **Grund zum Bleiben:** Spätestens bei Sekunde 5 steht eine Frage im Raum, deren Antwort erst am Ende kommt (oder kurz davor abgeschnitten wird).
 
 ## 8. Eine Themen-Spur je Kanal: Dinge, die der Zuschauer selbst schon erlebt hat
 Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist mir das selbst schon passiert, oder könnte es heute Abend passieren?** Dazu, wo es passt: ein Fehler, den fast jeder macht. Die Spuren sind Vorschläge und gelten, bis der Inhaber etwas anderes sagt.

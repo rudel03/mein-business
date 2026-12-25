@@ -24,7 +24,7 @@ Zum Vergleich das Vorbild: 63 % geblieben → 1.200 Aufrufe, 67 % → 10.000, 75
 ## Einordnung
 - Drei Videos, vom Inhaber als Spanne ausgesucht. 022 unterscheidet sich in Look, Länge und Text zugleich: Was genau geholfen hat, bleibt offen.
 - Werte über 100 % heißen: Leute schauen den Anfang mehrfach. Ein Teil des Absturzes sind also Wiederholer, die beim zweiten Mal gehen. Trotzdem ist das die Stelle mit dem größten Verlust.
-- Am Schluss fällt jede Kurve etwas. Dass der Knick in beiden Videos mit dem Aufruf zusammenfällt, spricht aber klar für die Regel.
+- Am Schluss fällt jede Kurve etwas (beim 2,9-Mio.-Video von @prmecom 13 Punkte, siehe `tipps-prmecom-2026-12-25.md`). Dass der Knick in beiden Videos mit dem Aufruf zusammenfällt, spricht aber klar für die Regel.
 
 ## Was daraus folgt
 → `PRODUKTIONSREGELN.md` §7 (Sekunde 3–10) und §9 (Ziele). Nächster Vergleich: erste Folge **ohne** Aufruf und mit zweitem Knall bei Sekunde 4.
