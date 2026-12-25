@@ -50,18 +50,20 @@ def regeln(beats):
     ampel(fragen <= 3, fragen <= 5, f"{fragen} Fragen im Skript (Rückfrage+Antwort max. 2–3)")
     zahlen = [s for s in alle if len(re.findall(r"\d[\d.,]*", s)) > 2]
     ampel(not zahlen, len(zahlen) <= 1, f"{len(zahlen)} Sätze mit mehr als 2 Zahlen")
-    du = sum(1 for w in worte if w.lower().strip(",.!?") in ("du", "dich", "dir", "dein", "deine", "deinen"))
+    du = sum(1 for w in worte if w.lower().strip(",.!?") in ("du", "dich", "dir", "dein", "deine", "deinen", "you", "your", "you're", "yourself"))
     ampel(du >= 2, du >= 1, f"Du-Ansprache {du}× (Zuschauer reinziehen, Ziel ≥ 2)")
     # Re-Hooks: Beats, die mit Wendungs-/Steigerungswort anfangen oder Zahl/Frage enthalten
     rehook = [i for i, b in enumerate(beats) if re.search(r"\b(und das krasseste|und jetzt|aber|plötzlich|doch|der trick|pro-tipp|stell dir vor)\b|\?|\d", b.lower())]
     luecke = max((b - a for a, b in zip([0] + rehook, rehook + [len(beats)])), default=0) * (dauer / max(1, len(beats)))
     ampel(luecke <= 12, True, f"Längste Strecke ohne Re-Hook ≈ {luecke:.0f} s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)")
-    # Regeln 16.12.2026 (Inhaber): Zuschauer macht das Geschäft SELBST + Aufruf am Ende
+    # Regeln 16.12.2026 (Inhaber): Zuschauer macht das Geschäft SELBST. Seit 25.12.2026 KEIN Aufruf am Ende mehr (PRODUKTIONSREGELN §7)
+    erst = beats[0] if beats else ""
+    ampel(bool(re.search(r"\b(du|dich|dir|dein\w*|you|your|you're|you've|yourself)\b", erst.lower())), True, f"Zuschauer im ersten Satz angesprochen: „{erst}“ (PRODUKTIONSREGELN §6)")
     dritte = re.findall(r"\b(dieser typ|der typ|dieser kerl|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", text.lower())
     unt = sum(1 for b in beats if re.search(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|du verlangst|du startest)\b", b.lower()))
     if KANAL in (None, "geschaeftsmodelle"): ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
-    cta = re.search(r"(kommentar|kommentier|schreib|folg|abonnier|like|teil das|schick das)", " ".join(beats[-2:]).lower())
-    ampel(bool(cta), False, "Aufruf am Ende (Kommentar-Frage + Folgen) " + ("vorhanden" if cta else "FEHLT"))
+    cta = re.search(r"\b(kommentar\w*|kommentier\w*|schreib\S*\s.{0,25}(drunter|runter|rein|unten|kommentar)|folgt? (uns|mir|für)|abonnier\w*|teil das|schick das|comments?|follow|subscribe|tell me|save this)\b", " ".join(beats[-3:]).lower())
+    ampel(not cta, False, "Kein Aufruf am Ende" if not cta else f"Aufruf am Ende gefunden („{cta.group(0)}“): streichen, die Frage gehört in die Beschreibung")
     return out, rot, gelb, dauer
 
 
@@ -85,7 +87,7 @@ SKRIPT:
 {skript}"""
 
 
-PFLICHT = "Zuschauer macht das Geschäft SELBST (Du-Perspektive als Unternehmer, nicht Kunde); kurzer Aufruf am Ende (Kommentar-Frage + Folgen); Hook ohne Einleitung; einfache Erklärung für Leute ohne Vorwissen; kurze Rechnung zum Mitrechnen (Menge × Preis = Umsatz) mit ehrlichem Kosten-Hinweis; absurder Plotwist mit trockener Pointe am Ende"
+PFLICHT = "Zuschauer macht das Geschäft SELBST (Du-Perspektive als Unternehmer, nicht Kunde); KEIN Aufruf am Ende, das Video endet mit der Geschichte; Hook ohne Einleitung; einfache Erklärung für Leute ohne Vorwissen; kurze Rechnung zum Mitrechnen (Menge × Preis = Umsatz) mit ehrlichem Kosten-Hinweis; absurder Plotwist mit trockener Pointe am Ende"
 
 
 def testzuschauer(beats, ton):

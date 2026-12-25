@@ -1,0 +1,28 @@
+"""Ton-Mix ohne Musik: Stimmen + Effekte. Aufruf im Arbeitsordner (plan.json, voice.f32, ../sfx/*.wav) -> ton.wav"""
+s=open(__file__.replace("037-nasenbohrer","034-eiswuerfel-pinguine")).read()
+exec(s[:s.index('bed("raum",0')])   # Werkzeuge load/put/bed/w/e aus Folge 034
+def cut(n,a,b): x=load(n)[int(a*SR):int(b*SR)].copy(); f=min(len(x)//4,1200); x[-f:]*=np.linspace(1,0,f); return x/max(1e-6,np.abs(x).max())
+G1=cut("glitsch",.3,.95); G2=cut("glitsch",1.0,1.6); G3=cut("glitsch",2.1,3.3); QU=cut("gummi",.4,1.4); HU=cut("huhn",1.0,1.9); SL=cut("slurp",1.5,1.95)
+bed("raum",0,e(14),-36); bed("wind",e(14),e(17),-26)
+put(QU,0,-10,.6); put(G1,0,-12); put("plopp",.62,-5); put(G2,.66,-11); put("boom",.62,-14)                       # Hook
+for a in [w(0,"20"),w(0,"wer"),e(1),e(2),e(3),w(3,"ein",2),w(3,"und"),e(4),e(5),w(5,"zehn"),w(5,"200"),e(6),e(8),e(9),e(10),e(12),e(13),e(14),w(14,"landest"),e(16),w(16,"und"),e(17),w(17,"schreib"),w(17,"sonst")]: put("whoosh",a-.12,-18,.6)
+for a in [w(0,"20"),w(1,"dick"),w(5,"fünf"),w(5,"zehn"),w(9,"zwanzig"),w(15,"zwei"),w(17,"wem")]: put("pop",a,-14)
+put("kasse",w(0,"20"),-13); put("aus",w(0,"sowas")-.1,-17,1)
+for i in range(3): put(G1,e(1)+.25+i*.55,-20,.3,1.2)
+put(QU,e(3),-15,.7)
+for k,x in [("socke",0),("handy",.12),("huhn",.25)]: put("plopp",w(3,k)-.12,-6,None,1-x); put(G2,w(3,k)-.08,-12)
+put(HU,w(3,"huhn"),-9); put("boom",w(3,"huhn")-.1,-11); put(HU,L[4]["start"]+L[4]["dur"]-.35,-15,.7,1.1)
+for i in range(5): put("plopp",e(5)+.05+i*.07,-15,.3,1+i*.08)
+for i in range(4): put(G1,w(5,"zehn")+i*.17,-17,.2,1.1+i*.07)
+put("kasse",w(5,"200"),-10); put("jubel",w(5,"200"),-19,1.4)
+put(G1,e(6)+.2,-19); put("boom",w(6,"packt")-.1,-6); put("scratch",w(6,"packt")-.05,-15); put(QU,e(7),-13,.9)
+put(SL,e(8)+.1,-9); put(G3,e(8)+.3,-11); put(QU,e(8)+.9,-16,.8,1.3); put("plopp",e(8)+(e(9)-e(8))*.88,-5,None,.8)
+bed("wind",w(11,"niest")-.2,e(12),-20); put("boom",w(11,"niest")-.2,-12)
+H=w(12,"hatschi"); put(QU,e(12)+.3,-19,1.2,.8); put(QU,H-1.3,-16,1.0,1.1); put("nies",H-.1,-6); put("boom",H+.02,-4); put(G3,H+.1,-10); put("whoosh",H,-8,.9)
+bed("wind",e(13),e(14),-17); put("whoosh",e(13)+.2,-12,1); put("jubel",e(14),-24,1.2); put("fall",w(14,"landest")-.5,-13,max(.3,w(14,"weichen")-w(14,"landest")+.45))
+put("plopp",w(14,"weichen"),-6,None,.6); put(QU,w(14,"weichen")+.05,-13,.7,.7); put("boom",w(14,"weichen"),-10)
+put("boom",e(16),-5); put("mauer",e(16)+.1,-15,1.2); put("aus",w(16,"und"),-15,1.2); put("stopp",L[16]["start"]+L[16]["dur"]-.02,-8)
+put(HU,w(17,"schreib")+.3,-17,.8); put(G1,w(17,"popeln"),-12); put("plopp",L[17]["start"]+L[17]["dur"]-.02,-7)
+en=np.sqrt(np.convolve(v**2,np.ones(2400)/2400,"same")); g=1-.4*np.clip(en/.08,0,1); y=v+(fx[:N]*g+amb*g)*.9
+y.astype(np.float32).tofile("mix.f32")
+subprocess.run("ffmpeg -y -v error -f f32le -ar 48000 -ac 1 -i mix.f32 -af loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000 -ac 2 ton.wav",shell=True,check=True)
