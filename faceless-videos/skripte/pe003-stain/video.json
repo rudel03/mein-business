@@ -1,0 +1,338 @@
+{
+ "kanal": "psychotricks",
+ "lang": "en",
+ "titel": "Guess how many people noticed your stain",
+ "scene": "pe003_kopf",
+ "out": "../../ausgabe/pe003-stain.mp4",
+ "voice": "audio/voice.mp3",
+ "max_pause": 0.5,
+ "tempo": 0.96,
+ "ende": 0.7,
+ "lines": [
+  {
+   "s": "E",
+   "text": "You just spilled coffee on your shirt. Guess how many people noticed!"
+  },
+  {
+   "s": "E",
+   "text": "It feels like EVERYBODY!"
+  },
+  {
+   "s": "E",
+   "text": "But that's just the movie in YOUR head."
+  },
+  {
+   "s": "E",
+   "text": "Now look inside THEIRS."
+  },
+  {
+   "s": "E",
+   "text": "She's thinking about pizza."
+  },
+  {
+   "s": "E",
+   "text": "He's still replaying something dumb he said three years ago."
+  },
+  {
+   "s": "E",
+   "text": "And that one? Is terrified that YOU can see THEIR stain!"
+  },
+  {
+   "s": "E",
+   "text": "Everybody is watching a movie. It's just not about you."
+  },
+  {
+   "s": "E",
+   "text": "So next time, don't hide. Look up, and count who's really staring."
+  },
+  {
+   "s": "D",
+   "text": "\"One... two... wait.\""
+  },
+  {
+   "s": "E",
+   "text": "Nope. He's looking at the cake behind you! That leaves one."
+  },
+  {
+   "s": "E",
+   "text": "And that spotlight? You were holding it yourself."
+  },
+  {
+   "s": "E",
+   "text": "So, which embarrassing moment can you not forget?"
+  },
+  {
+   "s": "E",
+   "text": "Tell me in the comments! I promise, nobody else remembers it."
+  }
+ ],
+ "ton": [
+  [
+   "wusch",
+   0,
+   "spilled",
+   -0.1,
+   0.12
+  ],
+  [
+   "plopp",
+   0,
+   "coffee",
+   0,
+   0.14
+  ],
+  [
+   "quietsch",
+   0,
+   "guess",
+   0,
+   0.05
+  ],
+  [
+   "rums",
+   1,
+   "everybody",
+   0,
+   0.26
+  ],
+  [
+   "wusch",
+   2,
+   "",
+   0.05,
+   0.12
+  ],
+  [
+   "ding",
+   2,
+   "movie",
+   0,
+   0.06
+  ],
+  [
+   "wusch",
+   3,
+   "inside",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   3,
+   "theirs",
+   0.1,
+   0.1
+  ],
+  [
+   "plopp",
+   3,
+   "theirs",
+   0.18,
+   0.1
+  ],
+  [
+   "plopp",
+   3,
+   "theirs",
+   0.26,
+   0.1
+  ],
+  [
+   "plopp",
+   4,
+   "pizza",
+   -0.05,
+   0.16
+  ],
+  [
+   "ding",
+   4,
+   "pizza",
+   0,
+   0.08
+  ],
+  [
+   "klick",
+   5,
+   "still",
+   0,
+   0.08
+  ],
+  [
+   "traurig",
+   5,
+   "dumb",
+   0.1,
+   0.03
+  ],
+  [
+   "plopp",
+   5,
+   "three",
+   0,
+   0.09
+  ],
+  [
+   "zitter",
+   6,
+   "terrified",
+   0,
+   0.05
+  ],
+  [
+   "rums",
+   6,
+   "their",
+   0,
+   0.22
+  ],
+  [
+   "plopp",
+   7,
+   "",
+   0.1,
+   0.08
+  ],
+  [
+   "plopp",
+   7,
+   "",
+   0.3,
+   0.08
+  ],
+  [
+   "plopp",
+   7,
+   "",
+   0.5,
+   0.08
+  ],
+  [
+   "ding",
+   7,
+   "not",
+   0,
+   0.08
+  ],
+  [
+   "wusch",
+   8,
+   "hide",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   8,
+   "look",
+   0,
+   0.08
+  ],
+  [
+   "klick",
+   8,
+   "count",
+   0,
+   0.1
+  ],
+  [
+   "klick",
+   9,
+   "one",
+   0,
+   0.14
+  ],
+  [
+   "klick",
+   9,
+   "two",
+   0,
+   0.14
+  ],
+  [
+   "quietsch",
+   9,
+   "wait",
+   0,
+   0.05
+  ],
+  [
+   "wusch",
+   10,
+   "",
+   0,
+   0.08
+  ],
+  [
+   "ding",
+   10,
+   "cake",
+   -0.1,
+   0.09
+  ],
+  [
+   "ding",
+   10,
+   "one",
+   0,
+   0.08
+  ],
+  [
+   "wusch",
+   11,
+   "holding",
+   0,
+   0.1
+  ],
+  [
+   "schnipp",
+   11,
+   "yourself",
+   0.28,
+   0.2
+  ],
+  [
+   "jubel",
+   11,
+   "yourself",
+   0.35,
+   0.03
+  ],
+  [
+   "plopp",
+   12,
+   "embarrassing",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   13,
+   "tell",
+   0,
+   0.1
+  ],
+  [
+   "wusch",
+   13,
+   "nobody",
+   0,
+   0.08
+  ]
+ ],
+ "raum": [
+  [
+   "party",
+   0,
+   2,
+   0.012
+  ],
+  [
+   "cafe",
+   7,
+   11,
+   0.01
+  ]
+ ],
+ "seite": "kopf.html"
+}

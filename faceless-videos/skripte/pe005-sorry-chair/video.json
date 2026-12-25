@@ -1,0 +1,36 @@
+{
+ "kanal": "psychotricks",
+ "lang": "en",
+ "titel": "You just said sorry to a chair",
+ "scene": "pe005_kopf",
+ "seite": "kopf.html",
+ "out": "../../ausgabe/pe005-sorry-chair.mp4",
+ "voice": "audio/voice.mp3",
+ "max_pause": 0.5,
+ "tempo": 0.93,
+ "ende": 0.6,
+ "lines": [
+  {"s": "E", "text": "You just said sorry to a chair."},
+  {"s": "E", "text": "The chair kicked YOU!"},
+  {"s": "D", "text": "\"Sorry I'm late! Sorry! SORRY!\""},
+  {"s": "E", "text": "Look at you. You're tiny! And now your friend has to cheer YOU up."},
+  {"s": "E", "text": "She waited twenty minutes!"},
+  {"s": "E", "text": "So here's the cheat code. Swap sorry for thank you."},
+  {"s": "D", "text": "\"Thank you for waiting!\""},
+  {"s": "E", "text": "Boom! Now SHE'S the hero. And you're full size again."},
+  {"s": "E", "text": "Broke her favorite mug? Okay, THAT one needs a sorry."},
+  {"s": "E", "text": "But the chair? The chair owes YOU one."}
+ ],
+ "ton": [
+  ["zitter", 0, "you", 0, 0.05], ["quietsch", 0, "sorry", -0.05, 0.08], ["plopp", 0, "chair", -0.05, 0.12],
+  ["wusch", 1, "kicked", -0.2, 0.13], ["rums", 1, "kicked", 0.02, 0.16],
+  ["fall", 2, "sorry", 0.1, 0.09], ["plopp", 2, "late", 0, 0.12], ["rums", 2, "sorry", 1.2, 0.05],
+  ["quietsch", 3, "tiny", -0.05, 0.09], ["plopp", 3, "cheer", -0.05, 0.13],
+  ["klick", 4, "she", 0, 0.12], ["klick", 4, "waited", 0, 0.12], ["klick", 4, "twenty", 0, 0.12], ["klick", 4, "minutes", 0, 0.12],
+  ["ding", 5, "cheat", -0.05, 0.13], ["wusch", 5, "swap", 0, 0.13], ["ding", 5, "thank", 0, 0.12],
+  ["plopp", 6, "thank", -0.05, 0.14],
+  ["rums", 7, "boom", 0, 0.14], ["jubel", 7, "hero", -0.1, 0.05], ["pfeif", 7, "full", -0.1, 0.1],
+  ["klick", 8, "broke", 0.1, 0.18], ["tasse", 8, "broke", 0.1, 0.16], ["traurig", 8, "mug", 0.15, 0.05], ["plopp", 8, "that", -0.05, 0.13],
+  ["plopp", 9, "chair", -0.05, 0.13], ["quietsch", 9, "owes", -0.05, 0.1], ["ding", 9, "one", 0, 0.12]
+ ]
+}

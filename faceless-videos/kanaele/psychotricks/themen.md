@@ -1,14 +1,33 @@
-# Themen – psychotricks
+# Themen – psychotricks (Englisch, soziale Psychologie)
 
-Psychologie-Tricks im Alltag (ohne Markennamen). Status: ☐ offen · ▶ in Arbeit · ✅ fertig (mit Nr.). Fakten vor jedem Video recherchieren und in skript.md belegen (Liste ist ungeprüft).
+Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ offen · ▶ in Arbeit · ✅ fertig.
+**Belegt** = Quelle geprüft. **Zu prüfen** = Studie aus dem Gedächtnis, vor dem Skript Original, Wiederholungsstudien und Autorenkreis prüfen.
 
-- ☐ Supermarkt: Milch ganz hinten, langsame Musik
-- ☐ Preise mit ,99 (Linkes-Ziffern-Effekt)
-- ☐ Lockvogel-Angebot (Decoy-Effekt, mittlere Kinogröße)
-- ☐ Endlos-Scrollen und Pull-to-Refresh = Spielautomat
-- ☐ Casino ohne Uhren und Fenster
-- ☐ Gratis-Probe → Gegenseitigkeit
-- ☐ 'Nur noch 2 verfügbar' (Knappheit)
-- ☐ Anker-Preis: durchgestrichener Fantasiepreis
-- ☐ Kostenlos testen → Abo vergessen
-- ☐ Musterhäuser/Wohnungsbesichtigung: Duft, Licht
+## Fertig
+- ✅ pe001 Crush: die Nachfrage zählt (belegt, `skripte/pe001-follow-up`)
+- ✅ pe002 Respekt: „I don't want to sound arrogant, but…“ (belegt, `skripte/pe002-warning-label`)
+- ✅ pe003 Fleck: alle starren dich an? Der Scheinwerfer-Effekt (belegt, `skripte/pe003-stain`)
+- ✅ pe004 Dave/Snake: Lästern färbt auf dich ab (belegt, `skripte/pe004-snake`)
+- ✅ pe005 Sorry zum Stuhl: „Thank you for waiting“ statt dreimal Sorry (belegt an Kunden, `skripte/pe005-sorry-chair`)
+
+## Crush und Dating
+- ☐ They like you more than you think: nach dem ersten Gespräch unterschätzen wir, wie sehr wir gemocht wurden („liking gap“, Boothby u. a. 2018, zu prüfen)
+- ☐ Why a tiny embarrassing moment can help: ein kleines Missgeschick bei sonst kompetenten Menschen (Pratfall-Effekt, Aronson 1966, zu prüfen, Wiederholungen uneinheitlich)
+- ☐ Just be around: Vertrautheit macht sympathischer (Mere Exposure, zu prüfen; Grenze: kein Nachlaufen)
+
+## Kennenlernen und Respekt
+- ☐ Nobody noticed your stain: andere achten viel weniger auf uns, als wir denken (Spotlight-Effekt, Gilovich u. a. 2000, zu prüfen)
+- ☐ Say what your friend is good at: wer andere beschreibt, wird selbst so gesehen (spontane Merkmalsübertragung, Skowronski u. a. 1998, zu prüfen)
+- ☐ Big words make you sound less smart: unnötig schwere Wörter schaden (Oppenheimer 2006, zu prüfen)
+
+## Freunde und Gruppen
+- ☐ Send the text: über eine unerwartete Nachricht freuen sich Leute mehr, als wir denken (Liu u. a. 2023, zu prüfen)
+- ☐ Say the compliment out loud: wir unterschätzen, wie gut er ankommt (Boothby & Bohns 2021, zu prüfen)
+- ☐ Ask for a small favor: der Benjamin-Franklin-Effekt (Jecker & Landy 1969, zu prüfen, alte und kleine Studie; nur ehrlich gemeinte Bitten)
+- ☐ The awkward silence is shorter than you think (Quelle suchen)
+
+## Nicht verwenden
+Zeigarnik-Mythen, „Goldfisch“-Aufmerksamkeit, „Dopamin pro Wisch“, Spiegeln als Geheimwaffe, Ignorieren, Eifersucht, Überreden nach einem Nein. Studien mit Francesca Gino nur nach Einzelprüfung.
+
+## Frühere Ideen (Supermarkt, Apps, Werbung; ruhen)
+Milch ganz hinten · Preise mit ,99 · Lockvogel-Angebot · Endlos-Scrollen · Casino ohne Uhren · Gratis-Probe · „Nur noch 2 verfügbar“ · Anker-Preis · Abo vergessen · Duft und Licht bei Besichtigungen
