@@ -1,4 +1,4 @@
-# Hörproben ElevenLabs, 25.12.2026 (Auswahl durch den Inhaber offen)
+# Hörproben ElevenLabs, 25.12.2026 
 
 Modell `eleven_v3`, Text = Anfang der jeweils letzten Folge, alle Stimmen `rate` 1.0. Je Kanal zuerst die bisherige Stimme, dann 1–3.
 
@@ -9,4 +9,16 @@ Modell `eleven_v3`, Text = Anfang der jeweils letzten Folge, alle Stimmen `rate`
 | RiseAgainClub | Seed Audio, Referenz `8a726044…` (Higgsfield) | Ember `WtA85syCrJwasGeHGH2p` (w) | Titan `dtSEyYGNJqjrtBArPCVZ` | James `EkK5I93UQWFDigLMpZcX` |
 | OneMinuteRiddle | Kevin (Higgsfield) | Liam `VCgLBmBjldJmfphyB8sZ` | Aiden `4zVVKJJRwoOAAeUwtCQ1` | Snap `gWaDC0oXAheKoZfljzuI` |
 
-Bis der Inhaber wählt, gilt die bisherige Stimme weiter (ein Kanal = eine feste Stimme).
+## Entscheidung (Inhaber, 25.12.2026)
+„hörprobe 2 die erste stimme übernehmen aber ich denke es geht noch besser. hörprobe 4 die 2. stimme übernehmen. den rest so lassen wie es ist“
+
+| Kanal | Feste Stimme ab der nächsten neuen Folge |
+|---|---|
+| Brain Asks Why | Alden (Higgsfield), unverändert |
+| People Cheat Codes | **Alex** `yl2ZDV1MzN4HbQJbMihG` (ElevenLabs), vorläufig: zweite Runde läuft |
+| RiseAgainClub | Seed Audio mit Referenz `8a726044…` (Higgsfield), unverändert |
+| OneMinuteRiddle | **Aiden** `4zVVKJJRwoOAAeUwtCQ1` (ElevenLabs) |
+
+## Zweite Runde People Cheat Codes (Auswahl offen)
+Gleicher Text, Tempo angeglichen. 0 = Alex wie vorhin.
+1 Alex mit `stability` 0 (mehr Schauspiel) · 2 Hale `wWWn96OtTHu1sn8SRGEr` (Tempo 1,15) · 3 Marcus `y0s2ExEMuum3muUnA6Zd` (1,25) · 4 Mark Dynamic `3jR9BuQAOPMWUjWpi0ll` (1,18) · 5 Tyler `rPMkKgdwgIwqv4fXgR6N` (1,3)
