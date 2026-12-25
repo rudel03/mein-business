@@ -10,7 +10,11 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 ## Format in einem Satz
 Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedankenblase erscheint nur, wenn man einen Gedanken wirklich sehen muss.
 
-> **🔴 Seit 25.12.2026 keine Glasköpfe mehr.** Inhaber: „die köpfe sollen nicht aus glas sein es soll wenn dann eher eine gedankenblase erscheinen wenn nötig. der rest soll anders dargestellt werden“. Umsetzung: `figur(…, { gesicht: { dx, dy, lid, weit, mund, braue, haar } })` = voller Kopf mit Augen; `denkblase(…)` sparsam (höchstens zwei bis drei Szenen pro Video). Alles andere als echte Szene, Rückblende, Aufkleber oder Gegenstand zeigen. Du = weiß ohne Haare, andere mit eigener Farbe und Frisur. Vorlagen: `pe003_kopf.js`, `pe004_kopf.js`. Glaskopf-Code bleibt nur für pe001/pe002.
+> **🔴 Seit 25.12.2026 keine Glasköpfe mehr.** Inhaber: „die köpfe sollen nicht aus glas sein es soll wenn dann eher eine gedankenblase erscheinen wenn nötig. der rest soll anders dargestellt werden“. Umsetzung: `figur(…, { gesicht: { dx, dy, lid, weit, mund, braue, haar } })` = voller Kopf mit Augen; `denkblase(…)` sparsam (höchstens zwei bis drei Szenen pro Video). Alles andere als echte Szene, Rückblende, Aufkleber oder Gegenstand zeigen. Du = weiß ohne Haare, andere mit eigener Farbe und Frisur. Vorlagen: `pe003_kopf.js`, `pe004_kopf.js`.
+
+> **🔴 Ab pe004 (Inhaber, 25.12.2026):** `PRODUKTIONSREGELN.md` §5–§9. Bild 0 = der Schaden, mit erschrockenem Gesicht; „you“ im ersten Satz, kein fremder Name; jeder Satz mit eigener Bewegung; **kein Aufruf am Ende**, letzter Satz ist die Pointe; 40–50 s; Themen-Spur: „Der kleine Satz, mit dem du dich gerade selbst blamierst“.
+
+> Glaskopf-Code bleibt nur für pe001/pe002.
 
 ## Stil „Kopfkino“ (2D, 23.12.2026)
 Auslöser, Inhaber wörtlich: „bisschen weniger quellen passiert. erzähl es einfach. und bitte 2d ähnlich wie die motivstions Shorts aber schon eigen. mehr auf Psychologie bezogen“

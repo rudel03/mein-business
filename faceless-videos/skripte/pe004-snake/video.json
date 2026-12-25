@@ -6,13 +6,13 @@
  "seite": "kopf.html",
  "out": "../../ausgabe/pe004-snake.mp4",
  "voice": "audio/voice.mp3",
- "max_pause": 0.5,
+ "max_pause": 0.4,
  "tempo": 0.96,
  "ende": 0.7,
  "lines": [
   {
    "s": "E",
-   "text": "You just called Dave a snake. Now look down!"
+   "text": "You just called someone a snake. Now look down!"
   },
   {
    "s": "D",
@@ -52,15 +52,188 @@
   },
   {
    "s": "E",
-   "text": "So before you talk about someone, ask yourself: would I wear that word on my own shirt?"
-  },
-  {
-   "s": "E",
-   "text": "Now say one nice thing about your best friend in the comments. It'll look good on YOU!"
+   "text": "So next time, ask yourself: would I wear that word on my own shirt?"
   },
   {
    "s": "E",
    "text": "And Dave? Still eating soup."
   }
+ ],
+ "ton": [
+  [
+   "zitter",
+   0,
+   "You",
+   0,
+   0.06
+  ],
+  [
+   "quietsch",
+   0,
+   "look",
+   -0.05,
+   0.07
+  ],
+  [
+   "rums",
+   0,
+   "down",
+   0,
+   0.12
+  ],
+  [
+   "wusch",
+   1,
+   "fake",
+   -0.05,
+   0.13
+  ],
+  [
+   "wusch",
+   1,
+   "lazy",
+   -0.05,
+   0.13
+  ],
+  [
+   "plopp",
+   2,
+   "here",
+   -0.1,
+   0.13
+  ],
+  [
+   "rums",
+   3,
+   "YOU",
+   -0.05,
+   0.14
+  ],
+  [
+   "wusch",
+   4,
+   "throw",
+   -0.1,
+   0.13
+  ],
+  [
+   "wusch",
+   4,
+   "flies",
+   0,
+   0.13
+  ],
+  [
+   "plopp",
+   4,
+   "sticks",
+   -0.05,
+   0.16
+  ],
+  [
+   "plopp",
+   5,
+   "Fake",
+   -0.05,
+   0.16
+  ],
+  [
+   "plopp",
+   5,
+   "Lazy",
+   -0.05,
+   0.16
+  ],
+  [
+   "rums",
+   5,
+   "Snake",
+   -0.05,
+   0.13
+  ],
+  [
+   "plopp",
+   6,
+   "Your",
+   0.1,
+   0.13
+  ],
+  [
+   "traurig",
+   6,
+   "off",
+   0.1,
+   0.06
+  ],
+  [
+   "ding",
+   7,
+   "cheat",
+   -0.05,
+   0.13
+  ],
+  [
+   "jubel",
+   7,
+   "good",
+   0,
+   0.05
+  ],
+  [
+   "plopp",
+   8,
+   "hilarious",
+   -0.05,
+   0.13
+  ],
+  [
+   "plopp",
+   8,
+   "shows",
+   -0.05,
+   0.13
+  ],
+  [
+   "rums",
+   9,
+   "sticks",
+   -0.08,
+   0.1
+  ],
+  [
+   "ding",
+   9,
+   "sticks",
+   0,
+   0.13
+  ],
+  [
+   "klick",
+   10,
+   "would",
+   -0.05,
+   0.13
+  ],
+  [
+   "wusch",
+   10,
+   "shirt",
+   -0.15,
+   0.13
+  ],
+  [
+   "plopp",
+   10,
+   "shirt",
+   0.05,
+   0.13
+  ],
+  [
+   "plopp",
+   11,
+   "soup",
+   -0.1,
+   0.13
+  ]
  ]
 }
