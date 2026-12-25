@@ -4,7 +4,7 @@ Aufruf:  python3 -I pipeline/qa_check.py skripte/<nr>-<thema>/video.json [--ohne
 Braucht ein fertig gerendertes Video (make_video.py) – nutzt _tmp/plan.json, _tmp/narration.wav, _tmp/subs.ass.
 
 Prüft:
- 1. Format-Regeln: Ich-/Du-Perspektive (DU machst das Geschäft), Aufruf am Ende (Kommentar/Folgen), Länge 60–75 s.
+ 1. Format-Regeln: Ich-/Du-Perspektive (DU machst das Geschäft), KEIN Aufruf am Ende (PRODUKTIONSREGELN §7), Länge unter 58 s.
  2. Rechtschreibung + Grammatik (Gemini): Sprechtext, Untertitel, alle Etiketten im Bild (Szenen-Datei), Post-Text.
  3. Sprache: Whisper hört die fertige Stimme und vergleicht Wort für Wort mit dem Skript (verschluckt, falsch, Akzent).
  4. Animation automatisch: schwarze Bilder, eingefrorene Bilder.
@@ -42,7 +42,7 @@ def gemini(inhalt, timeout=600):
 # ---------- 1. Format-Regeln ----------
 DRITTE = re.compile(r"\b(dieser typ|der typ|dieser kerl|diese frau|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", re.I)
 DU_UNTERNEHMER = re.compile(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|dein umsatz|du verlangst|deine firma|du startest)\b", re.I)
-CTA = re.compile(r"(comment|follow|save this|subscribe|tell me|kommentar|kommentier|schreib.{0,30}(rein|unten|kommentar)|folg|abonnier|like|teil das|schick das)", re.I)
+CTA = re.compile(r"\b(comments?|follow|save this|subscribe|tell me|kommentar\w*|kommentier\w*|schreib\S*\s.{0,25}(drunter|runter|rein|unten|kommentar)|folgt? (uns|mir|für)|abonnier\w*|teil das|schick das)\b", re.I)
 
 
 def format_regeln(beats, dauer, kanal=None):
@@ -55,9 +55,9 @@ def format_regeln(beats, dauer, kanal=None):
         out.append(f"❌ Perspektive: Zuschauer muss das Geschäft SELBST machen („Du kaufst…, du kassierst…“). Dritte Person gefunden: {dritte or '–'}; Unternehmer-Du-Zeilen: {du} (mind. 3)")
     else:
         out.append(f"✅ Perspektive: Du = Unternehmer ({du} Zeilen)")
-    letzte = " ".join(b["text"] for b in beats[-2:])
-    out.append("✅ Aufruf am Ende vorhanden" if CTA.search(letzte) else "❌ Kein Aufruf am Ende (Kommentar-Frage / Folgen) in den letzten 2 Zeilen")
-    out.append(("✅" if von <= dauer <= bis else "❌") + f" Länge {dauer:.1f} s (Soll {von}–{bis} s)")
+    letzte = " ".join(b["text"] for b in beats[-3:])
+    out.append("❌ Aufruf am Ende gefunden: streichen, Frage in die Beschreibung (PRODUKTIONSREGELN §7)" if CTA.search(letzte) else "✅ Kein Aufruf am Ende")
+    out.append(("✅" if dauer <= 58 else "❌") + f" Länge {dauer:.1f} s (höchstens 58 s, Richtwert 40–50 s)")
     return out
 
 

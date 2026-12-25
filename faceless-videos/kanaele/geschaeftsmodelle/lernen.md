@@ -4,6 +4,13 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 
 | Datum | Video | Hook-Formel | Hook-Satz | Testzuschauer Ø | Angesehen vs. weggewischt | Ø angesehen % | Abbruch bei | Kommentare/Shares |
 |---|---|---|---|---|---|---|---|---|
+| 19.12.2026 | 022 Kaugummi (70 s) | Empörung | Die Stadt zahlt diesen Typen dafür, dass du Kaugummi ausspuckst. | – | 56,1 % | 44,0 % | nicht gesehen | 687 Aufrufe |
+| 12/2026 | 035 Oma im Automaten (55 s) | absurd | Du vermietest deine Oma. Im Automaten! | – | 60,8 % | 55,7 % | 4–8 s; Aufruf ab 51,7 s | – |
+| 12/2026 | 038 Klo-Verleih (53 s) | Schock-Satz | Fremde Leute scheißen. Und du kassierst! | – | **65,7 %** | **73,2 %** | 4–9 s; Aufruf ab 50,1 s | – |
+| 25.12.2026 | 040 Wutraum (123 s) | Schock-Satz | Diese Oma zahlt dir 117 Euro. Fürs Prügeln. | – | fehlt (Studio) | fehlt | – | 2 Kommentare, 44 Likes, 1.252 Aufrufe (13 h) |
+| 25.12.2026 | 041 Läuse-Salon (55 s) | Schock-Satz | Auf diesem Kopf wohnen 200 Scheißviecher. | – | fehlt (Studio) | fehlt | – | 0 Kommentare, 7 Likes, 418 Aufrufe (2 h) |
+| 26.12.2026 | 042 Rohrreiniger (35 s, Kurz-Test, ohne Aufruf, neue Du-Stimme) | Schock-Bild + Schock-Wort | Scheiße, in deinem Abfluss wohnt was! | – | fehlt (Studio) | fehlt | – | – |
+| 26.12.2026, 17 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | fehlt (Studio) | fehlt | – | – |
 
 ### Aus Referenz `kanaele/geschaeftsmodelle/referenzen/01-stau-theoriefuchs` (2026-12-15)
 - Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.
