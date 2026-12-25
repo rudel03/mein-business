@@ -45,7 +45,8 @@ Regeln: **`kanaele/motivation/PRODUKTIONSSTANDARD.md`**. Sie haben Vorrang vor a
 - me012–me017 waren am 24.12. kurz geplant und sind auf Wunsch des Inhabers wieder gelöscht. 
 - ✅ **me018 „Payday Funeral“ (53,5 s, ohne Musik): veröffentlicht 25.12.2026, 00:09 Uhr (Inhaber: „am besten jetzt einfach“), Postiz `cmy23rbqx113sp407qq7vkd88`.** Details `skripte/me018-payday-funeral/skript.md`. 
 - ✅ **me019 „Paid in No“ (56 s, ohne Musik): veröffentlicht 25.12.2026, 12:00 Uhr (Wunsch „heute mittag“), Postiz `cmy2ev7sh151cp407ii1hnmu6`.** Details `skripte/me019-paid-in-no/skript.md`.
-- ✅ **me020 „Hungry Couch“ (44,5 s, ohne Musik): geplant 26.12.2026, 12:00 Uhr (11:00 UTC), Postiz `cmy31e7sk1c3tp407tnie8jpt`.** Details `skripte/me020-hungry-couch/skript.md`. → **Nächstes neues Video: me021, ab 27.12.**
+- ✅ **me020 „Hungry Couch“ (44,5 s, ohne Musik): veröffentlicht 25.12.2026, 18:35 Uhr, Postiz `cmy39ur3y1he8pc08sqmquklf` (Inhaber 25.12.: „heute soll noch überall das 2. video gepostet werden“).** Details `skripte/me020-hungry-couch/skript.md`. → **Nächstes neues Video: me021, ab 26.12.**
+- 🔴 **Seit 25.12.2026: 2 Videos am Tag, 12:00 und 17:00 Uhr** (Inhaber in der Sitzung „BusinessBruder“: „2 videos am tag sollen gepostet werden“, „alle kanäle“). Tägliche Aufgabe um 19:19 Uhr füllt die Plätze für den nächsten Tag.
 - **Fallstrick Bildprüfung:** ffmpeg `silencedetect`/`freezedetect` nehmen `d=0.7` bzw. `d=0.5`, nicht `d=.7` (sonst bricht ffmpeg ab und es sieht wie „nichts gefunden“ aus). Immer prüfen, dass `frame=` am Ende steht. me018–me020 am 25.12. damit nachgeprüft: ohne Befund.
 - me011 „Stay“ (22.12.) war am 24.12. nicht mehr in Postiz (nicht von dieser Sitzung gelöscht); lag dort nur mit Musik.
 - Hochladen: Adressen aus `media_upload` per Skript aus dem Sitzungsprotokoll lesen (sehr lang), `curl -T` mit Header `If-None-Match: *`, danach Dateigröße bei `uploads.postiz.com` vergleichen.

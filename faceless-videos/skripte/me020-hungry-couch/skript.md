@@ -1,5 +1,5 @@
 # me020 – Hungry Couch (Rise Again Club, EN)
-Stand 25.12.2026: **fertig, in Postiz geplant für 26.12.2026, 12:00 Uhr.** Erstes Video der neuen Richtung (was aus dem Leben machen, nicht Geld) und nach den sechs neuen Regeln.
+Stand 25.12.2026: **veröffentlicht am 25.12.2026, 18:35 Uhr.** Erstes Video der neuen Richtung (was aus dem Leben machen, nicht Geld) und nach den sechs neuen Regeln.
 
 - **Idee:** Deine Couch frisst dich. Erst die Schuhe, dann Gym, Freunde, Ideen, Samstage und die gute Laune. Du bist nicht faul, du wartest auf die Lust. Die kommt aber erst, wenn du schon unterwegs bist.
 - **Bogen:** Bild 1: Du steckst im Maul der Couch und krallst dich fest. Schluss: Du gehst zur Tür raus, die Couch bleibt klein und hungrig zurück.
@@ -13,4 +13,4 @@ Stand 25.12.2026: **fertig, in Postiz geplant für 26.12.2026, 12:00 Uhr.** Erst
 **Titel (unter 100 Zeichen):** Your couch is eating you. 🛋️ #motivation #mindset #shorts
 **Beschreibung:** You're not lazy. You're waiting to feel like it. / What did your couch eat this week? 👇 / Animated and voiced with the help of AI. / #motivation #discipline #mindset #shorts
 
-**Postiz:** 26.12.2026 11:00 UTC, `cmy31e7sk1c3tp407tnie8jpt`, YouTube RiseAgainClub, KI-Label an.
+**Postiz:** 25.12.2026 17:35 UTC, `cmy39ur3y1he8pc08sqmquklf`, YouTube RiseAgainClub, KI-Label an.
