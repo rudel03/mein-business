@@ -30,3 +30,5 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 ## Richtung seit 25.12.2026: was aus dem Leben machen (nicht mehr Geld)
 Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“
 - Die Couch frisst dich: erst Schuhe, dann Gym, Freunde, Samstage, gute Laune. Die Lust kommt erst zehn Minuten nach dem Losgehen ✅ me020 „Hungry Couch“ (EN, 44,5 s, veröffentlicht 25.12. 18:35)
+- Snooze = du schlägst dem Ich von gestern Abend ins Gesicht; sei ihm ein guter Freund ✅ me021 „Last Night You“ (EN, 29,8 s, geplant 26.12. 12:00)
+- Freunde ersetzen dich durch einen Farn mit deiner Mütze; sie halten dir den Platz frei ✅ me022 „The Plant“ (EN, 37,5 s, geplant 26.12. 17:00)
