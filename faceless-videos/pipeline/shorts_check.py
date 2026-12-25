@@ -53,6 +53,9 @@ def pruefe(f, aus):
     for i in schnitt:
         if (i + 1) / FPS - t[-1] >= .4: t.append((i + 1) / FPS)
     t.append(D); lang = max(zip(np.diff(t), t)); ampel(lang[0] <= 6, f"Etwa {len(t)-2} harte Bildwechsel, längste Einstellung {lang[0]:.1f} s ab {lang[1]:.1f} s (Kamerafahrten zählen nicht)", True)
+    # Sekunde 3-10: dort verlieren unsere Videos die meisten Zuschauer (wissen/eigene-zahlen-2026-12-25.md)
+    fr = [(min(b, 10) - max(x, 3), x, b) for x, b in zip(t, t[1:]) if b > 3 and x < 10]; fl_ = max(fr)
+    ampel(fl_[0] <= 2.5, f"Sekunde 3–10: längste Einstellung {fl_[0]:.1f} s ({fl_[1]:.1f}–{fl_[2]:.1f} s, Ziel höchstens 2,5 s)", True)
     ende = [s for s in S if s[0] > D * .7]; cta = [s for s in ende if AUFRUF.search(s[2])]
     if cta:                                        # die Frage direkt davor gehört zum Aufruf
         i = S.index(cta[0])
