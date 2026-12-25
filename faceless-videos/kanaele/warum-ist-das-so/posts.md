@@ -27,7 +27,7 @@ TikTok/Instagram: gleicher Text ohne #shorts; TikTok-Titel höchstens 90 Zeichen
 > Animated and voiced with the help of AI. For general information, not medical advice.
 > #shorts #explained #memory #brain #why
 
-## e004 – Tickle (geplant 25.12.2026, **12:00 Uhr** deutsche Zeit, vom Inhaber gewünscht; YouTube, Post-ID `cmy2f1ldc1597pc083op1iw95`)
+## e004 – Tickle (✅ **veröffentlicht: 25.12.2026, 12:00 Uhr** deutsche Zeit; YouTube, Post-ID `cmy2f1ldc1597pc083op1iw95`)
 - Video: https://uploads.postiz.com/PQaZaghawk.mp4 (44 s, ohne Musik, neuer Look 3D-Kinofilm)
 - YouTube-Titel: Why can't you tickle yourself? 🪶 #shorts
 - Tags: why, explained, brain, tickle, science
