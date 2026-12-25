@@ -23,7 +23,9 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 ## 3. 20 Folgen, dann urteilen
 - Vor 20 Folgen im gleichen Format weder Look noch Format wechseln, außer der Inhaber will es.
 - **Normalwert** = Median der letzten 20 Folgen des Kanals. **Treffer** = mindestens das 3-Fache.
-- Nach einem Treffer: die nächsten 5 Folgen nach demselben Rezept (Format, erste Sekunde, Art der Idee), mit neuem Dreh.
+- Nach einem Treffer: die nächsten 5 Folgen nach demselben Rezept (Format, erste Sekunde, Art der Idee), mit neuem Dreh. **Trifft davon noch eine, 10 weitere Varianten** (Tipp vom Inhaber, 25.12.2026).
+- **Jeden Treffer zerlegen** und in `kanaele/<id>/lernen.md` festhalten: Was war der erste Satz? Wie lang? Wo kam die Wendung? Wie war das Ende?
+- Ein paar schwache Folgen hintereinander sind normal und kein Grund, alles zu ändern. Lieber die nächste Folge machen als eine dreimal überdenken. Die Prüfung vor dem Hochladen bleibt trotzdem Pflicht.
 - 20 bis 30 Folgen ohne Treffer: dem Inhaber eine neue **Idee** vorschlagen, nicht mehr posten oder andere Uhrzeiten.
 - Zahlen je Folge in `kanaele/<id>/lernen.md`, Abruf über Postiz `postAnalyticsTool`.
 
@@ -43,9 +45,13 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 ## 7. Nichts steht still, und Schluss ist, wenn die Geschichte endet
 - **Jeder Satz bekommt eine eigene Einstellung, in der etwas passiert.** Vor dem Bauen eine Tabelle schreiben: Satz → Einstellung → was bewegt sich. Bleibt die dritte Spalte leer, fehlt eine Idee.
 - **Sätze, die nur erklären, fliegen raus.** Eine nötige Erklärung wird gespielt, nicht gesagt.
+- **🔴 Sekunde 3 bis 10 ist unser größtes Loch (eigene Kurven, 25.12.2026):** Oma verliert dort 27, Klo-Verleih 33 Punkte, mehr als im ganzen Mittelteil. Nach dem Hook **nicht von vorn erklären**. Stattdessen: bei Sekunde 4 ein **zweiter Knall** (es wird schlimmer, noch ekliger, noch teurer), keine Einstellung über 2,5 s, niemand steht nur herum, keine neuen Namen, kein Neupreis. Das Geschäft wird erklärt, **während** etwas passiert.
 - **Kein Aufruf am Ende.** Kein „Schreib's drunter“, kein „Follow for more“, kein Schild „COMMENT“. Die Frage steht nur in der Beschreibung (Rätsel: die Denkfrage vor dem Countdown bleibt, sie ist das Rätsel).
+- Beleg aus unseren Kurven: Beim Wort „Schreib's drunter“ gehen bei Oma zwei Drittel der Verbliebenen, beim Klo-Verleih fast ein Drittel. Davor war die Kurve flach.
 - Der letzte Satz gehört zur Geschichte. Das offene Ende bei Business Bruder bleibt: Schnitt direkt vor der Antwort, ohne danach noch etwas zu sagen.
 - **Richtwert 40–50 s** statt „so lang wie erlaubt“ (Obergrenze bleibt 58 s). Unsere Zuschauer blieben zuletzt im Schnitt rund 34 s: Bei 65 s ist das die Hälfte, bei 45 s wären es drei Viertel.
+- **Kurz-Test (Tipp vom Inhaber, 25.12.2026):** Von den nächsten 4 Folgen je Kanal **2 mit 25–35 s** und 2 mit 40–50 s. Kurz heißt: ein Knall, ein Geschäft bzw. eine Idee, eine Wendung, aus. Danach zuerst **Aufrufe** und „Geblieben“ vergleichen. „Ø angesehen in Prozent“ ist bei kurzen Videos immer höher und beweist allein nichts. Rätsel mit Countdown nur, wenn die Denkzeit reicht.
+- **Grund zum Bleiben:** Spätestens bei Sekunde 5 steht eine Frage im Raum, deren Antwort erst am Ende kommt (oder kurz davor abgeschnitten wird).
 
 ## 8. Eine Themen-Spur je Kanal: Dinge, die der Zuschauer selbst schon erlebt hat
 Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist mir das selbst schon passiert, oder könnte es heute Abend passieren?** Dazu, wo es passt: ein Fehler, den fast jeder macht. Die Spuren sind Vorschläge und gelten, bis der Inhaber etwas anderes sagt.
@@ -64,6 +70,7 @@ Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist m
 ## 9. Zwei Zahlen je Folge, sonst ist alles geraten
 1. **Angesehen statt weggewischt** (YouTube Studio → Video → Reichweite) = die erste Sekunde. In der Vorlage: 75 % → 26.000 Aufrufe, 67 % → 10.000, 63 % → 1.200.
 2. **Durchschnittlich angesehen in Prozent** = der Rest des Videos. In der Vorlage kamen alle 5 Videos ab 79 % über 3.000 Aufrufe, von 11 darunter nur 2. Unser Ziel: **75 % und mehr**. Unser Stand (Tageswerte 18.–22.12.): Business Bruder rund 52 %, Rise Again Club rund 53 %.
+- **Business Bruder je Video** (`wissen/eigene-zahlen-2026-12-25.md`): Kaugummi 56 % geblieben / 44 % angesehen · Oma 61 / 56 · **Klo-Verleih 66 / 73 = Bestwert und Vorlage** (echtes Geschäft, Schockwort im ersten Satz). Nächstes Ziel: **70 / 80**.
 - Zahl 1 niedrig → Bild 0 und erster Satz ändern. Zahl 2 niedrig → kürzen, Stillstand und Erklärsätze raus. Beides gut, trotzdem wenig Aufrufe → anderes Thema in der Spur.
 - Eintragen in `kanaele/<id>/lernen.md`. Postiz liefert nur Aufrufe, Likes und Kommentare je Video, Zahl 1 kommt nur aus YouTube Studio (Bildschirmfoto vom Inhaber).
 - **Das sind Muster aus 16 Videos eines einzigen Kanals mit einem großen Treffer, kein Gesetz.** Deshalb nach 20 Folgen urteilen (§3).
@@ -80,6 +87,7 @@ Uhrzeit, Wochentag, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „u
 - [ ] „Du/you“ im ersten Satz, kein unbekannter Name
 - [ ] Tabelle Satz → Einstellung → Bewegung ist lückenlos, kein reiner Erklärsatz
 - [ ] Thema liegt in der Spur des Kanals
+- [ ] Zweiter Knall bei Sekunde 4, zwischen 3 und 10 s keine Einstellung über 2,5 s
 
 ## Haken nach jedem Rendern
 - [ ] `python3 pipeline/shorts_check.py <ausgabe-ordner> <video.mp4>` ohne ❌ (kostet keine Credits); `<name>_check.jpg` selbst ansehen
