@@ -1,5 +1,9 @@
 # ✍️ Copywriting-Bibel für Kurzvideos (alle Kanäle)
 
+> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept. (4) **Neu 25.12.2026:** Bild 0 = das, was schiefgeht · erster Satz zieht den Zuschauer hinein · kein Satz ohne eigene Bewegung · kein Aufruf am Ende · eine Themen-Spur je Kanal.
+
+> **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
+
 Ziel: **In der ersten Sekunde abholen, bis zur letzten halten, am Ende nochmal schauen lassen.**
 Gilt für jeden Kanal. Kanal-eigener Ton steht in `kanaele/<id>/kanal.json`. Ablauf und Prüfung unten.
 **Tiefenrecherche (15.12.2026):** `reports/Kurzvideo Copywriting und Branche.md` (+ Notizen in `research_notes/`). Belegstärke in Abschnitt 9–11: (B) belegt, (P) Praxis/unbelegt, (A) eigene Ableitung.
@@ -50,7 +54,7 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 9. **Steigerung:** das Stärkste nicht am Anfang verpulvern. Reihenfolge: gut → besser → am krassesten → Pointe.
 10. **Payoff kommt wirklich:** Was im Hook versprochen wird, wird geliefert. Sonst Frust + Wegwischen beim nächsten Video.
 11. **Loop-Ende:** letzter Satz führt zurück zum ersten Bild/Satz → Wiederholungen.
-12. **Kommentar-Auslöser** (sparsam): eine Frage oder Meinung, zu der man was sagen will („Würdest du das machen?“).
+12. **Kommentar-Auslöser** entsteht aus der Geschichte (offene Frage, Alltagsmoment, den jeder kennt). Ausgesprochen wird er nicht, die Frage steht in der Beschreibung.
 
 ## 4. Aufbau je Länge
 - **30–45 s (Rätsel, Fakten):** Hook (0–3) → Kern (3–25) → Twist/Auflösung (25–40) → Loop.
@@ -220,9 +224,9 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - Skript-Entwurf: unsichere Aussagen mit `[PRÜFEN]` markieren, erst mit Quelle vertonen.
 - Hypothese (nicht bestätigt): Serien-Zählung „Teil X von Y“ gesprochen im Hook als Folge-Auslöser für mehrteilige Kanäle.
 
-## 17. Perspektive + Aufruf (Inhaber, 16.12.2026 – gilt für Business Bruder)
+## 17. Perspektive und Schluss (Inhaber, 16.12. und 25.12.2026)
 - **Du = Unternehmer.** Der Zuschauer macht das Geschäft selbst („Du schleppst ab …, die Leute zahlen dir …“), Kunden sind andere. Nie „dieser Typ … du zahlst“. Details + Beispielsätze: `FORMAT.md` Kasten 🆕🔴 ganz oben.
-- **Letzter Satz = Aufruf:** Kommentar-Frage + Folgen, jedes Video anders formuliert. `skript_check.py` und `qa_check.py` prüfen beides (rot, wenn es fehlt).
+- **Kein Aufruf am Ende (Inhaber, 25.12.2026, ersetzt die Regel vom 16.12.):** Der letzte Satz gehört zur Geschichte, die Frage steht in der Beschreibung. `skript_check.py`, `qa_check.py` und `shorts_check.py` melden einen Aufruf jetzt als Fehler (PRODUKTIONSREGELN §7).
 
 ## 18. Business Bruder · Neugier bis zur Pointe
 
@@ -231,10 +235,10 @@ Mit „Dopamin-Loop“ meinen wir hier eine Schreibtechnik. Der Zuschauer entdec
 **Themenwahl.** Streiche probeweise die Pointe. Würde jemand trotzdem wissen wollen, wer hier für was zahlt und weshalb sich das Geschäft lohnen kann? Wenn der Reiz schon mit der Nennung eines kuriosen Berufs verpufft, wähle ein anderes Geschäft.
 
 1. **Einstieg.** Verwende die Hook-Auswahl aus §6. Zeige das Geschäft im ersten Bild. Lass einen konkreten Widerspruch offen. Beispiel „Du vermietest Lagerboxen und kassierst 13-mal im verfickten Jahr.“ Der Kalender hat zwölf Monate. Wer zusieht, kann selbst eine Erklärung vermuten.
-2. **Erste Spur.** Liefere früh ein brauchbares Detail. Der Mieter sagt „nur vier Wochen“. Zeige vier Wochen auf dem Kalender. Kein Hinweis auf das absurde Ende, kein „Warte ab“.
+2. **Erste Spur.** Liefere früh ein brauchbares Detail. Der Mieter sagt „nur vier Wochen“. Zeige vier Wochen auf dem Kalender. Das erste Bild darf das Verrückte schon zeigen (PRODUKTIONSREGELN §1), der Text verrät aber nicht, warum es passiert und wie es ausgeht, kein „Warte ab“.
 3. **Auflösung.** Gib die vollständige Rechnung. 52 Wochen ergeben 13 Abrechnungen zu je vier Wochen. Das ist ein Abrechnungsrhythmus. Der Jahrespreis bei gleichem Wochenpreis bleibt gleich.
 4. **Neue Frage aus der Antwort.** Die volle Box bringt Geld. Die leere Box kostet weiter Miete. Wie viel Leerstand hältst du aus? Lass kurz mitrechnen, dann liefere Schwelle, Kosten und Risiko. Keine Folge abgehackter Fragen. Die meisten Fragen entstehen im Kopf des Zuschauers.
-5. **Pointe.** Alle Sachfragen sind beantwortet. Erst jetzt übertreibst du ein bekanntes Detail der Geschichte. Beispiel „Frist? Vier Wochen.“ Danach bleibt der gesprochene Aufruf aus §17.
+5. **Pointe.** Alle Sachfragen sind beantwortet. Erst jetzt übertreibst du ein bekanntes Detail der Geschichte. Beispiel „Frist? Vier Wochen.“ Danach ist Schluss (§17).
 
 **Prüfung vor der Stimme.** Halte für zwei bis drei Fragen die Zeilen mit Auslöser, Spur und Antwort fest. Prüfe jede Übergabe zwischen den Fragen. Welche neue Information hat der Zuschauer gerade erhalten, und warum interessiert ihn der nächste Satz? Achte im Bild auf vorweggenommene Ergebnisse. Die 8–12 Sekunden aus §3 sind ein redaktioneller Richtwert. Ein Wechsel kann eine Handlung, eine Zahl oder ein sichtbarer Widerspruch sein. Eine beliebige Zahl allein erfüllt die Aufgabe nicht.
 

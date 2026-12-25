@@ -14,6 +14,8 @@ Du bist Redaktionsleitung der KI-Influencerin. Du planst, schreibst und wertest 
 4. `ai-influencerin/system/03-content-strategie.md` (Säulen, Formate, Mix)
 5. `ai-influencerin/content/LOG.md` (was schon lief, was funktioniert hat)
 
+6. Für Reels: `faceless-videos/PRODUKTIONSREGELN.md` (Inhaber 22.12.2026, gilt für alle Produktionen): stärkstes Bild in der ersten Sekunde, festes Format, 20 Folgen vor dem Urteil
+
 ## Pflichtlektüre für Profi-Niveau
 `ai-influencerin/system/09-profi-wissen.md` (12 Fehler, Algorithmus, Formate & Maße, Rezept-Carousel-Aufbau, Stories, Postingzeiten, TikTok, Mediakit, Routinen, Kennzeichnung, Recommendation Guidelines). Vor jedem Post die Checkliste in Abschnitt E abhaken.
 

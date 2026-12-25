@@ -1,5 +1,9 @@
 # FREIGEGEBENER STIL – „Geschäftsmodelle, auf die keiner kommt“
 
+> **🔴 PFLICHT FÜR ALLE KANÄLE (Inhaber, 22.12.2026): zuerst `faceless-videos/PRODUKTIONSREGELN.md` lesen.** (1) Verrücktestes Bild in die erste Sekunde, ohne Ton verständlich, Auflösung später. (2) Ein festes Format je Kanal, jedes Mal neue Idee. (3) 20 Folgen, dann urteilen; Treffer (3× Median) → 5 weitere nach gleichem Rezept.
+
+> **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
+
 **Vom Inhaber freigegeben am 26.11.2026: „Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhalten.“**
 **Referenzvideo: `ausgabe/005-umzug-v2.mp4`** · Skript/Config: `skripte/005-umzug/video_v2.json` · Szenen: `engine/scenes/umzug.js`
 
@@ -11,7 +15,7 @@ Jedes neue Video wird **genau so** gemacht. Abweichungen nur, wenn der Inhaber e
 > - Ersetzt im 016-Muster „Digga, dieser Typ …“ und „Der Rest gehört dem Chef“ → „Der Rest gehört dir. Vor Steuern.“
 > - Recht (UWG): Du-Perspektive ist KEIN Einkommensversprechen. Immer „sagen wir“ / Beispielrechnung, Kosten ehrlich, Zugangshürden nennen (Schein, Versicherung, Gewerbe). Nie „du wirst reich“ / „du verdienst sicher X“.
 > - Bild: Hauptfigur = „du“ (der Unternehmer), Kunden sind Nebenfiguren.
-> **2. Aufruf am Ende (immer).** Nach der Pointe ein kurzer letzter Satz (≈ 3–4 s, 8–14 Wörter) mit Kommentar-Frage + Folgen, z. B. „Würdest du das machen? Schreib's in die Kommentare. Und folg für Teil zwei.“ Formulierung jedes Mal wechseln (Ja/Nein-Frage, „Welches Geschäft als Nächstes?“, „Was würdest du verlangen?“). Bild: Hauptfigur zeigt auf Kamera + Etikett „FOLGEN“/„KOMMENTIER“. Dieselbe Frage zusätzlich in Beschreibung + angepinntem Kommentar.
+> **2. KEIN Aufruf am Ende (Inhaber, 25.12.2026, ersetzt die Regel vom 16.12.).** Das Video endet, wenn die Geschichte endet. Kein „Schreib's drunter“, kein „Folg uns“, kein Schild „KOMMENTIER + FOLG“. Die Frage steht nur in der Beschreibung (`PRODUKTIONSREGELN.md` §7).
 > **3. Endkontrolle vor jedem Upload (Pflicht):** `python3 -I pipeline/qa_check.py skripte/<nr>/video.json` → `qa_bericht.md` + `qa_kontaktbogen.jpg` (4 Bilder je Einstellung). Prüft Rechtschreibung/Grammatik (Sprechtext, Untertitel, jedes Etikett im Bild, Post-Text), Sprachfehler (Whisper Wort für Wort gegen Skript), Animation (schwarz/eingefroren automatisch; Gemini schaut das Video; Kontaktbogen selbst ansehen). Jeder Fund wird behoben, dann neu rendern und **erneut prüfen**, bis alles ✅. Erst dann Postiz.
 > **4. Animation wie in echt:** Dinge bewegen sich, wie sie sich in echt bewegen. Nichts fliegt, schwebt, taucht auf oder verschwindet einfach. Auto aufs Abschleppplateau = Plateau kippt, Seilwinde zieht (`_auto.js` → `towLoad`); Gegenstände werden getragen, gerollt, gekippt, per Kran gehoben; wer etwas verschwinden lassen will, lässt es aus dem Bild fahren/tragen. Zeitraffer nur mit Etikett „ZEITRAFFER“ + Uhr. Standbild-Logik zustandslos schreiben (Stills springen direkt zu t).
 

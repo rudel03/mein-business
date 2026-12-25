@@ -24,6 +24,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 - Antworten an den Inhaber auf Deutsch, Schritt für Schritt, ohne Kleinigkeiten zu vergessen.
 
 ## Regeln für alle Projekte
+- **🔴 Kurzvideos, alle Kanäle und alle Sitzungen (Inhaber, 22.12.2026), ab der nächsten Produktion:** (1) Das **verrückteste Bild kommt in die erste Sekunde** und ist ohne Ton verständlich, die Auflösung kommt später. (2) **Ein festes Format je Kanal**, gleicher Look und gleiche Figur bzw. Stimme, jedes Mal eine neue Idee. (3) **20 Folgen, dann urteilen**; Treffer = 3× Median des Kanals → die nächsten 5 nach gleichem Rezept. Dazu: alle Videos unter 1 Minute. **Neu 25.12.2026 (Inhaber: „für jede niche muss das umgesetzt werden“):** (4) Bild 0 zeigt, was schiefgeht, nicht den Moment davor. (5) „Du/you“ im ersten Satz. (6) Jeder Satz eine eigene Bewegung, reine Erklärsätze raus. (7) **Kein Kommentar- oder Folgen-Aufruf am Ende.** (8) Eine Themen-Spur je Kanal aus dem Alltag der Zuschauer. (9) Fertige Datei mit `pipeline/shorts_check.py` prüfen. **Takt seit 25.12.2026 (Inhaber: „2 videos am tag sollen gepostet werden“, „alle kanäle“): jeder YouTube-Kanal in Postiz bekommt 2 neue Videos am Tag, 12:00 und 17:00 Uhr deutscher Zeit.** Vor jeder Produktion lesen: `faceless-videos/PRODUKTIONSREGELN.md`.
 - Content (Bilder, Anzeigen, Mockups) **mit Higgsfield** erstellen und verschiedene Stile ausprobieren.
 - Shopify: **Live-Theme nie direkt ändern.** Immer duplizieren und im Entwurf arbeiten, der Inhaber veröffentlicht selbst.
 - E-Books in DE: **Buchpreisbindung**, also Festpreise und keine Rabattcodes. Pakete als eigene Festpreis-Produkte.
@@ -36,6 +37,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 - `themeFilesUpsert`: TEXT-Typ nutzen (der URL-Typ scheitert still), Schema-Namen höchstens 25 Zeichen.
 - **Digital Downloads App:** keine API, 1 Datei pro Variante. Dateien lädt der Inhaber selbst hoch.
 - **Higgsfield:** `gpt_image_2_5` als Standard, ungefähr 8 Jobs pro Batch (sonst Fehler 429), `jobs_wait` nimmt höchstens 12 Jobs. Referenzbilder mit Rolle `image_references`.
+- **Stimmen (alle Videokanäle):** ElevenLabs direkt über `api.elevenlabs.io` (Creator-Abo, Schlüssel als Network Secret, kommt automatisch über den Proxy), Skript `faceless-videos/werkzeuge/elevenlabs_dialog.py`.
 - **Meta-Anzeigen** laufen über den Windsor.ai-Connector.
 - Domains prüfen per RDAP: `rdap.denic.de/domain/<name>.de`; 404 bedeutet frei.
 

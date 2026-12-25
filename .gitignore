@@ -19,3 +19,6 @@ faceless-videos/kanaele/*/referenzen/**/*.mov
 faceless-videos/ausgabe/me*.json
 faceless-videos/ausgabe/me*.wav
 faceless-videos/ausgabe/hq/
+# Zugangsschlüssel, nie committen
+.env
+.env.*

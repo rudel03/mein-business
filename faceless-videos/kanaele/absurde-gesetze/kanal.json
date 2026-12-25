@@ -14,10 +14,7 @@
   "Krassester echter Fall",
   "Plotwist/Pointe"
  ],
- "laenge_s": [
-  50,
-  58
- ],
+ "laenge_s": [45, 57],
  "look": {
   "engine": "3D-Low-Poly",
   "himmel": "day",
