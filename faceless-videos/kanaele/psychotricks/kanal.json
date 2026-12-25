@@ -1,44 +1,50 @@
 {
  "id": "psychotricks",
- "name": "So wirst du ausgetrickst (Arbeitstitel)",
- "status": "Profil angelegt – Probevideo offen",
- "nische": "Psychologie-Tricks im Alltag: Supermarkt, Apps, Casino, Werbung, Preise – und wie man sich wehrt",
- "zielgruppe": "18–40, DE, hohe Speicherrate",
- "ton": "ruhig, leicht verschwörerisch, 'ich verrat dir was', wenig Kraftausdrücke",
+ "name": "People Cheat Codes",
+ "status": "Vierte Fassung (24.12.2026): 2D-Look „Kopfkino“, einfach erzählt, Sterling mit Gefühl. pe001 (45 s) + pe002 (43 s) am 24.12. über Postiz veröffentlicht, seit 25.12. volle Köpfe statt Glasköpfe, pe003 umgebaut, pe004 in Arbeit.",
+ "nische": "Psychologische Tricks im Umgang mit Menschen: Crush, Kennenlernen, Respekt, Freunde, Gruppen, Gespräche",
+ "zielgruppe": "16–30, USA/UK und englischsprachige Welt",
+ "ton": "Englisch. Weiser Erzähler mit Begeisterung, erzählt einfach eine Szene: jeder Satz hat ein Gefühl (neugierig, entsetzt, flüsternd, lachend). Alltagssprache, keine Sinnbilder, nie belehrend, keine Kraftausdrücke.",
  "aufbau": [
-  "Hook: 'Dein Supermarkt will, dass du …'",
-  "Situation zeigen",
-  "Der Trick + Name des Effekts (Etikett)",
-  "Studie/Zahl",
-  "Wie du dich wehrst (Mehrwert)",
-  "Pointe"
+  "Bild 0 = das Verrückteste der Folge, ohne Ton verständlich",
+  "Bekannter Satz und der typische Fehler",
+  "Folge des Fehlers, wörtlich gespielt",
+  "Erzählerischer Dreh ohne Studie im Sprechtext (Beleg nur in skript.md und Beschreibung)",
+  "Konkreter Satz zum Nachmachen, vorgespielt",
+  "Merksatz oder Grenze",
+  "Kommentar-Frage, die man selbst ausprobieren kann"
  ],
- "laenge_s": [45, 57],
+ "laenge_s": [
+  35,
+  57
+ ],
  "look": {
-  "engine": "3D-Low-Poly",
-  "himmel": "indoor/night",
-  "farben": "dunkler, Spotlights, Neon-Akzente",
-  "etiketten": true,
-  "extra": "Röntgen-/Aufdeck-Effekt, Puppenfäden"
+  "engine": "engine/kopf.html + engine/scenes/kopf.js (2D-Canvas, 0 Credits)",
+  "name": "Kopfkino (2D, volle Köpfe mit Augen)",
+  "format": "Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedankenblase erscheint nur, wenn man einen Gedanken wirklich sehen muss.",
+  "etiketten": false,
+  "extra": "Jeder Satz wird wörtlich gespielt. Du = weiß, Crush = koralle, andere bunt. Gelb = gutes Gefühl, Rot = falscher Satz. Keine Studien im Sprechtext.",
+  "qa_stil": "2D-Flachanimation auf dunklem Grund: einfache Figuren mit vollen Köpfen und großen Augen, manchmal eine Gedankenblase; Schilder, Sprechblasen und Übertreibung sind Absicht"
  },
  "stimme": {
-  "engine": "elevenlabs",
-  "name": "(Test: Julian/Sterling – ruhig, tief)",
-  "voice_id": null,
-  "tempo": 1.08,
-  "tight": true
+  "engine": "elevenlabs über Higgsfield text2speech_v2",
+  "name": "Sterling (elevenlabs-Preset)",
+  "voice_id": "dc382508-c8bd-443c-8cb2-46e57b8d2e6f",
+  "tempo": 0.96,
+  "tight": false,
+  "ausdruck": "ElevenLabs-Regie-Tags vor jedem Satz ([excited], [whispers], [curious], [sighs], [laughs] …), ganze Erzählung in einem Auftrag"
  },
- "quellen_pflicht": "Studie oder Fachbuch pro Effekt, keine Pseudo-Psychologie",
+ "quellen_pflicht": "Studie oder Fachbuch pro Effekt; Grenzen und Gegenbefunde in skript.md und Beschreibung. Keine Pseudo-Psychologie.",
  "recht": "Keine echten Händler/Marken nennen oder zeigen (UWG/Markenrecht)",
  "plattformen": [
   "youtube_shorts",
   "instagram_reels",
   "tiktok"
  ],
- "posten_ueber": "windsor.ai",
+ "posten_ueber": "Postiz (Inhaber 24.12.2026, siehe postiz.md)",
  "freigabe": true,
  "accounts": {
-  "youtube": null,
+  "youtube": "Postiz cmy236vo61539qk07buu1efbp",
   "instagram": null,
   "tiktok": null
  },
@@ -47,7 +53,10 @@
  ],
  "videos_pro_woche": 3,
  "ki_label": true,
- "untertitel": "unteres Drittel, 1 Wort, Highlights gelb",
+ "untertitel": "unteres Drittel, 1 bis 3 Wörter, Farbe je Sprecher, Schlüsselwörter orange-gelb",
  "text_oben_unten": false,
- "akzent_check": true
+ "akzent_check": true,
+ "sprache": "en (video.json \"lang\": \"en\")",
+ "ethik": "Tipps verbessern das eigene Auftreten. Keine Manipulation, kein Druck, keine Eifersuchts- oder Ignorier-Spielchen, kein Überreden nach einem Nein (COPYWRITING §10).",
+ "musik": "keine Hintergrundmusik, eine Fassung (Annahme nach PR 12, vom Inhaber für diesen Kanal noch nicht bestätigt); eigene synthetische Geräusche"
 }
