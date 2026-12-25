@@ -52,6 +52,22 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - **Umgebung detaillierter + jedes Video eigene Welt:** neues Modul **`engine/detail.js`** (prozedurale Texturen Putz/Ziegel/Pflaster/Asphalt/Holz/Fliesen/Schiefer/Schnee/Tapete/Parkett, Instancing `Batch`, Lichthöfe, Laternen, Rauch, Feuerwerk). Sets: `silvesterStreet`/`altbauEntrance` (017), `marketSquare` (018), `suburbStreet` (019), `roofscape` (020), `detailRoom` (eingerichtete Innenräume). **Figuren blinzeln + atmen** (`animatePeople`, automatisch in index.html), Figuren haben jetzt Augen mit Glanzpunkt, Nase, Ohren, Hals, Kragen, Gürtel. Neue Videos: eigenes Set bauen oder ein vorhandenes stark abwandeln – nie mehr nackter Boden + Klötze.
 - Fallstrick: in `altbauRow`/`suburbStreet` Laternen/Bäume nicht bei x≈0 (stehen sonst hinter der Hauptfigur). Altbau-Gehweg-Oberkante y = 0,15 → Figuren davor auf y 0,15 stellen.
 
+## ⏱️ LÄNGE: ALLE VIDEOS UNTER 1 MINUTE (Inhaber, 22.12.2026)
+„alle videos sollen ab jz kürzer als eine Minute sein“ → gilt für **alle Kanäle** und ersetzt jede ältere Längenangabe (60–75 s usw.) in allen Dateien. Ziel **50–58 s**, hart **unter 60 s**, etwa 160–185 Wörter (Englisch bis 200). Nur eine Fassung pro Video. `qa_check.py` meldet alles ab 60 s als Fehler. Nachteil, dem Inhaber gesagt: TikTok-Creator-Rewards zahlt nur für Videos über 1 Minute. Bereits geplante Videos bleiben, solange der Inhaber nichts anderes sagt.
+
+## 🔴 MOTIVATION: NEUER PRODUKTIONSSTANDARD SEIT 22.12.2026
+Regeln: **`kanaele/motivation/PRODUKTIONSSTANDARD.md`**. Sie haben Vorrang vor allen älteren Motivations-Regeln in dieser Datei, in `stil.md` und in `kanal.json`, auch vor me007 als Vorlage, dem Welten-Look, Sloane und der Musik „Dreamer“.
+- Qualitätsmaßstab sind die Folgen **02 „Step Eight“** und **03 „The Other Chair“** aus der Content-HQ-Liste (`HQ-UEBERGABE.md` auf `codex/content-hq-pilot`). Sie wurden in einer anderen Sitzung mit einer Python-2D-Pipeline gebaut. Folgen 04 und 05 sind abgelehnt.
+- **Keine Hintergrundmusik, nur eine finale Fassung.** Stimme bevorzugt Higgsfield Seed Audio 1.5 mit derselben Referenz wie 02/03. Länge unter 60 s, 30–40 Szenen pro Minute.
+- **me012 „Cut the Tag“ (22.12.2026) freigegeben = Vorlage für den neuen Look:** erstes Video nach dem neuen Standard, vom Inhaber ausdrücklich beauftragt, ohne Musik, 57 s. Details: `skripte/me012-the-tag/skript.md`.
+- 🔴 **Themenrichtung seit 25.12.2026 (ab me020), Inhaber:** „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“ Dazu sechs neue Regeln: `kanaele/motivation/PRODUKTIONSSTANDARD.md`, Kasten ganz oben. Erstes Video: me020 „Hungry Couch“.
+- *Überholt seit 25.12.:* **Themenrichtung (Inhaber 23.12.2026): Hustle, Geld machen, was man erreichen kann, Gas geben statt faulenzen.** Keine Verdienstversprechen. Erstes Video: me014 „Second Job“ (55 s) zur Sichtung, Details `skripte/me014-second-job/skript.md`. Zweites: me015 „Shower Idea“ (54 s) zur Sichtung, Details `skripte/me015-shower-idea/skript.md`. Drittes: me016 „Airport Water“ (51,5 s) zur Sichtung, Details `skripte/me016-airport-water/skript.md`. **Langes Video auf ausdrücklichen Wunsch (24.12.):** me017 „One Bucket Apart“ (124 s, `fertig.py … --lang 124`, Stimme in zwei Teilen) zur Sichtung, Details `skripte/me017-one-bucket-apart/skript.md`; die Unter-1-Minute-Regel bleibt sonst bestehen.
+- **me013 „Four Percent“ (23.12.2026) freigegeben:** gleicher Look und Stimme wie me012, 57 s, ohne Musik. Details: `skripte/me013-four-percent/skript.md`. Gelernt: Stimme mit `pitch_rate` -2 aufnehmen und Tonhöhe mit me012 vergleichen; `fertig.py` schiebt Wortanfänge jetzt aus Pausen auf den hörbaren Einsatz. YouTube-Titel für Shorts: eine Zeile unter 100 Zeichen (Inhaber 22.12.).
+- **Neue Engine `engine2d/`** (Python, Skia + OpenCV, weiß leuchtende Strichfiguren auf Schwarz): `leucht.py` = Figur, Requisiten, Glow; `szenen/<name>.py` = Skript mit Untertitel-Umbrüchen und eine Funktion je Einstellung; `render.py` = Bild (`--stills mid` für den Kontaktbogen, etwa 90 s pro Minute Video); `fertig.py` = Stimme → Wortzeiten → fertiges Video. Alles hängt an den Wortzeiten, eine neue Stimme braucht also nur einen neuen Lauf. Einmalig nötig: `pip install skia-python faster-whisper`, `apt-get update && apt-get install libegl1`.
+- **Originalstimme gefunden:** Sprachspuren 01/02/03 liegen als Jobs im Higgsfield-Konto (`63df7e7d-9c01-41cf-81bf-d663f8cdbaea`, `8a726044-8ca5-4f77-acee-2885312ad573`, `8ffb5306-3d67-4af6-8725-2bd7e5973501`). Als `audio_references` mitgeben.
+- **Fehlt noch:** MP4s von 02/03 und die ZIP. Der Look von me012 folgt nur der schriftlichen Beschreibung, der direkte Bildvergleich steht aus.
+- Jeden fertigen Export in `HQ-UEBERGABE.md` eintragen. Nichts planen oder veröffentlichen ohne Freigabe.
+
 ## 📅 Postiz-Plan Business Bruder (Stand 16.12.2026 mittags, jeweils 17:00 Uhr = 16:00 UTC)
 - **YouTube (mit Musik, automatisch), 1 Tag vorgezogen auf Inhaber-Wunsch:** 017 am 16.12. (cmxq518nb06svqu076im5yfrx), 018 17.12. (cmxq518p106swqu07mqpf44fo), 019 18.12. (cmxq518q606sxqu07n7xhonw6), 020 19.12. (cmxq518rf06syqu07s98drg03), 021 20.12. (cmxq518sr06szqu07kl4nqqml), 022 21.12. (cmxq518tw06t0qu07hxc132ye), 023 22.12. (cmxq518vi06t1qu07ing9br0w), 024 23.12. (cmxq518xt06t2qu07g2qwhn0c). Alte YouTube-Termine 017–024 gelöscht. → Nächstes YouTube-Video ab **24.12.** (025).
 - **Instagram (automatisch, Musik-Fassung, KI-Label, Inhaber: ab 19.12. nach Aufwärmen):** 017 19.12. … 024 26.12. (cmxq53amj06h3pa06t74i9xlh … cmxq53b0e06hapa06qp4ch90r). Postiz-Instagram kann keine Entwürfe/Instagram-Songs → wird direkt veröffentlicht. → Nächstes Instagram-Video ab **27.12.**
@@ -59,7 +75,19 @@ Inhaber: „find ich sehr gut … ab jetzt jedes video in diese richtung … tra
 - Postiz-Media-URLs (Musik-Fassung): 017 3aAzMKdftT, 018 eSmFdpf0kc, 019 daPWnjH8As, 020 LOlAS0I7FK, 021 giTGJ6HlRF, 022 fb4iAgH2as, 023 TzwdPfaHy3, 024 5z6lDnMEGN (je `https://uploads.postiz.com/<id>.mp4`).
 - Postiz kann Termine nicht verschieben → neu anlegen, dann alten löschen.
 
-## 📅 Postiz-Plan Rise Again Club (Motivation EN, Stand 18.12.2026, 17:00 Uhr = 16:00 UTC)
+## 📅 Postiz-Plan Rise Again Club (Motivation EN, Stand 24.12.2026, 17:00 Uhr = 16:00 UTC)
+- 🔴 **Neue Regel (Inhaber 24.12.: „ich will wieder das du mit postiz anfängst ab jetzt und alles planst immer ohne musik“, dann: „nein ab jz neu erstellte keine alten“):** Jedes **ab jetzt neu erstellte**, geprüfte Video wird direkt in Postiz geplant, 1 pro Tag, 17:00 Uhr, nächster freier Tag, **immer ohne Musik**. **Keine alten Videos (bis me017) einplanen.** Nur planen (`schedule`), nie sofort veröffentlichen.
+- me012–me017 waren am 24.12. kurz geplant und sind auf Wunsch des Inhabers wieder gelöscht. 
+- ✅ **me018 „Payday Funeral“ (53,5 s, ohne Musik): veröffentlicht 25.12.2026, 00:09 Uhr (Inhaber: „am besten jetzt einfach“), Postiz `cmy23rbqx113sp407qq7vkd88`.** Details `skripte/me018-payday-funeral/skript.md`. 
+- ✅ **me019 „Paid in No“ (56 s, ohne Musik): veröffentlicht 25.12.2026, 12:00 Uhr (Wunsch „heute mittag“), Postiz `cmy2ev7sh151cp407ii1hnmu6`.** Details `skripte/me019-paid-in-no/skript.md`.
+- ✅ **me020 „Hungry Couch“ (44,5 s, ohne Musik): veröffentlicht 25.12.2026, 18:35 Uhr, Postiz `cmy39ur3y1he8pc08sqmquklf` (Inhaber 25.12.: „heute soll noch überall das 2. video gepostet werden“).** Details `skripte/me020-hungry-couch/skript.md`.
+- 📅 **26.12.2026 geplant (QUEUE geprüft):** 12:00 Uhr **me021 „Last Night You“** (Snooze, 29,8 s, Kurz-Test), Postiz `cmy3bxc8m1i9tpc0843vnbeot` · 17:00 Uhr **me022 „The Plant“** (Freunde treffen, 37,5 s), Postiz `cmy3bxc911i9upc08d6wa7h0z`. Details in `skripte/me021-…`/`me022-…/skript.md`. → **Nächstes neues Video: me023, ab 27.12.** Vom Längentest fehlen noch: einmal 25–35 s, zweimal 40–50 s (me022 lag dazwischen).
+- 🔴 **Seit 25.12.2026: 2 Videos am Tag, 12:00 und 17:00 Uhr** (Inhaber in der Sitzung „BusinessBruder“: „2 videos am tag sollen gepostet werden“, „alle kanäle“). Tägliche Aufgabe um 19:19 Uhr füllt die Plätze für den nächsten Tag.
+- **Fallstrick Bildprüfung:** ffmpeg `silencedetect`/`freezedetect` nehmen `d=0.7` bzw. `d=0.5`, nicht `d=.7` (sonst bricht ffmpeg ab und es sieht wie „nichts gefunden“ aus). Immer prüfen, dass `frame=` am Ende steht. me018–me020 am 25.12. damit nachgeprüft: ohne Befund.
+- me011 „Stay“ (22.12.) war am 24.12. nicht mehr in Postiz (nicht von dieser Sitzung gelöscht); lag dort nur mit Musik.
+- Hochladen: Adressen aus `media_upload` per Skript aus dem Sitzungsprotokoll lesen (sehr lang), `curl -T` mit Header `If-None-Match: *`, danach Dateigröße bei `uploads.postiz.com` vergleichen.
+
+### Bis 22.12. (alte Fassungen mit Musik)
 - Postiz-Verbindung **RiseAgainClub** (YouTube) `cmxs8g8ju0i3gmm074zypadct`. TikTok/Instagram noch nicht verbunden.
 - **YouTube (Fassung mit „Dreamer“, öffentlich, made_with_ai true, Musik-Namensnennung), täglich geplant (Inhaber 18.12.: „Plan die ab heute schon“ = Freigabe me009–me011):** me007 18.12. (cmxs9405h0bbxo307nne2ep3a, **veröffentlicht**), me008 19.12. (cmxs9407f0bbyo307asyp321b), me009 20.12. (cmxt2143904gtp507ofnigl3s, Media SUP6mCZgVn), me010 21.12. (cmxt2143y04gup507vcotxxuh, Media j5uCfvfHfg), me011 22.12. (cmxt2144e04gvp5072ayjn4bu, Media vUReo0kR1A). Alte Entwürfe gelöscht. → Nächstes YouTube-Video ab **23.12.**
 - **Upload-Weg ohne Postiz-Key:** Higgsfield `media_upload` → `curl -X PUT` → `media_confirm` → öffentliche cloudfront-URL → Postiz `uploadFromUrlTool` → `integrationSchedulePostTool`.
@@ -104,7 +132,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 ## 🔬 Tiefenrecherche 15.12.2026 – Entscheidungen
 - Bericht: `reports/Kurzvideo Copywriting und Branche.md`, Notizen `research_notes/…`. Regelwerk übernommen in `COPYWRITING.md` §9–12.
 - **YouTube ab 01.02.2027 (offiziell bestätigt, blog.youtube):** Shorts-Werbegeld nur bei ≥ 10 Mio. qualifizierten Shorts-Aufrufen in 90 Tagen **pro Kanal**; Neuaufnahme ins Partnerprogramm 8.000 Std. oder 20 Mio. Shorts-Aufrufe. → Auf YouTube wenige gebündelte Kanäle statt viele kleine; Shorts-Werbegeld bis dahin mit 0 planen. Einnahmen eher über Marken-Deals, Affiliate, eigene Produkte.
-- **TikTok Creator Rewards:** nur Videos > 1 Minute, ab 10.000 Follower. → Kanäle, die TikTok-Geld wollen: 61–75 s.
+- **TikTok Creator Rewards:** nur Videos > 1 Minute, ab 10.000 Follower. → Seit 22.12.2026 bewusst nicht genutzt: alle Videos unter 1 Minute.
 - **EU AI Act Art. 50 seit 02.08.2026:** KI-Schalter der Plattform immer setzen; bei Wahre Storys sichtbarer Hinweis in den ersten Sekunden. Stilisiertes 3D = in der Regel kein Deepfake.
 - **Loop vs. Pointe:** Geschäftsmodelle + Wahre Storys enden auf Pointe; Wie gemacht, Rätsel, Tier-Fakten im Loop.
 - Belegt: Neugier = umgekehrtes U (mittleres Vorwissen), Teilantwort öffnet nächste Frage, Überraschung, Du-Bezug, Geschichten, hohe Erregung → Teilen. Mythen: 8-Sekunden-Goldfisch, Zeigarnik als Gedächtniseffekt, „Dopamin pro Swipe“, „85 % ohne Ton“.
@@ -127,7 +155,7 @@ Inhaber: **„Das ist perfekt, das gefällt mir sehr. Genau diesen Style festhal
 ## 🆕 Feedback 15.12.2026 zu 015 Fotobox (gilt ab sofort)
 - ❌ 015 Fotobox „nicht gut“: **Inhalt verwirrend**, Logik unglaubwürdig (warum macht Jürgen 80 Fotos? wer will Werbung auf Fotos?). Animation, Sprecher, Tempo, Schnitt = **sehr gut**, beibehalten.
 - **Kraftausdrücke wieder in fast JEDEM Satz** („verfickt“, „scheiß“ als Adjektiv vor fast allem), wie früher.
-- **Länge Pflicht: 60–75 s** (≈ 240 Wörter bei 12 Beats; Faustregel: fertige Länge ≈ 0,76 × Summe der Roh-Sprachdateien).
+- **Länge Pflicht: unter 60 s, Ziel 50–58 s** (≈ 180 Wörter bei 9 Beats; Faustregel: fertige Länge ≈ 0,76 × Summe der Roh-Sprachdateien).
 - **Geschäft muss in einem Satz klar sein** und jeder Schritt logisch/realistisch; Absurdes nur im Plotwist. Keine konstruierten Running Gags, die erst erklärt werden müssen.
 - Postiz-Entwürfe 015 gelöscht. Instagram in Postiz ist laut Inhaber nicht mehr „Alexander Rudel“ (vor dem Posten Liste neu abrufen).
 

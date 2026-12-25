@@ -12,9 +12,12 @@
   "Wende: ‚Aber hör mir zu‘ – Ursache aufdecken, Entlastung; höchstens EIN Beleg als Nebensatz",
   "Befehl: eine kleine Handlung für heute (Mehrwert)",
   "Gänsehaut-Satz ≤ 6 Wörter auf dem Höhepunkt",
-  "Ende: Speichern (mit Grund) + Kommentar-Frage"
+  "Ende: starker Schlusssatz, kein Aufruf (seit 25.12.2026); Frage nur in der Beschreibung"
  ],
- "laenge_s": [45, 57],
+ "laenge_s": [
+  40,
+  50
+ ],
  "look": {
   "engine": "eigene Three.js-Engine, Szene-Vorlage engine/scenes/montag.js (Neon-Bausteine)",
   "farben": "schwarz, KEIN Boden/Gitter (Inhaber 16.12.), stattdessen Ambient-Hintergrund: aufsteigende Partikel + große blasse Umriss-Formen; Pink #ff2d6f = schlecht, Gelb #ffd400 = Zahlen, Gold/Cyan = gut; Bogen dunkel-lila → nach der Wende cyan/gold",
@@ -52,15 +55,23 @@
  "ki_label": true,
  "text_oben_unten": false,
  "akzent_check": true,
- "musik": null,
+ "musik": "KEINE Hintergrundmusik, nur eine finale Fassung (Inhaber 22.12.2026; Musik legt der Inhaber selbst an)",
  "mehrwert_pflicht": "Inhaber 16.12.2026: Zuschauer müssen einen DICKEN MEHRWERT mitnehmen. Jedes Video liefert etwas Anwendbares (Methode, Regel, Schritt-Liste, belegte Zahl), nicht nur Gefühl/Sprüche. Faustregel: nach dem Video kann man heute etwas anders machen. Zahlen/Studien mit Quelle in skript.md, keine Heil-/Einkommensversprechen.",
  "cta_pflicht": {
-  "regel": "Inhaber 16.12.2026: am Ende IMMER zum Speichern UND Kommentieren animieren (Engagement). Speichern mit konkretem Grund ('Speicher dir das für Tag 22'), Kommentar mit leichter, persönlicher Frage ('welche Gewohnheit startest du heute?'). Beides im Bild zeigen (Lesezeichen füllt sich, Kommentar-Blase). Die Frage zusätzlich in Beschreibung + angepinntem Kommentar.",
+  "status": "abgeschafft seit 25.12.2026 (ab me020), siehe PRODUKTIONSSTANDARD.md",
+  "regel": "ALT, gilt nicht mehr: Inhaber 16.12.2026: am Ende IMMER zum Speichern UND Kommentieren animieren (Engagement). Speichern mit konkretem Grund ('Speicher dir das für Tag 22'), Kommentar mit leichter, persönlicher Frage ('welche Gewohnheit startest du heute?'). Beides im Bild zeigen (Lesezeichen füllt sich, Kommentar-Blase). Die Frage zusätzlich in Beschreibung + angepinntem Kommentar.",
   "optional": "Teilen-Aufruf mit konkretem Empfänger nur, wenn er natürlich passt; nicht mehr als 2 Aufforderungen am Ende."
  },
  "buehne_wechseln": "Bühne von Video zu Video wechseln (spot/dusk/window/color …), nie zweimal hintereinander gleich – Inhaber 17.12.2026. Details stil.md.",
  "figur_wechseln": "Figur wechseln (bean/mannequin/block/chibi über setFigure), mindestens jedes 2. Video – Inhaber 17.12.2026. Details stil.md.",
- "referenz": "m007 „Sie wartet“ (freigegeben 17.12.2026: „das ist perfekt“)",
+ "referenz": "Folge 02 „Step Eight“ + 03 „The Other Chair“ (Inhaber 22.12.2026). Früher: m007/me007.",
  "sprache": "en (seit 17.12.2026, Inhaber: „wir ändern die sprache auf englisch“; video.json \"lang\": \"en\")",
- "musik_youtube": "„Dreamer“ – Kevin MacLeod (incompetech.com), CC BY 4.0, −31 LUFS + Ducking unter der Stimme; Namensnennung in jeder Beschreibung. TikTok/IG: Fassung ohne Musik, Sound in der App."
+ "musik_youtube": "entfällt seit 22.12.2026 (vorher „Dreamer“ für me007–me011)",
+ "produktionsstandard": "PRODUKTIONSSTANDARD.md (Inhaber 22.12.2026) – hat Vorrang vor allen älteren Feldern hier. Maßstab Folgen 02 Step Eight + 03 The Other Chair (HQ-Liste); 04 + 05 abgelehnt.",
+ "stimme_neu": {
+  "engine": "Higgsfield seed_audio_1_5 (bevorzugt), audio_references = Job 8a726044-8ca5-4f77-acee-2885312ad573 (Stimme Folge 02)",
+  "alternative": "ElevenLabs nur nach Rückfrage",
+  "modus": "eine zusammenhängende Performance",
+  "direction": "siehe PRODUKTIONSSTANDARD.md §4"
+ }
 }

@@ -17,3 +17,18 @@ Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Geschichten/Zitate vor jedem V
 - Aufschieben = Gefühlsproblem (Selbstvergebung, 2-Minuten-Start) ✅ m006 (17.12.2026)
 - Scrollen vor etwas weg / die Version von dir, die angefangen hat (Motivation 2.0, Gefühl statt Studie) ✅ m007 (17.12.2026)
 - Angst davor, was andere denken / „Wenn keiner zuschauen würde …“ (Motivation 2.0, Augen-Leitbild) ✅ m008 (17.12.2026), EN: me008 „Let them watch“
+- Das Gute für „später“ aufheben / Hemd mit Etikett, Omas Teller (Selbstwert) ✅ me012 „Cut the Tag“ (22.12.2026, EN, freigegeben)
+- Immer für alle da, nie um Hilfe bitten / Akku in der Brust, alle hängen am Kabel ✅ me013 „Four Percent“ (23.12.2026, EN, freigegeben)
+- **Richtung seit 23.12. (Inhaber): Hustle, Geld verdienen, was möglich ist, Gas geben statt faulenzen**
+- Abends scrollen = zweiter Job ohne Lohn, 730 Stunden im Jahr ✅ me014 „Second Job“ (23.12.2026, EN, zur Sichtung)
+- Jemand wird mit deiner Duschidee reich / Ideen sind gratis, bezahlt wird die Arbeit ✅ me015 „Shower Idea“ (23.12.2026, EN, zur Sichtung)
+- Gleiches Wasser, anderer Preis / Regal wechseln statt nur härter arbeiten, höhere Zahl nennen ✅ me016 „Airport Water“ (23.12.2026, EN, zur Sichtung)
+- Du teilst dich in zwei: Sofa oder Eimer, ein Jahr im Vergleich ✅ me017 „One Bucket Apart“ (24.12.2026, EN, **124 s** auf Wunsch, zur Sichtung)
+- Beerdigung für deinen Lohn: jeder Dollar ist ein Mitarbeiter, den du freitags entlässt ✅ me018 „Payday Funeral“ (24.12.2026, EN, 53,5 s, veröffentlicht 25.12.)
+- Jedes Nein ist Geld wert: 50 Versuche für 200 $ = 4 $ pro Nein, Nein als Kassenzettel ✅ me019 „Paid in No“ (25.12.2026, EN, 56 s, veröffentlicht 25.12. 12:00)
+
+## Richtung seit 25.12.2026: was aus dem Leben machen (nicht mehr Geld)
+Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“
+- Die Couch frisst dich: erst Schuhe, dann Gym, Freunde, Samstage, gute Laune. Die Lust kommt erst zehn Minuten nach dem Losgehen ✅ me020 „Hungry Couch“ (EN, 44,5 s, veröffentlicht 25.12. 18:35)
+- Snooze = du schlägst dem Ich von gestern Abend ins Gesicht; sei ihm ein guter Freund ✅ me021 „Last Night You“ (EN, 29,8 s, geplant 26.12. 12:00)
+- Freunde ersetzen dich durch einen Farn mit deiner Mütze; sie halten dir den Platz frei ✅ me022 „The Plant“ (EN, 37,5 s, geplant 26.12. 17:00)

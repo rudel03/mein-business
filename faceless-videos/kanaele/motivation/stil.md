@@ -2,6 +2,9 @@
 
 Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + Kontaktbögen). Stil nachbauen heißt: Rhythmus, Aufbau, Bildsprache, Untertitel, Tempo, Ton übernehmen – **nie** Inhalte, Texte, Figuren, Logos, Musik oder Stimme der Vorlage kopieren.
 
+## 🔴 PRODUKTIONSSTANDARD SEIT 22.12.2026 → `PRODUKTIONSSTANDARD.md` (Vorrang vor allem unten)
+Maßstab: Folge **02 „Step Eight“** + **03 „The Other Chair“** (HQ-Liste, Python-2D-Pipeline aus einer anderen Sitzung; nicht `referenzen/02`/`03`). 04 + 05 abgelehnt. Schwarz, weiß leuchtende Strichfiguren mit runden Köpfen, 30–40 Szenen/Minute, Inter-Black-Untertitel, junge amerikanische Frauenstimme (Seed Audio 1.5), **keine Musik, eine Fassung**, 60–75 s. Die Abschnitte unten gelten nur noch, wo sie nicht widersprechen.
+
 ## 🆕 2D-FLACH-LOOK (seit 18.12.2026, Referenz 10, Inhaber: „ich will 2d animation sehen genau wie in diesem referenz video“)
 - Baukasten **`engine/scenes/flach.js`**: `room()` (schwarz, Punkt-Raster, Lichtkegel, gestrichelter Boden), `figure()` (flache weiße Figur, Posen `stand/walk/sag/hop/clap/type`, `setArm`), Linien-Grafik (`panel`, `outline`, `monitor`+`editorUI`, `desk`, `windowF`, `phoneF`, `tile`, `checkF`, `crossF`, `path` mit `draw(k)`/`tip(k)`), Zähler `stat()`, `confetti`, `glowSpot`, `cone`.
 - `fx = { bloom: [0.3, 0.45, 0.8], calm: true, warm: 0 }` → keine Handkamera, keine Überblendung, neutrales Weiß. Kamera nur `drift` (sanft heran) oder Seitwärtsfahrt.
@@ -14,7 +17,7 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 - Alle neuen Motivations-Videos auf **Englisch** (Nummern `me0xx`). Erste: **me007 „Go catch up“** (= m007) und **me008 „Let them watch“** (= m008) – ✅ **freigegeben** (Inhaber 17.12.2026: „perfekt so geht's weiter“) = Vorlage.
 - `video.json` → `"lang": "en"` (Whisper-Sprache, QA-Korrekturlesen + CTA-Regex englisch). Szenen mit englischen Schildern als eigene Datei `<szene>_en.js` (Wort-Schlüssel in `A(c, [...])` = englische Wörter!).
 - Hooks nicht wörtlich übersetzen: eine **englische** Gemini-Gruppe (10 Zuschauer US/UK 16–30) wertet 4–8 Kandidaten. Beispiel: „Be honest: if nobody was watching…“ 6,5/10 → „You're living a smaller life so three people won't laugh.“ 9,5/10.
-- Englisch ist kürzer: gleiche Texte ≈ 10 % weniger Rohlänge → Tempo 1.05, Pausen 0,28 s für 60–72 s.
+- Englisch ist kürzer: gleiche Texte ≈ 10 % weniger Rohlänge → Tempo 1.05, Pausen 0,28 s für unter 60 s.
 - Englische Schilder sind oft länger („WHAT DO THEY THINK?“) → Standbilder prüfen, Schrift kleiner oder Schild weglassen.
 
 ## ⭐ MOTIVATION 2.0 (seit 17.12.2026, gilt vor allen älteren Regeln unten)
@@ -116,7 +119,8 @@ Inhaber zu m006: „Die Bühne ist immer gleich … es soll dynamisch sein, Szen
 - Finale: Szene wird zur leuchtenden Kurve (lange flach, dann steil) + Merksatz in gesperrten Großbuchstaben.
 - Hypothese (1 Referenz): ruhige Bildsprache ohne Neon wirkt hochwertiger; mit m002-Feedback „weniger Neon“ konsistent.
 
-## 🔴 Regel seit 16.12.2026 (Inhaber): dicker Mehrwert + Speichern/Kommentieren
+## Regel seit 16.12.2026 (Inhaber): dicker Mehrwert + Speichern/Kommentieren
+> **Seit 25.12.2026 (me020) entfallen die zwei Aufrufe am Ende.** Die Frage steht nur noch in der Beschreibung. Siehe `PRODUKTIONSSTANDARD.md`.
 - **Mehrwert:** Jedes Video gibt etwas Anwendbares mit (Methode, 3 Regeln, Schritt-Liste, belegte Zahl). Motivation allein reicht nicht. Test: „Kann der Zuschauer heute etwas anders machen?“
 - **Ende immer mit 2 Aufrufen:** Speichern mit konkretem Grund (z. B. „Speicher dir das für Tag 22“) + Kommentar-Frage, die leicht zu beantworten ist und persönlich macht („Welche Gewohnheit startest du heute?“). Im Bild: Lesezeichen füllt sich, Kommentar-Blase mit Beispiel-Antwort. Frage auch in Beschreibung + angepinntem Kommentar.
 - Erstes Video nach dieser Regel: **m003 „66 Tage“** (Gewohnheiten: Lally 2010 + Gollwitzer & Sheeran 2006, 3 Regeln), Spielstand-Look aus Referenz 08.

@@ -205,7 +205,7 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 
 ## 14. Testzuschauer richtig lesen (Eichung 15.12.2026)
 - Das vom Inhaber als „perfekt“ freigegebene Umzug-Skript (005 v2) bekommt von den Gemini-Testzuschauern **3/10**. Die Noten sind also systematisch hart → **nur relativ nutzen** (Variante A vs. B, alt vs. neu) und für die konkrete Kritik pro Satz. Ziel: besser als die Vorversion, nicht „≥ 7“.
-- Testzuschauer wollen immer „max. 30 s“ → ignorieren, Länge folgt Kanalvorgabe (Business Bruder 60–70 s; TikTok-Vergütung nur > 1 min).
+- Testzuschauer wollen immer „max. 30 s“ → ignorieren, Länge folgt Kanalvorgabe (seit 22.12.2026 alle Kanäle unter 60 s, Ziel 50–58 s).
 - Gemini Gratis-Kontingent: ca. 20 Anfragen/Tag pro Modell → Ausweichkette pro, flash, 3-flash-preview, flash-lite (automatisch).
 
 ## 15. Hook-Regeln nach Recherche 15.12.2026 (Details `wissen/hook-recherche-2026-12-15.md`)
@@ -242,7 +242,7 @@ Mit „Dopamin-Loop“ meinen wir hier eine Schreibtechnik. Der Zuschauer entdec
 
 **Prüfung vor der Stimme.** Halte für zwei bis drei Fragen die Zeilen mit Auslöser, Spur und Antwort fest. Prüfe jede Übergabe zwischen den Fragen. Welche neue Information hat der Zuschauer gerade erhalten, und warum interessiert ihn der nächste Satz? Achte im Bild auf vorweggenommene Ergebnisse. Die 8–12 Sekunden aus §3 sind ein redaktioneller Richtwert. Ein Wechsel kann eine Handlung, eine Zahl oder ein sichtbarer Widerspruch sein. Eine beliebige Zahl allein erfüllt die Aufgabe nicht.
 
-Prüfe nach jeder Änderung die tatsächlich zu vertonende Fassung erneut. Verwende für Business Bruder eine JSON-Datei mit dem Kanal `geschaeftsmodelle`. Die Vorgaben aus FORMAT.md für 60–75 Sekunden, Stimme, Perspektive, Ton und Endkontrolle gelten weiterhin. [Beispiele und Auswertung](skripte/entwuerfe/README.md).
+Prüfe nach jeder Änderung die tatsächlich zu vertonende Fassung erneut. Verwende für Business Bruder eine JSON-Datei mit dem Kanal `geschaeftsmodelle`. Die Vorgaben aus FORMAT.md für 50–58 Sekunden, Stimme, Perspektive, Ton und Endkontrolle gelten weiterhin. [Beispiele und Auswertung](skripte/entwuerfe/README.md).
 
 ### Was die Forschung belegt
 

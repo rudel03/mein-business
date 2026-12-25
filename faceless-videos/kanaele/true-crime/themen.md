@@ -1,6 +1,6 @@
 # Themen – true-crime
 
-Echte Kriminalfälle in 60–75 s. Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Liste ungeprüft: jeden Fall vor dem Video mit mehreren Quellen belegen (skript.md) und die Rechtsregeln in kanal.json prüfen. Bevorzugt historische, gelöste Fälle mit einem klaren „Der eine Beweis“-Moment.
+Echte Kriminalfälle in 50–58 s. Status: ☐ offen · ▶ in Arbeit · ✅ fertig. Liste ungeprüft: jeden Fall vor dem Video mit mehreren Quellen belegen (skript.md) und die Rechtsregeln in kanal.json prüfen. Bevorzugt historische, gelöste Fälle mit einem klaren „Der eine Beweis“-Moment.
 
 - ☐ Colin Pitchfork (UK 1983/86): erster Mordfall, der per DNA-Massentest gelöst wurde – und wie er den Test fälschen wollte
 - ☐ Das „Phantom von Heilbronn“ (2009): DNA-Spur an 40 Tatorten war vom Wattestäbchen der Fabrik
