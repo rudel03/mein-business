@@ -3,7 +3,7 @@ import sys,json,subprocess,os
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 from faster_whisper import WhisperModel
 from render_blocks import word_times,dur,load16k
-T=[("E","Scheiße, der Käsefuß klebt dir im Gesicht! Und du kriegst 35 Euro dafür!",0),
+T=[("E","Scheiße, die Leute fressen Opas Hornhaut! Und du bist schuld!","k0"),   # v2; Zeile 0 in raw.mp3 ist der alte Einstieg
 ("K","Warte! Das war erst der linke!","k1"),
 ("E","Den Job gibt’s wirklich: Du fährst zu den Leuten nach Hause und machst ihre Füße!",1),
 ("E","Du hobelst die Hornhaut runter, bis es schneit!",2),
@@ -25,7 +25,7 @@ EINZEL=os.path.exists(H+"/stimmen/e00.mp3")   # Erzähler + Du als Einzeldateien
 PROBE=not EINZEL and not os.path.exists(H+"/stimmen/raw.mp3")   # ohne Erzähler-Aufnahme: stille Platzhalter mit geschätzter Länge
 Z=json.load(open(H+"/stimmen/zeiten.json")) if not PROBE and not EINZEL else [(0,.0605*len(x)) for s,x,q in T if isinstance(q,int)]
 TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.08
-P={0:.08,1:.14,2:.1,3:.1,4:.1,5:.08,6:.12,7:.1,8:.06,9:.06,10:.1,11:.12,12:.1,13:.14,14:.12}
+P={0:.04,1:.14,2:.1,3:.1,4:.1,5:.08,6:.12,7:.1,8:.06,9:.06,10:.1,11:.12,12:.1,13:.14,14:.12}
 m=WhisperModel("small",compute_type="int8",cpu_threads=4); t=0; L=[]
 tr="silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
 for i,(s,x,q) in enumerate(T):

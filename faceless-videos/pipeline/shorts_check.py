@@ -41,11 +41,16 @@ def text(f):
     if k: saetze.append((k[0].start, k[-1].end, "".join(y.word for y in k).strip()))
     return saetze, i.language
 
+def start_wucht(f):
+    """Anteil der Bildfläche (ohne Untertitel), der zwischen 0,0 und 0,5 s deutlich anders wird. PRODUKTIONSREGELN §0."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-t", "0.75", "-i", f, "-vf", "fps=10,scale=108:192,crop=108:130:0:10", "-pix_fmt", "gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    a = np.frombuffer(r, np.uint8).reshape(-1, 130, 108).astype(float); return float((abs(a[5] - a[0]) > 25).mean() * 100)
+
 def pruefe(f, aus):
     n = Path(f).stem; D = probe(f); m, fl = bewegung(f); S, sp = text(f); z = []
     ampel = lambda ok, t, warn=False: z.append(("✅ " if ok else "⚠️ " if warn else "❌ ") + t)
     ampel(D < 58.05, f"Länge {D:.1f} s" + (" (Richtwert 40–50 s)" if D > 50 else ""), False)
-    ampel(fl[:5].max() > .02, f"Erste halbe Sekunde bewegt sich ({fl[:5].max()*100:.0f} % der Fläche)")
+    r = start_wucht(f); ampel(r >= 25, f"Wucht am Anfang: {r:.0f} % des Bildes ändern sich in der ersten halben Sekunde (Pflicht ab 25 %; Klo-Verleih 53, Hundehaufen 13)")
     erst = " ".join(s[2] for s in S if s[0] < 3.2) or (S[0][2] if S else "")
     ampel(bool(DU.search(erst)), f"Zuschauer im ersten Satz: „{erst}“", True)
     st = stellen(m < .35, 1.0); ampel(not st, "Kein Stillstand ab 1 s" if not st else "Kaum Bewegung: " + ", ".join(f"{a}–{b} s" for a, b in st))

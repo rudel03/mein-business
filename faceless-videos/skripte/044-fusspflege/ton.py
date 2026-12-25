@@ -3,9 +3,10 @@ s=open(__file__.replace("044-fusspflege","034-eiswuerfel-pinguine")).read()
 exec(s[:s.index('bed("raum",0')])   # Werkzeuge load/put/bed/w/e aus Folge 034
 bed("fliegen",0,w(0,"und"),-25); bed("raum",0,e(2),-38); bed("fliegen",w(1,"erst"),e(2),-26); bed("wind",e(2),w(2,"machst"),-36); bed("wind",e(7),e(11),-35); bed("raum",e(11),e(13),-34); bed("wind",e(13),e(14),-36); bed("raum",e(14),T,-34); bed("fliegen",w(15,"äh"),T,-27)
 for a in [w(0,"und"),w(1,"erst"),e(2),w(2,"leuten"),w(2,"machst"),e(3),w(3,"bis"),e(4),w(4,"210"),e(5),w(5,"jeder"),e(6),e(7),e(8),e(9),e(10),e(11),w(11,"liegt"),e(12),e(13),w(13,"die"),e(14),w(14,"von"),e(15),w(15,"äh")]: put("whoosh",a-.12,-20,.6)
-put("matsch",.0,-6); put("boom",.0,-10); put("gummi",.45,-17,.5)
-put("kasse",w(0,"35"),-9); put("kasse",w(0,"35")+.28,-13,None,1.12)
-put("plopp",w(1,"erst")-.02,-12); put("stampf",w(1,"erst")+.24,-7); put("matsch",w(1,"erst")+.26,-11,.6,.8)
+put("matsch",.0,-6); put("boom",.0,-10); 
+for i in range(7): put("scratch",.03+i*.17,-15,.16,1.1+.2*(i%2))
+put("schnee",.05,-13,1.2); put("slurp",.75,-13,.8); put("panik",w(0,"und"),-24,.8,1.2); put("jubel",w(0,"und"),-23,1.2); put("boom",w(0,"schuld"),-7)
+put("plopp",w(1,"erst")-.02,-12); put("stampf",w(1,"erst")+.24,-7); put("teller",w(1,"erst")+.28,-10,.6); put("matsch",w(1,"erst")+.26,-11,.6,.8)
 put("motor",e(2),-15,1.1,1.1); put("horn",e(2)+.42,-17,.3,1.1); put("tuer",w(2,"leuten"),-13,.6); put("plopp",w(2,"leuten")+.24,-10,None,.8); put("matsch",w(2,"leuten")+.3,-15,.4)
 for i in range(5): put("schiebe",w(2,"machst")+i*.2,-17,.18,2.2)
 for i in range(6): put("scratch",e(3)+.02+i*.18,-19,.16,1.2+.15*(i%2)); put("schnee",e(3)+.05+i*.18,-17,.2,1.5)

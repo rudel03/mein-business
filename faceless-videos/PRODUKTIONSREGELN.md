@@ -4,6 +4,20 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 
 **Erweitert am 25.12.2026** um §5–§9 (Inhaber: „analysiere das und setze es um um bessere ergebnisse zu bekommen. für jede niche muss das umgesetzt werden“). Grundlage: `wissen/video-261k-in-22-stunden-2026-12-25.md`. Ab der nächsten Folge jedes Kanals. **Damit ungültig:** jede ältere Vorgabe, am Ende zum Kommentieren, Speichern oder Folgen aufzurufen (z. B. `kanaele/motivation/kanal.json` + `stil.md`, `kanaele/raetsel/kanal.json`, „Ende: … dann Folgen + Frage“ bei Brain Asks Why, „eine Frage“ am Schluss bei People Cheat Codes).
 
+## 🔴🔴 0. Einstiegs-Sperre (Inhaber, 25.12.2026 abends: „wir müssen drastische regeln aufstellen damit sowas nicht passiert“)
+Anlass: 043 Hundehaufen, **nur 36,4 % geblieben** (nach rund 3 Stunden). Klo-Verleih hatte 65,7 %. **Ohne bestandene Sperre wird nichts gerendert und nichts geplant, der Platz bleibt lieber leer.** §0 geht allen anderen Abschnitten vor.
+
+1. **Drei verschiedene Einstiege je Folge**, jeder mit eigenem Bild und eigenem Satz (nicht dreimal dasselbe Bild mit anderen Worten). Erst Standbilder bei 0 / 0,4 / 0,8 / 1,2 / 1,7 s, dann entscheiden, dann erst die Folge bauen.
+2. **In der ersten halben Sekunde passiert etwas:** kippt, platzt, fliegt, kracht, wird gerieben. Mindestens **25 % der Bildfläche** ändern sich zwischen 0,0 und 0,5 s (`shorts_check.py` prüft das). Klo-Verleih 53, Hundehaufen 13. Eine Figur, die schon feststeckt und nur zappelt, ist ein Standbild.
+3. **Ekel allein zählt nicht.** Es braucht etwas völlig Falsches: ein normales Ding am falschen Ort. Oma im Automaten, Fuß über den Nudeln, Klo kippt mit Mensch drin. Probe: Ekel wegdenken. Bleibt nichts Verrücktes übrig → neuer Einstieg.
+4. **Der Satz beschreibt nicht das Bild, er macht eine Frage auf.** „Fremde Leute scheißen. Und du kassierst!“ → wieso denn das? „Du steckst in Hundescheiße!“ → sehe ich doch, weiter.
+5. **Blindtest bestehen** (Business Bruder): `python3 -I pipeline/hook_test.py <bildstreifen.jpg|video> "<erster Satz>" …`. Jeder Einstieg tritt gegen Oma, Klo und Hundehaufen an. ❌ = nicht bauen. Andere Kanäle: erst eigene Videos mit bekannter Bleibequote als Maßstab hinterlegen, bis dahin gelten 1–4 und 6.
+6. **Nie zweimal hintereinander dieselbe Masche.** 042, 043 und 044 waren dreimal „eklige Sache an der Figur“. Höchstens jede dritte Folge lebt von Ekel.
+7. **Notbremse nach dem Posten** (Bildschirmfoto vom Inhaber, am besten nach einem Tag): **unter 50 %** → alle geplanten Folgen mit gleicher Machart prüfen und den Einstieg neu bauen. 50–60 % → nächster Einstieg muss deutlich anders sein. Ab 60 % → Machart behalten. Ziel 70 %. **Zwei Folgen hintereinander unter 50 %** → nichts Neues planen, dem Inhaber zuerst eine andere Richtung vorschlagen.
+
+**Wie sicher ist das?** Der Vergleich beruht auf vier eigenen Videos mit bekannter Quote. Bewegung allein erklärt es nicht: Oma hatte nur 16 % und trotzdem 60,8 % geblieben, weil die Idee so absurd ist. Der Blindtest schwankt: Zuerst lag der Haufen klar hinten, in einzelnen späteren Läufen aber vor dem Klo. Er sortiert schwache Einstiege aus, sagt aber keine Quote voraus. Schwellen nach 10 Folgen mit echten Zahlen nachstellen.
+**Eigener Fehler:** §5 („Bild 0 zeigt den Schaden“) wurde als fertiger Zustand gebaut. Der Schaden muss aber **gerade passieren**.
+
 ## 1. Das verrückteste Bild kommt in die erste Sekunde
 - Bild 0 zeigt schon das Ungewöhnliche der Folge, in Bewegung. Nicht erst eine Figur, die gleich etwas tut.
 - **Test ohne Ton:** Standbilder bei 0,0 s und 0,5 s ansehen. Versteht man ohne Ton, was los ist und was daran seltsam ist? Wenn nein: neuer Einstieg, vor dem Rendern.
@@ -34,7 +48,7 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 - Nur neu erstellte Videos planen, keine alten nachholen (Inhaber, 24.12.2026: „ab jz neu erstellte keine alten“).
 - Vorher prüfen, ob das Video schon online oder geplant ist (`postsListTool` + öffentliche Kanalseite).
 
-## 5. Bild 0 = der Moment, in dem es schiefgeht
+## 5. Bild 0 = der Moment, in dem es schiefgeht (gerade jetzt, nicht schon vorbei, siehe §0)
 - Schärfer als §1: Das erste Bild zeigt nicht den Moment **davor** (Tür geht auf, jemand lächelt), sondern den Schaden selbst. In der Vorlage kam das Schlimme eine Sekunde zu spät, und nach zwei Sekunden waren 30 Prozentpunkte der Zuschauer weg.
 - Das Gesicht zeigt den Schmerz: Panik, Ekel, Schreck. Kein freundliches Lächeln in Bild 0.
 
@@ -79,6 +93,7 @@ Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist m
 Uhrzeit, Wochentag, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)
 
 ## Haken vor jedem Rendern
+- [ ] **§0 bestanden:** drei Einstiege verglichen, es passiert sofort etwas, nicht nur Ekel, Satz macht eine Frage auf, Blindtest ✅, andere Masche als letzte Folge
 - [ ] Bild bei 0,0 s ungewöhnlich und ohne Ton verständlich
 - [ ] Auflösung nicht vorweggenommen
 - [ ] passt zum Format-Satz des Kanals
