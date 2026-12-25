@@ -29,13 +29,15 @@ Regel des Inhabers für alle Kanäle (22.12.2026, `../../PRODUKTIONSREGELN.md` +
 **Format:** Phil steckt in einer absurden Notlage, und nur ein Rätsel holt ihn heraus. Gleiche Low-Poly-Welt, gleicher Phil, gleiche Stimme; neu ist nur die Idee. Bild 0 zeigt die Notlage schon in Bewegung und ohne Ton verständlich (08: Riese salzt Phil im Suppentopf). Vor dem Rendern Standbilder bei 0,0 und 0,5 s prüfen.
 
 ## Neu ab Folge 12 (Regeln für alle Kanäle, 25.12.2026)
-Quelle: `faceless-videos/PRODUKTIONSREGELN.md` §5–§9, bis zum Zusammenführen nur im Zweig `claude/trusting-rubin-ifm0hh` (Inhaber laut Sitzung „BusinessBruder“: „für jede niche muss das umgesetzt werden“). **Vor Folge 12 dort nachlesen.** Bei Widerspruch gehen diese Punkte den älteren unten vor:
+Quelle: `faceless-videos/PRODUKTIONSREGELN.md` §5–§9, seit 25.12. in `main` (Inhaber laut Sitzung „BusinessBruder“: „für jede niche muss das umgesetzt werden“). **Vor jeder Folge dort nachlesen.** Bei Widerspruch gehen diese Punkte den älteren unten vor:
 - **Bild 0 = das, was schiefgeht**, mit Phil in Panik (wie 10 und 11).
 - **„You“ im ersten Satz, Phils Name erst ab Satz 2** (Muster: „You have one guess. Then the bear gets him.“).
 - Vor dem Bauen Tabelle Satz → Einstellung → Bewegung; kein Satz ohne eigene Bewegung, kein reiner Erklärsatz.
 - **Kein Aufruf am Ende**, auch keine Frage wie „Which one did you pick?“. Die Denkfrage vor dem Countdown bleibt. Schluss: Lösung, Phils Fehler, zurück ins erste Bild.
 - Richtwert 40–50 s, Obergrenze bleibt 58 s. Notlagen mit Alltagsdingen bevorzugen (Aufzug, Waschmaschine, Kühlschrank; Vorschlag).
-- Nach dem Rendern `pipeline/shorts_check.py` (gleicher Zweig).
+- Nach dem Rendern `pipeline/shorts_check.py`.
+- **Takt: 2 neue Folgen am Tag, 12:00 und 17:00 Uhr deutscher Zeit, ohne Einzelfreigabe** (Inhaber 25.12.). Nur fehlerfreie Folgen einplanen, sonst Platz frei lassen und melden.
+- Sehr kurze Stimmzeilen (unter 1 s, z. B. „The egg!“) schlagen beim Akzent-Check falsch an: dann 5–6 s aus `audio/voice.wav` im Zusammenhang prüfen, nicht neu aufnehmen.
 
 ## Copywriting: erst Neugier, dann Regeln (Inhaber 22.12.2026, verbindlich)
 Kritik war: „bei den Fröschen hat man direkt mit den Regeln angefangen“. Deshalb gilt:
@@ -79,3 +81,6 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 09 | Phil, a Bear and a Fridge – Lava Bridge (122 s) | Vulkan mit Hängebrücke | Planung | Eule und Bär gehen zusammen, und der Fuchs holt die Laterne zurück (17 statt 19 Minuten) |
 | 10 | Phil Is Drowning in Rubber Ducks – Duck Flood | aufgeschnittenes Haus, Bad voller Gummienten | Denkfalle | halb voll nach 11 Minuten, nicht 6: Verdopplung jede Minute, voll nach 12 (4096 Enten füllen genau dieses Bad) |
 | 11 | Phil Is Stuck in a Chimney – Wrong Labels (Stimme Aiden) | Blockhütte des Bären an Weihnachten | Logik | Griff in die Kiste mit dem falschen Etikett BOTH: dort liegt nur eine Sorte, daraus folgen die anderen zwei |
+| 12 | Stuck in an Elevator With a Bear | Aufzug im Schacht, Bär als Koch | Logik (Wahrheit/Lüge) | Blau; nur dann ist genau eine Aussage wahr (Rot und Grün ergäben je zwei) |
+| 13 | Stuck in a Washing Machine | Trommel mit Wasser, Schaum, Socken | Schubfachprinzip | 3 Socken; zwei können rot + blau sein, die dritte passt immer |
+| 14 | Stuck in a Fridge – Cake Thief | offener Kühlschrank, sprechendes Essen | Wer lügt? | das Ei: Tür zu = Licht aus, es kann nichts gesehen haben (Sahne auf dem Rücken) |

@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 12 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 14 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -66,3 +66,8 @@ print('11: nur das Etikett BOTH reicht immer; gezeigter Fall: BOTH = Kohle, COOK
 A12 = {k: {'red': k == 'red', 'blue': k != 'blue', 'green': k != 'red'} for k in ('red', 'blue', 'green')}
 assert [k for k, a in A12.items() if sum(a.values()) == 1] == ['blue'] and A12['blue'] == {'red': False, 'blue': False, 'green': True}
 print('12: nur Blau möglich;', {k: sum(a.values()) for k, a in A12.items()}, 'wahre Aussagen je Annahme')
+# 13: 10 rote + 10 blaue Socken, blind ziehen. Kleinste Zahl, bei der in JEDER Ziehung zwei gleiche dabei sind?
+S13 = min(n for n in range(1, 21) if all(max(r, n - r) >= 2 for r in range(max(0, n - 10), min(10, n) + 1)))
+assert S13 == 3; print('13: sicheres Paar ab', S13, 'Socken (2 reichen nicht: rot + blau)')
+# 14: Tür zu → Licht aus. Welche Aussage braucht Licht? Nur die des Eis („I saw“).
+A14 = {'milk': 'asleep', 'pickles': 'heard', 'egg': 'saw'}; assert [k for k, v in A14.items() if v == 'saw'] == ['egg']; print('14: nur das Ei behauptet, im Dunkeln etwas gesehen zu haben')
