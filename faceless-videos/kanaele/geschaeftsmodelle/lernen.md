@@ -10,7 +10,7 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 | 25.12.2026 | 040 Wutraum (123 s) | Schock-Satz | Diese Oma zahlt dir 117 Euro. Fürs Prügeln. | – | fehlt (Studio) | fehlt | – | 2 Kommentare, 44 Likes, 1.252 Aufrufe (13 h) |
 | 25.12.2026 | 041 Läuse-Salon (55 s) | Schock-Satz | Auf diesem Kopf wohnen 200 Scheißviecher. | – | fehlt (Studio) | fehlt | – | 0 Kommentare, 7 Likes, 418 Aufrufe (2 h) |
 | 26.12.2026 | 042 Rohrreiniger (35 s, Kurz-Test, ohne Aufruf, neue Du-Stimme) | Schock-Bild + Schock-Wort | Scheiße, in deinem Abfluss wohnt was! | – | fehlt (Studio) | fehlt | – | – |
-| 26.12.2026, 17 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | fehlt (Studio) | fehlt | – | – |
+| 25.12.2026, 18:31 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | fehlt (Studio) | fehlt | – | – |
 
 ### Aus Referenz `kanaele/geschaeftsmodelle/referenzen/01-stau-theoriefuchs` (2026-12-15)
 - Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.
