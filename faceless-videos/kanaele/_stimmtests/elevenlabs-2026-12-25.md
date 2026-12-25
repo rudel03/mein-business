@@ -15,10 +15,10 @@ Modell `eleven_v3`, Text = Anfang der jeweils letzten Folge, alle Stimmen `rate`
 | Kanal | Feste Stimme ab der nächsten neuen Folge |
 |---|---|
 | Brain Asks Why | Alden (Higgsfield), unverändert |
-| People Cheat Codes | **Alex** `yl2ZDV1MzN4HbQJbMihG` (ElevenLabs), vorläufig: zweite Runde läuft |
+| People Cheat Codes | **Alex** `yl2ZDV1MzN4HbQJbMihG` (ElevenLabs), `voice_settings: {"stability": 0}` = mehr Schauspiel, mit Regie-Tags je Satz |
 | RiseAgainClub | Seed Audio mit Referenz `8a726044…` (Higgsfield), unverändert |
 | OneMinuteRiddle | **Aiden** `4zVVKJJRwoOAAeUwtCQ1` (ElevenLabs) |
 
-## Zweite Runde People Cheat Codes (Auswahl offen)
+## Zweite Runde People Cheat Codes → Inhaber: „nr 1“ (Alex mit `stability` 0)
 Gleicher Text, Tempo angeglichen. 0 = Alex wie vorhin.
 1 Alex mit `stability` 0 (mehr Schauspiel) · 2 Hale `wWWn96OtTHu1sn8SRGEr` (Tempo 1,15) · 3 Marcus `y0s2ExEMuum3muUnA6Zd` (1,25) · 4 Mark Dynamic `3jR9BuQAOPMWUjWpi0ll` (1,18) · 5 Tyler `rPMkKgdwgIwqv4fXgR6N` (1,3)
