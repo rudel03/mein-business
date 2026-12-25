@@ -11,6 +11,7 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 | 25.12.2026 | 041 Läuse-Salon (55 s) | Schock-Satz | Auf diesem Kopf wohnen 200 Scheißviecher. | – | fehlt (Studio) | fehlt | – | 0 Kommentare, 7 Likes, 418 Aufrufe (2 h) |
 | 26.12.2026 | 042 Rohrreiniger (35 s, Kurz-Test, ohne Aufruf, neue Du-Stimme) | Schock-Bild + Schock-Wort | Scheiße, in deinem Abfluss wohnt was! | – | fehlt (Studio) | fehlt | – | – |
 | 25.12.2026, 18:31 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | fehlt (Studio) | fehlt | – | – |
+| 26.12.2026, 17:00 Uhr | 044 Fußpflege (41 s, Test 40–50 s, ohne Aufruf) | Schock-Bild + Schock-Wort | Scheiße, der Käsefuß klebt dir im Gesicht! | – | fehlt (Studio) | fehlt | – | – |
 
 ### Aus Referenz `kanaele/geschaeftsmodelle/referenzen/01-stau-theoriefuchs` (2026-12-15)
 - Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.
