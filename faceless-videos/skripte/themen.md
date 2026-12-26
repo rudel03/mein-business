@@ -34,14 +34,14 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 - ☐ **Taubenabwehr** (Spikes, Netze, pro Meter) · Plotwist: Die Tauben gründen eine Gegenfirma – Menschenabwehr-Spikes auf Parkbänken.
 - ✅ **Kaugummi-Entfernung für Städte** (022) (Heißdampf, pro m²) · Plotwist: Er formt aus dem ganzen Kaugummi eine 3-Meter-Kugel und verkauft sie an den Kaugummiautomaten-Typen (Crossover!).
 - ☐ **Weihnachtsbaum-Verkauf** (4 Wochen Saison, Einkauf vs. Verkauf pro Meter) · Plotwist: Im Januar kauft er die alten Bäume zurück, klebt Nadeln dran und verkauft sie im Dezember wieder.
-- ☐ **Ringfinder mit Metalldetektor** (Leute zahlen Finderlohn/Pauschale für verlorene Eheringe am Strand) · Plotwist: Er findet so viele Ringe, dass er alle Leute am Strand gleichzeitig neu verheiratet.
+- ▶ (046, Szenen fertig, Einstieg fehlt noch) **Ringfinder mit Metalldetektor** (Leute zahlen Finderlohn/Pauschale für verlorene Eheringe am Strand) · Plotwist: Er findet so viele Ringe, dass er alle Leute am Strand gleichzeitig neu verheiratet.
 - ✅ **Wutraum** (040, Leute zahlen fürs Kaputtschlagen)
 - ❌ (039, abgelehnt 24.12.: „keine gute idee“) **Hühner vermieten** (Rent-a-Huhn: Stall + Hühner für ein paar Wochen) · Plotwist: Die Hühner legen so viele Eier, dass der Kunde einen Eierstand aufmacht und den Vermieter pleitemacht.
 - ❌ (015, abgelehnt 15.12.: verwirrend) **Fotobox-Vermietung** (Hochzeiten, Pauschale + Druck) · Plotwist: Die Fotobox macht so viele Fotos, dass sie am Ende selbst heiratet – die Kaffeemaschine.
 - ☐ **Eiswürfel-Lieferant** (Gastro, Festivals, Sommer) · Plotwist: Stammkunde wird ein Eisbär aus dem Zoo – zahlt in Fisch.
 - ✅ (043) **Hundekot-Service im Garten** (Abo pro Woche) · Plotwist: Er ist so gut, dass die Hunde ihn selbst anrufen.
 - ✅ (044) **Mobile Fußpflege** · Plotwist: Koch hält die Hornhaut für Parmesan, Kritikerin fragt nach dem Tier.
-- ☐ **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
+- ✅ (045) **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
 - ☐ **Werbung auf Toilettentüren** (Clubs, Raststätten, Preis pro Fläche/Monat) · Plotwist: Die Werbung ist so gut, dass keiner mehr das Klo verlässt.
 - ✅ **Winterdienst (019) / Schneeräumen** (Saisonpauschale, egal ob's schneit) · Plotwist: Er räumt so gründlich, dass er den Winter abbestellt – Pauschale kassiert er trotzdem.
 - ☐ **Grabpflege-Verträge** (Dauergrabpflege über viele Jahre, Treuhand) – respektvoll halten · Plotwist: Der Vertrag läuft so lange, dass der Gärtner am Ende sein eigenes Grab mitpflegt – zum Kundenpreis.

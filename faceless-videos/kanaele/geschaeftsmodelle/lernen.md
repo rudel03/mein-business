@@ -12,6 +12,7 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 | 26.12.2026 | 042 Rohrreiniger (35 s, Kurz-Test, ohne Aufruf, neue Du-Stimme) | Schock-Bild + Schock-Wort | Scheiße, in deinem Abfluss wohnt was! | – | fehlt (Studio) | fehlt | – | – |
 | 25.12.2026, 18:31 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | **36,4 %** (nach rund 3 h) ❌ | fehlt | – | 868 Aufrufe, davon 406 „engaged“; Kurve nach 2 h flach → `PRODUKTIONSREGELN.md` §0 |
 | 26.12.2026, 17:00 Uhr | 044 Fußpflege (47 s, v6 = **erste ruhige Folge**, ohne Aufruf) | Verwechslung, ruhig erzählt; Klarheits-Test mit/ohne Ton klar 7,5/9,0, überreizt 5/3 (v4: klar 7,7/6,0, überreizt 7,3/8,0) | Das sieht aus wie Parmesan. Aber du raspelst gerade Opas Fuß! | – | fehlt (Studio) | fehlt | – | – |
+| 27.12.2026, 12:00 Uhr | 045 Opa als Parkhaus (44 s, ohne Aufruf) | **Mensch als Ding**, Kette Aber/Also, Rückgriff im Schluss; Blindtest 46 bei nötigen 39 | Du vermietest deinen Opa. Als Parkhaus! | – | fehlt (Studio) | fehlt | – | – |
 
 ### Aus Referenz `kanaele/geschaeftsmodelle/referenzen/01-stau-theoriefuchs` (2026-12-15)
 - Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.

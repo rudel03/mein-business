@@ -4,17 +4,23 @@ Jeder Einstieg tritt einzeln gegen drei eigene Videos mit bekannter Bleibequote 
 Ergebnis: mittlere geschätzte Bleibequote je Einstieg und mittlerer Platz. Nur der VERGLEICH zählt, nicht die Prozentzahl selbst."""
 import base64,json,random,re,subprocess,sys,time,urllib.request
 from concurrent.futures import ThreadPoolExecutor
-MODELLE=["gemini-flash-latest","gemini-flash-lite-latest"]
+MODELLE=["gemini-flash-latest","gemini-flash-lite-latest"]; RESERVE=["gemini-3-flash-preview"]   # Reserve nur, wenn beide leer sind. Kostenlos am Tag: flash 20, flash-lite 500 Anfragen, für ALLE Kanäle zusammen (ein Einstieg = 12)
 LEUTE=["17, Schüler, wischt extrem schnell","24, scrollt abends müde auf dem Sofa","33, Handwerker, genervt von Werbung und Kinderkram","28, liebt schwarzen Humor","41, zwei Kinder, wischt fast alles weg","20, Studentin, schaut nur, was sie sofort neugierig macht"]
 def streifen(p):
     if p.lower().endswith((".jpg",".png")): return open(p,"rb").read()
     return subprocess.run(["ffmpeg","-v","error","-t","1.9","-i",p,"-vf",r"select='eq(n\,0)+eq(n\,12)+eq(n\,24)+eq(n\,36)+eq(n\,51)',scale=270:-1,tile=5x1","-fps_mode","passthrough","-frames:v","1","-f","image2pipe","-c:v","mjpeg","-q:v","4","-"],capture_output=True,check=True).stdout
+LEER=set()   # Modelle, deren Tageskontingent aufgebraucht ist (gemini-flash-latest: nur 20 Anfragen am Tag, 26.12.2026)
 def frage(inhalt,nr):
     for v in range(6):
-        body={"model":MODELLE[(nr+v)%2],"messages":[{"role":"user","content":inhalt}],"temperature":.9}
+        M=[m for m in MODELLE if m not in LEER] or [m for m in RESERVE if m not in LEER]
+        if not M: return "FEHLER Tageskontingent aller Modelle leer"
+        modell=M[(nr+v)%len(M)]; body={"model":modell,"messages":[{"role":"user","content":inhalt}],"temperature":.9}
         r=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",data=json.dumps(body).encode(),headers={"Content-Type":"application/json","Authorization":"Bearer proxy"})
         try: return json.loads(urllib.request.urlopen(r,timeout=90).read())["choices"][0]["message"]["content"]
-        except Exception as ex: fehler=ex; time.sleep(4+5*v)
+        except Exception as ex:
+            fehler=ex
+            if getattr(ex,"code",0)==429 and b"per day" in ex.read(): LEER.add(modell); continue
+            time.sleep(4+5*v)
     return "FEHLER "+str(fehler)
 def lauf(nr,E):
     o=list(range(len(E))); random.Random(nr).shuffle(o); inhalt=[{"type":"text","text":f"Du bist diese Person: {LEUTE[nr%len(LEUTE)]}. Du wischst durch YouTube Shorts (deutsch). Du siehst die ersten 1,7 Sekunden von {len(E)} Videos, je 5 Bilder von links nach rechts, dazu den ersten gesprochenen Satz. Sei ehrlich und hart: Die meisten Videos wischst du weg."}]
