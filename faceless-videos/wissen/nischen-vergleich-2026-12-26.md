@@ -1,6 +1,6 @@
 # Nischen-Vergleich mit vidIQ (26.12.2026)
 
-Anlass: Inhaber „kann der nicht auch ähnliche videos in der niche vergleichen und dann auch verbessern“. Weg: `vidiq_outliers` (Shorts, Deutsch), `vidiq_channel_videos`, `vidiq_video_transcript`, `vidiq_watch_shortform_content` (KI-Beschreibung, Schnittzahlen daher ungefähr). Kosten rund 115 Credits.
+Anlass: Inhaber „kann der nicht auch ähnliche videos in der niche vergleichen und dann auch verbessern“. Weg: `vidiq_outliers` (Shorts, Deutsch), `vidiq_channel_videos`, `vidiq_video_transcript`, `vidiq_watch_shortform_content` (KI-Beschreibung, Schnittzahlen daher ungefähr). Kosten 130 Credits.
 
 ## Vergleichbare deutsche 3D-Kanäle (Shorts bis 24.12.)
 | Kanal | Abos | Videos | Median Aufrufe | ab 1 Mio. | Länge |
