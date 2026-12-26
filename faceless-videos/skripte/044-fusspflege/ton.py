@@ -1,0 +1,21 @@
+"""Ton-Mix ohne Musik, ruhige Fassung v5: je Einstellung höchstens ein bis zwei leise Geräusche, die zeigen, was im Bild passiert. Aufruf im Arbeitsordner (plan.json, voice.f32, ../sfx/*.wav) -> ton.wav"""
+s=open(__file__.replace("044-fusspflege","034-eiswuerfel-pinguine")).read()
+exec(s[:s.index('bed("raum",0')])   # Werkzeuge load/put/bed/w/e aus Folge 034
+bed("raum",0,e(2),-40); bed("wind",e(2),e(3),-40); bed("raum",e(3),e(4),-40); bed("wind",w(4,"das"),e(6),-40); bed("raum",e(6),e(7),-38); bed("wind",e(7),e(9),-40); bed("raum",e(9),T,-37)
+for i in range(5): put("scratch",.1+i*.6,-22,.2,1.1+.1*(i%2))
+put("plopp",w(1,"schnitzel")-.15,-17)
+put("bell",e(2)+.1,-24,.5); put("tuer",w(2,"leuten")-.1,-19,.6)
+put("bell",w(3,"fertig")-.05,-22,.5,1.3)
+for i in range(4): put("schnee",w(3,"und")+.1+i*.35,-25,.25,1.4)
+put("plopp",e(4)+.75,-19); put("plopp",w(4,"sechs"),-20,None,1.15)
+put("kasse",w(4,"210"),-15)
+for i in range(4): put("schritt",e(5)+.15+i*.42,-21,.2,.9)
+put("stampf",w(5,"und")+.75,-18,.4)
+for i in range(3): put("schnee",e(6)+.2+i*.42,-26,.15,1.6)
+put("boom",e(8)-.02,-20)
+for i in range(5): put("schnee",e(9)+.7+i*.35,-25,.25,1.4)
+put("teller",w(10,"probiert")-.1,-22,.4)
+put("stampf",w(13,"der")+.12,-14,.5); put("teller",w(13,"der")+.14,-20,.5)
+en_=np.sqrt(np.convolve(v**2,np.ones(2400)/2400,"same")); g=1-.45*np.clip(en_/.08,0,1); y=v+(fx[:N]*g+amb*g)*.9
+y.astype(np.float32).tofile("mix.f32")
+subprocess.run("ffmpeg -y -v error -f f32le -ar 48000 -ac 1 -i mix.f32 -af loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000 -ac 2 ton.wav",shell=True,check=True)
