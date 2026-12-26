@@ -84,3 +84,5 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 12 | Stuck in an Elevator With a Bear | Aufzug im Schacht, Bär als Koch | Logik (Wahrheit/Lüge) | Blau; nur dann ist genau eine Aussage wahr (Rot und Grün ergäben je zwei) |
 | 13 | Stuck in a Washing Machine | Trommel mit Wasser, Schaum, Socken | Schubfachprinzip | 3 Socken; zwei können rot + blau sein, die dritte passt immer |
 | 14 | Stuck in a Fridge – Cake Thief | offener Kühlschrank, sprechendes Essen | Wer lügt? | das Ei: Tür zu = Licht aus, es kann nichts gesehen haben (Sahne auf dem Rücken) |
+| 15 | Stuck in a Blender | Mixer mit Skala 0–10, Obst, Ofenhandschuh am Knopf | Schnecke im Brunnen (+3/−2) | 8 Minuten: nach 7 bei Strich 7, dann +3 = 10 und draußen, kein Zurückrutschen |
+| 16 | Stuck in a Vending Machine | Snackautomat mit vier Fächern, hungriger Bär | Türsteher-Code (Buchstaben zählen) | 3: TWELVE hat 6, SIX 3, TEN 3 Buchstaben; „die Hälfte“ (5) ist im Rätsel als falsch gezeigt |

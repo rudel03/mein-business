@@ -1,0 +1,13 @@
+{"title":"Stuck in a Blender – Three Up, Two Down",
+"end":37.7, "count":15.1,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're stuck in a blender. And somebody wants a smoothie!"],
+["climb", 4.05, "Every minute, Phil climbs three marks. Then he slides back two!"],
+["top", 8.27, "The exit is mark ten. In nine minutes, he's juice!"],
+["ask", 13.03, "How many minutes does he need? Go!"],
+["ans", 25.25, "Just eight!"],
+["why1", 26.62, "After seven minutes, he's at mark seven."],
+["why2", 29.76, "Then three more, and he's out. No sliding back!"],
+["last", 33.57, "He made it! Oh... banana peel."]
+]}

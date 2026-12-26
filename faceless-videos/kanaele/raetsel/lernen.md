@@ -4,3 +4,14 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 
 | Datum | Video | Hook-Formel | Hook-Satz | Testzuschauer Ø | Angesehen vs. weggewischt | Ø angesehen % | Abbruch bei | Kommentare/Shares |
 |---|---|---|---|---|---|---|---|---|
+
+## YouTube-Zahlen aus Postiz (Stand 26.12.2026, ca. 19 Uhr deutscher Zeit)
+Nur Aufrufe, Likes, Kommentare; Wiedergabedauer und Wegwisch-Quote zeigt nur YouTube Studio. Die Folgen sind unterschiedlich lange online, also noch kein Urteil (erst nach 20 Folgen).
+
+| Folge | online seit (UTC) | Länge | Aufrufe | Likes | Kommentare |
+|---|---|---|---|---|---|
+| 10 Gummienten | 24.12. 23:08 | 57,8 s | 871 | 11 | 0 |
+| 11 Kamin | 25.12. 11:00 | 57,8 s | 981 | 12 | 2 |
+| 12 Aufzug mit Bär | 25.12. 17:50 | 53,4 s | 1299 | 7 | 1 |
+| 13 Waschmaschine | 26.12. 11:00 | 36,2 s | 1121 | 9 | 1 |
+| 14 Kühlschrank | 26.12. 16:00 | 48,6 s | 521 (nach rund 2 Stunden) | 7 | 0 |

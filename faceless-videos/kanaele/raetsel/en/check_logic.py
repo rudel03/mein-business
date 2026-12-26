@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 14 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 16 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -71,3 +71,13 @@ S13 = min(n for n in range(1, 21) if all(max(r, n - r) >= 2 for r in range(max(0
 assert S13 == 3; print('13: sicheres Paar ab', S13, 'Socken (2 reichen nicht: rot + blau)')
 # 14: Tür zu → Licht aus. Welche Aussage braucht Licht? Nur die des Eis („I saw“).
 A14 = {'milk': 'asleep', 'pickles': 'heard', 'egg': 'saw'}; assert [k for k, v in A14.items() if v == 'saw'] == ['egg']; print('14: nur das Ei behauptet, im Dunkeln etwas gesehen zu haben')
+# 15: Mixer: jede Minute 3 Striche hoch, dann 2 zurück; Ausgang bei Strich 10 (wer oben ist, rutscht nicht mehr)
+h15 = m15 = 0
+while True:
+    m15 += 1; h15 += 3
+    if h15 >= 10: break
+    h15 -= 2
+    if m15 == 7: assert h15 == 7
+assert (h15, m15) == (10, 8) and m15 < 9; print('15: draußen in Minute', m15, '(nach 7 Minuten bei Strich 7), vor dem Mixen in Minute 9')
+# 16: Automat: Antwort = Zahl der Buchstaben; „die Hälfte“ passt zu beiden Beispielen, ist aber durch „5 ist falsch“ ausgeschlossen
+W16 = {'TWELVE': (12, 6), 'SIX': (6, 3)}; assert all(len(w) == a and n / 2 == a for w, (n, a) in W16.items()); assert len('TEN') == 3 != 10 / 2; print('16: TEN hat', len('TEN'), 'Buchstaben; die Hälfte (5) ist im Rätsel als falsch gezeigt')
