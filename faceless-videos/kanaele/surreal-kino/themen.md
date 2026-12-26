@@ -1,5 +1,5 @@
 # Themen Surreal-Kino
-- [ ] s001 **Lost Sock** – Waschmaschine → Land der verlorenen Socken. Gary hat jetzt Familie. *(fertig, wartet auf Freigabe)*
+- [ ] s001 **Lost Sock** – Waschmaschine → Land der verlorenen Socken. Gary hat jetzt Familie. *(v1 abgelehnt, Stilprobe v2 wartet auf Freigabe)*
 - [ ] **TV Remote** – Sofaritze → Unterwelt mit Fernbedienungen, Münzen, Krümel-König.
 - [ ] **Low Battery** – 1 % Akku: Das Handy liegt im Krankenhaus, Dex wartet im Flur.
 - [ ] **Leftovers** – Tupperdose ganz hinten im Kühlschrank hat eine Zivilisation gegründet.

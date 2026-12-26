@@ -1,0 +1,166 @@
+[
+ {
+  "model": "nano_banana_3",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Redesign this man as a surreal sculpted 3D cartoon creature, keep his outfit and colours: blond mullet, brown horseshoe moustache, small round orange glasses, mint green flamingo bowling shirt, burgundy velour pants rolled up, red-and-white striped knee sock on one foot, other foot bare. NOT a normal human: face like a carved clay mask, long heavy rectangular jaw, tiny forehead, huge drooping nose, thick waxy lips, skin like hand-modelled plasticine with pores. Grotesque lumpy forearms twice as thick as his head, made of knotted bulging potato-like muscles, gigantic knuckly hands, narrow hips, thin long legs. Full body head to toe, plain light grey background. Tack sharp everywhere, deep focus f/16, crisp micro detail, high local contrast HDR, small-sensor action camera look, no blur, no film grain, no glow. No text."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "15b02cbb-2ab7-489e-80fc-03846ae2006b",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Redesign this woman as a surreal sculpted 3D cartoon creature, keep her outfit and colours: towering teal beehive hair with clothes pegs and a pencil, plum eyeshadow, orange lipstick, big hoop earrings, mustard yellow work dress with white collar, white shoes. NOT a normal human: face like a smooth porcelain puppet mask, extremely long narrow face, gigantic half-closed eyelids covering a third of the face, thin drawn eyebrows, long pointed nose, big glossy protruding orange lips, giraffe neck, noodle arms with very long fingers, tiny waist. Young-looking smooth waxy skin, no wrinkles. Full body head to toe, plain light grey background. Tack sharp everywhere, deep focus f/16, crisp micro detail, high local contrast HDR, small-sensor action camera look, no blur, no film grain, no glow. No text."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "film_story",
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "medias": [
+   {
+    "value": "e8108c5f-757f-4e84-8121-c5152808d6df",
+    "role": "image_references"
+   },
+   {
+    "value": "4e612575-61e8-49d9-8be2-3abec7614e47",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "A frame from a surreal cartoon-like short film with sculpted hyper-detailed characters. Night laundromat, ultra wide action-camera view from slightly low, strong wide-angle perspective, fills the whole frame. The muscular man from image 1 sits stuck in the round door of a swollen, melting, candy-like glossy mint green washing machine, soaked with foam, his huge lumpy arms and hands hanging out toward the camera, one red-and-white striped sock foot and one bare foot sticking out. His shirt is real wet cotton, his hair real wet hair, his skin knobbly and pored. The woman from image 2 leans over the top of the machine on one elbow, other long hand raised in a questioning gesture, looking down at him. Room packed with detail: glossy tangerine walls bulging and curved, shelves crammed with dozens of colourful detergent bottles and boxes with invented unreadable labels, stickers, posters, hanging laundry, baskets, round ceiling lamps, air vents, chaotic colourful mosaic floor with cracked tiles. EVERYTHING TACK SHARP from foreground to the far wall, deep depth of field f/16, crisp micro detail, high local contrast HDR, saturated clean colours, hard small light reflections. No bokeh, no blur, no film grain, no haze, no glow, no logos."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "film_story",
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "medias": [
+   {
+    "value": "e8108c5f-757f-4e84-8121-c5152808d6df",
+    "role": "image_references"
+   },
+   {
+    "value": "4e612575-61e8-49d9-8be2-3abec7614e47",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "A frame from a surreal cartoon-like short film with sculpted hyper-detailed characters. Night laundromat, ultra wide action-camera view from slightly low, strong wide-angle perspective, fills the whole frame. The man from image 1 is stuck head first inside a swollen, melting, candy-like glossy mint green washing machine: only his burgundy velour shorts, his thin long bare legs kicking up in the air and part of his flamingo shirt stick out of the round door, one foot wears the red-and-white striped knee sock, the other foot is bare, foam spraying out. The woman from image 2 leans on the machine with one elbow, other long hand raised in a bored questioning gesture, looking at the legs, mouth slightly open. Room packed with detail: glossy tangerine walls bulging and curved, shelves crammed with dozens of colourful detergent bottles and boxes with invented unreadable labels, stickers, posters, hanging laundry, baskets, round ceiling lamps, air vents, chaotic colourful mosaic floor with cracked tiles. EVERYTHING TACK SHARP from foreground to the far wall, deep depth of field f/16, crisp micro detail, high local contrast HDR, saturated clean colours, hard small light reflections. No bokeh, no blur, no film grain, no haze, no glow, no logos."
+ },
+ {
+  "model": "kling_4_5_preview",
+  "duration": 6,
+  "resolution": "1080p",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "e5426d64-4459-4b85-b044-08435535dea2",
+    "role": "start_image"
+   }
+  ],
+  "prompt": "Surreal 3D cartoon with sculpted puppet-like characters. Snappy exaggerated cartoon acting: fast pose-to-pose moves, quick head turns, big hand gestures, clear holds between poses, stretchy expressive mouths and eyelids. The tall woman flicks her raised hand, snaps her long neck down toward the man, blinks slowly with her giant eyelids and says in a flat raspy bored voice: \"So? Did you find it?\" The big man slowly turns his heavy head up to her, his jaw wobbles, foam slides down his face, and he says in a very deep sad voice: \"He's got kids now.\" She freezes, one eyebrow jumps up. Fixed camera with very slight handheld drift. Everything stays tack sharp from foreground to background, deep focus, crisp detail, no motion blur, no depth of field, no film grain, no glow. Room sounds and foam only, no music, no subtitles."
+ },
+ {
+  "model": "minimax_h3",
+  "duration": 6,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "e5426d64-4459-4b85-b044-08435535dea2",
+    "role": "start_image"
+   }
+  ],
+  "prompt": "Surreal 3D cartoon with sculpted puppet-like characters. Snappy exaggerated cartoon acting: fast pose-to-pose moves, quick head turns, big hand gestures, clear holds between poses, stretchy expressive mouths and eyelids. The tall woman flicks her raised hand, snaps her long neck down toward the man, blinks slowly with her giant eyelids and says in a flat raspy bored voice: \"So? Did you find it?\" The big man slowly turns his heavy head up to her, his jaw wobbles, foam slides down his face, and he says in a very deep sad voice: \"He's got kids now.\" She freezes, one eyebrow jumps up. Fixed camera with very slight handheld drift. Everything stays tack sharp from foreground to background, deep focus, crisp detail, no motion blur, no depth of field, no film grain, no glow. Room sounds and foam only, no music, no subtitles."
+ },
+ {
+  "model": "magi_2",
+  "duration": 6,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "e5426d64-4459-4b85-b044-08435535dea2",
+    "role": "start_image"
+   }
+  ],
+  "prompt": "Surreal 3D cartoon with sculpted puppet-like characters. Snappy exaggerated cartoon acting: fast pose-to-pose moves, quick head turns, big hand gestures, clear holds between poses, stretchy expressive mouths and eyelids. The tall woman flicks her raised hand, snaps her long neck down toward the man, blinks slowly with her giant eyelids and says in a flat raspy bored voice: \"So? Did you find it?\" The big man slowly turns his heavy head up to her, his jaw wobbles, foam slides down his face, and he says in a very deep sad voice: \"He's got kids now.\" She freezes, one eyebrow jumps up. Fixed camera with very slight handheld drift. Everything stays tack sharp from foreground to background, deep focus, crisp detail, no motion blur, no depth of field, no film grain, no glow. Room sounds and foam only, no music, no subtitles."
+ },
+ {
+  "model": "seedance_2_6",
+  "mode": "omni_reference",
+  "duration": 6,
+  "resolution": "720p",
+  "bitrate_mode": "high",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "e5426d64-4459-4b85-b044-08435535dea2",
+    "role": "start_image"
+   }
+  ],
+  "prompt": "Surreal 3D cartoon with sculpted puppet-like characters. Snappy exaggerated cartoon acting: fast pose-to-pose moves, quick head turns, big hand gestures, clear holds between poses, stretchy expressive mouths and eyelids. The tall woman flicks her raised hand, snaps her long neck down toward the man, blinks slowly with her giant eyelids and says in a flat raspy bored voice: \"So? Did you find it?\" The big man slowly turns his heavy head up to her, his jaw wobbles, foam slides down his face, and he says in a very deep sad voice: \"He's got kids now.\" She freezes, one eyebrow jumps up. Fixed camera with very slight handheld drift. Everything stays tack sharp from foreground to background, deep focus, crisp detail, no motion blur, no depth of field, no film grain, no glow. Room sounds and foam only, no music, no subtitles."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "edit",
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "medias": [
+   {
+    "value": "92d49948-4b1b-4628-ba1e-b7e8cb8848e7",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Keep this picture exactly as it is, same characters, same room, same framing, same sharpness. Only remove the two loose socks lying on the floor (the striped one at the left and the white one with red stripes at the front) and show clean cracked mosaic tiles with a little foam there instead."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "film_story",
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "medias": [
+   {
+    "value": "e8108c5f-757f-4e84-8121-c5152808d6df",
+    "role": "image_references"
+   },
+   {
+    "value": "d601acb5-2d66-409f-ad66-21639ad94338",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "A frame from a surreal cartoon-like short film with sculpted hyper-detailed characters. Ultra wide action-camera view from low, strong wide-angle perspective, fills the whole frame. The muscular man from image 1 sits in the middle of an endless landscape of hills made of thousands of colourful patterned socks, legs stretched toward the camera, one foot in the red-and-white striped knee sock (his left foot, right side of the picture), other foot huge and bare, giant lumpy hands resting in the socks, a plain bright blue sock lying on his head, baffled face. His shirt is real wrinkled cotton, his hair real hair. Behind him a tiny village of knitted houses with lit windows and clotheslines, and a gigantic round chrome washing machine door floating in the sky like a moon with glowing blue glass. Vivid lilac, turquoise and peach sky with crisp sculpted cartoon clouds. EVERYTHING TACK SHARP from the nearest sock to the horizon, deep depth of field f/16, crisp micro detail of every knit stitch, high local contrast HDR, saturated clean colours. No bokeh, no blur, no film grain, no haze, no glow, no text, no logos."
+ },
+ {
+  "model": "minimax_h3",
+  "duration": 7,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "c505a0d0-e8a2-4e9b-aa9e-9650d37e6106",
+    "role": "start_image"
+   }
+  ],
+  "prompt": "Surreal 3D cartoon with sculpted puppet-like characters. Snappy exaggerated cartoon acting: fast pose-to-pose moves, quick head turns, big hand gestures, clear holds between poses. From the very first frame the legs of the man stuck head first in the washing machine kick and pedal wildly, the machine shakes and hops, foam spurts out. The tall woman flicks her hand at the legs, tilts her long neck, her giant eyelids droop, and says in a flat raspy bored voice: \"You climbed in there... for one sock?\" The legs stop dead. From inside the drum a very deep muffled echoing male voice answers: \"It's my good sock.\" Then with a loud slurp both legs are sucked into the drum in a split second and the round door slams shut. She does not react, only blinks once. Fixed wide camera, no zoom. Everything stays tack sharp from foreground to background, deep focus, crisp detail, no motion blur, no film grain, no glow. Room and machine sounds only, no music, no subtitles."
+ },
+ {
+  "model": "minimax_h3",
+  "duration": 6,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "985b3595-124e-4f2d-80c4-20a3b5e4c01d",
+    "role": "start_image"
+   }
+  ],
+  "prompt": "Surreal 3D cartoon with sculpted puppet-like characters. Snappy exaggerated cartoon acting: fast pose-to-pose moves, quick head turns, clear holds between poses, stretchy expressive mouth. The big man sits still for a moment, then snaps his heavy head to the left, then to the right, eyes popping wide behind his orange glasses, lifts one giant hand and lets a handful of socks fall through his fingers, wiggles his bare toes, the blue sock wobbles on his hair. He looks into the camera and says in a very deep, calm, dry voice: \"Huh. So this is where they all go.\" Far behind him two tiny sock creatures turn their heads and stare. Soap bubbles drift. Fixed wide camera, no zoom. Everything stays tack sharp from foreground to horizon, deep focus, crisp detail, no motion blur, no film grain, no glow. Soft wind only, no music, no subtitles."
+ }
+]

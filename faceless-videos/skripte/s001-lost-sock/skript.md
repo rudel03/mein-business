@@ -1,5 +1,6 @@
 # s001 „Lost Sock“ (42,5 s, Pilot Surreal-Kino)
-Stand 26.12.2026: fertig, wartet auf Freigabe. Nicht geplant, der Kanal existiert noch nicht.
+**❌ v1 (alles unten) vom Inhaber abgelehnt, 26.12.2026:** nicht scharf genug, bewegt sich nicht wie ein Cartoon. Geschichte und Text bleiben.
+**🆕 v2, Stilprobe (20 s, 3 Szenen) wartet auf Freigabe:** `v2/prompts.json` + Stimm-Pläne `v2/p_*.json`. Clips (MiniMax H3): Auftakt `2a9e416e-5c1a-4d31-89f4-226170b9c1d7`, Sockenland `372302a7-126b-4e6d-9907-2686271e1a1e`, Rückkehr `3635a2e3-c247-4639-acd0-b72acca8f81c`. Nach Freigabe fehlen: Fall durch die Trommel, Dorf, Veranda, Familie, Abschied, Schluss-Socke (Gary vorher als v2-Figur).
 
 | Zeit | Bild | Text |
 |---|---|---|
