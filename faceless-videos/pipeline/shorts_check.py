@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prüft FERTIGE Shorts jedes Kanals gegen PRODUKTIONSREGELN.md (§5–§7). Kostet keine Credits.
+"""Prüft FERTIGE Shorts jedes Kanals gegen PRODUKTIONSREGELN.md (§00, §5–§7). Kostet keine Credits.
 Aufruf:  python3 pipeline/shorts_check.py <ausgabe-ordner> <video.mp4> [weitere.mp4 …]
 Ausgabe: Ampel je Video + <name>_check.jpg (Bilder bei 0,0 / 0,5 / 1,0 s und die letzte Sekunde) + <name>_check.json.
 Das Programm findet Verdachtsstellen. Ob Bild 0 das Problem zeigt, entscheidet nur das Auge."""
@@ -50,17 +50,16 @@ def pruefe(f, aus):
     n = Path(f).stem; D = probe(f); m, fl = bewegung(f); S, sp = text(f); z = []
     ampel = lambda ok, t, warn=False: z.append(("✅ " if ok else "⚠️ " if warn else "❌ ") + t)
     ampel(D < 58.05, f"Länge {D:.1f} s" + (" (Richtwert 40–50 s)" if D > 50 else ""), False)
-    r = start_wucht(f); ampel(r >= 25, f"Wucht am Anfang: {r:.0f} % des Bildes ändern sich in der ersten halben Sekunde (Pflicht ab 25 %; Klo-Verleih 53, Hundehaufen 13)")
+    r = start_wucht(f); z.append(f"   Bewegung in der ersten halben Sekunde: {r:.0f} % (nur zur Info, keine Pflicht mehr, §00)")
     erst = " ".join(s[2] for s in S if s[0] < 3.2) or (S[0][2] if S else "")
     ampel(bool(DU.search(erst)), f"Zuschauer im ersten Satz: „{erst}“", True)
     st = stellen(m < .35, 1.0); ampel(not st, "Kein Stillstand ab 1 s" if not st else "Kaum Bewegung: " + ", ".join(f"{a}–{b} s" for a, b in st))
     schnitt = np.where(fl > .38)[0]; t = [0.0]
     for i in schnitt:
         if (i + 1) / FPS - t[-1] >= .4: t.append((i + 1) / FPS)
-    t.append(D); lang = max(zip(np.diff(t), t)); ampel(lang[0] <= 6, f"Etwa {len(t)-2} harte Bildwechsel, längste Einstellung {lang[0]:.1f} s ab {lang[1]:.1f} s (Kamerafahrten zählen nicht)", True)
-    # Sekunde 3-10: dort verlieren unsere Videos die meisten Zuschauer (wissen/eigene-zahlen-2026-12-25.md)
-    fr = [(min(b, 10) - max(x, 3), x, b) for x, b in zip(t, t[1:]) if b > 3 and x < 10]; fl_ = max(fr)
-    ampel(fl_[0] <= 2.5, f"Sekunde 3–10: längste Einstellung {fl_[0]:.1f} s ({fl_[1]:.1f}–{fl_[2]:.1f} s, Ziel höchstens 2,5 s)", True)
+    t.append(D); E = np.diff(t); n_ = len(t) - 1; kurz = int((E < 1.2).sum())
+    ampel(E.max() <= 6, f"Längste Einstellung {E.max():.1f} s ab {t[int(E.argmax())]:.1f} s", True)
+    ampel(n_ / D <= 22 / 45 and kurz <= 2, f"Ruhe (§00): etwa {n_} Einstellungen, im Schnitt {D/n_:.1f} s, davon {kurz} unter 1,2 s (Ziel höchstens rund 20 in 45 s)", True)
     ende = [s for s in S if s[0] > D * .7]; cta = [s for s in ende if AUFRUF.search(s[2])]
     if cta:                                        # die Frage direkt davor gehört zum Aufruf
         i = S.index(cta[0])
