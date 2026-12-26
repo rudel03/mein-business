@@ -9,10 +9,10 @@ Note der Testrunde (kleines Gemini-Modell, 2 Läufe), alles außer e002/e003 noc
 - ▶ **Why do you jerk awake right before falling asleep?** 9,7 (e002, Probevideo fertig)
 - ✅ Why do you walk into a room and forget why? 8,8 (e003, veröffentlicht 25.12.)
 - ✅ Why can't you tickle yourself? 8,7 (e004)
-- ✅ Why does a song get stuck in your head? 7,7 (e006, geplant 26.12.)
-- ☐ Why does your voice sound weird on recordings? 7,2
-- ✅ Why do your fingers get wrinkly in water? 6,5 (e007, geplant 26.12.)
-- ☐ Why is there a tiny hole in airplane windows? 6,2
+- ✅ Why does a song get stuck in your head? 7,7 (e006, veröffentlicht 26.12.)
+- ▶ Why does your voice sound weird on recordings? 7,2 (e008, Skript-Entwurf)
+- ✅ Why do your fingers get wrinkly in water? 6,5 (e007, veröffentlicht 26.12.)
+- ▶ Why is there a tiny hole in airplane windows? 6,2 (e009, Skript-Entwurf)
 - ☐ Why is yawning contagious? 5,8
 - ☐ How does a gas pump know your tank is full? 5,8 (e001, altes Skript, nicht im neuen Stil)
 - ☐ Why does your stomach growl? 4,5

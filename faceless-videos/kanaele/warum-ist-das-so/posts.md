@@ -42,10 +42,13 @@ TikTok/Instagram: gleicher Text ohne #shorts; TikTok-Titel höchstens 90 Zeichen
 ## Rhythmus seit 25.12.2026
 2 Videos am Tag, 12:00 und 17:00 Uhr deutscher Zeit, geplante Aufgabe täglich 20:11 Uhr. Eine Folge kostet rund 115 Higgsfield-Credits; die Aufgabe verlangt ab 20 Credits eine Rückfrage beim Inhaber.
 
-## e006 – Ohrwurm (📅 geplant: 26.12.2026, 12:00 Uhr; Post-ID `cmy3dqbr71jiipc08vspfg36j`)
+## e006 – Ohrwurm (✅ laut Postiz veröffentlicht: 26.12.2026, 12:00 Uhr; Post-ID `cmy3dqbr71jiipc08vspfg36j`)
 - Titel: Your brain is playing that song again 🧠🎤 #shorts · 41 s · https://uploads.postiz.com/XCkzZjwg2n.mp4
 
-## e007 – Schrumpelfinger (📅 geplant: 26.12.2026, 17:00 Uhr; Post-ID `cmy3dqbrn1jijpc08bblo9p8k`)
+## e007 – Schrumpelfinger (✅ laut Postiz veröffentlicht: 26.12.2026, 17:00 Uhr; Post-ID `cmy3dqbrn1jijpc08bblo9p8k`)
 - Titel: Your fingers just turned into raisins 🛁 #shorts · 35 s · https://uploads.postiz.com/VN0dkRtZDl.mp4
 
 Kosten e006 + e007 zusammen: 207 Higgsfield-Credits, Rest 277 (25.12. abends) = noch 2 Folgen. Auftrag des Inhabers 25.12.: „produzier 2 weitere für morgen und plan die“.
+
+## Stand 26.12.2026 abends
+27.12., 12:00 und 17:00 Uhr sind frei: kein fertiges Video vorrätig, neue Folgen kosten rund 200 Higgsfield-Credits und brauchen vorher das Ja des Inhabers (gefragt 25. und 26.12.). Guthaben 981. Skripte für e008 (eigene Stimme) und e009 (Loch im Flugzeugfenster) liegen als Entwurf bereit.
