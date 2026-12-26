@@ -30,6 +30,11 @@ Verworfen, obwohl gutes Bild: fremder Mann neben dem Jungen im Bett (wirkt falsc
 ## Skript-Test
 Fassung mit 13 Zeilen, zwei volle Läufe: Lacher 6/6 bei „Also hält Opa die Scheißkarren einfach hoch“, 6 und 5 von 6 bei „Fahrradständer“, 4/6 bei „Rücken gerade, Junge!“, nichts unklar. „Zwölf Autos. Das sind 240 Euro an einem Nachmittag!“ strichen 6/6 → „Aber Opa kriegt langsam Rücken!“ (0 gestrichen, bereitet den Schluss vor). Aufbau zu lang → vier Sätze auf zwei gekürzt. Die gekürzte Fassung lief wegen des leeren Gemini-Kontingents nicht noch einmal durch den Text-Test, nur durch den Klarheits-Test.
 
+## Klarheits-Test
+1. Fassung: mit Ton klar 8, überreizt 5; ohne Ton klar 8, überreizt 8 (Autos flogen gleichzeitig ins Bild, Geld sah aus, als zahle Papa, Fahrradständer kam aus dem Nichts). 2. Fassung: Autos stehen schon, kein Geld neben Papa, ein Fahrrad kündigt den Schluss an.
+**Noch nicht geplant (26.12. abends):** Klarheits-Test klar 8/8, aber überreizt 7–8 (Grenze 5), gemessen nur mit dem Reserve-Modell bei leerem Kontingent. Am 27.12. ab 9 Uhr im selben Lauf neben 044 messen, erst dann planen.
+`ton.m4a` = fertiger Ton-Mix, falls neu gerendert werden muss.
+
 ## Zahlen (abgerufen 26.12.2026, nur Auszug aus der Suche gelesen; im Bild als „Beispiel“, Umsatz)
 - Anwohner am Dortmunder Stadion vermieten Parkplätze an Spieltagen, ein Preis: 20 €: https://www.ruhrnachrichten.de/dortmund/bvb-parkplaetze-anwohner-vermieten-tankstelle-dortmund-w1270531-2002288857/
 - 12 × 20 € = 240 € ist eine Beispielrechnung.
