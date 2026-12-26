@@ -6,6 +6,9 @@ Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: 
 
 > **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
 
+## 🆕 Surreal-Kino · neuer Kanal (Arbeitstitel „Night Shift“, 26.12.2026)
+Inhaber schickte eine Vorlage („selber Stil, ähnliche Charaktere, Plot frei“): fotorealistische, groteske KI-Kurzfilme auf Englisch, trockener Dialog, keine Musik, keine Untertitel. Eigene Figuren Dex + Odette. Profil, Stil, Technik: `kanaele/surreal-kino/`. **Pilot s001 „Lost Sock“ (42,5 s) fertig, wartet auf Freigabe** (`skripte/s001-lost-sock/`). Echte Videoclips über Higgsfield `magi_2` (gut 110 Credits je Folge; Stand 26.12.: 1.112 übrig). Die alte Ablehnung von Higgsfield-Clips (002) betraf Business Bruder. Offen: Freigabe, Kanalname, YouTube-Konto + Postiz, Takt (2 Folgen am Tag wären nach rund 5 Tagen Credits-leer).
+
 ## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)
 Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst“, dazu: **keine Musik, mindestens 1 Minute, fragwürdiger Hook, Dopamin-Schleifen, zum Mitmachen animieren, krank absurdes Ende direkt vor der Antwort auf eine wichtige Frage.** Umsetzung = Folge **034** (`skripte/034-eiswuerfel-pinguine/`, wartet auf Freigabe).
 - Technik: eigener Baukasten `engine/knete.js` (Figuren `person`/`penguin`, Mimik, Requisiten), Seite `engine/knete.html` (Untertitel, Schilder oben), Renderer `engine/knete.mjs`, Szenen `engine/scenes/eis_knete.js`. Unabhängig von `index.html`.

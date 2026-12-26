@@ -1,0 +1,14 @@
+{
+ "id": "surreal-kino",
+ "name": "offen (Arbeitstitel Night Shift)",
+ "status": "Pilot s001 fertig (26.12.2026), Freigabe durch Inhaber offen",
+ "nische": "Surreale KI-Kurzfilme: grotesk-fotorealistische Figuren, Alltagsproblem führt in eine Traumwelt",
+ "sprache": "en",
+ "ton": "trocken, absurd, am Ende kurz rührend",
+ "laenge_s": [40, 55],
+ "musik": false,
+ "stimmen": {"DEX": "7fbQ7yJuEo56rYjrYaEh", "ODETTE": "lRGgBdmdfHYNiqPVpbiS", "GARY": "EaX6rnyDKjJx35tchi80", "KID": "VOGEEZj2Kly5dP9LrQy8", "LINKS": "4NJLA7OQNVkeKe4jVdHw"},
+ "recht": "Nur eigene Figuren; nichts von der Vorlage (mark450_) übernehmen. KI-Label setzen.",
+ "accounts": {"youtube": null},
+ "freigabe": true
+}
