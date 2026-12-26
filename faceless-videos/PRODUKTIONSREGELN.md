@@ -18,6 +18,8 @@ Wortlaut: „es ist alles irgendwie so unklar und undeutlich was da überhaupt p
 9. **Eine überraschende Wendung am Schluss reicht.** Sie muss aus dem folgen, was man gesehen hat.
 10. **Prüfung:** `python3 -I pipeline/klar_test.py <video.mp4>` (kostenlos, rund 1 Minute). Die Nacherzählung muss mit und ohne Ton stimmen, „klar“ mindestens 8, „überreizt“ höchstens 5. Zum Vergleich: alte 044 (v4) klar 7,7 und überreizt 7,3, ohne Ton 6,0 und 8,0. Danach selbst den Bilderbogen ansehen: Erklärt jedes Bild sich allein?
 
+**Test ab der nächsten Folge (Nischen-Vergleich 26.12., `wissen/nischen-vergleich-2026-12-26.md`), Pflicht nur bei Business Bruder:** Kette „Aber → Also“ mit 4 bis 5 Schritten, ein Ziel, höchstens 2 Orte, eigener fester Schlusssatz mit Rückgriff auf Satz 1, 2,6 bis 2,8 Wörter je Sekunde (statt Punkt 8) bei ruhigem Bild. Drei Folgen so bauen, dann mit Klo-Verleih und 044 vergleichen.
+
 **Was aus §0 bis §9 dadurch wegfällt:** Pflicht zu 25 % Bewegung in der ersten halben Sekunde, „zweiter Knall bei Sekunde 4“, Höchstdauer 2,5 s zwischen Sekunde 3 und 10, „jeder Satz ein neuer Knall“, „Bild 0 muss der Schaden sein“, „verrücktestes Bild“ um jeden Preis. **Was bleibt:** Du im ersten Satz, der erste Satz macht neugierig, kein Aufruf am Ende, unter 1 Minute, Schockwörter bei Business Bruder, eine feste Figur, 20 Folgen, dann urteilen.
 **Ehrlich:** Ob ruhiger bei uns wirklich mehr Leute hält, zeigen erst die Quoten. 044 v6 ist die erste ruhige Folge, danach mit Klo-Verleih (65,7 %) und Hundehaufen (36,4 %) vergleichen.
 

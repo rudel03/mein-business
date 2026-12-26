@@ -46,3 +46,5 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - Die drei Knet-Folgen liegen auf Platz 1 bis 3 (Schnitt 63 % gegen 57 %) → Look behalten. Nur drei Folgen, also Tendenz.
 - Klo-Verleih ist in beiden Werten vorn → beste Vorlage: echtes Geschäft zuerst, einfache Geschichte.
 - Ab 28.12. die Folgen 040–044 nachtragen (`vidiq_channel_analytics`, 5 Credits). „Stayed to watch“ je Short gibt vidIQ nur über die Browser-Erweiterung am Computer.
+- **Nischen-Vergleich 26.12.:** nächster Verwandter ist Marcos3DFilme (Median 224.105 Aufrufe). Test für die nächsten drei Folgen: Kette „Aber → Also“, ein Ziel, höchstens 2 Orte, eigener fester Schlusssatz. Details `wissen/nischen-vergleich-2026-12-26.md`.
+- vidIQ hat seit 26.12. 2.000 Credits im Monat (Stand danach selbst mit `vidiq_balance` prüfen, nie aus dem Gedächtnis nennen).
