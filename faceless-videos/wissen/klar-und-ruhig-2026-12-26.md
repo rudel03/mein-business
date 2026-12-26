@@ -12,6 +12,8 @@ Anlass: Inhaber findet unsere Folgen unklar und überreizt. Angesehen: Shorts vo
 
 **Unsere 044 v4 dagegen:** Einstieg aus der Mitte mit Rücksprung, 5 Stimmen, 9 Figuren, 38 Schnitte in 43 s, Flockenregen fast durchgehend. Klarheits-Test: klar 7,7, überreizt 7,3 (ohne Ton 6,0 und 8,0).
 
+**Neue 044 v6:** ein Erzähler von vorn nach hinten, rund 17 Einstellungen (im Schnitt 2,8 s), 47 s. Klarheits-Test: mit Ton klar 7,5 und überreizt 5,0, ohne Ton 9,0 und 3,0; Nacherzählung stimmt. Das Ziel „klar mindestens 8“ ist mit Ton knapp verfehlt: Der Ortswechsel zum Restaurant (Sekunde 21) kam den Testern plötzlich vor. Nächste Folge: den Wechsel mit einem Bild des Weges vorbereiten. Je Fassung nur ein bis zwei Antworten, also grobe Werte.
+
 ## Quellen
 - https://townrule.com/guides/how-zack-d-films-makes-his-videos/ (eigene Zählung des Autors, Anbieter eines Konkurrenz-Werkzeugs): 48 Shorts, Median 34 s; vier Texte mit 66–100 Wörtern, 2,6–3 Wörter je Sekunde; eine Annahme, ein „aber“, zwei bis drei Stufen, Schlusspointe.
 - https://marketing-examined.beehiiv.com/p/jenny-hoyos-shortform-video-playbook (aus zweiter Hand): Einstieg höchstens 3 s, „aber“ hält die Spannung, mit der besten Stelle enden.

@@ -7,7 +7,7 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 ## 🟢🟢 00. Klar und ruhig (Inhaber, 26.12.2026) – geht ALLEN anderen Abschnitten vor
 Wortlaut: „es ist alles irgendwie so unklar und undeutlich was da überhaupt passiert. geh das ruhiger und klarer an. es muss nicht verrückt und überstimulierend sein damit leute dran bleiben.“ Grundlage: `wissen/klar-und-ruhig-2026-12-26.md`. Die Leute bleiben, weil sie **verstehen, was passiert, und wissen wollen, wie es ausgeht**, nicht weil es wackelt.
 
-1. **Von vorn nach hinten erzählen.** Kein Einstieg aus der Mitte der Geschichte mit Rücksprung. Das erste Bild ist der Anfang der Geschichte und trotzdem ungewöhnlich („Du kriegst 35 Euro, wenn du diesen Scheißfuß anfasst.“).
+1. **Von vorn nach hinten erzählen.** Kein Einstieg aus der Mitte der Geschichte mit Rücksprung. Das erste Bild ist der Anfang der Geschichte und trotzdem ungewöhnlich („Das sieht aus wie Parmesan. Aber du raspelst gerade Opas Fuß!“). Ruhig heißt nicht langweilig: Der Einstieg muss weiter `hook_test.py` bestehen („Du kriegst 35 Euro, wenn du diesen Scheißfuß anfasst.“ war klar, fiel aber mit 19 durch; der Parmesan-Satz bekam 46, 56 und 62).
 2. **Ein Erzähler trägt die Geschichte.** Andere Figuren sagen nur dann einen Satz, wenn sie groß im Bild sind und der Satz die Geschichte weiterbringt.
 3. **Ein Satz = ein Bild = eine Handlung.** Man sieht genau das, was gerade gesagt wird. Ein Gegenstand steht im Mittelpunkt, nichts verdeckt Gesicht oder Gegenstand.
 4. **2 bis 4 s je Einstellung**, höchstens rund 20 Einstellungen in 45 s. Am selben Ort bleibt die Aufstellung gleich (wer links steht, bleibt links). Höchstens 3 bis 4 Orte.
