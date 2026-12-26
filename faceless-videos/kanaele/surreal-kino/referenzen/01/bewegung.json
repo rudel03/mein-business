@@ -1,0 +1,323 @@
+{
+ "fps": 30.0,
+ "dauer": 79.967,
+ "schnitte": 12,
+ "uebergaenge": [
+  {
+   "t": 8.73,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 26.4,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 34.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 36.57,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 38.33,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 40.07,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 47.07,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 50.57,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 53.4,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 58.17,
+   "art": "harter Schnitt"
+  },
+  {
+   "t": 64.8,
+   "art": "harter Schnitt + Zoom-Kick"
+  },
+  {
+   "t": 68.87,
+   "art": "harter Schnitt"
+  }
+ ],
+ "einstellungen": [
+  {
+   "start": 0,
+   "dauer": 8.73,
+   "kamera": "Zoom/Fahrt raus",
+   "energie": 0.39
+  },
+  {
+   "start": 8.73,
+   "dauer": 17.67,
+   "kamera": "Drehung/Orbit (Handkamera-Wackeln)",
+   "energie": 1.17
+  },
+  {
+   "start": 26.4,
+   "dauer": 7.93,
+   "kamera": "Zoom/Fahrt rein",
+   "energie": 0.56
+  },
+  {
+   "start": 34.33,
+   "dauer": 2.23,
+   "kamera": "Schwenk nach links",
+   "energie": 0.46
+  },
+  {
+   "start": 36.57,
+   "dauer": 1.77,
+   "kamera": "Schwenk nach rechts + Drehung (Handkamera-Wackeln)",
+   "energie": 1.03
+  },
+  {
+   "start": 38.33,
+   "dauer": 1.73,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 1.44
+  },
+  {
+   "start": 40.07,
+   "dauer": 7.0,
+   "kamera": "Bewegung im Bild, Kamera ruhig (Handkamera-Wackeln)",
+   "energie": 0.43
+  },
+  {
+   "start": 47.07,
+   "dauer": 3.5,
+   "kamera": "Schwenk nach rechts + Zoom",
+   "energie": 0.43
+  },
+  {
+   "start": 50.57,
+   "dauer": 2.83,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 1.11
+  },
+  {
+   "start": 53.4,
+   "dauer": 4.77,
+   "kamera": "Drehung/Orbit + Schwenk (Handkamera-Wackeln)",
+   "energie": 1.05
+  },
+  {
+   "start": 58.17,
+   "dauer": 6.63,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 2.53
+  },
+  {
+   "start": 64.8,
+   "dauer": 4.07,
+   "kamera": "Drehung/Orbit + Schwenk (Handkamera-Wackeln)",
+   "energie": 0.62
+  },
+  {
+   "start": 68.87,
+   "dauer": 11.13,
+   "kamera": "Zoom/Fahrt rein (Handkamera-Wackeln)",
+   "energie": 0.97
+  }
+ ],
+ "bewegung_pro_s": [
+  0.36,
+  0.39,
+  0.31,
+  0.24,
+  0.21,
+  0.22,
+  0.31,
+  0.44,
+  1.34,
+  1.26,
+  1.64,
+  0.92,
+  0.32,
+  0.28,
+  2.02,
+  1.42,
+  2.99,
+  1.6,
+  1.34,
+  3.44,
+  1.4,
+  0.07,
+  0.29,
+  0.41,
+  0.55,
+  0.43,
+  0.79,
+  0.47,
+  0.45,
+  0.63,
+  0.64,
+  0.29,
+  0.58,
+  0.63,
+  0.7,
+  0.41,
+  0.92,
+  1.14,
+  1.34,
+  1.45,
+  0.81,
+  0.18,
+  0.78,
+  0.64,
+  0.14,
+  0.34,
+  0.46,
+  0.64,
+  0.51,
+  0.42,
+  0.87,
+  1.17,
+  1.0,
+  1.57,
+  1.0,
+  0.94,
+  0.68,
+  1.31,
+  1.17,
+  1.46,
+  2.91,
+  3.05,
+  3.07,
+  3.59,
+  2.46,
+  1.42,
+  0.4,
+  0.18,
+  0.42,
+  1.08,
+  1.36,
+  1.28,
+  1.09,
+  0.68,
+  1.02,
+  1.16,
+  1.41,
+  0.77,
+  0.45,
+  0.34
+ ],
+ "rhythmus": "gleichmäßig",
+ "ton": {
+  "bpm": 108,
+  "beats": 117,
+  "schnitte_auf_beat": 2,
+  "anteil_auf_beat": 0.17,
+  "lautheit_db_pro_s": [
+   -34.1,
+   -29.7,
+   -30.9,
+   -36.3,
+   -34.2,
+   -26.9,
+   -30.2,
+   -37.0,
+   -33.8,
+   -35.3,
+   -36.5,
+   -35.4,
+   -32.4,
+   -30.9,
+   -35.5,
+   -29.4,
+   -36.9,
+   -30.7,
+   -27.9,
+   -29.4,
+   -39.4,
+   -34.8,
+   -32.7,
+   -35.8,
+   -36.4,
+   -35.5,
+   -36.5,
+   -33.4,
+   -32.7,
+   -33.1,
+   -37.2,
+   -41.0,
+   -33.8,
+   -32.2,
+   -30.2,
+   -33.3,
+   -33.2,
+   -30.5,
+   -31.0,
+   -28.6,
+   -27.8,
+   -29.4,
+   -27.1,
+   -34.7,
+   -31.3,
+   -30.2,
+   -28.5,
+   -28.6,
+   -30.5,
+   -28.4,
+   -28.3,
+   -29.0,
+   -28.2,
+   -28.4,
+   -32.8,
+   -32.4,
+   -32.0,
+   -34.5,
+   -33.3,
+   -30.7,
+   -30.5,
+   -29.6,
+   -28.5,
+   -31.8,
+   -35.4,
+   -34.7,
+   -37.5,
+   -35.6,
+   -36.3,
+   -40.8,
+   -40.4,
+   -36.7,
+   -40.6,
+   -39.5,
+   -36.1,
+   -33.5,
+   -25.4,
+   -18.2,
+   -17.1
+  ]
+ },
+ "sprechtempo_wpm_je_5s": [
+  96,
+  36,
+  36,
+  168,
+  0,
+  0,
+  12,
+  0,
+  0,
+  96,
+  132,
+  84,
+  0,
+  0,
+  0,
+  12
+ ]
+}

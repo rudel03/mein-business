@@ -18,6 +18,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | raetsel | Rätsel zum Mitraten (Countdown + Auflösung) | Test offen | Profil, Probevideo offen |
 | motivation | Motivation, schön animiert | Test offen (tief, ruhig) | Profil, Referenzen offen |
 | rap-woertlich | Rap wörtlich genommen | Andre (Knox sagt „Broder“) | Profil, **Rechtsfrage zuerst** |
+| surreal-kino | Surreale KI-Kurzfilme (Arbeitstitel „Night Shift“, Englisch) | je Figur eine feste Stimme, siehe `kanal.json` | Pilot s001 fertig 26.12.2026, Freigabe offen |
 
 Stimmproben: `_stimmtests/` (Akzent-Check-Ergebnis siehe CLAUDE.md). Endgültige Wahl trifft der Inhaber.
 

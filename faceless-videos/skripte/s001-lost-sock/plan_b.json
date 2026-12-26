@@ -1,0 +1,18 @@
+[
+ {
+  "von": 7.1,
+  "bis": 8.2,
+  "datei": "stimmen/05_dex.mp3",
+  "filter": "adelay=230:all=1"
+ },
+ {
+  "von": 8.25,
+  "bis": 10.98,
+  "stimme": "EaX6rnyDKjJx35tchi80"
+ },
+ {
+  "von": 12.2,
+  "bis": 14.8,
+  "datei": "stimmen/07_kid.mp3"
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "model": "auto",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "prompt": "Original character design, full body head to toe, standing, plain light grey studio background. Photorealistic yet grotesquely exaggerated caricature, like a hyper-detailed practical-effects sculpture photographed with an ultra wide 12mm lens. DEX: a gigantic absurdly muscular man, enormous boulder shoulders and forearms with thick veins, huge hands, comparatively small head, short normal legs. Bleached blond mullet with a flat top, thick brown horseshoe moustache, small round orange-tinted glasses, sunburnt nose, tired deadpan expression. Wears a mint green short-sleeve bowling shirt printed with tiny orange flamingos, stretched over the chest, burgundy velour track pants rolled up to the calves, left foot in a red-and-white striped knee-high sock and no shoe, right foot completely bare. Chunky gold pinky ring. Real skin pores, real fabric texture. No text, no logos."
+ },
+ {
+  "model": "auto",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "prompt": "Original character design, full body head to toe, standing leaning slightly, plain light grey studio background. Photorealistic yet grotesquely exaggerated caricature, like a hyper-detailed practical-effects sculpture photographed with an ultra wide 12mm lens. ODETTE: a night-shift laundromat attendant, extremely tall and thin adult woman around 50, impossibly long neck, long narrow face with huge heavy-lidded bored eyes, plum purple eyeshadow, tiny pursed orange lips, towering teal beehive hairdo with a pencil and two clothes pegs stuck in it, big plastic hoop earrings. Wears a mustard yellow button-up work dress uniform with white collar, knee length, brown stockings, white orthopedic shoes, long elegant fingers. Completely unimpressed expression, chewing gum. Real skin pores, real fabric texture. No text, no logos."
+ },
+ {
+  "model": "auto",
+  "use_case": "film_story",
+  "aspect_ratio": "9:16",
+  "prompt": "Surreal film still, extreme fisheye 10mm lens, slightly low angle, photorealistic with grotesque melted shapes. A 24 hour laundromat at night: glossy tangerine orange walls, mint green rounded bulging washing machines that look soft and swollen like candy, crooked black and white checkered floor, buzzing fluorescent tubes, wet floor reflections, dark blue night street behind the window. In the center a giant muscular man in a mint green flamingo bowling shirt and burgundy velour track pants is stuck headfirst inside an oversized front-loading washing machine up to his waist, legs kicking wildly in the air toward the camera, one foot in a red-and-white striped sock, the other foot bare, foam and water spraying out. No other people. Film grain, soft bloom on the lights, slight chromatic aberration. No readable text, no logos."
+ },
+ {
+  "model": "auto",
+  "use_case": "places",
+  "aspect_ratio": "9:16",
+  "prompt": "Surreal dream landscape film still, ultra wide lens, photorealistic. Endless rolling hills made entirely of thousands of soft mismatched colorful socks under a glowing lilac and peach dusk sky with drifting soap bubbles, a colossal round chrome washing machine door hangs in the sky like a moon, its glass glowing warm blue. In the valley a tiny cosy village of knitted wool houses with warm lit windows and clotheslines, small living sock creatures with button eyes standing around. Volumetric haze, film grain, soft bloom, melancholic and beautiful, cinematic. No text, no logos."
+ },
+ {
+  "model": "auto",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "prompt": "Surreal film still, photorealistic, macro ultra wide lens at ground level. On the wooden porch of a tiny knitted wool cottage at lilac dusk stands a family of living sock creatures, real worn cotton fabric with stitching: GARY the father, an upright red-and-white striped knee-high sock with two tired button eyes, a stitched mouth, tiny reading glasses and a little knitted brown cardigan; beside him his wife, an elegant pink lace-trimmed ankle sock with long eyelashes; in front of them three tiny baby socks, striped pink and red, with big curious button eyes. Warm porch lamp, soap bubbles in the air, film grain, soft bloom. No text, no logos."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "e1e7bd01-84bf-4410-90df-9ecf19ea9536",
+    "role": "image"
+   }
+  ],
+  "prompt": "Same man, same outfit, same plain grey studio, full body head to toe, but push the anatomy to an absurd grotesque extreme: shoulders and upper back three times wider than his hips, swollen lumpy boulder-like bare arms with bulging veins, forearms thicker than his head, gigantic meaty hands hanging down to the knees, thick neck, noticeably small head with chiselled jaw, narrow waist, thin normal legs. Uncanny photorealistic skin with pores, blotches and veins like a hyperreal silicone sculpture. Ultra wide 12mm lens, slightly low angle. Keep blond flat-top mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants rolled to calves, one red-and-white striped sock on one foot, other foot bare, gold pinky ring. No text."
+ },
+ {
+  "model": "nano_banana_3",
+  "use_case": "characters",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "7c57b331-0adb-4e74-94d1-96b1064b428c",
+    "role": "image"
+   }
+  ],
+  "prompt": "Same woman, same outfit, same plain grey studio, full body head to toe. Remove the cigarette completely, hands empty, arms crossed. Make her uncanny photorealistic instead of cartoon: real human skin with pores and powder makeup, real hair strands in the towering teal beehive with pencil and clothes pegs, like a hyperreal silicone sculpture of a real person with impossible proportions: very long neck, very long narrow face, tall forehead, heavy-lidded bored eyes, plum eyeshadow, small orange lips. Ultra wide 12mm lens. No text."
+ },
+ {
+  "model": "magi_2",
+  "duration": 14,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "15b02cbb-2ab7-489e-80fc-03846ae2006b",
+    "role": "image_references"
+   },
+   {
+    "value": "3c688d98-27c5-478f-9280-d2b0c8dcba03",
+    "role": "image_references"
+   },
+   {
+    "value": "d601acb5-2d66-409f-ad66-21639ad94338",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated human proportions, extreme 10mm fisheye lens, subtle handheld drift, film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text on screen. Characters: DEX (image 1), gigantic muscular man with blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants, one red-and-white striped sock on one foot, other foot bare. ODETTE (image 2), tall thin laundromat attendant with teal beehive and mustard dress. \n\nSHOT 1 (0-6s): Night laundromat with orange walls, mint washing machines and checkered floor (image 3). From the very first frame Dex is stuck headfirst in an open front-loading washing machine up to his waist, legs kicking wildly toward the camera, foam and water spraying. Right next to him Odette leans on the machine with crossed arms, chewing gum, totally bored, looks down at him and says in a flat raspy bored voice: \"You climbed in there... for one sock?\" From inside the machine Dex answers in a deep muffled echoing calm voice: \"It's my good sock.\" The machine rumbles, the drum spins up and violently sucks him in, his feet vanish with a wet slurp. Odette blinks and keeps chewing.\n\nSHOT 2 (6-9s): hard cut, inside a spinning tunnel of the steel drum, Dex tumbles away from the camera through foam, bubbles and flying socks toward a glowing lilac light, screaming low.\n\nSHOT 3 (9-14s): hard cut, the dream land (image 4): endless hills of colorful socks under a lilac peach sky with a giant washing machine door hanging like a moon. Dex crashes softly into the socks, sits up with a sock on his head, slowly looks around in wonder and says quietly in his deep calm voice: \"Huh. So this is where they all go.\""
+ },
+ {
+  "model": "magi_2",
+  "duration": 5,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "d601acb5-2d66-409f-ad66-21639ad94338",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated proportions, 10mm fisheye lens, subtle handheld drift, film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text. One continuous shot in the dream land (image 2): endless hills of colorful socks under a lilac peach sky with a giant washing machine door hanging like a moon. DEX (image 1), gigantic muscular man with blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants, one red-and-white striped sock on one foot, other foot bare, falls from above and crashes softly into the socks in the first second, immediately sits up with a plain solid BLUE sock lying on top of his blond hair, looks around in wonder and says quietly in a very deep calm voice: \"Huh. So this is where they all go.\""
+ },
+ {
+  "model": "magi_2",
+  "duration": 15,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "d601acb5-2d66-409f-ad66-21639ad94338",
+    "role": "image_references"
+   },
+   {
+    "value": "dccbb456-5c9b-4468-841d-43a9c54c61ed",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated proportions, wide fisheye lens, subtle handheld drift, film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text. DEX (image 1): gigantic muscular man, blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants, one red-and-white striped sock on one foot, other foot bare. \n\nSHOT 1 (0-5s): low angle in the tiny village of knitted wool houses (image 2) under a lilac dusk sky. Dex, a giant here, towers over the knee-high houses, bends down to a tiny old grey wool sock creature with button eyes and a walking stick, lifts his foot with the red-and-white striped sock, points at it and politely asks in a very deep calm voice: \"Excuse me. Have you seen this guy?\" The old sock slowly points to the right with its stick.\n\nSHOT 2 (5-11s): hard cut, the porch of the small knitted cottage with warm lamp (image 3). The door opens and GARY steps out, the red-and-white striped sock with tired button eyes, reading glasses and brown cardigan, his pink lace sock wife beside him. Dex's enormous face lowers into the frame from the left, hopeful, and whispers in his deep voice: \"Gary?\" Gary freezes, takes off his glasses and says in a small high nervous male voice: \"Oh no. Dex. I have a family now.\"\n\nSHOT 3 (11-15s): hard cut, close low shot: three tiny striped baby socks with big button eyes shuffle out from behind Gary and stare up at the giant. The smallest one asks in a cute little child voice: \"Daddy? Is that the foot?\" Gary looks down in shame."
+ },
+ {
+  "model": "magi_2",
+  "duration": 15,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "15b02cbb-2ab7-489e-80fc-03846ae2006b",
+    "role": "image_references"
+   },
+   {
+    "value": "3c688d98-27c5-478f-9280-d2b0c8dcba03",
+    "role": "image_references"
+   },
+   {
+    "value": "dccbb456-5c9b-4468-841d-43a9c54c61ed",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated proportions, wide fisheye lens, subtle handheld drift, film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text. DEX (image 1): gigantic muscular man, blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants, one red-and-white striped sock on one foot, other foot bare. ODETTE (image 2): tall thin attendant, teal beehive, mustard dress.\n\nSHOT 1 (0-5s): lilac dusk, porch of the tiny knitted cottage (image 4). Dex lies on his belly with his giant face next to the porch, a single tear rolls out from under his orange glasses into his moustache, he says in a very deep choked voice: \"You look happy, Gary.\" Gary, the small red-and-white striped sock with glasses and brown cardigan, hugs Dex's huge fingertip and says in a small high gentle male voice: \"Go home, big man.\"\n\nSHOT 2 (5-10s): hard cut, orange night laundromat with mint washing machines and checkered floor (image 3). Dex, soaking wet and covered in foam, is spat out of the washing machine and lands sitting on the floor. Odette stands beside him with crossed arms, chewing gum, and asks in a flat raspy bored female voice: \"So? Did you find it?\" Dex stares into nothing and says in his very deep quiet broken voice: \"He's got kids now.\"\n\nSHOT 3 (10-15s): hard cut, close low shot on the checkered floor: Dex's foot stretched toward the camera wearing the remaining red-and-white striped sock, Dex's face blurry behind it. Two button eyes slowly open on the sock and a stitched mouth appears. The sock slowly turns to Dex and says in a small shocked hurt voice: \"You told me... he was dead.\" Dex freezes, his moustache twitches, dead silence."
+ },
+ {
+  "model": "magi_2",
+  "duration": 5,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "d601acb5-2d66-409f-ad66-21639ad94338",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated proportions, wide angle 18mm lens, image fills the entire vertical frame edge to edge, bright corners, no vignette, no black border. Subtle handheld drift, film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text. One continuous shot in the dream land (image 2): endless hills of colorful socks under a lilac peach sky with a giant washing machine door hanging like a moon. DEX (image 1), gigantic muscular man with blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants, one red-and-white striped sock on one foot, other foot bare, falls from above and crashes softly into the socks in the first second, immediately sits up with a plain solid BLUE sock lying on top of his blond hair, looks around in wonder and says quietly in a very deep calm voice: \"Huh. So this is where they all go.\""
+ },
+ {
+  "model": "magi_2",
+  "duration": 5,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "d601acb5-2d66-409f-ad66-21639ad94338",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated proportions, wide angle 18mm lens, image fills the entire vertical frame edge to edge, bright corners, no vignette, no black border. Film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text. One continuous low angle shot in the tiny village of knitted wool houses (image 2) under a lilac dusk sky, some empty sky above his head. DEX (image 1), gigantic muscular man, blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, burgundy velour pants, one red-and-white striped sock on one foot, other foot bare, is a giant here and towers over the knee-high houses. In the foreground stands a tiny old grey living knitted sock creature, clearly a sock with ribbed cuff, button eyes and a walking stick. Dex already has his striped foot lifted, points at the sock on it and politely asks right away in a very deep calm voice: \"Excuse me. Have you seen this guy?\" The old sock looks up at the foot, then slowly points to the right with its stick."
+ },
+ {
+  "model": "magi_2",
+  "duration": 5,
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "8f9b3856-59d2-4980-9954-eb722dcb0884",
+    "role": "image_references"
+   },
+   {
+    "value": "dccbb456-5c9b-4468-841d-43a9c54c61ed",
+    "role": "image_references"
+   }
+  ],
+  "prompt": "Photorealistic surreal short film, uncanny exaggerated proportions, wide angle 18mm lens, image fills the entire vertical frame edge to edge, bright corners, no vignette, no black border. Film grain, soft bloom, realistic sound effects only, NO music, no subtitles, no text. One continuous shot, lilac dusk, wooden porch of the tiny knitted wool cottage with warm lamp (image 2). DEX (image 1), gigantic man with blond mullet, brown horseshoe moustache, round orange glasses, mint flamingo shirt, lies on his belly with his giant face next to the little porch. A single tear rolls out from under his orange glasses into his moustache, he says in a very deep choked voice: \"You look happy, Gary.\" GARY, the small red-and-white striped sock with button eyes, glasses and brown cardigan (image 2), hugs Dex's huge fingertip and says in a small high gentle male voice: \"Go home, big man.\""
+ }
+]

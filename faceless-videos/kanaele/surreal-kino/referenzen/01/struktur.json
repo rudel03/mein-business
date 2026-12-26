@@ -1,0 +1,110 @@
+{
+ "hook": {
+  "satz": "That's like $1.99",
+  "bild_0_3s": "Extrem muskulöser Mann im pinken, surrealen Kiosk gegenüber deformierter Kassiererin.",
+  "text_overlay": "Keines",
+  "formel": "mitten_in_der_szene",
+  "warum_wirkt_er": "Visueller Schock durch absurden AI-Art-Stil und Uncanny Valley Effekt."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "That's like $1.99",
+   "liefert_info": "Kaufvorgang etabliert",
+   "oeffnet_frage": "Warum sieht alles so seltsam aus?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:13",
+   "satz": "Soul water?",
+   "liefert_info": "Zentrales Objekt eingeführt",
+   "oeffnet_frage": "Was bewirkt dieses Wasser?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:47",
+   "satz": "What time is it, Audrey?",
+   "liefert_info": "Zeit-Desorientierung im Traum",
+   "oeffnet_frage": "Ist das Realität?",
+   "beantwortet_frage_von": ""
+  },
+  {
+   "t": "0:54",
+   "satz": "Do you want some soul water?",
+   "liefert_info": "Wiederholung des Motivs",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:13"
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:13",
+   "frage": "Was ist die Funktion des Soul Waters?",
+   "aufgeloest": "1:18"
+  },
+  {
+   "geoeffnet": "0:32",
+   "frage": "Was passiert in der Traumsequenz?",
+   "aufgeloest": "1:08"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:09",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Wechsel von Innen- zu Außenansicht bei Nacht."
+  },
+  {
+   "t": "0:32",
+   "mittel": "Ortswechsel",
+   "beschreibung": "Abrupter Übergang in mystische Wald-Landschaft."
+  },
+  {
+   "t": "0:58",
+   "mittel": "Wendung",
+   "beschreibung": "Erscheinen einer riesigen Statue und Himmelsleiter."
+  },
+  {
+   "t": "1:09",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Plötzliches Untertauchen im Wasser."
+  }
+ ],
+ "payoff": {
+  "wann": "1:18",
+  "was": "Endlose Traumschleife durch Ertrinken/Erwachen-Loop."
+ },
+ "techniken": [
+  "Uncanny Valley Optik 0:00",
+  "Immersive Sound-Atmosphäre 0:10",
+  "Kontrastreiche Beleuchtung 0:35",
+  "Symbolismus (Wasser) 0:55"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "Keiner",
+  "pointe": "Der Charakter ist in einer surrealen Wasserebene gefangen."
+ },
+ "ton": "Surreal, hypnotisch, beklemmend",
+ "zielgruppe_vermutet": "Gen-Z, AI-Art Enthusiasten, Weird-Core Fans",
+ "laenge_s": 78,
+ "woerter_pro_satz_mittel": 4,
+ "uebernehmen": [
+  "Visueller Stilbruch als Hook nutzen",
+  "Wiederkehrende Symbole zur Bindung einsetzen",
+  "Atmosphärisches Sound-Design statt lauter Musik",
+  "Loop-Struktur für Wiedergaberate"
+ ],
+ "vermeiden": [
+  "Zu langsames Pacing im Mittelteil ohne Dialog",
+  "Unklare Erzählstruktur ohne visuellen Anker"
+ ],
+ "passt_zu_kanaelen": [
+  "wahre-storys",
+  "psychotricks"
+ ],
+ "_modell": "gemini-3-flash-preview",
+ "_quelle": "ref80.mp4",
+ "_kanal": "surreal-kino",
+ "_datum": "2026-12-26"
+}
