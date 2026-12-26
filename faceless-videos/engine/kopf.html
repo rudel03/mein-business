@@ -12,15 +12,16 @@ window.init = async p => {
     w(i, k, n = 1) { let q = 0; for (const [w, a] of p.lines[i].words) if (norm(w).startsWith(norm(k)) && ++q === n) return a; throw new Error(`Wort fehlt: Zeile ${i} „${k}“`); },
     env: t => p.env?.[Math.round(t * 30)] || 0 };
   starts = sc.shots.map(([ab]) => Math.max(0, (typeof ab === 'function' ? ab(c) : c.z(ab)) - (ab === 0 ? 0 : .06)));
-  // Untertitel: 1 bis 3 Wörter, neue Gruppe nach Satzzeichen
+  // Untertitel: 1 bis 3 Wörter, neue Gruppe nach Satzzeichen. „export const ruhig = true“ in der Szenen-Datei (Regel §00): bis 5 Wörter, kleiner, ohne Aufploppen
+  const R = sc.ruhig, zeichen = R ? 22 : 14, woerter = R ? 5 : 3;
   caps = []; p.lines.forEach((l, i) => { let q = []; const zu = () => { if (q.length) caps.push({ s: l.s, w: q, a: q[0][1], b: q[q.length - 1][2] }); q = []; };
-    l.words.forEach((w) => { if (q.length && q.map(x => x[0]).join(' ').length + w[0].length > 14) zu(); q.push(w); if (/[.,!?:]$/.test(w[0]) || q.length === 3) zu(); }); zu(); });
+    l.words.forEach((w) => { if (q.length && q.map(x => x[0]).join(' ').length + w[0].length > zeichen) zu(); q.push(w); if (/[.,!?:]$/.test(w[0]) || q.length === woerter) zu(); }); zu(); });
   caps.forEach((k, i) => { const n = caps[i + 1]?.a ?? p.total; k.b = n - k.b < .35 ? n : k.b + .25; });
   return starts;
 };
 function untertitel(t) {
   const k = caps.find(k => t >= k.a && t < k.b); if (!k) return; const hl = new Set((sc.wichtig || []).map(norm)), ws = k.w.map(w => w[0].replace(/[.,:;…]+$/, '').toUpperCase());
-  g.font = '900 84px Mont'; const sp = 24, b = ws.map(w => g.measureText(w).width), tot = b.reduce((x, y) => x + y, 0) + sp * (ws.length - 1), q = Math.min(1, (t - k.a) / .1), f = Math.min(1, 940 / tot) * (.86 + .14 * q * (2 - q));
+  const R = sc.ruhig; g.font = `900 ${R ? 68 : 84}px Mont`; const sp = R ? 20 : 24, b = ws.map(w => g.measureText(w).width), tot = b.reduce((x, y) => x + y, 0) + sp * (ws.length - 1), q = Math.min(1, (t - k.a) / .1), f = Math.min(1, 940 / tot) * (R ? 1 : .86 + .14 * q * (2 - q));
   g.save(); g.translate(540, 1500); g.scale(f, f); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; let x = -tot / 2;
   ws.forEach((w, j) => { g.lineWidth = 18; g.strokeStyle = '#0a0814'; g.strokeText(w, x + b[j] / 2, 0); g.fillStyle = hl.has(norm(w)) ? FARBE.gelb : k.s === 'E' ? '#ffffff' : sc.sprecher?.[k.s] || '#ffffff'; g.fillText(w, x + b[j] / 2, 0); x += b[j] + sp; }); g.restore();
 }

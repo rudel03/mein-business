@@ -12,7 +12,9 @@
 | pe001 Crush | https://uploads.postiz.com/D7jS8fwqgD.mp4 | 24.12.2026, 23:14 | sofort veröffentlicht auf Wunsch des Inhabers (Post `cmy24bcsb11rgpc08j4m6tlto`) |
 | pe002 Respekt | https://uploads.postiz.com/mrMKkUiNkQ.mp4 | 24.12.2026, 23:14 | sofort veröffentlicht auf Wunsch des Inhabers (Post `cmy24bcsp11rhpc08vhpwcfuq`) |
 | pe003 Fleck, Fassung 2 ohne Glasköpfe | https://uploads.postiz.com/sDpls3XiCc.mp4 | 25.12.2026, 12:00 | veröffentlicht 12:01, https://www.youtube.com/shorts/-ZJrdGAbabg |
-| pe004 Dave/Snake | https://uploads.postiz.com/lLjR4yBor7.mp4 | 26.12.2026, 12:00 | geplant (Post `cmy373zn11fr3pc08ll4tt7gl`), 36 s, Stimme Alex |
-| pe005 Sorry/Stuhl | https://uploads.postiz.com/OuVs8jyeCP.mp4 | 26.12.2026, 17:00 | geplant (Post `cmy3hozdy1kswpc080dnlhx9k`), 25,6 s, Stimme Alex |
+| pe004 Dave/Snake | https://uploads.postiz.com/lLjR4yBor7.mp4 | 26.12.2026, 12:00 | veröffentlicht (Post `cmy373zn11fr3pc08ll4tt7gl`), 36 s, Stimme Alex |
+| pe005 Sorry/Stuhl | https://uploads.postiz.com/OuVs8jyeCP.mp4 | 26.12.2026, 17:00 | veröffentlicht (Post `cmy3hozdy1kswpc080dnlhx9k`), 25,6 s, Stimme Alex |
+| pe007 Okay/Punkt | https://uploads.postiz.com/IgRBqECJ9W.mp4 | 27.12.2026, 12:00 | geplant (Post `cmy4xqwu40b85pi07rhchpau8`), 41,6 s, erste ruhige Fassung nach §00 |
+| pe006 Große Wörter | https://uploads.postiz.com/HaIFcs9E0t.mp4 | 27.12.2026, 17:00 | geplant (Post `cmy4xqwun0b86pi07lx78q007`), 41,1 s, ruhige Fassung nach §00 |
 
 Alte pe003-Fassung mit Glasköpfen (Post `cmy24bct811ripc08zspzw3se`) am 25.12. gelöscht.

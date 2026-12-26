@@ -32,7 +32,7 @@ export function raum(g, { licht = [540], hell = 1, farbe = '#cfc6ff', boden = tr
 export function kamera(g, x, y, z, f) { g.save(); g.translate(540, 860); g.scale(z, z); g.translate(-x, -y); f(g); g.restore(); }
 
 // ---------- Voller Kopf mit Augen ---------- Standard seit 25.12.2026 (Inhaber: keine Glasköpfe mehr). Über figur(…, { gesicht: {…} }).
-// dx, dy = Blick −1 bis 1 · lid 0–1 = Augen zu · weit = Augengröße · mund: 'ruhig' | 'froh' | 'o' | 'weh' · braue −1 (böse) bis 1 (ängstlich) · haar: 'dutt' | 'kurz' | 'locken' | 'lang' · haarc
+// dx, dy = Blick −1 bis 1 · lid 0–1 = Augen zu · weit = Augengröße · mund: 'ruhig' | 'froh' | 'o' | 'weh' | 'keiner' · braue −1 (böse) bis 1 (ängstlich) · haar: 'dutt' | 'kurz' | 'locken' | 'lang' · haarc
 export function vollkopf(g, x, y, r, c, { dx = 0, dy = 0, lid = 0, weit = 1, mund = 'ruhig', braue, iris = F.nacht, haar, haarc = '#3a2f5c' } = {}) {
   in_(g, x, y, r, 0, () => { const D = '#17122b', ax = dx * .2, ay = dy * .14 - .02;
     if (haar === 'dutt') kreis(g, 0, -1.12, .36, haarc); if (haar === 'lang') { g.fillStyle = haarc; g.beginPath(); g.roundRect(-1.12, -1.08, 2.24, 2.25, [1.1, 1.1, .35, .35]); g.fill(); } if (haar === 'locken') for (let i = 0; i < 9; i++) kreis(g, Math.cos(Math.PI + i * Math.PI / 8) * .92, Math.sin(Math.PI + i * Math.PI / 8) * .92 - .08, .36, haarc);
@@ -42,7 +42,7 @@ export function vollkopf(g, x, y, r, c, { dx = 0, dy = 0, lid = 0, weit = 1, mun
       const px = ex + dx * e * .42, py = ey + dy * e * .42; kreis(g, px, py, e * .56, iris); if (iris !== F.nacht) kreis(g, px, py, e * .3, D); kreis(g, px - e * .18, py - e * .22, e * .15, '#fff'); g.restore();
       if (braue !== undefined) linie(g, [[ex - q * .2, ey - e * 1.2 - .16 - braue * .1], [ex + q * .22, ey - e * 1.2 - .16 + braue * .1]], .09, D); }
     const mx = ax * 1.2, my = .58 + ay * .6; g.strokeStyle = D; g.lineWidth = .08; g.lineCap = 'round'; g.beginPath();
-    if (mund === 'o') { g.fillStyle = D; g.ellipse(mx, my, .12, .16, 0, 0, TAU); g.fill(); } else { if (mund === 'froh') g.arc(mx, my - .14, .26, .35, Math.PI - .35); else if (mund === 'weh') g.arc(mx, my + .2, .22, Math.PI + .45, -.45); else { g.moveTo(mx - .13, my); g.lineTo(mx + .13, my); } g.stroke(); } });
+    if (mund === 'keiner') { /* Szene malt den Mund selbst */ } else if (mund === 'o') { g.fillStyle = D; g.ellipse(mx, my, .12, .16, 0, 0, TAU); g.fill(); } else { if (mund === 'froh') g.arc(mx, my - .14, .26, .35, Math.PI - .35); else if (mund === 'weh') g.arc(mx, my + .2, .22, Math.PI + .45, -.45); else { g.moveTo(mx - .13, my); g.lineTo(mx + .13, my); } g.stroke(); } });
 }
 // ---------- Gedankenblase ---------- nur, wo ein Gedanke wirklich gezeigt werden muss. von = Punkt am Kopf; inhalt(g) zeichnet um (0, 0) in Pixeln und wird an der Wolke abgeschnitten
 export function denkblase(g, x, y, w, h, k, von, inhalt, { rand = F.weiss, innen = '#221d42', dicke = 12 } = {}) {

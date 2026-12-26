@@ -12,6 +12,8 @@ Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedanke
 
 > **🔴 Seit 25.12.2026 keine Glasköpfe mehr.** Inhaber: „die köpfe sollen nicht aus glas sein es soll wenn dann eher eine gedankenblase erscheinen wenn nötig. der rest soll anders dargestellt werden“. Umsetzung: `figur(…, { gesicht: { dx, dy, lid, weit, mund, braue, haar } })` = voller Kopf mit Augen; `denkblase(…)` sparsam (höchstens zwei bis drei Szenen pro Video). Alles andere als echte Szene, Rückblende, Aufkleber oder Gegenstand zeigen. Du = weiß ohne Haare, andere mit eigener Farbe und Frisur. Vorlagen: `pe003_kopf.js`, `pe004_kopf.js`.
 
+> **🟢 Ab pe006 (26.12.2026): ruhige Fassung nach `PRODUKTIONSREGELN.md` §00, geht §5–§9 vor.** Von vorn nach hinten, 1 bis 3 Orte mit fester Aufstellung, ein Ding im Mittelpunkt (Wort-Bausteine, Kugel), kein Ruckeln, 14 bis 17 Szenen in 41 s. `export const ruhig = true` in der Szenen-Datei macht die Untertitel kleiner, ganze Satzteile, ohne Aufploppen (`engine/kopf.html`). Atempausen ohne neue Aufnahme: `pipeline/pausen.py`. Vorlagen: `engine/scenes/pe006_kopf.js` und `pe007_kopf.js`. Handy-Großaufnahmen brauchen eine langsame Kamerafahrt oder einen tippenden Finger, sonst meldet `shorts_check.py` Stillstand.
+
 > **🔴 Ab pe004 (Inhaber, 25.12.2026):** `PRODUKTIONSREGELN.md` §5–§9. Bild 0 = der Schaden, mit erschrockenem Gesicht; „you“ im ersten Satz, kein fremder Name; jeder Satz mit eigener Bewegung; **kein Aufruf am Ende**, letzter Satz ist die Pointe; 40–50 s; Themen-Spur: „Der kleine Satz, mit dem du dich gerade selbst blamierst“.
 
 > Glaskopf-Code bleibt nur für pe001/pe002.
