@@ -23,3 +23,26 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - ⚠️ vermeiden: Reine Frustration ohne Handlungsfähigkeit zurücklassen (die Lösungs-Sektion ab 0:50 gibt dem Zuschauer die Kontrolle zurück).
 - ⚠️ vermeiden: Zu langes Verweilen auf einer einzigen Kameraeinstellung (hier: ständiger Wechsel zwischen Makro-Highway, Auto-Perspektive, Stadion, Kreisbahn und Sofa).
 
+
+## Vergleich aller Videos bis 24.12. (vidIQ mit verbundenem Kanal, abgerufen 26.12.2026)
+„Echte Zuschauer“ = engagedViews ÷ views. Bei Klo-Verleih (65,1 zu 65,7 %) und Oma (61,9 zu 60,8 %) liegt der Wert nah an der Studio-Quote „drangeblieben“, bei 043 nicht (46,8 zu 36,4 %, nach 3 h). Also Näherung, Studio bleibt maßgeblich. Daten kommen mit rund 2 Tagen Verzug.
+
+| Video | Look | Aufrufe | echte Zuschauer | im Schnitt gesehen |
+|---|---|---|---|---|
+| Klo-Verleih | Knete | 1.338 | **65,1 %** | **74 % (40 s)** |
+| Eiswürfel | Knete | 1.576 | 62,8 % | 57 % (33 s) |
+| Oma im Automaten | Knete | 1.779 | 61,9 % | 55 % (30 s) |
+| Autoreinigung | alt | 1.219 | 61,0 % | 38 % (27 s) |
+| Winterdienst | alt | 1.265 | 60,8 % | 39 % (29 s) |
+| Schornsteinfeger | alt | 1.345 | 59,6 % | 48 % (30 s) |
+| Kaugummi | alt | 1.196 | 57,4 % | 44 % (31 s) |
+| Glühwein | alt | 1.270 | 56,5 % | 53 % (37 s) |
+| Abschleppen | alt | 811 | 56,3 % | 55 % (37 s) |
+| Reifen | alt | 1.006 | 55,8 % | 72 % (51 s) |
+| Waschsalon | alt | 560 | 55,0 % | 65 % (42 s) |
+| Weihnachtsbaum | alt | 1.256 | 53,7 % | 46 % (33 s) |
+| Schlüsseldienst | alt | 861 | 52,4 % | 72 % (52 s) |
+
+- Die drei Knet-Folgen liegen auf Platz 1 bis 3 (Schnitt 63 % gegen 57 %) → Look behalten. Nur drei Folgen, also Tendenz.
+- Klo-Verleih ist in beiden Werten vorn → beste Vorlage: echtes Geschäft zuerst, einfache Geschichte.
+- Ab 28.12. die Folgen 040–044 nachtragen (`vidiq_channel_analytics`, 5 Credits). „Stayed to watch“ je Short gibt vidIQ nur über die Browser-Erweiterung am Computer.
