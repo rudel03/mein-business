@@ -2,6 +2,9 @@
 
 **Gilt seit 22.12.2026 (Inhaber). Hat Vorrang vor allen älteren, widersprüchlichen Regeln in `stil.md`, `kanal.json` und `../../CLAUDE.md`.**
 
+## 🟢 Neu seit 26.12.2026 (ab me023): „klar und ruhig“ geht allem in dieser Datei vor
+`../../PRODUKTIONSREGELN.md` §00: von vorn nach hinten erzählen, ein Satz = ein Bild, rund 20 Einstellungen in 45 s statt 30–40 je Minute, kein Wackeln, keine Blitze, rund 100 Wörter. Bild 0 = ungewöhnlicher Anfang der Geschichte, nicht zwingend der Schaden. Vor dem Planen `python3 -I pipeline/klar_test.py <video>` (klar ≥ 8, überreizt ≤ 5). Vorlagen: `engine2d/szenen/good_human.py`, `bubble_wrap.py`.
+
 ## 🔴 Neu seit 25.12.2026 (ab me020) – geht allem Folgenden vor
 **Thema (Inhaber):** „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“
 

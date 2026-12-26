@@ -1,5 +1,5 @@
 # me022 – The Plant (Rise Again Club, EN)
-Stand 25.12.2026: **geplant in Postiz**, 26.12.2026 16:00 UTC (17:00 Uhr), `cmy3bxc911i9upc08d6wa7h0z`. Längentest: sollte die lange Fassung (40–50 s) werden, blieb im natürlichen Sprechtempo bei 37,5 s.
+Stand 25.12.2026: **veröffentlicht**, 26.12.2026 16:00 UTC (17:00 Uhr), `cmy3bxc911i9upc08d6wa7h0z`. Längentest: sollte die lange Fassung (40–50 s) werden, blieb im natürlichen Sprechtempo bei 37,5 s.
 
 - **Idee:** Du hast so oft „maybe“ und „tired“ gesagt, dass deine Freunde einen Farn mit deiner Mütze mitnehmen. Sie ersetzen dich nicht, sie halten dir den Platz frei. Geh hin, müde und unbeholfen, für eine Stunde.
 - **Bogen:** Bild 0: Freunde umarmen den Farn, du klebst schreiend an der Scheibe. Schluss: Du bist bei ihnen, der Farn liegt in deinem Bett und schreibt „tired“.

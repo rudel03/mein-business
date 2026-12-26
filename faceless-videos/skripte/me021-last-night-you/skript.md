@@ -1,5 +1,5 @@
 # me021 – Last Night You (Rise Again Club, EN)
-Stand 25.12.2026: **geplant in Postiz**, 26.12.2026 11:00 UTC (12:00 Uhr), `cmy3bxc8m1i9tpc0843vnbeot`. Längentest: Kurz-Test (25–35 s).
+Stand 25.12.2026: **veröffentlicht**, 26.12.2026 11:00 UTC (12:00 Uhr), `cmy3bxc8m1i9tpc0843vnbeot`. Längentest: Kurz-Test (25–35 s).
 
 - **Idee:** Jedes Snooze ist ein Faustschlag für die Person, die gestern Abend den Wecker gestellt und an dich geglaubt hat: du selbst. Sei morgens kein Morgenmensch, sei ein guter Freund.
 - **Bogen:** Bild 0: Du schlägst aus dem Bett heraus jemandem mit Schlafmütze ins Gesicht. Schluss: High Five mit dir selbst, blaues Auge inklusive.
