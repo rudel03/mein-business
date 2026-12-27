@@ -14,7 +14,9 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 > - **Look:** `engine/linie.html` + `engine/scenes/linie.js`, `video.json` braucht `"seite": "linie.html"`. Fast schwarz, Limettengrün als einzige Akzentfarbe, Rot nur für falsch, Umriss-Figuren, Milchglas-Karten, Untertitel **oben** Wort für Wort, Fortschrittspunkte, keine harten Schnitte.
 > - **Bleibt:** Stimme Alex, unter 1 Minute, kein Aufruf und keine Werbung am Ende, keine Studien im Sprechtext, keine Manipulation, §00 „klar und ruhig“, keine Glasköpfe mit Inhalt.
 > - **Fallstricke:** `shorts_check.py` meldet nur 1 Einstellung (weiche Übergänge, kein Fehler). Kleine Symbole beschriften, das Sandwich erkannte im Test niemand.
-> - Vorlage: `skripte/pe008-one-sentence/` und `engine/scenes/pe008_linie.js`.
+> - **Freigabe Inhaber 27.12.2026 zum Probevideo:** „solche videos posten“.
+> - **Aus dem Skript-Test:** Überleitungen ohne Inhalt („If you want X, do this instead“, „Everyone does the same thing“) werden am häufigsten gestrichen. Kurz halten oder mit einem Gag verbinden.
+> - Vorlage: `skripte/pe009-nice-jacket/`, `skripte/pe008-one-sentence/` und `engine/scenes/pe008_linie.js`.
 
 ## Format in einem Satz (bis pe007)
 Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedankenblase erscheint nur, wenn man einen Gedanken wirklich sehen muss.

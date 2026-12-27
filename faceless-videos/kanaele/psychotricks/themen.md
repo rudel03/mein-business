@@ -23,7 +23,7 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 
 ## Freunde und Gruppen
 - ☑ pe008 · Send the text: über eine unerwartete Nachricht freuen sich Leute mehr, als wir denken (Liu u. a. 2023, zu prüfen)
-- ☐ Say the compliment out loud: wir unterschätzen, wie gut er ankommt (Boothby & Bohns 2021, zu prüfen)
+- ☑ pe009 · Say the compliment out loud: wir unterschätzen, wie gut er ankommt (Boothby & Bohns 2021, zu prüfen)
 - ☐ Ask for a small favor: der Benjamin-Franklin-Effekt (Jecker & Landy 1969, zu prüfen, alte und kleine Studie; nur ehrlich gemeinte Bitten)
 - ☐ The awkward silence is shorter than you think (Quelle suchen)
 

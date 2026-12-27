@@ -16,5 +16,7 @@
 | pe005 Sorry/Stuhl | https://uploads.postiz.com/OuVs8jyeCP.mp4 | 26.12.2026, 17:00 | veröffentlicht (Post `cmy3hozdy1kswpc080dnlhx9k`), 25,6 s, Stimme Alex |
 | pe007 Okay/Punkt | https://uploads.postiz.com/IgRBqECJ9W.mp4 | 27.12.2026, 12:00 | geplant (Post `cmy4xqwu40b85pi07rhchpau8`), 41,6 s, erste ruhige Fassung nach §00 |
 | pe006 Große Wörter | https://uploads.postiz.com/HaIFcs9E0t.mp4 | 27.12.2026, 17:00 | geplant (Post `cmy4xqwun0b86pi07lx78q007`), 41,1 s, ruhige Fassung nach §00 |
+| pe008 One Sentence | https://uploads.postiz.com/QX2pHT52nX.mp4 | 28.12.2026, 12:00 | geplant (Post `cmy5vsbyf0pkppi071ialwf7c`), 53,4 s, erste Folge im neuen Stil |
+| pe009 Nice Jacket | https://uploads.postiz.com/bFC9SUMXLR.mp4 | 28.12.2026, 17:00 | geplant, 50,5 s, neuer Stil |
 
 Alte pe003-Fassung mit Glasköpfen (Post `cmy24bct811ripc08zspzw3se`) am 25.12. gelöscht.
