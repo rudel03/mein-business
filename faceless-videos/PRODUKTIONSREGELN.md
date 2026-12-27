@@ -4,7 +4,55 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 
 **Erweitert am 25.12.2026** um §5–§9 (Inhaber: „analysiere das und setze es um um bessere ergebnisse zu bekommen. für jede niche muss das umgesetzt werden“). Grundlage: `wissen/video-261k-in-22-stunden-2026-12-25.md`. Ab der nächsten Folge jedes Kanals. **Damit ungültig:** jede ältere Vorgabe, am Ende zum Kommentieren, Speichern oder Folgen aufzurufen (z. B. `kanaele/motivation/kanal.json` + `stil.md`, `kanaele/raetsel/kanal.json`, „Ende: … dann Folgen + Frage“ bei Brain Asks Why, „eine Frage“ am Schluss bei People Cheat Codes).
 
-## 1. Das verrückteste Bild kommt in die erste Sekunde
+## 🟢🟢 00. Klar und ruhig (Inhaber, 26.12.2026) – geht ALLEN anderen Abschnitten vor
+Wortlaut: „es ist alles irgendwie so unklar und undeutlich was da überhaupt passiert. geh das ruhiger und klarer an. es muss nicht verrückt und überstimulierend sein damit leute dran bleiben.“ Grundlage: `wissen/klar-und-ruhig-2026-12-26.md`. Die Leute bleiben, weil sie **verstehen, was passiert, und wissen wollen, wie es ausgeht**, nicht weil es wackelt.
+
+1. **Von vorn nach hinten erzählen.** Kein Einstieg aus der Mitte der Geschichte mit Rücksprung. Das erste Bild ist der Anfang der Geschichte und trotzdem ungewöhnlich („Das sieht aus wie Parmesan. Aber du raspelst gerade Opas Fuß!“). Ruhig heißt nicht langweilig: Der Einstieg muss weiter `hook_test.py` bestehen („Du kriegst 35 Euro, wenn du diesen Scheißfuß anfasst.“ war klar, fiel aber mit 19 durch; der Parmesan-Satz bekam 46, 56 und 62).
+2. **Ein Erzähler trägt die Geschichte.** Andere Figuren sagen nur dann einen Satz, wenn sie groß im Bild sind und der Satz die Geschichte weiterbringt.
+3. **Ein Satz = ein Bild = eine Handlung.** Man sieht genau das, was gerade gesagt wird. Ein Gegenstand steht im Mittelpunkt, nichts verdeckt Gesicht oder Gegenstand.
+4. **2 bis 4 s je Einstellung**, höchstens rund 20 Einstellungen in 45 s. Am selben Ort bleibt die Aufstellung gleich (wer links steht, bleibt links). Höchstens 3 bis 4 Orte.
+5. **Wer oder was später wichtig wird, ist vorher zu sehen** (Opa sitzt schon am Nebentisch, bevor er spricht; „linker Fuß“, bevor der rechte kommt).
+6. **Kein Dauerfeuer:** kein Wackeln, kein Weißblitz, kein Zoom-Ruck, kein Flockenregen und Fliegenschwarm über dem Bild, höchstens zwei leise Geräusche je Einstellung. Bewegt wird nur, was die Handlung zeigt.
+7. **Wenig Text im Bild:** Untertitel in ganzen Satzteilen (bis 5 Wörter), ein Schild nur für Zahlen. Geld wird in der Szene gezeigt (Opa bezahlt), nicht auf einer Rechentafel.
+8. **Rund 100 Wörter in 40–45 s**, natürliches Sprechtempo, kurze Pause nach jedem Satz. Einfache Wörter, „aber“ und „deshalb“ statt „und dann“.
+9. **Eine überraschende Wendung am Schluss reicht.** Sie muss aus dem folgen, was man gesehen hat.
+10. **Prüfung:** `python3 -I pipeline/klar_test.py <video.mp4>` (kostenlos, rund 1 Minute). Die Nacherzählung muss mit und ohne Ton stimmen, „klar“ mindestens 8, „überreizt“ höchstens 5. Zum Vergleich: alte 044 (v4) klar 7,7 und überreizt 7,3, ohne Ton 6,0 und 8,0. Danach selbst den Bilderbogen ansehen: Erklärt jedes Bild sich allein?
+
+**Test ab der nächsten Folge (Nischen-Vergleich 26.12., `wissen/nischen-vergleich-2026-12-26.md`), Pflicht nur bei Business Bruder:** Kette „Aber → Also“ mit 4 bis 5 Schritten, ein Ziel, höchstens 2 Orte, eigener fester Schlusssatz mit Rückgriff auf Satz 1, 2,6 bis 2,8 Wörter je Sekunde (statt Punkt 8) bei ruhigem Bild. Drei Folgen so bauen, dann mit Klo-Verleih und 044 vergleichen.
+
+**Was aus §0 bis §9 dadurch wegfällt:** Pflicht zu 25 % Bewegung in der ersten halben Sekunde, „zweiter Knall bei Sekunde 4“, Höchstdauer 2,5 s zwischen Sekunde 3 und 10, „jeder Satz ein neuer Knall“, „Bild 0 muss der Schaden sein“, „verrücktestes Bild“ um jeden Preis. **Was bleibt:** Du im ersten Satz, der erste Satz macht neugierig, kein Aufruf am Ende, unter 1 Minute, Schockwörter bei Business Bruder, eine feste Figur, 20 Folgen, dann urteilen.
+**Ehrlich:** Ob ruhiger bei uns wirklich mehr Leute hält, zeigen erst die Quoten. 044 v6 ist die erste ruhige Folge, danach mit Klo-Verleih (65,7 %) und Hundehaufen (36,4 %) vergleichen.
+
+## 🔴🔴 0. Einstiegs-Sperre (Inhaber, 25.12.2026 abends: „wir müssen drastische regeln aufstellen damit sowas nicht passiert“)
+Anlass: 043 Hundehaufen, **nur 36,4 % geblieben** (nach rund 3 Stunden). Klo-Verleih hatte 65,7 %. **Ohne bestandene Sperre wird nichts gerendert und nichts geplant, der Platz bleibt lieber leer.** §00 geht vor.
+
+1. **Drei verschiedene Einstiege je Folge**, jeder mit eigenem Bild und eigenem Satz (nicht dreimal dasselbe Bild mit anderen Worten). Erst Standbilder bei 0 / 0,4 / 0,8 / 1,2 / 1,7 s, dann entscheiden, dann erst die Folge bauen.
+2. **Im ersten Bild läuft schon eine erkennbare Handlung** (jemand streckt den Finger nach dem Fuß aus). Kein Mindestwert für Bewegung mehr (26.12.2026, siehe §00).
+3. **Ekel allein zählt nicht.** Es braucht etwas völlig Falsches: ein normales Ding am falschen Ort. Oma im Automaten, Fuß über den Nudeln, Klo kippt mit Mensch drin. Probe: Ekel wegdenken. Bleibt nichts Verrücktes übrig → neuer Einstieg.
+   Am besten lief bei 044 die **Verwechslung**: Jemand freut sich riesig über etwas, und der Zuschauer sieht, was es wirklich ist (Koch schwärmt vom „Parmesan“, auf dem Eimer steht HORNHAUT).
+4. **Der Satz beschreibt nicht das Bild, er macht eine Frage auf.** „Fremde Leute scheißen. Und du kassierst!“ → wieso denn das? „Du steckst in Hundescheiße!“ → sehe ich doch, weiter.
+5. **Blindtest bestehen** (Business Bruder): `python3 -I pipeline/hook_test.py <bildstreifen.jpg|video> "<erster Satz>" …`. Jeder Einstieg tritt gegen Oma, Klo und Hundehaufen an. **Dreimal laufen lassen, der Schnitt entscheidet** (ein einzelner Lauf täuscht: derselbe Einstieg von 044 lag bei 44, 43, 32, 36 und 33). Schwelle: Schnitt aus Oma und Klo minus 3, und über dem Haufen. ❌ = nicht bauen, Schwelle nicht nachträglich verschieben. Andere Kanäle: erst eigene Videos mit bekannter Bleibequote als Maßstab hinterlegen, bis dahin gelten 1–4 und 6.
+6. **Nie zweimal hintereinander dieselbe Masche.** 042, 043 und 044 waren dreimal „eklige Sache an der Figur“. Höchstens jede dritte Folge lebt von Ekel.
+7. **Notbremse nach dem Posten** (Bildschirmfoto vom Inhaber, am besten nach einem Tag): **unter 50 %** → alle geplanten Folgen mit gleicher Machart prüfen und den Einstieg neu bauen. 50–60 % → nächster Einstieg muss deutlich anders sein. Ab 60 % → Machart behalten. Ziel 70 %. **Zwei Folgen hintereinander unter 50 %** → nichts Neues planen, dem Inhaber zuerst eine andere Richtung vorschlagen.
+
+**Wie sicher ist das?** Der Vergleich beruht auf vier eigenen Videos mit bekannter Quote. Bewegung allein erklärt es nicht: Oma hatte nur 16 % und trotzdem 60,8 % geblieben, weil die Idee so absurd ist. Der Blindtest schwankt: Zuerst lag der Haufen klar hinten, in einzelnen späteren Läufen aber vor dem Klo. Er sortiert schwache Einstiege aus, sagt aber keine Quote voraus. Schwellen nach 10 Folgen mit echten Zahlen nachstellen.
+**Eigene Fehler:** (a) Die Regel „mindestens 25 % Bewegung“ und der zweite Knall haben 044 v4 unklar und überreizt gemacht (Inhaber, 26.12.2026). (b) §5 („Bild 0 zeigt den Schaden“) wurde als fertiger Zustand gebaut. Der Schaden muss aber **gerade passieren**.
+
+## 🔴🔴 0b. Skript-Sperre (Inhaber, 25.12.2026 spätabends: „nicht nur die visuals müssen gut sein sondern auch das script“)
+Der Einstieg holt die Leute, das Skript hält sie. **Erst wenn das Skript besteht, werden Stimmen aufgenommen und Szenen gebaut.**
+
+1. **Drei Fassungen, nicht eine:** gleiche Idee, anderer Verlauf oder anderer Schluss. Die beste nehmen, gute Zeilen der anderen einbauen.
+2. **Laut vorlesen wie einem Freund.** Klingt ein Satz nach Werbung, Lexikon oder KI, neu schreiben. Höchstens 12 Wörter je Satz, ein Gedanke je Satz.
+3. **„Deshalb“ oder „aber“, nie „und dann“:** Jeder Satz folgt aus dem vorigen oder dreht ihn um. Kann man zwei Sätze vertauschen, ohne dass es auffällt, ist einer zu viel.
+4. **Jeder Satz macht genau eins davon:** Neues verraten, Lacher, Wende. Tut er nichts davon, fliegt er raus (044: „Jeder Mensch hat zwei davon“).
+5. **Steigern, aber eins nach dem anderen.** Der größte Lacher liegt im letzten Drittel, nicht in der Mitte.
+6. **Der letzte Satz ist eine Pointe, kein Ausklang.** Stammeln, Schreien oder Schwarzbild allein reicht nicht. Eine Figur sagt etwas Unerwartetes, danach sofort Schnitt. Eine Frage bleibt offen.
+7. **Figuren reden wie Menschen mit eigenem Willen:** Opa ist stolz auf seinen Fuß, der Koch verliebt in den „Parmesan“. Lustig wird es, weil sie es ernst meinen.
+8. **Test:** `python3 pipeline/skript_test.py skripte/<folge>/skript.md` (Business Bruder, nur Text, kostenlos, rund 1 Minute). Zweimal laufen lassen (die Noten schwanken). Sätze, die **in beiden Läufen** mindestens ein Drittel streicht, fliegen raus oder werden neu geschrieben. Ausnahme nur mit Begründung im Skript, etwa wenn der Satz eine spätere Pointe vorbereitet. Mindestens drei verschiedene Sätze mit 😂, davon einer im letzten Drittel mit mindestens der Hälfte der Zuschauer. „Unklar“ muss leer sein. Andere Kanäle: 1–6 gelten genauso, statt „Lacher“ gilt die Reaktion des Kanals (Gänsehaut, Aha, Rätseln).
+
+**Grenzen des Tests:** Den Hundehaufen (nur 36,4 % geblieben) bewertet er gut. Er prüft also nur das Skript, nicht den Einstieg, und seine Noten zwischen zwei Videos sagen wenig. Brauchbar ist, **welche Sätze** gestrichen oder belacht werden. Der letzte Satz bekommt beim „Sog“ immer eine schlechte Note, weil danach nichts mehr kommt: nur auf die Lacher schauen. Vorschläge der Testzuschauer nach „noch ekliger“ ignorieren (§0 Nr. 3).
+
+## 1. Das erste Bild ist ungewöhnlich und sofort verständlich
 - Bild 0 zeigt schon das Ungewöhnliche der Folge, in Bewegung. Nicht erst eine Figur, die gleich etwas tut.
 - **Test ohne Ton:** Standbilder bei 0,0 s und 0,5 s ansehen. Versteht man ohne Ton, was los ist und was daran seltsam ist? Wenn nein: neuer Einstieg, vor dem Rendern.
 - Nur das *Was* zeigen. *Warum* und *wie es ausgeht* bleibt offen und kommt später.
@@ -34,18 +82,18 @@ Vom Inhaber festgelegt am 22.12.2026: „das alle sessions mit allen produktione
 - Nur neu erstellte Videos planen, keine alten nachholen (Inhaber, 24.12.2026: „ab jz neu erstellte keine alten“).
 - Vorher prüfen, ob das Video schon online oder geplant ist (`postsListTool` + öffentliche Kanalseite).
 
-## 5. Bild 0 = der Moment, in dem es schiefgeht
-- Schärfer als §1: Das erste Bild zeigt nicht den Moment **davor** (Tür geht auf, jemand lächelt), sondern den Schaden selbst. In der Vorlage kam das Schlimme eine Sekunde zu spät, und nach zwei Sekunden waren 30 Prozentpunkte der Zuschauer weg.
-- Das Gesicht zeigt den Schmerz: Panik, Ekel, Schreck. Kein freundliches Lächeln in Bild 0.
+## 5. Bild 0 = der Anfang einer Geschichte, die man weitersehen will (geändert 26.12.2026, §00 Nr. 1)
+- Kein Vorgeplänkel (Tür geht auf, jemand lächelt): Das Ungewöhnliche ist sofort da. Es muss aber nicht der Schaden selbst sein und nie ein Vorgriff auf später. In der Vorlage kam das Schlimme eine Sekunde zu spät, und nach zwei Sekunden waren 30 Prozentpunkte der Zuschauer weg.
+- Das Gesicht zeigt, was die Figur davon hält.
 
 ## 6. Der erste Satz handelt vom Zuschauer
 - „Du/you“ steht im ersten Satz und beschreibt etwas, das er kennt oder am eigenen Körper spürt. Kein Eigenname, den niemand kennt, kein Thema, keine Überschrift.
 - Feste Figuren (Phil, das Gehirn) sind in Bild 0 zu sehen, ihr **Name** kommt frühestens in Satz 2.
 
-## 7. Nichts steht still, und Schluss ist, wenn die Geschichte endet
+## 7. Jeder Satz hat sein Bild, und Schluss ist, wenn die Geschichte endet
 - **Jeder Satz bekommt eine eigene Einstellung, in der etwas passiert.** Vor dem Bauen eine Tabelle schreiben: Satz → Einstellung → was bewegt sich. Bleibt die dritte Spalte leer, fehlt eine Idee.
 - **Sätze, die nur erklären, fliegen raus.** Eine nötige Erklärung wird gespielt, nicht gesagt.
-- **🔴 Sekunde 3 bis 10 ist unser größtes Loch (eigene Kurven, 25.12.2026):** Oma verliert dort 27, Klo-Verleih 33 Punkte, mehr als im ganzen Mittelteil. Nach dem Hook **nicht von vorn erklären**. Stattdessen: bei Sekunde 4 ein **zweiter Knall** (es wird schlimmer, noch ekliger, noch teurer), keine Einstellung über 2,5 s, niemand steht nur herum, keine neuen Namen, kein Neupreis. Das Geschäft wird erklärt, **während** etwas passiert.
+- **🔴 Sekunde 3 bis 10 ist unser größtes Loch (eigene Kurven, 25.12.2026):** Oma verliert dort 27, Klo-Verleih 33 Punkte, mehr als im ganzen Mittelteil. Der erste Satz muss deshalb direkt in die Geschichte führen, und bis Sekunde 10 weiß man: wer, was, wofür. Das Geschäft wird erklärt, **während** man es sieht. (Der „zweite Knall bei Sekunde 4“ und die 2,5-s-Grenze sind seit 26.12.2026 gestrichen, §00.)
 - **Kein Aufruf am Ende.** Kein „Schreib's drunter“, kein „Follow for more“, kein Schild „COMMENT“. Die Frage steht nur in der Beschreibung (Rätsel: die Denkfrage vor dem Countdown bleibt, sie ist das Rätsel).
 - Beleg aus unseren Kurven: Beim Wort „Schreib's drunter“ gehen bei Oma zwei Drittel der Verbliebenen, beim Klo-Verleih fast ein Drittel. Davor war die Kurve flach.
 - Der letzte Satz gehört zur Geschichte. Das offene Ende bei Business Bruder bleibt: Schnitt direkt vor der Antwort, ohne danach noch etwas zu sagen.
@@ -79,16 +127,19 @@ Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist m
 Uhrzeit, Wochentag, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)
 
 ## Haken vor jedem Rendern
+- [ ] **§00 bestanden:** von vorn nach hinten, ein Erzähler, ein Satz = ein Bild, höchstens 20 Einstellungen und 4 Orte, Standbilder erklären sich allein
+- [ ] **§0 bestanden:** drei Einstiege verglichen, nicht nur Ekel, Satz macht eine Frage auf, Blindtest ✅, andere Masche als letzte Folge
+- [ ] **§0b bestanden:** drei Fassungen verglichen, jeder Satz bringt Neues, Lacher oder Wende, Pointe im letzten Satz, Skript-Test ausgewertet
 - [ ] Bild bei 0,0 s ungewöhnlich und ohne Ton verständlich
 - [ ] Auflösung nicht vorweggenommen
 - [ ] passt zum Format-Satz des Kanals
 - [ ] Idee neu, nicht schon in den letzten 20 Folgen
-- [ ] Bild 0 zeigt das, was schiefgeht, nicht den Moment davor
+- [ ] Bild 0 ist der Anfang der Geschichte, kein Vorgriff
 - [ ] „Du/you“ im ersten Satz, kein unbekannter Name
 - [ ] Tabelle Satz → Einstellung → Bewegung ist lückenlos, kein reiner Erklärsatz
 - [ ] Thema liegt in der Spur des Kanals
-- [ ] Zweiter Knall bei Sekunde 4, zwischen 3 und 10 s keine Einstellung über 2,5 s
 
 ## Haken nach jedem Rendern
+- [ ] `python3 -I pipeline/klar_test.py <video.mp4>`: Nacherzählung stimmt, klar ≥ 8, überreizt ≤ 5
 - [ ] `python3 pipeline/shorts_check.py <ausgabe-ordner> <video.mp4>` ohne ❌ (kostet keine Credits); `<name>_check.jpg` selbst ansehen
 - [ ] Kein Aufruf am Ende, weder gesprochen noch als Schild; Frage steht in der Beschreibung
