@@ -12,7 +12,8 @@
 3. Der Druck steckt in Bild 0 **und** im ersten Satz („you“ bleibt Pflicht): ein einziger Gegenstand, der abläuft oder wegfährt. Er taucht in der Mitte wieder auf und wird am Schluss aufgelöst.
 4. §00 bleibt: Druck entsteht aus der Geschichte, nicht aus schnellen Schnitten, Wackeln oder Blitzen.
 5. Ehrlich bleiben: keine erfundenen Zahlen oder Fristen, kein „dieses Video wird gelöscht“, keine Todesangst. Am Ende steht immer: Du kannst noch einsteigen.
-6. In `skript.md` die Einstiegsart notieren (FOMO / Zeitdruck / normal) und die Aufrufe vergleichen, je Art mindestens 5 Folgen vor einem Urteil.
+6. **Deutlich aussprechen (Inhaber, 27.12.):** „auch deutlicher formulieren zum beispiel this is the last chance oder this is the last week you can do this“. Der Druck wird im ersten Satz direkt gesagt („This is your last chance to …“, „This is the last week you can …“), nicht nur angedeutet. Der Satz muss stimmen: durch den Kalender (letzte Woche des Jahres, letzter Sonntag im Monat) oder in der gezeigten Geschichte. Im zweiten oder dritten Satz steht, **wofür** es die letzte Chance ist. Kalender-Einstiege nur für den passenden Tag planen.
+7. In `skript.md` die Einstiegsart notieren (FOMO / Zeitdruck / normal) und die Aufrufe vergleichen, je Art mindestens 5 Folgen vor einem Urteil.
 
 ## 🔴 Neu seit 25.12.2026 (ab me020) – geht allem Folgenden vor
 **Thema (Inhaber):** „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“

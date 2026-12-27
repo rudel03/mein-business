@@ -36,6 +36,10 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - In Luftpolsterfolie gewickelt aus Angst vor dem Auslachen; jeder Mutmoment lässt eine Blase platzen ✅ me024 „Bubble Wrap“ (EN, 35,2 s, 27.12. 17:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
+- ⏳ **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
+- ⏳ **Direkt, nur 31.12.:** „This is your last chance to say it this year.“ Eine ungesendete Nachricht an einen Menschen, die Uhr läuft auf Mitternacht.
+- ⏳ **Direkt, zeitlos:** „This is your last chance to be bad at this.“ Anfängerkurs, die Tür geht zu: Je länger du wartest, desto schwerer fällt der peinliche erste Tag.
+- ⏳ **Direkt, zeitlos:** „This is the last time today will ever happen.“ Der Tag steht mit Koffer an deiner Tür und will gehen.
 - ⏳ „Your Saturday leaves in ten seconds.“ Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig.
 - 👀 „Your friends are making a memory right now. You're not in it.“ Auf dem Gruppenfoto klafft eine Lücke in deiner Form.
 - ⏳ „You have one hour of daylight left. And you're saving it.“ Du hältst die Sonne im Einmachglas, sie wird schwächer.
