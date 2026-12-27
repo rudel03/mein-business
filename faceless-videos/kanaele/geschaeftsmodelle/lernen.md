@@ -51,7 +51,7 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - vidIQ hat seit 26.12. 2.000 Credits im Monat (Stand danach selbst mit `vidiq_balance` prüfen, nie aus dem Gedächtnis nennen).
 
 ## Auswertung 27.12.2026 nach 045 (Studio-Bild vom Inhaber, vidIQ 15 Credits)
-- **Problem ist der Einstieg, nicht die Geschichte:** 57,6 % wischen sofort weg. Wer bleibt, sieht 61 % (Oma 56, Eiswürfel 57, Klo 73).
+- **Einstieg UND Geschichte sind schwach** (Inhaber: „macht kein sinne“, „nicht lustig“; meine erste Deutung „die Geschichte hält“ war falsch, Ursachen in `wissen/geschichten-recherche-2026-12-27.md`): 57,6 % wischen sofort weg. Wer bleibt, sieht 61 % (Oma 56, Eiswürfel 57, Klo 73).
 - **Der Blindtest lag falsch:** 045 bekam im Schnitt 46 und lag damit auf Höhe von Oma und Klo, in echt 42,4 gegen 60,8 und 65,7 %. Auch der Klarheits-Test (klar 8,5) sagt nichts über das Wegwischen. 045 ist jetzt als schwaches Vergleichsvideo im Blindtest.
 - **Wutraum (040) ist bisher am stärksten:** 753 von 1.064 echte Zuschauer (70,8 %, Näherung), im Schnitt 60 s gesehen, 51 Likes, 3 Kommentare, 5 Abos.
 - **Vermutung (nur 5 Videos):** Vorn liegen Einstiege, die ein ECHTES, kaum glaubliches Geschäft samt Zahlendem nennen (Wutraum „Diese Oma zahlt dir 117 Euro. Fürs Prügeln.“, Klo „Fremde Leute scheißen. Und du kassierst!“). Hinten liegen ein erfundener Quatsch-Satz (045) und reiner Ekel (043). Oma im Automaten ist die Ausnahme, 045 klingt aber fast genauso und kam vier Tage später.
