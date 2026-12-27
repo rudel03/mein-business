@@ -57,3 +57,6 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - **Vermutung (nur 5 Videos):** Vorn liegen Einstiege, die ein ECHTES, kaum glaubliches Geschäft samt Zahlendem nennen (Wutraum „Diese Oma zahlt dir 117 Euro. Fürs Prügeln.“, Klo „Fremde Leute scheißen. Und du kassierst!“). Hinten liegen ein erfundener Quatsch-Satz (045) und reiner Ekel (043). Oma im Automaten ist die Ausnahme, 045 klingt aber fast genauso und kam vier Tage später.
 - **Bild:** Bei Klo und Oma füllt EIN Gegenstand das Bild, bei 045 war Opa klein, dazu Junge, Schild, Haus und vier Autos.
 - Fast alle Folgen enden bei 1.000 bis 2.100 Aufrufen, YouTube zeigt sie also nach der ersten Runde kaum weiter.
+
+## Einstiegs-Tests zu 048 (27.12.2026, nur Blindtest, keine echten Quoten)
+Kakao auf dem Sofa 21 · „auf Omas Sofa geschissen“ 38 und 18 · Oma mit Fleck am Hintern 18–39 · Hand klaut Keks 20–31 · Opa im Sofa unter Oma, „Zigaretten holen“ 36–51 (gebaut: Schnitt 38,7). Wiederkehrende Kritik: „Bild bewegt sich nicht“, „sieht aus wie Handyspiel-Werbung“. Das zweite betrifft den Knet-Look selbst und ist nur ein Hinweis, denn Klo-Verleih und Oma-Automat haben denselben Look und lagen in echt über 60 %.

@@ -1,0 +1,20 @@
+"""Ton-Mix ohne Musik, ruhig: je Einstellung höchstens ein bis zwei leise Geräusche, die zeigen, was im Bild passiert. Aufruf im Arbeitsordner (plan.json, voice.f32, ../sfx/*.wav) -> ton.wav"""
+s=open(__file__.replace("048-sofa","034-eiswuerfel-pinguine")).read()
+exec(s[:s.index('bed("raum",0')])   # Werkzeuge load/put/bed/w/e aus Folge 034
+bed("raum",0,e(6),-34); bed("raum",e(7),T,-34)
+for q in (.65,1.57,2.5,3.42): put("knarz",q,-23,.3,1.3)
+put("plopp",e(1)+.25,-20); put("plopp",w(1,"keiner")-.05,-22,rate=.8); put("splash",w(1,"kakao")-.1,-20,.9)
+put("whoosh",w(2,"also")+.5,-19,.6); put("plopp",w(2,"aber")+.05,-18); put("slurp",w(2,"oma")+.3,-25,.7)
+put("schrubb" if False else "schnee",e(3)+.1,-23,1.0); put("schiebe",w(3,"also")+.1,-26,.9)
+put("hahn",w(3,"sprüht")-.1,-25,.8); put("saug",w(3,"saugt")-.1,-24,1.4)
+put("matsch",e(4)+.3,-21,.8); put("glas",w(4,"weiß"),-26,.8)
+put("teller",e(6)+.2,-27,.7); put("plopp",w(6,"knallrot"),-19)
+for q in (.3,.65): put("whoosh",w(6,"die")+q,-22,.4)
+put("kasse",w(7,"150"),-17)
+put("plopp",w(7,"kekse"),-16); put("plopp",w(7,"fernbedienungen"),-16,rate=1.15); put("klopf",w(7,"gebiss"),-19,.5)
+put("saug",e(8)+.1,-27,1.2); put("gummi",w(8,"klemmt"),-19,.8)
+put("gummi",e(9)+.2,-21,.7); put("gummi",w(9,"und")+.1,-20,.8); put("plopp",w(9,"guckt")-.05,-13)
+put("stampf",e(10)+1.35,-16,.5)
+en_=np.sqrt(np.convolve(v**2,np.ones(2400)/2400,"same")); g=1-.45*np.clip(en_/.08,0,1); y=v+(fx[:N]*g+amb*g)*.9
+y.astype(np.float32).tofile("mix.f32")
+subprocess.run("ffmpeg -y -v error -f f32le -ar 48000 -ac 1 -i mix.f32 -af loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000 -ac 2 ton.wav",shell=True,check=True)
