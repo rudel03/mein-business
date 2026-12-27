@@ -32,11 +32,13 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - Die Couch frisst dich: erst Schuhe, dann Gym, Freunde, Samstage, gute Laune. Die Lust kommt erst zehn Minuten nach dem Losgehen ✅ me020 „Hungry Couch“ (EN, 44,5 s, veröffentlicht 25.12. 18:35)
 - Snooze = du schlägst dem Ich von gestern Abend ins Gesicht; sei ihm ein guter Freund ✅ me021 „Last Night You“ (EN, 29,8 s, veröffentlicht 26.12. 12:00)
 - Freunde ersetzen dich durch einen Farn mit deiner Mütze; sie halten dir den Platz frei ✅ me022 „The Plant“ (EN, 37,5 s, veröffentlicht 26.12. 17:00)
-- Dein Hund nimmt dich an die Leine; sei zu dir so gut wie zu deinem Hund ✅ me023 „Good Human“ (EN, 44,3 s, 27.12. 12:00)
-- In Luftpolsterfolie gewickelt aus Angst vor dem Auslachen; jeder Mutmoment lässt eine Blase platzen ✅ me024 „Bubble Wrap“ (EN, 35,2 s, 27.12. 17:00)
+- Dein Hund nimmt dich an die Leine; sei zu dir so gut wie zu deinem Hund ✅ me023 „Good Human“ (EN, 44,3 s, veröffentlicht 27.12. 12:00)
+- In Luftpolsterfolie gewickelt aus Angst vor dem Auslachen; jeder Mutmoment lässt eine Blase platzen ✅ me024 „Bubble Wrap“ (EN, 35,2 s, veröffentlicht 27.12. 17:00)
+- Das Jahr ist ein Laden, der am Donnerstag schließt; du darfst nur eins mitnehmen, den Anruf ✅ me025 „Closing Time“ (EN, 46 s, Zeitdruck, 28.12. 12:00)
+- Du streitest im Kopf mit einem, der längst schläft; er geht nicht, also gehst du raus ✅ me026 „He Isn't Here“ (EN, 45 s, 28.12. 17:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
-- ⏳ **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
+- ✅ (me025) **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
 - ⏳ **Direkt, nur 31.12.:** „This is your last chance to say it this year.“ Eine ungesendete Nachricht an einen Menschen, die Uhr läuft auf Mitternacht.
 - ⏳ **Direkt, zeitlos:** „This is your last chance to be bad at this.“ Anfängerkurs, die Tür geht zu: Je länger du wartest, desto schwerer fällt der peinliche erste Tag.
 - ⏳ **Direkt, zeitlos:** „This is the last time today will ever happen.“ Der Tag steht mit Koffer an deiner Tür und will gehen.

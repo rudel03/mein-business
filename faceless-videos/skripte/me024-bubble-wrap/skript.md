@@ -1,5 +1,5 @@
 # me024 – Bubble Wrap (Rise Again Club, EN)
-Stand 26.12.2026: **geplant in Postiz**, 27.12.2026 16:00 UTC (17:00 Uhr), `cmy4rd0r508ampi07heilkmid`. Erste Folge(n) nach §00 „klar und ruhig“.
+Stand 27.12.2026: **veröffentlicht**, 27.12.2026 16:00 UTC (17:00 Uhr), `cmy4rd0r508ampi07heilkmid`. Erste Folge(n) nach §00 „klar und ruhig“.
 
 - **Idee:** Jemand hat dich einmal ausgelacht, also wickelst du dich in Luftpolsterfolie. Nichts tut mehr weh, aber umarmen kann dich auch keiner. Mit jedem kleinen Mutmoment platzt eine Lage.
 - **Bogen:** Bild 0: Du wickelst dich in Folie. Schluss: Wieder lacht jemand, aber diesmal lachst du mit.

@@ -1,5 +1,5 @@
 # me023 – Good Human (Rise Again Club, EN)
-Stand 26.12.2026: **geplant in Postiz**, 27.12.2026 11:00 UTC (12:00 Uhr), `cmy4rd0q708alpi07lo93y86e`. Erste Folge(n) nach §00 „klar und ruhig“.
+Stand 27.12.2026: **veröffentlicht**, 27.12.2026 11:00 UTC (12:00 Uhr), `cmy4rd0q708alpi07lo93y86e`. Erste Folge(n) nach §00 „klar und ruhig“.
 
 - **Idee:** Dein Hund nimmt dich an die Leine, weil er gesehen hat, wie du lebst: Wasser statt fünftem Kaffee, raus in den Regen, dem Nachbarn Hallo sagen, spielen. Sei zu dir so gut wie zu deinem Hund.
 - **Bogen:** Bild 0: Der Hund zieht den Menschen an der Leine. Schluss: Vor dem Spiegel willst du dich beschimpfen, der Hund knurrt, also: „Who's a good human?“
