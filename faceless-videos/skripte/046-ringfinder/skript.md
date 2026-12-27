@@ -1,5 +1,5 @@
 # 046 „Ringfinder“ – ENTWURF, nicht aufgenommen
-Stand 26.12.2026: Skript und Szenen (`engine/scenes/ring_knete.js`) stehen, aber **kein Einstieg hat den Blindtest bestanden**. Nächster Kandidat, noch ungetestet: `einstiege.T`, „Du benutzt den Bräutigam. Als Metalldetektor!“ (Mensch als Ding, passt zum Geschäft). Danach Satz 1 im Skript und `shots[0]` anpassen. Nicht direkt nach 045 senden, gleiche Masche.
+Stand 26.12.2026: Skript und Szenen (`engine/scenes/ring_knete.js`) stehen, aber **kein Einstieg hat den Blindtest bestanden**. Auch `einstiege.T`, „Du benutzt den Bräutigam. Als Metalldetektor!“, fiel am 27.12. durch (27, nötig rund 39; „Was für ein Bräutigam?“). **Thema zurückgestellt**, sieben Einstiege ohne Erfolg: Ein Bräutigam ohne Vorgeschichte sagt niemandem etwas. Nicht direkt nach 045 senden, gleiche Masche.
 
 1. **Erzähler**: (neuer Einstieg)
 2. **Erzähler**: Du bist Ringfinder. Findest du ihn, kriegst du 120 Euro.

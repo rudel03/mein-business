@@ -41,7 +41,7 @@ Je Idee: Hook · Geld-Mechanik (wird vor dem Video mit Quellen recherchiert) · 
 - ☐ **Eiswürfel-Lieferant** (Gastro, Festivals, Sommer) · Plotwist: Stammkunde wird ein Eisbär aus dem Zoo – zahlt in Fisch.
 - ✅ (043) **Hundekot-Service im Garten** (Abo pro Woche) · Plotwist: Er ist so gut, dass die Hunde ihn selbst anrufen.
 - ✅ (044) **Mobile Fußpflege** · Plotwist: Koch hält die Hornhaut für Parmesan, Kritikerin fragt nach dem Tier.
-- ▶ (045, fertig gerendert, Freigabe-Test offen) **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
+- ✅ (045) **Parkplatz vermieten** (privater Stellplatz per App) · Plotwist: Er vermietet ihn so oft, dass da jetzt 14 Autos übereinander stehen.
 - ☐ **Werbung auf Toilettentüren** (Clubs, Raststätten, Preis pro Fläche/Monat) · Plotwist: Die Werbung ist so gut, dass keiner mehr das Klo verlässt.
 - ✅ **Winterdienst (019) / Schneeräumen** (Saisonpauschale, egal ob's schneit) · Plotwist: Er räumt so gründlich, dass er den Winter abbestellt – Pauschale kassiert er trotzdem.
 - ☐ **Grabpflege-Verträge** (Dauergrabpflege über viele Jahre, Treuhand) – respektvoll halten · Plotwist: Der Vertrag läuft so lange, dass der Gärtner am Ende sein eigenes Grab mitpflegt – zum Kundenpreis.

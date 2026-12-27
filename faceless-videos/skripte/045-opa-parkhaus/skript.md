@@ -32,7 +32,7 @@ Fassung mit 13 Zeilen, zwei volle Läufe: Lacher 6/6 bei „Also hält Opa die S
 
 ## Klarheits-Test
 1. Fassung: mit Ton klar 8, überreizt 5; ohne Ton klar 8, überreizt 8 (Autos flogen gleichzeitig ins Bild, Geld sah aus, als zahle Papa, Fahrradständer kam aus dem Nichts). 2. Fassung: Autos stehen schon, kein Geld neben Papa, ein Fahrrad kündigt den Schluss an.
-**Noch nicht geplant (26.12. abends):** Klarheits-Test klar 8/8, aber überreizt 7–8 (Grenze 5), gemessen nur mit dem Reserve-Modell bei leerem Kontingent. Am 27.12. ab 9 Uhr im selben Lauf neben 044 messen, erst dann planen.
+**Geplant YouTube 27.12., 12:00 Uhr, Postiz `cmy5l2jv90ldgoy07uh9rj89v` (QUEUE geprüft).** Klarheits-Test der Endfassung mit 8 Testzuschauern: mit Ton klar 8,5, überreizt 4,8; ohne Ton klar 8,8, überreizt 4,0 (Fassung vom 26.12.: ohne Ton überreizt 8). Geholfen hat: Opa steht von Anfang an im Bild, Haus und Stadion sind in EINEM Bild, Autos landen einzeln, der Turm hat ruhige Farben und nur Opas Stapel ist bunt.
 `ton.m4a` = fertiger Ton-Mix, falls neu gerendert werden muss.
 
 ## Zahlen (abgerufen 26.12.2026, nur Auszug aus der Suche gelesen; im Bild als „Beispiel“, Umsatz)
