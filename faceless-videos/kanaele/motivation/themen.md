@@ -32,5 +32,12 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - Die Couch frisst dich: erst Schuhe, dann Gym, Freunde, Samstage, gute Laune. Die Lust kommt erst zehn Minuten nach dem Losgehen ✅ me020 „Hungry Couch“ (EN, 44,5 s, veröffentlicht 25.12. 18:35)
 - Snooze = du schlägst dem Ich von gestern Abend ins Gesicht; sei ihm ein guter Freund ✅ me021 „Last Night You“ (EN, 29,8 s, veröffentlicht 26.12. 12:00)
 - Freunde ersetzen dich durch einen Farn mit deiner Mütze; sie halten dir den Platz frei ✅ me022 „The Plant“ (EN, 37,5 s, veröffentlicht 26.12. 17:00)
-- Dein Hund nimmt dich an die Leine; sei zu dir so gut wie zu deinem Hund ✅ me023 „Good Human“ (EN, 44,3 s, geplant 27.12. 12:00)
-- In Luftpolsterfolie gewickelt aus Angst vor dem Auslachen; jeder Mutmoment lässt eine Blase platzen ✅ me024 „Bubble Wrap“ (EN, 35,2 s, geplant 27.12. 17:00)
+- Dein Hund nimmt dich an die Leine; sei zu dir so gut wie zu deinem Hund ✅ me023 „Good Human“ (EN, 44,3 s, 27.12. 12:00)
+- In Luftpolsterfolie gewickelt aus Angst vor dem Auslachen; jeder Mutmoment lässt eine Blase platzen ✅ me024 „Bubble Wrap“ (EN, 35,2 s, 27.12. 17:00)
+
+### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
+- ⏳ „Your Saturday leaves in ten seconds.“ Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig.
+- 👀 „Your friends are making a memory right now. You're not in it.“ Auf dem Gruppenfoto klafft eine Lücke in deiner Form.
+- ⏳ „You have one hour of daylight left. And you're saving it.“ Du hältst die Sonne im Einmachglas, sie wird schwächer.
+- 👀 „Somebody just took your spot. It was you, if you'd gone.“ Das Ich, das losging, winkt dir aus dem Fitnessstudio zu.
+- ⏳ „Your good mood expires tonight.“ Milchkarton mit Ablaufdatum im Kühlschrank, du hebst ihn für später auf.

@@ -5,6 +5,15 @@
 ## 🟢 Neu seit 26.12.2026 (ab me023): „klar und ruhig“ geht allem in dieser Datei vor
 `../../PRODUKTIONSREGELN.md` §00: von vorn nach hinten erzählen, ein Satz = ein Bild, rund 20 Einstellungen in 45 s statt 30–40 je Minute, kein Wackeln, keine Blitze, rund 100 Wörter. Bild 0 = ungewöhnlicher Anfang der Geschichte, nicht zwingend der Schaden. Vor dem Planen `python3 -I pipeline/klar_test.py <video>` (klar ≥ 8, überreizt ≤ 5). Vorlagen: `engine2d/szenen/good_human.py`, `bubble_wrap.py`.
 
+## ⏳ Neu seit 27.12.2026 (ab me025): manche Einstiege mit FOMO oder Zeitdruck
+**Inhaber:** „versuch manche hook auch so aufzubauen das man fomo bekommt oder zeitdruck“
+1. **Manche, nicht alle:** Richtwert 1 von 2 Folgen am Tag, die andere bleibt beim bisherigen Einstieg. FOMO und Zeitdruck abwechseln.
+2. **FOMO** = etwas Schönes läuft gerade ohne dich, und du siehst es. **Zeitdruck** = etwas läuft sichtbar ab (Tür schließt, Zug fährt, Sand rinnt, Kerze brennt).
+3. Der Druck steckt in Bild 0 **und** im ersten Satz („you“ bleibt Pflicht): ein einziger Gegenstand, der abläuft oder wegfährt. Er taucht in der Mitte wieder auf und wird am Schluss aufgelöst.
+4. §00 bleibt: Druck entsteht aus der Geschichte, nicht aus schnellen Schnitten, Wackeln oder Blitzen.
+5. Ehrlich bleiben: keine erfundenen Zahlen oder Fristen, kein „dieses Video wird gelöscht“, keine Todesangst. Am Ende steht immer: Du kannst noch einsteigen.
+6. In `skript.md` die Einstiegsart notieren (FOMO / Zeitdruck / normal) und die Aufrufe vergleichen, je Art mindestens 5 Folgen vor einem Urteil.
+
 ## 🔴 Neu seit 25.12.2026 (ab me020) – geht allem Folgenden vor
 **Thema (Inhaber):** „es soll nicht darum gehen wie man geld macht sondern allgemein motivieren was aus seinem leben zu machen und nicht zu faulenzen oder schlechte laune zu haben. motivation für gym für business für arbeit für aktivitäten für freunde treffen für alles was die lebensqualität besser macht und um aus sich raus zu kommen“
 
