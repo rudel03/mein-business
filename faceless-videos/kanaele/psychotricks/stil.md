@@ -6,8 +6,17 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 | Nr | Datei/Kanal der Vorlage | Was dem Inhaber daran gefällt | Analyse |
 |---|---|---|---|
 | 01 | `referenzen/01-spielautomat-knapp` | Du-Schmerzpunkt, Sidekick, Aufbrechen-Szene, sehr schnelle Schnitte | `referenzen/01-spielautomat-knapp/ZUSAMMENFASSUNG.md` |
+| 02 | `referenzen/02-ein-satz-skript` | Das **Skript**: jede Zeile, Aufbau und Rhythmus („genau so zu schreiben in englisch“) | `referenzen/02-ein-satz-skript/ZUSAMMENFASSUNG.md` |
+| 03 | `referenzen/03-gruener-glas-look` | Die **Visuals**: „gestaltung animation und alles“ | `referenzen/03-gruener-glas-look/ZUSAMMENFASSUNG.md` |
 
-## Format in einem Satz
+> **🟢 AKTUELL ab pe008 (Inhaber, 27.12.2026): Skript nach Referenz 02, Look „Linie“ nach Referenz 03.** Löst „Kopfkino“ für neue Folgen ab.
+> - **Skript:** Verbot + „one sentence“ + Versprechen → so machen es alle → Wende → wann → der Satz → „No … No … Nothing.“ → „Now watch what happens to her.“ → Folgenkette „She'll …“ → „All that from one sentence“ → „This has a name“ → Gegensatz-Paar → Dreierschlag. 45–55 s, 150–170 Wörter. Formel in Referenz 02.
+> - **Look:** `engine/linie.html` + `engine/scenes/linie.js`, `video.json` braucht `"seite": "linie.html"`. Fast schwarz, Limettengrün als einzige Akzentfarbe, Rot nur für falsch, Umriss-Figuren, Milchglas-Karten, Untertitel **oben** Wort für Wort, Fortschrittspunkte, keine harten Schnitte.
+> - **Bleibt:** Stimme Alex, unter 1 Minute, kein Aufruf und keine Werbung am Ende, keine Studien im Sprechtext, keine Manipulation, §00 „klar und ruhig“, keine Glasköpfe mit Inhalt.
+> - **Fallstricke:** `shorts_check.py` meldet nur 1 Einstellung (weiche Übergänge, kein Fehler). Kleine Symbole beschriften, das Sandwich erkannte im Test niemand.
+> - Vorlage: `skripte/pe008-one-sentence/` und `engine/scenes/pe008_linie.js`.
+
+## Format in einem Satz (bis pe007)
 Einfache bunte Figuren mit Augen spielen jeden Satz wörtlich nach; eine Gedankenblase erscheint nur, wenn man einen Gedanken wirklich sehen muss.
 
 > **🔴 Seit 25.12.2026 keine Glasköpfe mehr.** Inhaber: „die köpfe sollen nicht aus glas sein es soll wenn dann eher eine gedankenblase erscheinen wenn nötig. der rest soll anders dargestellt werden“. Umsetzung: `figur(…, { gesicht: { dx, dy, lid, weit, mund, braue, haar } })` = voller Kopf mit Augen; `denkblase(…)` sparsam (höchstens zwei bis drei Szenen pro Video). Alles andere als echte Szene, Rückblende, Aufkleber oder Gegenstand zeigen. Du = weiß ohne Haare, andere mit eigener Farbe und Frisur. Vorlagen: `pe003_kopf.js`, `pe004_kopf.js`.
