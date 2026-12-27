@@ -18,4 +18,4 @@ Status: Skript-Entwurf 26.12.2026, noch keine Stimme, keine Bilder, nicht geplan
 
 ## Fakten
 - Loch in der mittleren Scheibe gleicht den Druck aus, äußere Scheibe trägt, mittlere ist Reserve, zweiter Nutzen gegen Beschlag: Time, https://time.com/4725944/tiny-hole-airplane-windows-travel · Fortune, https://fortune.com/2015/06/01/airplane-window-holes/ · Mental Floss, https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes
-- Bisher nur Suchauszüge gelesen: vor der Aufnahme ganz lesen. Gilt für übliche Verkehrsflugzeuge, „six miles“ = rund 32.000 Fuß.
+- Alle drei Seiten am 27.12. ganz gelesen. Loch in der mittleren Scheibe, Druck und Beschlag mehrfach belegt; „mittlere Scheibe = Reserve“ steht nur bei Mental Floss (dort auch: drei Scheiben). Frost nicht belegt → nur von feuchter Luft reden. Gilt für übliche Verkehrsflugzeuge, „six miles“ = rund 32.000 Fuß.

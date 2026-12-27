@@ -10,7 +10,7 @@ Status: Skript-Entwurf 26.12.2026, noch keine Stimme, keine Bilder, nicht geplan
 6. And bones carry the deep notes really well.
 7. So inside your head, you've always had extra bass.
 8. A phone has no skull. It only gets the part that flew through the air.
-9. And that's the voice your friends have heard your whole life.
+9. And that's pretty much the voice your friends have heard your whole life.
 10. So the stranger in your phone is you. The deep one only plays for an audience of one.
 
 Schluss knüpft an Satz 1 an, kein Aufruf.
@@ -20,4 +20,4 @@ Schluss knüpft an Satz 1 an, kein Aufruf.
 
 ## Fakten
 - Zwei Wege (Luft und Knochen), der Knochenweg betont tiefe Töne, das Mikrofon nimmt nur die Luft auf: Scientific American, https://www.scientificamerican.com/article/why-does-my-voice-sound-different/ · Popular Science, https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/
-- Bisher nur Suchauszüge gelesen: vor der Aufnahme beide Seiten ganz lesen. „Your skull is lying“ ist ein Bild, keine Aussage über Krankheit.
+- Beide Seiten am 27.12. ganz gelesen, alle Aussagen belegt. „Freunde hören die Aufnahme-Stimme“ steht nur bei Popular Science und vorsichtig („may“) → „pretty much“ muss bleiben. „Your skull is lying“ ist ein Bild, keine Aussage über Krankheit.

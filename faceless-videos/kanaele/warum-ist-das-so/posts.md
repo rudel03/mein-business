@@ -52,3 +52,6 @@ Kosten e006 + e007 zusammen: 207 Higgsfield-Credits, Rest 277 (25.12. abends) = 
 
 ## Stand 26.12.2026 abends
 27.12., 12:00 und 17:00 Uhr sind frei: kein fertiges Video vorrätig, neue Folgen kosten rund 200 Higgsfield-Credits und brauchen vorher das Ja des Inhabers (gefragt 25. und 26.12.). Guthaben 981. Skripte für e008 (eigene Stimme) und e009 (Loch im Flugzeugfenster) liegen als Entwurf bereit.
+
+## Stand 27.12.2026 abends
+27.12. ohne neues Video. 28.12. ebenfalls frei, Credits-Freigabe steht weiter aus. Quellen für e008 und e009 ganz gelesen, Skripte angepasst.
