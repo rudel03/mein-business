@@ -39,7 +39,7 @@ function plate(q, T, t, cam, W, H) {
   const sz = T.size || 74, [bg, fg] = STYLE[T.style || 'cream']; q.save(); q.scale(W / 1080, H / 1920); q.font = `${sz}px BC`; const w = q.measureText(T.txt).width + sz * .52, h = sz * 1.16;
   if (T.at) x = clamp(x, w / 2 + 50, 1030 - w / 2); q.translate(x, y); q.rotate(T.rot || 0); q.scale(sc, sc);
   q.fillStyle = 'rgba(15,10,35,.85)'; q.fillRect(-w / 2 + 7, -h / 2 + 8, w, h); q.fillStyle = bg; q.fillRect(-w / 2, -h / 2, w, h); q.fillStyle = fg; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText(T.txt, 0, sz * .045); q.restore(); }
-function count(q, t, C, W, H) { const p = t - C.t0; if (p < 0 || p >= C.n) return; const n = C.n - Math.floor(p), f = p % 1, k = p < .2 ? outBack(p / .2) : 1; q.save(); q.scale(W / 1080, H / 1920); q.translate(540, C.y); q.scale(k, k);
+function count(q, t, C, W, H) { const p = t - C.t0; if (p < 0 || p >= C.n) return; const n = C.n - Math.floor(p), f = p % 1, k = p < .2 ? outBack(p / .2) : 1; q.save(); q.scale(W / 1080, H / 1920); q.translate(C.x ?? 540, C.y); q.scale(k, k);
   q.fillStyle = '#fff6e0'; q.beginPath(); q.arc(0, 0, 100, 0, 7); q.fill(); q.fillStyle = '#17152a'; q.beginPath(); q.arc(0, 0, 95, 0, 7); q.fill(); q.strokeStyle = '#ffc23d'; q.lineWidth = 12; q.beginPath(); q.arc(0, 0, 80, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (1 - p / C.n)); q.stroke();
   const s = 1 + .16 * Math.pow(1 - f, 6); q.scale(s, s); q.fillStyle = '#fff6e0'; q.font = '104px BC'; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText(n, 0, 6); q.restore(); }
 

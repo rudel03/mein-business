@@ -1,0 +1,15 @@
+{"title":"Couch, Stairs and a Bear – Floor Six",
+"end":50.1, "count":20.7,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're carrying a couch upstairs. And there's a bear asleep on it!"],
+["why", 4.95, "The elevator is broken. And Phil lives on floor six."],
+["rule", 8.92, "From floor one to floor three, he needs two minutes."],
+["same", 13.18, "He never stops, and he never slows down."],
+["ask", 17.07, "How many minutes from floor one to floor six? Go!"],
+["ans", 30.85, "Not four. Five!"],
+["tip", 32.9, "Don't count the floors. Count the stairs!"],
+["why1", 35.8, "One to three is only two staircases. One minute each."],
+["why2", 40.0, "And one to six? Five staircases. Five minutes!"],
+["last", 44.5, "Phil made it! Then the bear wakes up. He lives on floor one."]
+]}

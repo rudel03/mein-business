@@ -1,4 +1,4 @@
-"""Prüft die Eindeutigkeit der Rätsel 06 bis 16 durch vollständiges Durchprobieren."""
+"""Prüft die Eindeutigkeit der Rätsel 06 bis 18 durch vollständiges Durchprobieren."""
 from itertools import product, permutations
 # 06: genau eine Person lügt. Aussagen als Bedingungen an die Welt; Spuren sind Fakten.
 sol = set()
@@ -81,3 +81,10 @@ while True:
 assert (h15, m15) == (10, 8) and m15 < 9; print('15: draußen in Minute', m15, '(nach 7 Minuten bei Strich 7), vor dem Mixen in Minute 9')
 # 16: Automat: Antwort = Zahl der Buchstaben; „die Hälfte“ passt zu beiden Beispielen, ist aber durch „5 ist falsch“ ausgeschlossen
 W16 = {'TWELVE': (12, 6), 'SIX': (6, 3)}; assert all(len(w) == a and n / 2 == a for w, (n, a) in W16.items()); assert len('TEN') == 3 != 10 / 2; print('16: TEN hat', len('TEN'), 'Buchstaben; die Hälfte (5) ist im Rätsel als falsch gezeigt')
+# 17: Treppenhaus: Zeit hängt an den Treppen (Stockwerke minus 1), nicht an der Stocknummer
+jeTreppe = 2 / (3 - 1); m17 = (6 - 1) * jeTreppe; assert m17 == 5 and 2 * 6 / 3 == 4; print('17: Stock 1 bis 6 =', int(m17), 'Minuten (Falle: 4)')
+# 18: 3 Toasts, 2 Plätze, je Seite 1 Minute: kürzeste Zeit und Zahl der wirklich verschiedenen Pläne durchprobieren
+from itertools import combinations, product, permutations
+def plaene(n): return [p for p in product([c for k in (0, 1, 2) for c in combinations(range(3), k)], repeat=n) if all(sum(i in m for m in p) == 2 for i in range(3))]
+assert not plaene(2) and plaene(3); art = {min(tuple(sorted(tuple(sorted(q[i] for i in m)) for m in p)) for q in permutations(range(3))) for p in plaene(3)}
+assert len(art) == 1; assert ((0, 1), (0, 2), (1, 2)) in plaene(3); print('18: unter 3 Minuten unmöglich, für 3 Minuten genau ein Plan:', art)

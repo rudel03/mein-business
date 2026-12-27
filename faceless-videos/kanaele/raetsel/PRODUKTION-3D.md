@@ -28,6 +28,17 @@ Regel des Inhabers für alle Kanäle (22.12.2026, `../../PRODUKTIONSREGELN.md` +
 ## Format-Satz und erste Sekunde (ab 08)
 **Format:** Phil steckt in einer absurden Notlage, und nur ein Rätsel holt ihn heraus. Gleiche Low-Poly-Welt, gleicher Phil, gleiche Stimme; neu ist nur die Idee. Bild 0 zeigt die Notlage schon in Bewegung und ohne Ton verständlich (08: Riese salzt Phil im Suppentopf). Vor dem Rendern Standbilder bei 0,0 und 0,5 s prüfen.
 
+## Neu ab Folge 17: klar und ruhig (Inhaber, 26.12.2026) – geht allem anderen vor
+Quelle: `PRODUKTIONSREGELN.md` §00. Wortlaut: „geh das ruhiger und klarer an. es muss nicht verrückt und überstimulierend sein damit leute dran bleiben.“ Für diesen Kanal heißt das:
+- Von vorn nach hinten erzählen: Lage → Regel → Frage → Countdown → Lösung zeigen → eine Schlusspointe. Kein Rücksprung, die Schleife ins erste Bild ist kein Muss mehr.
+- Ein Satz = ein Bild, 2–4 s je Einstellung (Countdown und Lösungsschritte dürfen länger stehen), rund 14 Einstellungen, ein Ort. Kein Kamerawackeln, höchstens zwei leise Geräusche je Einstellung.
+- Was am Schluss wichtig wird, ist vorher zu sehen (17: Türschild BEAR im ersten Stock).
+- Die Lösung **vormachen**, nicht nur sagen (17: Treppen leuchten einzeln auf, 18: Toasts wandern Minute für Minute).
+- Je Folge drei Einstiege und drei Textfassungen, notiert in `en/<folge>/skript.md`. Einstiege vergleichen mit `pipeline/hook_vergleich_en.py` (englische Testzuschauer, kostenlos). `hook_test.py` taugt hier nicht: Die deutschen Testzuschauer wischen weg, nur weil es Englisch ist.
+- Nach dem Rendern `pipeline/klar_test.py <mp4> --en --n 6` (klar ≥ 8, überreizt ≤ 5). Mit nur 2 Antworten schwankt der Wert um rund 2 Punkte. Vergleich: Folge 14 mit Ton 9,0, ohne Ton 7,7. Kontingent ist knapp und gilt für alle Kanäle: pro Folge höchstens zwei Läufe.
+- Was bei 17/18 durchfiel: Auflösung mit mehreren Handgriffen in einem Satz (→ ein Bild pro Schritt), falscher Versuch mitten in den Regeln (→ streichen), harter Schnitt auf die Totale (→ ruhige Rückfahrt), Rechnung statt Frage auf dem Schild (→ Frage in Worten).
+- Alle Punkte unten zu „zweiter Knall“, „Bild 0 = Schaden“ und „höchstens 2,5 s“ sind damit gestrichen.
+
 ## Neu ab Folge 12 (Regeln für alle Kanäle, 25.12.2026)
 Quelle: `faceless-videos/PRODUKTIONSREGELN.md` §5–§9, seit 25.12. in `main` (Inhaber laut Sitzung „BusinessBruder“: „für jede niche muss das umgesetzt werden“). **Vor jeder Folge dort nachlesen.** Bei Widerspruch gehen diese Punkte den älteren unten vor:
 - **Bild 0 = das, was schiefgeht**, mit Phil in Panik (wie 10 und 11).
@@ -86,3 +97,5 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 14 | Stuck in a Fridge – Cake Thief | offener Kühlschrank, sprechendes Essen | Wer lügt? | das Ei: Tür zu = Licht aus, es kann nichts gesehen haben (Sahne auf dem Rücken) |
 | 15 | Stuck in a Blender | Mixer mit Skala 0–10, Obst, Ofenhandschuh am Knopf | Schnecke im Brunnen (+3/−2) | 8 Minuten: nach 7 bei Strich 7, dann +3 = 10 und draußen, kein Zurückrutschen |
 | 16 | Stuck in a Vending Machine | Snackautomat mit vier Fächern, hungriger Bär | Türsteher-Code (Buchstaben zählen) | 3: TWELVE hat 6, SIX 3, TEN 3 Buchstaben; „die Hälfte“ (5) ist im Rätsel als falsch gezeigt |
+| 17 | Couch, Stairs and a Bear | aufgeschnittenes Treppenhaus, 6 Stockwerke | Zaunpfahl-Fehler | 5 Minuten: 1→3 sind 2 Treppen in 2 Minuten, 1→6 sind 5 Treppen (Falle: 4) |
+| 18 | Three Toasts in Three Minutes | Zeltplatz mit Pfanne, hungriger Fuchs | Planung (Pfannen-Rätsel) | 1+2, dann 1 wenden und 2 gegen 3 tauschen, dann 2 zurück und 3 wenden; einziger Plan, per Rechenprobe bestätigt |

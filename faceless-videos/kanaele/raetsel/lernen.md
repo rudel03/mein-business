@@ -15,3 +15,14 @@ Nur Aufrufe, Likes, Kommentare; Wiedergabedauer und Wegwisch-Quote zeigt nur You
 | 12 Aufzug mit Bär | 25.12. 17:50 | 53,4 s | 1299 | 7 | 1 |
 | 13 Waschmaschine | 26.12. 11:00 | 36,2 s | 1121 | 9 | 1 |
 | 14 Kühlschrank | 26.12. 16:00 | 48,6 s | 521 (nach rund 2 Stunden) | 7 | 0 |
+
+## Stand 27.12.2026, ca. 19 Uhr deutscher Zeit
+| Folge | online seit (UTC) | Länge | Aufrufe | Likes | Kommentare |
+|---|---|---|---|---|---|
+| 12 Aufzug mit Bär | 25.12. 17:50 | 53,4 s | 1299 | 7 | 1 |
+| 13 Waschmaschine | 26.12. 11:00 | 36,2 s | 1143 | 9 | 1 |
+| 14 Kühlschrank | 26.12. 16:00 | 48,6 s | 1676 | 12 | 0 |
+| 15 Mixer | 27.12. 11:00 | 37,7 s | 1164 (nach rund 7 Stunden) | 12 | 0 |
+| 16 Snackautomat | 27.12. 16:00 | 52,9 s | 506 (nach rund 2 Stunden) | 4 | 0 |
+
+12 und 13 wachsen kaum noch, 14 hat am zweiten Tag noch gut 1.100 dazubekommen. Ab 17 gilt „klar und ruhig“: 17–20 mit 12–16 vergleichen.

@@ -1,0 +1,15 @@
+{"title":"Three Toasts in Three Minutes",
+"end":45.7, "count":15.4,
+"fast":[],
+"lines":[
+["hook", 0.12, "You burned a fox's breakfast. So now he's looking at you!"],
+["deal", 4.18, "Phil gets one last chance. Three toasts, in three minutes."],
+["rule", 8.94, "Every side needs one minute. But only two toasts fit in the pan!"],
+["ask", 13.25, "So how can he do it in three? Go!"],
+["ans", 25.55, "He swaps them!"],
+["m1", 27.3, "First, one and two."],
+["m2", 30.55, "Then, one and three."],
+["m3", 33.85, "And last, two and three."],
+["done", 37.1, "Every toast, both sides. Three minutes!"],
+["last", 41.0, "The fox takes one bite. He wanted pancakes."]
+]}
