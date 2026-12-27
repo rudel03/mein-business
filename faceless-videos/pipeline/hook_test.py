@@ -29,15 +29,15 @@ def lauf(nr,E):
     a=frage(inhalt,nr); m=re.search(r"\{.*\}",a,re.S)
     try: d=json.loads(re.sub(r",\s*}","}",m.group(0))); return {o[k]:(float(d[chr(65+k)]["bleibt"]),d[chr(65+k)]["warum"]) for k in range(len(o))}
     except Exception: print("Lauf",nr,"unbrauchbar:",a[:120],file=sys.stderr); return None
-MASSSTAB=[("oma","Du vermietest deine Oma. Im Automaten!",60.8),("klo","Fremde Leute scheißen. Und du kassierst!",65.7),("haufen","Du steckst in Hundescheiße! Und dafür kassierst du 25 Euro!",36.4)]   # echte Bleibequoten aus YouTube Studio
+MASSSTAB=[("oma","Du vermietest deine Oma. Im Automaten!",60.8),("klo","Fremde Leute scheißen. Und du kassierst!",65.7),("haufen","Du steckst in Hundescheiße! Und dafür kassierst du 25 Euro!",36.4),("opa","Du vermietest deinen Opa. Als Parkhaus!",42.4)]   # echte Bleibequoten aus YouTube Studio
 if __name__=="__main__":
     H=__file__.rsplit("/",1)[0]+"/hook_massstab/"; A=sys.argv[1:]; N=12; M=[(open(H+n+".jpg","rb").read(),x) for n,x,q in MASSSTAB]
-    K=[(streifen(A[i]),A[i+1]) for i in range(0,len(A),2)]   # je Durchlauf EIN Kandidat gegen die drei bekannten Videos
+    K=[(streifen(A[i]),A[i+1]) for i in range(0,len(A),2)]   # je Durchlauf EIN Kandidat gegen die bekannten Videos
     with ThreadPoolExecutor(8) as p: R=list(p.map(lambda j:lauf(j[1]+100*j[0],[K[j[0]]]+M),[(k,n) for k in range(len(K)) for n in range(N)]))
-    ref=[[],[],[],[]]; print("Regel: Kandidat muss im Schnitt VOR dem Hundehaufen (36 %) liegen und mindestens gleichauf mit Oma/Klo (61/66 %).")
+    ref=[[] for _ in range(len(M)+1)]; print("Regel: Kandidat muss im Schnitt VOR Hundehaufen (36 %) und Opa-Parkhaus (42 %) liegen und mindestens gleichauf mit Oma/Klo (61/66 %).")
     for k in range(len(K)):
         r=[x for x in R[k*N:(k+1)*N] if x]
         if not r: print("keine Antwort für",A[2*k]); continue
-        w=[sum(x[i][0] for x in r)/len(r) for i in range(4)]; gut=(w[1]+w[2])/2; sieg=sum(x[0][0]>(x[1][0]+x[2][0])/2 for x in r)
-        for i in (1,2,3): ref[i].append(w[i])
-        print(f"\n{'✅' if w[0]>=gut-3 and w[0]>w[3] else '❌'} {A[2*k].split('/')[-1]} · „{K[k][1]}“\n   bleibt {w[0]:.0f} · Oma {w[1]:.0f} · Klo {w[2]:.0f} · Haufen {w[3]:.0f} · schlägt Oma/Klo in {sieg} von {len(r)} Durchläufen\n   "+" | ".join(x[0][1] for x in r[:6]))
+        w=[sum(x[i][0] for x in r)/len(r) for i in range(len(M)+1)]; gut=(w[1]+w[2])/2; sieg=sum(x[0][0]>(x[1][0]+x[2][0])/2 for x in r)
+        for i in range(1,len(M)+1): ref[i].append(w[i])
+        print(f"\n{'✅' if w[0]>=gut-3 and w[0]>max(w[3:]) else '❌'} {A[2*k].split('/')[-1]} · „{K[k][1]}“\n   bleibt {w[0]:.0f} · Oma {w[1]:.0f} · Klo {w[2]:.0f} · Haufen {w[3]:.0f} · Opa {w[4]:.0f} · schlägt Oma/Klo in {sieg} von {len(r)} Durchläufen\n   "+" | ".join(x[0][1] for x in r[:6]))

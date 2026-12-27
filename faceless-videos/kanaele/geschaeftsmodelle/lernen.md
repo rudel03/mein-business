@@ -12,7 +12,7 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 | 26.12.2026 | 042 Rohrreiniger (35 s, Kurz-Test, ohne Aufruf, neue Du-Stimme) | Schock-Bild + Schock-Wort | Scheiße, in deinem Abfluss wohnt was! | – | fehlt (Studio) | fehlt | – | – |
 | 25.12.2026, 18:31 Uhr | 043 Hundehaufen (28 s, Kurz-Test, ohne Aufruf) | Schock-Bild + Schock-Wort | Du steckst in Hundescheiße! | – | **36,4 %** (nach rund 3 h) ❌ | fehlt | – | 868 Aufrufe, davon 406 „engaged“; Kurve nach 2 h flach → `PRODUKTIONSREGELN.md` §0 |
 | 26.12.2026, 17:00 Uhr | 044 Fußpflege (47 s, v6 = **erste ruhige Folge**, ohne Aufruf) | Verwechslung, ruhig erzählt; Klarheits-Test mit/ohne Ton klar 7,5/9,0, überreizt 5/3 (v4: klar 7,7/6,0, überreizt 7,3/8,0) | Das sieht aus wie Parmesan. Aber du raspelst gerade Opas Fuß! | – | fehlt (Studio) | fehlt | – | – |
-| 27.12.2026, 12:00 Uhr | 045 Opa als Parkhaus (44 s, ohne Aufruf) | **Mensch als Ding**, Kette Aber/Also, Rückgriff im Schluss; Blindtest 46 bei nötigen 39 | Du vermietest deinen Opa. Als Parkhaus! | – | fehlt (Studio) | fehlt | – | – |
+| 27.12.2026, 12:00 Uhr | 045 Opa als Parkhaus (44 s, ohne Aufruf) | **Mensch als Ding**, Kette Aber/Also, Rückgriff im Schluss; Blindtest 46 bei nötigen 39 | Du vermietest deinen Opa. Als Parkhaus! | – | **42,4 %** (nach rund 2,5 h) ❌ | 0:27 von 0:44 = 61 % (nach 2,5 h, Kurve fällt noch) | – | 857 Aufrufe nach 2,4 h, 0 Kommentare, 10 Likes |
 
 ### Aus Referenz `kanaele/geschaeftsmodelle/referenzen/01-stau-theoriefuchs` (2026-12-15)
 - Problem-Paradoxon als Hook nutzen: Ein Phänomen beschreiben, das jeder erlebt hat, das aber auf den ersten Blick unlogisch wirkt.
@@ -49,3 +49,11 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - Ab 28.12. die Folgen 040–044 nachtragen (`vidiq_channel_analytics`, 5 Credits). „Stayed to watch“ je Short gibt vidIQ nur über die Browser-Erweiterung am Computer.
 - **Nischen-Vergleich 26.12.:** nächster Verwandter ist Marcos3DFilme (Median 224.105 Aufrufe). Test für die nächsten drei Folgen: Kette „Aber → Also“, ein Ziel, höchstens 2 Orte, eigener fester Schlusssatz. Details `wissen/nischen-vergleich-2026-12-26.md`.
 - vidIQ hat seit 26.12. 2.000 Credits im Monat (Stand danach selbst mit `vidiq_balance` prüfen, nie aus dem Gedächtnis nennen).
+
+## Auswertung 27.12.2026 nach 045 (Studio-Bild vom Inhaber, vidIQ 15 Credits)
+- **Problem ist der Einstieg, nicht die Geschichte:** 57,6 % wischen sofort weg. Wer bleibt, sieht 61 % (Oma 56, Eiswürfel 57, Klo 73).
+- **Der Blindtest lag falsch:** 045 bekam im Schnitt 46 und lag damit auf Höhe von Oma und Klo, in echt 42,4 gegen 60,8 und 65,7 %. Auch der Klarheits-Test (klar 8,5) sagt nichts über das Wegwischen. 045 ist jetzt als schwaches Vergleichsvideo im Blindtest.
+- **Wutraum (040) ist bisher am stärksten:** 753 von 1.064 echte Zuschauer (70,8 %, Näherung), im Schnitt 60 s gesehen, 51 Likes, 3 Kommentare, 5 Abos.
+- **Vermutung (nur 5 Videos):** Vorn liegen Einstiege, die ein ECHTES, kaum glaubliches Geschäft samt Zahlendem nennen (Wutraum „Diese Oma zahlt dir 117 Euro. Fürs Prügeln.“, Klo „Fremde Leute scheißen. Und du kassierst!“). Hinten liegen ein erfundener Quatsch-Satz (045) und reiner Ekel (043). Oma im Automaten ist die Ausnahme, 045 klingt aber fast genauso und kam vier Tage später.
+- **Bild:** Bei Klo und Oma füllt EIN Gegenstand das Bild, bei 045 war Opa klein, dazu Junge, Schild, Haus und vier Autos.
+- Fast alle Folgen enden bei 1.000 bis 2.100 Aufrufen, YouTube zeigt sie also nach der ersten Runde kaum weiter.
