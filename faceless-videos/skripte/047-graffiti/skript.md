@@ -1,17 +1,21 @@
-# 047 „Papa stinkt“ (Graffiti-Entferner, Business Bruder, Format „Missgeschick wird Firma“, Entwurf 27.12.2026)
+# 047 „Papa stinkt“ (Graffiti-Entferner, Business Bruder, Format „Missgeschick wird Firma“, Fassung 3)
 
-1. **Erzähler**: Du hast „Papa stinkt“ an die Garage gesprüht. Und in einer Stunde kommt er nach Hause!
-2. **Erzähler**: Schrubben macht die Scheiße nur größer. Also holst du den Dampfstrahler.
-3. **Erzähler**: Zack, die Farbe ist weg! Aber die Wand war dreckig. Jetzt steht da immer noch „Papa stinkt“. Nur in Sauber!
-4. **Erzähler**: Also putzt du die ganze verdammte Garage. Und dann steht Papa hinter dir.
-5. **Papa**: Boah! Die sieht ja aus wie neu!
-6. **Erzähler**: Das sieht auch der Nachbar. Der hat seit Jahren Geschmiere an der Wand. Und zahlt dir 200 Euro!
-7. **Erzähler**: Dann ruft der Bäcker an. Dann die Schule. Jeder will den Scheiß loswerden!
-8. **Erzähler**: Aber nach zwei Wochen ist die ganze Stadt sauber. Und keiner ruft mehr an.
-9. **Erzähler**: Am nächsten Morgen steht an jeder Wand: „Papa stinkt“!
-10. **Erzähler**: Und im Gebüsch sitzt einer mit der Sprühdose.
-11. **Papa**: Was denn? Das Geschäft muss doch laufen!
+1. **Erzähler**: Du hast „Papa stinkt“ an die Garage gesprüht. Aber Papa saß davor!
+2. **Erzähler**: Zum Glück pennt er noch. Also schrubbst du. Aber das macht die Scheiße nur größer!
+3. **Erzähler**: Dann leihst du dir einen Dampfstrahler. Zack, Farbe weg! Aber jetzt steht „Papa stinkt“ da in Sauber. Weil die Wand drumherum so verdammt dreckig ist!
+4. **Erzähler**: Also putzt du die ganze Garage. Das sieht der Nachbar. Der hat Geschmiere am ganzen Haus. Und zahlt dir 200 Euro!
+5. **Erzähler**: Dann ruft der Bäcker an. Dann die Schule. Jeder will den Scheiß loswerden!
+6. **Erzähler**: Und eines Morgens steht an jeder Wand: „Papa stinkt“!
+7. **Erzähler**: Du warst es nicht. Aber im Gebüsch sitzt Mama mit der Sprühdose.
+8. **Mama**: Was denn? Ich sag's ihm seit zwanzig Jahren!
 
-## Zahlen (27.12.2026, nur Suchauszug gelesen, im Bild „Beispiel“)
-20 bis 100 € je m² je nach Untergrund: https://wohnglueck.de/artikel/graffiti-entfernung-44018 und weitere Ratgeber. 200 € = Beispiel für eine kleine Wand. Heißdampf mit rund 150 °C ohne Chemie: https://landespraeventionsrat.hessen.de/sites/landespraeventionsrat.hessen.de/files/2022-04/hauseigentuemer_und_graffiti.pdf
-**Vor dem Bauen:** Quellen ganz lesen, drei Einstiege testen. Offene Schwäche: 5 von 6 ahnen das Ende.
+## Zahlen (27.12.2026, im Bild „BEISPIEL“)
+Graffiti-Entfernung 20 bis 100 € je m² (nur Suchauszug, die Seite wohnglueck.de antwortet mit Fehler 410): **vor dem Bauen eine lesbare Quelle suchen.** 200 € = Beispiel.
+
+## Drei Einstiege (Bilder fertig in `engine/scenes/graffiti_knete.js`, Blindtest offen)
+- **A** Schrift läuft über den schlafenden Papa, du entsetzt mit der Dose: „Du hast „Papa stinkt“ an die Garage gesprüht. Aber Papa saß davor!“
+- **B** Papa winkt fröhlich im Schlips, auf der Glatze steht STINKT: „Dein Papa geht gerade so ins Büro. Und keiner sagt ihm was!“ → Satz 2 müsste dann „Du hast nämlich …“ heißen
+- **C** Du sprühst gerade und merkst nichts: „Du sprühst „Papa stinkt“ an die Garage. Und merkst nicht, dass Papa davor pennt!“
+
+## Skript-Test (27.12.2026)
+Neuer Schluss (Mama statt Papa im Gebüsch): 10 von 10 😂, nur 1 von 10 ahnt das Ende (vorher 5 von 6). „Boah! Die sieht ja aus wie neu!“ und „Von seinem Gesicht sagst du lieber nix“ wurden gestrichen und sind raus. Fassung 3 nur mit 3 Zuschauern getestet (Kontingent leer): Satz 2 und 5 beobachten.
