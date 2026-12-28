@@ -1,5 +1,5 @@
 # me025 – Closing Time (Rise Again Club, EN)
-Stand 27.12.2026: **geplant in Postiz**, 28.12.2026 11:00 UTC (12:00 Uhr), `cmy66qb8a0vfrpi07gu143zm5`.
+Stand 27.12.2026: **veröffentlicht 28.12.2026**, geplant für 11:00 UTC (12:00 Uhr), `cmy66qb8a0vfrpi07gu143zm5`.
 
 - **Einstiegs-Art:** **Zeitdruck** (direkt formuliert, Kalender: 28.12. ist die letzte Woche des Jahres, Donnerstag ist der 31.12.)
 - **Idee:** Das Jahr 2026 ist ein Laden, der am Donnerstag schließt. Auf einem Regal steht noch, was du dir vorgenommen hattest. Du darfst nur eins mitnehmen und nimmst das, wovor du dich drückst: den Anruf.

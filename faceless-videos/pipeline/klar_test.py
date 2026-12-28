@@ -20,7 +20,7 @@ if __name__=="__main__":
             if not r: print("keine Antwort:",f); continue
             m=lambda k:sum(float(d[k]) for d in r)/len(r)
             print(f"\n== {os.path.basename(f)} · {'mit' if ton else 'ohne'} Ton · klar {m('klar'):.1f} · überreizt {m('ueberreizt'):.1f} · Faden verloren {sum(len(d['faden_verloren']) for d in r)/len(r):.1f}×")
-            print("  Anfang: "+" | ".join(d["anfang"] for d in r)); print("  Geschichte: "+r[0]["geschichte"])
+            print("  Anfang: "+" | ".join(d["anfang"] for d in r)); print("  Geschichte: "+r[0].get("geschichte","(keine Antwort)"))
             for d in r:
                 for q in d["faden_verloren"]: print(f"  ⚠️ {q['sekunde']} s: {q['warum']}")
             print("  undeutlich: "+" | ".join(d["undeutlich"] for d in r if d["undeutlich"]))

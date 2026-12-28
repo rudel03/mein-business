@@ -1,5 +1,5 @@
 # me026 – He Isn't Here (Rise Again Club, EN)
-Stand 27.12.2026: **geplant in Postiz**, 28.12.2026 16:00 UTC (17:00 Uhr), `cmy66qb8r0vfspi074ilch7l4`.
+Stand 27.12.2026: **veröffentlicht 28.12.2026**, geplant für 16:00 UTC (17:00 Uhr), `cmy66qb8r0vfspi074ilch7l4`.
 
 - **Einstiegs-Art:** **normal** (kein Zeitdruck)
 - **Idee:** Einer sagt etwas Blödes, vier Sekunden lang. Du trägst ihn nach Hause, er sitzt in deinem Auto, an deinem Tisch, in deinem Bett. Der Echte schläft längst. Er geht nicht aus deinem Kopf, also gehst du raus.

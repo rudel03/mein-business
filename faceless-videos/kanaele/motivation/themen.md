@@ -36,12 +36,14 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - In Luftpolsterfolie gewickelt aus Angst vor dem Auslachen; jeder Mutmoment lässt eine Blase platzen ✅ me024 „Bubble Wrap“ (EN, 35,2 s, veröffentlicht 27.12. 17:00)
 - Das Jahr ist ein Laden, der am Donnerstag schließt; du darfst nur eins mitnehmen, den Anruf ✅ me025 „Closing Time“ (EN, 46 s, Zeitdruck, 28.12. 12:00)
 - Du streitest im Kopf mit einem, der längst schläft; er geht nicht, also gehst du raus ✅ me026 „He Isn't Here“ (EN, 45 s, 28.12. 17:00)
+- Heute steht mit einem Koffer voller Stunden vor deiner Tür, und du sagst „One minute“ ✅ me027 „Last Today“ (EN, 42 s, Zeitdruck, 29.12. 12:00)
+- Du wartest darauf, dich bereit zu fühlen, bis eine Spinne einzieht; der Schalter war nie besetzt ✅ me028 „Waiting Room“ (EN, 39 s, 29.12. 17:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
 - ✅ (me025) **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
 - ⏳ **Direkt, nur 31.12.:** „This is your last chance to say it this year.“ Eine ungesendete Nachricht an einen Menschen, die Uhr läuft auf Mitternacht.
 - ⏳ **Direkt, zeitlos:** „This is your last chance to be bad at this.“ Anfängerkurs, die Tür geht zu: Je länger du wartest, desto schwerer fällt der peinliche erste Tag.
-- ⏳ **Direkt, zeitlos:** „This is the last time today will ever happen.“ Der Tag steht mit Koffer an deiner Tür und will gehen.
+- ✅ (me027) **Direkt, zeitlos:** „This is the last time today will ever happen.“ Der Tag steht mit Koffer an deiner Tür und will gehen.
 - ⏳ „Your Saturday leaves in ten seconds.“ Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig.
 - 👀 „Your friends are making a memory right now. You're not in it.“ Auf dem Gruppenfoto klafft eine Lücke in deiner Form.
 - ⏳ „You have one hour of daylight left. And you're saving it.“ Du hältst die Sonne im Einmachglas, sie wird schwächer.
