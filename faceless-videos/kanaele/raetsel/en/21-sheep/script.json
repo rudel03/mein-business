@@ -1,0 +1,12 @@
+{"title":"One Job: Watch the Sheep",
+"end":36.4, "count":14.7,
+"fast":[],
+"lines":[
+["hook", 0.12, "You had one job. Watch a bear's sheep!"],
+["why", 3.9, "But Phil fell asleep. And the gate was open."],
+["rule", 7.85, "The bear had seventeen sheep. All but nine ran away."],
+["ask", 12.4, "So how many sheep are left? Go!"],
+["ans", 25.0, "Not eight. Nine!"],
+["why1", 27.1, "All but nine ran away. So nine stayed!"],
+["last", 31.7, "And the ones that ran away? They're in Phil's bed."]
+]}

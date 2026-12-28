@@ -93,3 +93,5 @@ import calendar
 hat28 = [m for m in range(1, 13) if calendar.monthrange(2027, m)[1] >= 28]; assert len(hat28) == 12 and [m for m in range(1, 13) if calendar.monthrange(2027, m)[1] == 28] == [2]; print('19: Monate mit 28 Tagen:', len(hat28), '(Falle: 1)')
 # 20: 10 Kerzen, 3 gehen aus und bleiben stehen, 7 brennen über Nacht ganz herunter
 k20 = [i for i in range(10) if i >= 7]; assert len(k20) == 3; print('20: am Morgen übrig', len(k20), '(Falle: 7)')
+# 21: 17 Schafe, alle bis auf 9 laufen weg: 8 weg, 9 bleiben
+weg = 17 - 9; assert 17 - weg == 9 and weg == 8; print('21: es bleiben', 17 - weg, '(Falle: 8)')
