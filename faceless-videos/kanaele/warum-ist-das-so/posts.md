@@ -55,3 +55,6 @@ Kosten e006 + e007 zusammen: 207 Higgsfield-Credits, Rest 277 (25.12. abends) = 
 
 ## Stand 27.12.2026 abends
 27.12. ohne neues Video. 28.12. ebenfalls frei, Credits-Freigabe steht weiter aus. Quellen für e008 und e009 ganz gelesen, Skripte angepasst.
+
+## Stand 28.12.2026 abends
+28.12. ohne neues Video, 29.12. noch frei. Credits-Freigabe (rund 200 für e008 und e009) steht weiter aus, Guthaben 945.
