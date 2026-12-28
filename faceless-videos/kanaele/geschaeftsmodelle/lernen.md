@@ -28,6 +28,16 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - ⚠️ vermeiden: Zu langes Verweilen auf einer einzigen Kameraeinstellung (hier: ständiger Wechsel zwischen Makro-Highway, Auto-Perspektive, Stadion, Kreisbahn und Sofa).
 
 
+## Bleibequote ohne Studio-Foto (28.12.2026, 21:20 Uhr)
+**„engagedViews ÷ views“ aus `vidiq_channel_analytics` (5 Credits, Aufschlüsselung nach Video) liegt fast genau auf „Angesehen“ in Studio:** 038 65,3 zu 65,7 %, 035 62,9 zu 60,8 %, 043 38,1 zu 36,4 %. Vergleich erst mit drei Videos, Daten kommen mit rund 2 Tagen Verzug. Damit fehlen keine Quoten mehr:
+| Folge | geblieben (berechnet) | Einstieg |
+|---|---|---|
+| 040 Wutraum | **71 %** | Oma zahlt fürs Prügeln |
+| 041 Läuse-Salon | 65 % | 200 Viecher auf dem Kopf |
+| 042 Rohrreiniger | 56 % | im Abfluss wohnt was |
+| 044 Fußpflege | 55 % | Parmesan-Fuß |
+| 045 / 048 / 049 / 047 | noch keine Daten, ab 30.12. abrufen | |
+
 ## Neue Zahlen (vidIQ, 28.12.2026, 9:36 Uhr)
 | Folge | Alter | Aufrufe | Likes | Likes je 1.000 | „echte Zuschauer“ (engaged ÷ views) | Ø angesehen |
 |---|---|---|---|---|---|---|
