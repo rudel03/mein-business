@@ -1,4 +1,4 @@
-# 049 „Katzenklappe“ (Schlüsseldienst, Business Bruder, Format „Missgeschick wird Firma“, Fassung 2)
+# 049 „Katzenklappe“ (Schlüsseldienst, Business Bruder, Format „Missgeschick wird Firma“, Fassung 2, bestanden)
 
 1. **Erzähler**: Dein Papa steckt in der Katzenklappe. Und die Nachbarin füttert ihn schon!
 2. **Erzähler**: Du hast nämlich die Haustür zugeknallt. Mit dem Schlüssel drinnen!
@@ -12,10 +12,15 @@
 ## Zahlen (27.12.2026, beide Seiten gelesen, im Bild „BEISPIEL“)
 Zugefallene Tür werktags tagsüber 80 bis 150 €: https://www.adac.de/der-adac/ueber-uns-se/zuhause/schluesseldienst-kosten/. 100 € „gerade noch angemessen“, Öffnung oft „innerhalb von wenigen Sekunden“: https://www.vzhh.de/themen/einkauf-reise-freizeit/schluesseldienst/ausgesperrt-abgezockt-vom-schluesseldienst. Nicht zeigen, wie man Türen öffnet.
 
-## Drei Einstiege (Bilder fertig in `engine/scenes/katze_knete.js`, Blindtest offen)
-- **A** Nachbarin füttert Papa mit Fisch: „Dein Papa steckt in der Katzenklappe. Und die Nachbarin füttert ihn schon!“ → Schluss Nachbarin: „Och, wie süß! Er hat ein Junges!“
-- **B** Katze steht mit gekreuzten Beinen davor: „Dein Papa steckt in der Katzenklappe. Und die Katze muss mal!“ → Schluss wie A
-- **C** Papas Hintern mit Briefen im Hosenbund, Postbote steckt den nächsten rein: „Das ist der Arsch von deinem Papa. Und der Postbote hält ihn für den Briefkasten!“ → Satz 2: „Du hast nämlich die Haustür zugeknallt. Und er wollte durch die Katzenklappe!“ → Schluss Postbote: „Oh! Jetzt auch einer für Postkarten!“
+## Einstiegs-Test §0 (28.12.2026, je 12 Testzuschauer)
+| Einstieg | Lauf 1 | Lauf 2 | Lauf 3 | Schnitt | Vergleich Oma/Klo |
+|---|---|---|---|---|---|
+| **A Nachbarin füttert Papa** | 47 | 50 | 54 | **50 ✅** | 40 |
+| B Katze muss mal | 38 | – | – | 38 ❌ | 40 |
+| C Postbote, Hintern als Briefkasten | 28 | – | – | 28 ❌ | 44 |
 
-## Skript-Test (27.12.2026)
-Fassung 1 (zwei Läufe, 5 und 6 Zuschauer): letzter Satz 11 von 11 😂, Sog 6,0/6,3, Mitte zu lang, Ende ahnen fast alle. Fassung 2 (nur noch 2 und 1 Zuschauer, Kontingent leer): Sog 7,6/6,2, nichts wird von der Mehrheit gestrichen. **Vor dem Aufnehmen noch einmal zweimal testen.**
+Lehre: Fäkal- und Hintern-Humor im ersten Bild wird weggewischt („billiger Fäkalhumor“), eine freundliche Figur, die etwas völlig Falsches tut, zieht.
+
+## Skript-Test §0b
+27.12. Fassung 1: letzter Satz 11 von 11 😂, Mitte zu lang, gekürzt. **28.12. Fassung 2 (zwei Läufe, je 6 Zuschauer): Sog 8,7/7,9, verschicken 8,3/8,2, letzter Satz 11 von 12 😂, nichts unklar.** Das Ende ahnen alle, gelacht wird trotzdem.
+Ausnahme Satz 2 (von 3 und 2 von 6 gestrichen): bleibt, weil „Mit dem Schlüssel drinnen!“ die Pointe „Mit dem Werkzeug drinnen!“ in Satz 6 vorbereitet und erklärt, warum Papa in der Klappe steckt.
