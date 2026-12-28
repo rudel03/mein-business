@@ -88,3 +88,8 @@ from itertools import combinations, product, permutations
 def plaene(n): return [p for p in product([c for k in (0, 1, 2) for c in combinations(range(3), k)], repeat=n) if all(sum(i in m for m in p) == 2 for i in range(3))]
 assert not plaene(2) and plaene(3); art = {min(tuple(sorted(tuple(sorted(q[i] for i in m)) for m in p)) for q in permutations(range(3))) for p in plaene(3)}
 assert len(art) == 1; assert ((0, 1), (0, 2), (1, 2)) in plaene(3); print('18: unter 3 Minuten unmöglich, für 3 Minuten genau ein Plan:', art)
+# 19: Monate, die 28 Tage haben (also einen 28. Tag): alle zwölf. „Genau 28“ steht nicht im Vertrag; Falle: nur Februar
+import calendar
+hat28 = [m for m in range(1, 13) if calendar.monthrange(2027, m)[1] >= 28]; assert len(hat28) == 12 and [m for m in range(1, 13) if calendar.monthrange(2027, m)[1] == 28] == [2]; print('19: Monate mit 28 Tagen:', len(hat28), '(Falle: 1)')
+# 20: 10 Kerzen, 3 gehen aus und bleiben stehen, 7 brennen über Nacht ganz herunter
+k20 = [i for i in range(10) if i >= 7]; assert len(k20) == 3; print('20: am Morgen übrig', len(k20), '(Falle: 7)')

@@ -1,0 +1,14 @@
+{"title":"Never Sign a Contract With a Bear",
+"end":44.0, "count":15.0,
+"fast":[],
+"lines":[
+["hook", 0.12, "You signed a contract without reading it. With a bear!"],
+["why", 4.1, "So now, Phil has to give him a bath."],
+["rule", 7.1, "It says: one bath, in every month that has twenty-eight days."],
+["ask", 12.3, "So how many baths a year is that? Go!"],
+["ans", 25.3, "Not one. Twelve!"],
+["feb", 27.4, "Phil only thought of February."],
+["jan", 30.0, "But January has twenty-eight days too. Plus three more!"],
+["all", 34.6, "Every month has twenty-eight days. All twelve!"],
+["last", 39.0, "Then Phil turns the page. It's a family contract."]
+]}

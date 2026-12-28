@@ -1,0 +1,15 @@
+{"title":"Ten Candles, One Sneeze",
+"end":45.0, "count":16.3,
+"fast":[],
+"lines":[
+["hook", 0.12, "You just sneezed on a bear's birthday cake!"],
+["why", 3.7, "Ten candles were burning. Now, three are out."],
+["rule", 7.5, "The bear is so sad, he goes to bed."],
+["same", 10.8, "And nobody touches the candles all night."],
+["ask", 13.6, "How many candles are left in the morning? Go!"],
+["ans", 26.6, "Not seven. Three!"],
+["why1", 28.9, "Seven candles kept burning, all night long."],
+["gone", 33.8, "By morning, they were gone."],
+["why2", 36.1, "Only the three that went out are still there."],
+["last", 39.6, "Nobody touched the candles. But somebody ate the cake."]
+]}
