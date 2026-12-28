@@ -37,6 +37,7 @@ Quelle: `PRODUKTIONSREGELN.md` §00. Wortlaut: „geh das ruhiger und klarer an.
 - Je Folge drei Einstiege und drei Textfassungen, notiert in `en/<folge>/skript.md`. Einstiege vergleichen mit `pipeline/hook_vergleich_en.py` (englische Testzuschauer, kostenlos). `hook_test.py` taugt hier nicht: Die deutschen Testzuschauer wischen weg, nur weil es Englisch ist.
 - Nach dem Rendern `pipeline/klar_test.py <mp4> --en --n 6` (klar ≥ 8, überreizt ≤ 5). Mit nur 2 Antworten schwankt der Wert um rund 2 Punkte. Vergleich: Folge 14 mit Ton 9,0, ohne Ton 7,7. Kontingent ist knapp und gilt für alle Kanäle: pro Folge höchstens zwei Läufe.
 - **Rätselwahl:** Nur Rätsel nehmen, deren Lösung in einem Satz und einem Bild erklärt ist. 18 (Toasts tauschen, drei Schritte) kam in fünf Fassungen nie sicher auf 8, egal ob langsamer oder vereinfacht. Lösung vor dem Bauen in einem Satz aufschreiben; braucht sie „dann … dann …“, anderes Rätsel nehmen.
+- **Bestes Rezept bisher (19: klar 9,8 mit Ton):** Die ganze Regel steht als großes Schild in der Szene (Vertrag, Tafel des Bären), bleibt beim Countdown sichtbar, und die Lösung ist ein stehendes Bild (Kalender, offene Scheune). 20 (Kerzen brennen im Zeitraffer ab) fiel zweimal durch: Zeitsprünge und Zeitraffer in der Lösung verwirren, auch langsam.
 - Was bei 17/18 durchfiel: Auflösung mit mehreren Handgriffen in einem Satz (→ ein Bild pro Schritt), falscher Versuch mitten in den Regeln (→ streichen), harter Schnitt auf die Totale (→ ruhige Rückfahrt), Rechnung statt Frage auf dem Schild (→ Frage in Worten).
 - Alle Punkte unten zu „zweiter Knall“, „Bild 0 = Schaden“ und „höchstens 2,5 s“ sind damit gestrichen.
 
@@ -100,3 +101,6 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 16 | Stuck in a Vending Machine | Snackautomat mit vier Fächern, hungriger Bär | Türsteher-Code (Buchstaben zählen) | 3: TWELVE hat 6, SIX 3, TEN 3 Buchstaben; „die Hälfte“ (5) ist im Rätsel als falsch gezeigt |
 | 17 | Couch, Stairs and a Bear | aufgeschnittenes Treppenhaus, 6 Stockwerke | Zaunpfahl-Fehler | 5 Minuten: 1→3 sind 2 Treppen in 2 Minuten, 1→6 sind 5 Treppen (Falle: 4) |
 | 18 | Three Toasts in Three Minutes | Zeltplatz mit Pfanne, hungriger Fuchs | Planung (Pfannen-Rätsel) | 1+2, dann 1 wenden und 2 gegen 3 tauschen, dann 2 zurück und 3 wenden; einziger Plan, per Rechenprobe bestätigt |
+| 19 | Contract With a Bear | Badezimmer, Bär in der Wanne, Wandkalender | Sprachfalle | 12: jeder Monat hat 28 Tage, 28 = vier volle Kalenderreihen (Falle: 1) |
+| 20 | Ten Candles, One Sneeze (nicht eingeplant) | Geburtstagstisch, Fenster und Uhr | Denkfalle | 3: sieben brennen ganz herunter, die drei ausgegangenen bleiben (Falle: 7) |
+| 21 | Watch the Sheep | Weide mit Scheune, Phils Schlafzimmer | Sprachfalle | 9: „alle bis auf 9“ laufen weg, 9 bleiben (Falle: 8) |

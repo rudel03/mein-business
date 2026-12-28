@@ -10,3 +10,6 @@ Regeln: `PRODUKTIONSREGELN.md` §00, §0 Nr. 1–4 und 6, §0b Nr. 1–6.
 ## Einstiege (`pipeline/hook_vergleich_en.py`, 9 Läufe)
 C „You ate a bear's birthday cake …“ 7 von 9 (bleibt 73), aber aus dem Grund oben nicht genommen · A „You just sneezed …“ 2 von 9 (61) · B 0 von 9 (39).
 Merken: Der Kuchendieb ist ein starker Einstieg für ein eigenes Rätsel.
+
+## Prüfung: nicht bestanden, nicht eingeplant
+Erste Fassung mit Ton 7,2, ohne 8,8. Zweite Fassung (großer Nieser, „ACHOO!“, langsameres Abbrennen in zwei Sätzen, 45,0 s) mit Ton 7,0, ohne 8,0. Kritik beide Male: plötzliche Nacht, Kerzen brennen im Zeitraffer ab. Nach zwei Läufen Schluss. Szene bleibt für später.
