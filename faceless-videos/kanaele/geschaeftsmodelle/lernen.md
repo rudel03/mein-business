@@ -91,3 +91,9 @@ Kakao auf dem Sofa 21 · „auf Omas Sofa geschissen“ 38 und 18 · Oma mit Fle
 
 ## Öffentliche Zahlen am 28.12.2026 abends (nur Zwischenstand)
 047 879 Aufrufe / 13 Likes nach 4 h · 049 976 / 10 nach 9 h · 048 1.628 / 31 nach 26 h · 045 1.211 / 6. Echte Bleibequote ab 30.12. über vidIQ.
+
+## Warum 71 % geblieben und trotzdem nur rund 1.000 Aufrufe? (29.12.2026, 0:53 Uhr, vidIQ 15 Credits)
+- **Inhaber meldet für das letzte Video (sehr wahrscheinlich 047 „Papa stinkt“) 71 % „Angesehen“ in Studio** = bester Wert neben 040. Aufrufe: 879 nach 4 h, 1.021 nach 7 h, es flacht also ab.
+- **Jede Folge bekommt 566 bis 2.102 Aufrufe, meist 1.000 bis 1.700, egal wie gut die Quote ist:** 043 mit 38 % kam auf 1.235, 040 mit 71 % auf 1.629, 035 mit 63 % auf 2.102. 97 % der Aufrufe (21.898 von 22.554, 15. bis 28.12.) kommen aus dem Shorts-Feed.
+- **Was bei allen fehlt:** geteilt wurde 18 Videos lang nur 6-mal bei rund 22.500 Aufrufen, dazu 26 neue Abos. Angesehen im Schnitt meist nur 45 bis 57 %; über 70 % nur 038, 042, 043, Reifenwechsel (024) und Schlüsseldienst (017).
+- **Deutung (YouTube nennt keine Schwellen):** Der Einstieg ist mit 71 % gelöst, der nächste Hebel ist bis zum Ende schauen und verschicken. Kürzer (30 bis 35 s) und eine Pointe, die man jemandem schicken will.
