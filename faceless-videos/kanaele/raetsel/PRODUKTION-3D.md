@@ -36,6 +36,7 @@ Quelle: `PRODUKTIONSREGELN.md` §00. Wortlaut: „geh das ruhiger und klarer an.
 - Die Lösung **vormachen**, nicht nur sagen (17: Treppen leuchten einzeln auf, 18: Toasts wandern Minute für Minute).
 - Je Folge drei Einstiege und drei Textfassungen, notiert in `en/<folge>/skript.md`. Einstiege vergleichen mit `pipeline/hook_vergleich_en.py` (englische Testzuschauer, kostenlos). `hook_test.py` taugt hier nicht: Die deutschen Testzuschauer wischen weg, nur weil es Englisch ist.
 - Nach dem Rendern `pipeline/klar_test.py <mp4> --en --n 6` (klar ≥ 8, überreizt ≤ 5). Mit nur 2 Antworten schwankt der Wert um rund 2 Punkte. Vergleich: Folge 14 mit Ton 9,0, ohne Ton 7,7. Kontingent ist knapp und gilt für alle Kanäle: pro Folge höchstens zwei Läufe.
+- **Rätselwahl:** Nur Rätsel nehmen, deren Lösung in einem Satz und einem Bild erklärt ist. 18 (Toasts tauschen, drei Schritte) kam in fünf Fassungen nie sicher auf 8, egal ob langsamer oder vereinfacht. Lösung vor dem Bauen in einem Satz aufschreiben; braucht sie „dann … dann …“, anderes Rätsel nehmen.
 - Was bei 17/18 durchfiel: Auflösung mit mehreren Handgriffen in einem Satz (→ ein Bild pro Schritt), falscher Versuch mitten in den Regeln (→ streichen), harter Schnitt auf die Totale (→ ruhige Rückfahrt), Rechnung statt Frage auf dem Schild (→ Frage in Worten).
 - Alle Punkte unten zu „zweiter Knall“, „Bild 0 = Schaden“ und „höchstens 2,5 s“ sind damit gestrichen.
 

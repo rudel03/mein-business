@@ -11,3 +11,4 @@ Regeln: `PRODUKTIONSREGELN.md` §00 (klar und ruhig), §0 Nr. 1–4 und 6, §0b 
 - Auflösung war zu knapp („two flights“): jetzt „Don't count the floors. Count the stairs!“, dann Treppe für Treppe.
 - Schnitte bei 9 s und 17 s durch ruhige Rückfahrten ersetzt, Schild fragt in Worten („HOW LONG TO FLOOR 6?“).
 - Einstieg: Fassung A in 4 von 9 Durchläufen vorn (B 3, C 2), `pipeline/hook_vergleich_en.py`.
+- Endfassung, 11 Antworten: mit Ton klar 8,0, überreizt 2,2; ohne Ton klar 7,8, überreizt 3,0. Nacherzählung stimmt. Geplant 28.12. 12:00, Postiz `cmy701f7i00ngpg0782s7789l`.
