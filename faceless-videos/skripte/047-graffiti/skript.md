@@ -34,3 +34,8 @@ Hinweis Einstieg: Der Garagenton im ersten Bild ist nach dem Einstiegs-Test etwa
 | v2 (eine Straße mit Bäcker und Schule) | 8,75 / 3,75 | 8,0 / 5,75 | ❌ |
 | v3 (gleiche Straße, langsamer) | 8,25 / 5,75 | 7,75 / 5,75 | ❌ |
 | v4 (nur noch ein Ort, Bäcker kommt dazu) | 7,5 / 3,25 | 9,5 / 2,75 | ❌ (klar mit Ton) |
+| v5 (Nachbar sagt „Mach das auch bei mir!“) | 8,25 / 5,25 | 8,5 / 4,75 | ❌ (überreizt mit Ton) |
+| **v6 („an jeder Wand“: gleiches Haus, ruhige Rückfahrt)** | **8,25 / 4,0** | **9,25 / 3,0** | ✅ |
+
+Zwischen den Fassungen wurde jeweils die Stelle umgebaut, die mehrere Läufe bemängelt hatten, nicht einfach neu getestet. Trotzdem schwanken die Werte um rund 1 Punkt.
+37,6 s, −14,1 LUFS, kein Schwarzbild, kein Standbild. YouTube 28.12.2026, 17:00 Uhr, Postiz `cmy71udf80053lr065gu12xbp`.
