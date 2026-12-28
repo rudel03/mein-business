@@ -13,7 +13,7 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 - ✅ pe007 Der Punkt nach „Okay“: wirkt in Kurznachrichten weniger herzlich (belegt, `skripte/pe007-okay-dot`)
 
 ## Crush und Dating
-- ☐ They like you more than you think: nach dem ersten Gespräch unterschätzen wir, wie sehr wir gemocht wurden („liking gap“, Boothby u. a. 2018, zu prüfen)
+- ☑ pe011 · They like you more than you think: nach dem ersten Gespräch unterschätzen wir, wie sehr wir gemocht wurden („liking gap“, Boothby u. a. 2018, zu prüfen)
 - ☐ Why a tiny embarrassing moment can help: ein kleines Missgeschick bei sonst kompetenten Menschen (Pratfall-Effekt, Aronson 1966, zu prüfen, Wiederholungen uneinheitlich)
 - ☐ Just be around: Vertrautheit macht sympathischer (Mere Exposure, zu prüfen; Grenze: kein Nachlaufen)
 
@@ -24,6 +24,7 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 ## Freunde und Gruppen
 - ☑ pe008 · Send the text: über eine unerwartete Nachricht freuen sich Leute mehr, als wir denken (Liu u. a. 2023, zu prüfen)
 - ☑ pe009 · Say the compliment out loud: wir unterschätzen, wie gut er ankommt (Boothby & Bohns 2021, zu prüfen)
+- ☑ pe010 · Ask for help: wir unterschätzen, wie gern Leute helfen (Zhao & Epley 2022, Zusammenfassung gelesen)
 - ☐ Ask for a small favor: der Benjamin-Franklin-Effekt (Jecker & Landy 1969, zu prüfen, alte und kleine Studie; nur ehrlich gemeinte Bitten)
 - ☐ The awkward silence is shorter than you think (Quelle suchen)
 
