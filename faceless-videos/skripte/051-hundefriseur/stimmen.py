@@ -26,7 +26,7 @@ def dehne(f,x,w,L):   # kurze Atempause vor einem Wort einfügen, damit das Bild
         k=[i for i,b in enumerate(W) if b.lower().strip('„“.,!?')==wort][n-1]; m=int((w[k-1][1]+w[k][0])/2*48000); a=np.concatenate([a[:m],np.zeros(int(sek*48000),np.int16),a[m:]])
         for j in range(k,len(w)): w[j][0]+=sek; w[j][1]+=sek
     q=wave.open(f,'wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(48000); q.writeframes(a.tobytes()); q.close(); return w,len(a)/48000
-DEHNE={}
+DEHNE={7:[('und',1,.45)]}
 from faster_whisper import WhisperModel
 from render_blocks import word_times,dur,load16k
 TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.0

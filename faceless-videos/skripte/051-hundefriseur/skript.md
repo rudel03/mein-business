@@ -14,3 +14,13 @@ Pudel beim Hundefriseur: Schnitt 40 bis 55 €, komplett 70 bis 90 € (Wien, ht
 
 ## Skript-Test §0b (28.12.2026, je 6 Zuschauer)
 Fassung 1: Sog 8,5, Satz 7 „Und hat genau die gleiche Frisur!“ 6 von 6 😂. **Fassung 2 („nur am Kopf und am Arsch“, damit Mamas Frisur sichtbar dieselbe ist): Sog 8,3, verschicken 8,5, Satz 3 5 von 6 😂, Satz 7 6 von 6 😂, nichts unklar.** Kein Satz von einem Drittel gestrichen. Der letzte Satz lacht weniger (2 von 6), er erklärt nur, dass Mama derselbe Friseur-Unfall passiert ist.
+
+## Klarheits-Test (28.12.2026)
+| Fassung | mit Ton klar / überreizt | ohne Ton klar / überreizt |
+|---|---|---|
+| v1 (zwei Läufe) | 8,75 / 2,25 ✅ | 8,75 / 4,0 ✅ |
+| v2 (Brauen und Hunde geändert; mit Ton nur ein Lauf) | 9,0 / 6,5 | 7,25 / 6,0 |
+| v3 (Frau steht vorher am Zaun, brauner Hund hell, Hunde kommen nacheinander, 32,5 s) | offen | offen |
+
+## Offen vor dem Planen (29.12.2026, ab 9:00 Uhr)
+Einstiegs-Test A/B/C und Klarheits-Test v3. Länge, Lautheit (−14,1 LUFS), Schwarz- und Standbilder, Spracherkennung und Kontaktbogen sind geprüft. Fällt v3 durch, ist v1 die Fassung mit bestandenem Klarheits-Test.

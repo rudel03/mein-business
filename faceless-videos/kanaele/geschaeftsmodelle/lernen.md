@@ -88,3 +88,6 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 
 ## Einstiegs-Tests zu 048 (27.12.2026, nur Blindtest, keine echten Quoten)
 Kakao auf dem Sofa 21 · „auf Omas Sofa geschissen“ 38 und 18 · Oma mit Fleck am Hintern 18–39 · Hand klaut Keks 20–31 · Opa im Sofa unter Oma, „Zigaretten holen“ 36–51 (gebaut: Schnitt 38,7). Wiederkehrende Kritik: „Bild bewegt sich nicht“, „sieht aus wie Handyspiel-Werbung“. Das zweite betrifft den Knet-Look selbst und ist nur ein Hinweis, denn Klo-Verleih und Oma-Automat haben denselben Look und lagen in echt über 60 %.
+
+## Öffentliche Zahlen am 28.12.2026 abends (nur Zwischenstand)
+047 879 Aufrufe / 13 Likes nach 4 h · 049 976 / 10 nach 9 h · 048 1.628 / 31 nach 26 h · 045 1.211 / 6. Echte Bleibequote ab 30.12. über vidIQ.

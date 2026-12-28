@@ -6,13 +6,11 @@ H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeli
 V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",O="2u6kiLUHZQyWv9FSjahn")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf)
 T=[('E', 'Du räumst gerade eine Wohnung aus. Aber Oma wohnt da noch!', '[amused] [shocked] ', 0.25),
 ('E', 'Falsche Tür! Und ihr ganzer Scheiß liegt schon auf dem Laster!', '[shocked] [amused] ', 0.25),
-('E', 'Also schleppst du alles wieder hoch. Aber Oma schreit:', '[exhausted] ', 0.12),
-('O', 'Bloß nicht! Der Mist muss seit dreißig Jahren weg!', '[shouting] [amused] ', 0.25),
+('E', 'Aber Oma strahlt:', '[surprised] ', 0.12),
+('O', 'Endlich! Der Mist muss seit dreißig Jahren weg!', '[delighted] [cheering] ', 0.25),
 ('E', 'Und dafür zahlt sie dir 900 Euro!', '[excited] ', 0.3),
-('E', 'Das hört der Nachbar.', '[curious] ', 0.12),
-('K', 'Meine Bude gleich mit!', '[shouting] [excited] ', 0.2),
-('E', 'Unter seinem Teppich klebt eine Pizza von 1994.', '[disgusted] [amused] ', 0.3),
-('E', 'Jetzt räumst du das ganze verdammte Haus aus.', '[proud] [excited] ', 0.4),
+('E', 'Das sieht das ganze verdammte Haus. Und alle schreien:', '[excited] ', 0.12),
+('K', 'Mach das auch bei uns!', '[shouting] [excited] ', 1.1),
 ('E', 'Abends kommst du heim. Und deine Wohnung ist leer. Oma trägt gerade dein Sofa raus!', '[calm] [shocked] ', 0.35),
 ('O', 'Falsche Tür, Junge. Kann ja mal passieren!', '[cheerful] [mischievously] ', 0)]
 if "--neu" in sys.argv:
