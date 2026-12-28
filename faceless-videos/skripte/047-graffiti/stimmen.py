@@ -7,7 +7,7 @@ V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt
 T=[('E', 'Du hast „Papa stinkt“ an die Garage gesprüht. Aber Papa saß davor!', '[shocked] [amused] ', 0.22),
 ('E', 'Zum Glück pennt er noch. Also leihst du dir schnell einen Dampfstrahler!', '[whispers] [nervous] ', 0.22),
 ('E', 'Zack, die Scheiße ist weg! Aber jetzt steht „Papa stinkt“ da in Sauber. Weil die Wand drumherum so verdammt dreckig ist!', '[excited] [amazed] ', 0.22),
-('E', 'Also putzt du die ganze Garage. Das sieht der Nachbar. Der hat Geschmiere am ganzen Haus. Und zahlt dir 200 Euro!', '[excited] ', 0.5),
+('E', 'Also putzt du die ganze Garage. Das sieht der Nachbar. Der hat Geschmiere am ganzen Haus. Und zahlt dir 200 Euro!', '[excited] ', 0.95),
 ('E', 'Dann ruft der Bäcker an. Dann die Schule. Jeder will den Scheiß loswerden!', '[excited] ', 0.22),
 ('E', 'Und eines Morgens steht an jeder Wand: „Papa stinkt“!', '[shocked] ', 0.22),
 ('E', 'Du warst es nicht. Aber im Gebüsch sitzt Mama mit der Sprühdose.', '[mischievously] ', 0.4),
@@ -25,7 +25,7 @@ def dehne(f,x,w,L):   # kurze Atempause vor einem Wort einfügen, damit das Bild
         k=[i for i,b in enumerate(W) if b.lower().strip('„“.,!?')==wort][n-1]; m=int((w[k-1][1]+w[k][0])/2*48000); a=np.concatenate([a[:m],np.zeros(int(sek*48000),np.int16),a[m:]])
         for j in range(k,len(w)): w[j][0]+=sek; w[j][1]+=sek
     q=wave.open(f,'wb'); q.setnchannels(1); q.setsampwidth(2); q.setframerate(48000); q.writeframes(a.tobytes()); q.close(); return w,len(a)/48000
-DEHNE={3:[('der',2,.55),('und',1,.25)],4:[('dann',2,.55)]}
+DEHNE={3:[('der',2,.55),('und',1,.25)],4:[('dann',2,1.15),('jeder',1,.2)]}
 from faster_whisper import WhisperModel
 from render_blocks import word_times,dur,load16k
 TEMPO=float(sys.argv[1]) if len(sys.argv)>1 else 1.0

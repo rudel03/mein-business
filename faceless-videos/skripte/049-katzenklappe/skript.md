@@ -24,3 +24,14 @@ Lehre: Fäkal- und Hintern-Humor im ersten Bild wird weggewischt („billiger F�
 ## Skript-Test §0b
 27.12. Fassung 1: letzter Satz 11 von 11 😂, Mitte zu lang, gekürzt. **28.12. Fassung 2 (zwei Läufe, je 6 Zuschauer): Sog 8,7/7,9, verschicken 8,3/8,2, letzter Satz 11 von 12 😂, nichts unklar.** Das Ende ahnen alle, gelacht wird trotzdem.
 Ausnahme Satz 2 (von 3 und 2 von 6 gestrichen): bleibt, weil „Mit dem Schlüssel drinnen!“ die Pointe „Mit dem Werkzeug drinnen!“ in Satz 6 vorbereitet und erklärt, warum Papa in der Klappe steckt.
+
+## Fertiges Video: Klarheits-Test §00.10 (klar ≥ 8, überreizt ≤ 5, mit UND ohne Ton)
+| Fassung | mit Ton klar / überreizt | ohne Ton klar / überreizt | Urteil |
+|---|---|---|---|
+| v1 (Schnitte) | 9,5 / 2,5 | 7,5 / 5,0 | ❌ |
+| v2 (goldener Schlüssel) | 7,0 / 6,0 | 8,0 / 4,5 | ❌ |
+| v3 (eine Straße), 2 Läufe | 8,0 / 4,0 | 8,0 / 6,0 | ❌ |
+| **v4 (Schild „Schlüsseldienst“, Pausen vor „Dann“), 2 Läufe** | **8,0 / 4,5** | **8,75 / 3,75** | ✅ |
+
+Vier Fassungen geprüft, die Werte schwanken von Lauf zu Lauf um rund 1 Punkt. Restkritik bleibt der Sprung zum Beruf bei 18 s.
+38,3 s, −14,3 LUFS, kein Schwarzbild, kein Standbild. YouTube 28.12.2026, 12:00 Uhr, Postiz `cmy712md30055o207g4kyroxr`.

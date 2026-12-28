@@ -25,6 +25,21 @@ Nach jedem Post eintragen (YouTube Studio → Analytics bzw. Windsor). Alle 10 V
 - ⚠️ vermeiden: Zu langes Verweilen auf einer einzigen Kameraeinstellung (hier: ständiger Wechsel zwischen Makro-Highway, Auto-Perspektive, Stadion, Kreisbahn und Sofa).
 
 
+## Neue Zahlen (vidIQ, 28.12.2026, 9:36 Uhr)
+| Folge | Alter | Aufrufe | Likes | Likes je 1.000 | „echte Zuschauer“ (engaged ÷ views) | Ø angesehen |
+|---|---|---|---|---|---|---|
+| **048 Omas Sofa** | 14 h | 1.393 | 31 | **22** | noch keine Daten | noch keine Daten |
+| 045 Opa als Parkhaus | 22 h | 1.184 | 6 | 5 | noch keine Daten (Studio 42,4 %) | – |
+| 044 Fußpflege | 41 h | 1.206 | 11 | 9 | noch keine Daten | – |
+| 042 Rohrreiniger | 45 h | 1.124 | 3 | 3 | noch keine Daten | – |
+| 043 Hundehaufen | 63 h | 1.223 | 9 | 7 | 37 % | 75 % |
+| 041 Läuse-Salon | 69 h | 1.548 | 16 | 10 | 64 % | 53 % |
+| 040 Wutraum | 80 h | 1.622 | 51 | **31** | 71 % | 52 % (von 124 s) |
+| 038 Klo-Verleih | 4 T | 1.439 | 19 | 13 | 65 % | 73 % |
+| 035 Oma im Automaten | 5 T | 2.101 | 19 | 9 | 63 % | 55 % |
+
+**Beobachtung:** Am meisten gemocht werden die Folgen mit Oma als handelnder Figur (040, 048), am wenigsten die reinen Ekel-Einstiege (042, 043). Passt zum Einstiegs-Test vom 28.12.: Ekel fällt durch, eine Figur mit völlig falschem Verhalten zieht. 048 hatte den Blindtest knapp nicht bestanden und läuft trotzdem ordentlich, der Test ist also streng, aber kein Orakel. Die Quote „drangeblieben“ für 048 fehlt noch (Studio).
+
 ## Vergleich aller Videos bis 24.12. (vidIQ mit verbundenem Kanal, abgerufen 26.12.2026)
 „Echte Zuschauer“ = engagedViews ÷ views. Bei Klo-Verleih (65,1 zu 65,7 %) und Oma (61,9 zu 60,8 %) liegt der Wert nah an der Studio-Quote „drangeblieben“, bei 043 nicht (46,8 zu 36,4 %, nach 3 h). Also Näherung, Studio bleibt maßgeblich. Daten kommen mit rund 2 Tagen Verzug.
 
