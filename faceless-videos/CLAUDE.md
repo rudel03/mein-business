@@ -11,6 +11,15 @@ Wird beim Start jeder Sitzung zu diesem Projekt gelesen. Übergreifende Regeln: 
 
 > **🔴 LÄNGE (Inhaber, 22.12.2026): Alle Videos auf allen Kanälen kürzer als 1 Minute.** Ziel 45–57 s, Obergrenze 58 s gemessen an der fertigen Datei (`ffprobe`). Nur eine Fassung je Folge. Diese Regel ersetzt jede ältere Angabe wie „60–75 s“, „über 60 s“ oder „genau eine Minute“ in allen Dateien.
 
+## 🆕 Langvideos (Recherche 29.12.2026, wartet auf Entscheidung des Inhabers)
+Anlass: Inhaber will auch Langvideos auf YouTube. Bisher **nur Recherche**, nichts produziert. Bericht: `reports/YouTube Longform Faceless Strategie.md`, Rohdaten: `research_notes/YouTube Longform Faceless Strategie/`. Die Regel „unter 1 Minute“ gilt weiter für Kurzvideos; Langvideos wären ein eigener Kanal.
+- **Empfehlung:** Deutsch, 12–15 min (nie unter 8), „Technik des Alltags von innen“ in 3D, Kanal `kanaele/wie-gemacht/`, 1 Video pro Woche, Englisch später als zweite Tonspur. **Nicht:** Kinder (RPM 0,33 $), Einschlaf-Videos, KI-Ratgeber zu Geld/Gesundheit, nummerierte Teile.
+- **Grundquote (Suche nach Datum, mit Flops):** Median neuer Videos 56–256 Aufrufe. Deutsche 3D-Videos ohne visou: 1 von 43 ab 10.000. Der Look ist Massenware → eigener Knet-Look, unerwartete Frage, Mensch in der Geschichte.
+- **Skript:** ≈ 1.950 Wörter für 13 min (150/min, 10–11 Wörter je Satz), ein Weg von Anfang bis Ende, offene Schlussfrage bis 0:50. Vorbild: visou „Was passiert nach der Toilettenspülung?“.
+- **Vor dem Start lösen:** (1) Querformat in `engine/knete.mjs` + `knete.html` (rechnen fest mit 16/9 hoch); (2) ElevenLabs: Shorts füllen die 131.000 Zeichen hochgerechnet allein, ein Langvideo braucht ≈ 15.000; (3) Pilot vom Inhaber abnehmen lassen. Rendern: 13 min ≈ 80 min Rechenzeit (gemessen).
+- **Erstes Thema (auf Lücke geprüft):** „Woher weiß die Zapfpistole, dass der Tank voll ist?“ Meiden: Geldautomat, Aufzug, Steckdose, Pfandautomat.
+- **Partnerprogramm ab 01.02.2027:** 8.000 Stunden ≈ 84.000–132.000 Aufrufe bei 13-min-Videos. Urteil nach 20 Videos (Schwellen im Bericht).
+
 ## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)
 Inhaber zum Eiswürfel-Video (35 s): „ich will das du diesen stil beibehältst“, dazu: **keine Musik, mindestens 1 Minute, fragwürdiger Hook, Dopamin-Schleifen, zum Mitmachen animieren, krank absurdes Ende direkt vor der Antwort auf eine wichtige Frage.** Umsetzung = Folge **034** (`skripte/034-eiswuerfel-pinguine/`, wartet auf Freigabe).
 - Technik: eigener Baukasten `engine/knete.js` (Figuren `person`/`penguin`, Mimik, Requisiten), Seite `engine/knete.html` (Untertitel, Schilder oben), Renderer `engine/knete.mjs`, Szenen `engine/scenes/eis_knete.js`. Unabhängig von `index.html`.
