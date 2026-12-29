@@ -7,30 +7,31 @@
 5. **Du**: Oma! Was soll der Scheiß?!
 6. **Oma**: Meine neue Firma! Die Leute zahlen mir 900 Euro, damit ich ihren ganzen Scheiß wegbringe!
 7. **Du**: 900 Euro?! Ich mach mit!
-8. **Erzähler**: Und deine Lampe verkauft Oma gleich auf dem Flohmarkt. Noch mal 80 Euro!
-9. **Käuferin**: Finger weg, du Arsch! Das ist meine Lampe!
-10. **Nachbar**: Macht das auch bei mir!
+8. **Erzähler**: Und deine Lampe verkauft Oma gleich auf dem Flohmarkt. An deinen Nachbarn! Für 80 Euro!
+9. **Nachbar**: Geile Lampe! Räumt ihr meine Bude auch leer?
+10. **Du**: Für 900 Euro? Klar!
 11. **Erzähler**: Bei dem stehen vierzig kaputte Fernseher im Wohnzimmer. Vierzig!
 12. **Nachbar**: Die heb ich auf! Falls mal einer kaputtgeht!
 13. **Erzähler**: Alle vierzig kommen auf den Laster. Und zum ersten Mal seit Jahren sieht er sein Sofa. Er heult vor Glück!
-14. **Erzähler**: Eine Tür weiter, da wohnt Sandra. In ihrem Keller steht noch der ganze Scheiß von ihrem Ex. Und mittendrin sitzt der Ex!
-15. **Sandra**: Kevin?! Du wohnst noch hier?!
-16. **Ex**: Ich dachte, wir machen nur eine Pause!
-17. **Sandra**: Das war vor drei Jahren, du Idiot!
-18. **Erzähler**: Den trägst du natürlich auch raus. Und den Stuhl gleich mit!
-19. **Erzähler**: Am Freitag hast du 4500 Euro in der Tasche. Und der Laster ist so voll, dass der Ex ganz oben sitzt.
-20. **Erzähler**: Und wer fährt den Laster? Der Ex!
-21. **Ex**: Sie hat mich eingestellt!
-22. **Sandra**: Moment. Kevin hat einen Job?! Schatz, komm zurück!
-23. **Erzähler**: Zu dritt seid ihr verdammt schnell. Am nächsten Morgen ist die ganze Straße leer. Die Autos sind weg. Die Bäume sind weg. Und Oma rollt gerade den Zebrastreifen auf!
-24. **Erzähler**: Nur bei dir zu Hause ist es jetzt stockdunkel.
-25. **Du**: Oma! Wo ist meine Lampe?
-26. **Oma**: Verkauft! Aber ich besorg dir eine neue.
-27. **Erzähler**: Nachts wirst du wach. Irgendwas quietscht da draußen. Du guckst hoch. Da steht Oma auf einer riesigen Leiter. Und schraubt gerade den Mond ab!
-28. **Oma**: Was denn? Du wolltest doch eine Lampe!
+14. **Sandra**: Hey! Nehmt ihr auch den Krempel von meinem Ex mit?
+15. **Erzähler**: Der steht noch bei Sandra im Keller. Und mittendrin sitzt der Ex!
+16. **Sandra**: Kevin?! Du wohnst noch hier?!
+17. **Ex**: Ich dachte, wir machen nur eine Pause!
+18. **Sandra**: Das war vor drei Jahren, du Idiot!
+19. **Erzähler**: Den trägst du natürlich auch raus. Und den Stuhl gleich mit!
+20. **Erzähler**: Am Freitag hast du 4500 Euro in der Tasche. Und der Laster ist so voll, dass der Ex ganz oben sitzt.
+21. **Erzähler**: Und wer fährt den Laster? Der Ex!
+22. **Ex**: Sie hat mich eingestellt!
+23. **Sandra**: Moment. Kevin hat einen Job?! Schatz, komm zurück!
+24. **Erzähler**: Zu dritt seid ihr verdammt schnell. Am nächsten Morgen ist die ganze Straße leer. Die Autos sind weg. Die Bäume sind weg. Und Oma rollt gerade den Zebrastreifen auf!
+25. **Erzähler**: Nur bei dir zu Hause ist es jetzt stockdunkel.
+26. **Du**: Oma! Wo ist meine Lampe?
+27. **Oma**: Verkauft! Aber ich besorg dir eine neue.
+28. **Erzähler**: Nachts wirst du wach. Irgendwas quietscht da draußen. Du guckst hoch. Da steht Oma auf einer riesigen Leiter. Und schraubt gerade den Mond ab!
+29. **Oma**: Was denn? Du wolltest doch eine Lampe!
 
 ## Roter Faden (von vorn nach hinten, keine Rückblende)
-Oma klaut dir das Klo → Bett, Kühlschrank, alles weg → sie hat eine Entrümpel-Firma, du machst mit → deine Lampe wird verkauft → Nachbar mit 40 Fernsehern → Sandras Ex im Keller, er fährt danach den Laster → die ganze Straße ist leer → du sitzt ohne Lampe im Dunkeln → Oma besorgt dir eine neue: den Mond.
+Oma klaut dir das Klo → Bett, Kühlschrank, alles weg → sie hat eine Entrümpel-Firma, du machst mit → deine Lampe kauft der Nachbar, er hat 40 Fernseher → Sandra ruft aus der Tür nebenan, ihr Ex sitzt noch im Keller, er fährt danach den Laster → die ganze Straße ist leer → du sitzt ohne Lampe im Dunkeln → Oma besorgt dir eine neue: den Mond.
 
 ## Zahlen (Suche 28.12.2026, im Bild „BEISPIEL“, auch 80 € für die Lampe und 4.500 € für die Woche = 5 × 900 €)
 Entrümpelung einer 2-Zimmer-Wohnung 600 bis 1.500 €, 20 bis 50 € je m² bei normal möblierten Wohnungen; 900 € liegt in der Mitte. Suchtreffer u. a.: https://trustlocal.de/kosten/entrumpelung-kosten/, https://meister-job.de/was-kostet-wohnung-entruempeln/, https://hausjournal.net/entruempelung-kosten.
@@ -48,7 +49,11 @@ Entrümpelung einer 2-Zimmer-Wohnung 600 bis 1.500 €, 20 bis 50 € je m² bei
 
 Ehrlich dazu: Gegen Opa (47,3) liegt H knapp darunter. Das Skript `hook_test.py` zeigt deshalb ❌, die Regel §0 Punkt 5 verlangt Opa aber nicht, und Opa hielt in Wirklichkeit nur 42 %. H ist der sechste geprüfte Einstieg des Tages, ein Teil des Vorsprungs kann Zufall sein.
 
-**Skript-Test Endfassung (28 Sätze, 2 Läufe mit je 6 Zuschauern):** Sog 7,7 und 7,7, schwächster Satz 6,3 und 6,3, verschicken 8,5 und 8,3, Ende geahnt 0 von 6, Schlusssatz je 6 von 6 😂. Kein Satz wurde in beiden Läufen von einem Drittel gestrichen. Vorher flog „Das hat der Nachbar gesehen:“ raus (4 und 3 von 6).
+**Skript-Test vorige Fassung (28 Sätze, 2 Läufe mit je 6 Zuschauern):** Sog 7,7 und 7,7, schwächster Satz 6,3 und 6,3, verschicken 8,5 und 8,3, Ende geahnt 0 von 6, Schlusssatz je 6 von 6 😂. Kein Satz wurde in beiden Läufen von einem Drittel gestrichen. Vorher flog „Das hat der Nachbar gesehen:“ raus (4 und 3 von 6).
+
+**Klarheits-Test, Fassung mit 28 Sätzen (je 2 Läufe): nicht bestanden.** Mit Ton klar 7,5 / 7,0, überreizt 6,0 / 7,0; ohne Ton klar 6,5 / 7,0, überreizt 8,0 / 7,0. Alle vier Läufe stolperten über dieselben Stellen: Fremde streiten am Flohmarkt (36 s), Sandra taucht plötzlich auf und sieht dir ähnlich (56 s).
+**Geändert:** Der Nachbar kauft die Lampe selbst am Stand (statt zwei Fremder), Sandra ruft aus der Tür nebenan und hat dunkle Haare, Bett und Kühlschrank in einer Einstellung, zwei Schnitte weniger.
+**Skript-Test Endfassung (29 Sätze, 5 und 6 Zuschauer):** Sog 7,8 und 7,8, schwächster Satz 6,8 und 6,5, verschicken 8,2 und 8,5, Ende geahnt 0, Schlusssatz 5 von 5 und 6 von 6 😂, nichts unklar.
 
 # Ältere kurze Fassungen (30 s)
 
