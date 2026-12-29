@@ -40,3 +40,7 @@ Quelle github.com/Jakeschincariol/youtube-agent-skill @ a2feb21 (MIT, `LICENSE-y
 ## Eigene Skills
 - **meta-ads-de** (04.11.2026, selbst geschrieben): Meta-Werbung nach deutschem/EU-Recht und unseren Regeln (Einwilligung, Claims, Meta-Richtlinien, Entscheidungsregeln, Auswertung über Windsor.ai). Ergänzt ads, ad-creative, conversion-tracking.
 - `geschaeftsmodell-video` (eigener Skill, 26.11.2026): Faceless-Kurzvideo im freigegebenen Stil „Geschäftsmodelle, auf die keiner kommt“ (Projekt `faceless-videos/`).
+
+## find-skills und Three.js (29.12.2026, geprüft: `sicherheit/BERICHT-2026-12-29-find-skills.md`)
+- `find-skills` (vercel-labs/skills @ cf40f6e, MIT, unverändert). **Suchen nur mit `tools/find-skills.sh <wörter>`**, nie `npx skills add` (auch wenn der Skill es vorschlägt): erst prüfen, dann kopieren.
+- `threejs-lighting`, `threejs-materials`, `threejs-postprocessing`, `threejs-animation` (cloudai-x/threejs-skills @ 9dd1234, MIT, unverändert). **Achtung, geschrieben für Three.js r188, wir nutzen r170:** `GTAOPass` gibt es bei uns noch (im Skill als entfernt beschrieben); `renderer.setEffects`, `LightProbeGrid`, `SunLight`, `RenderPipeline` gibt es bei uns nicht. Im Zweifel in `faceless-videos/engine/node_modules/three` nachsehen.
