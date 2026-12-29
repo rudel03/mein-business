@@ -1,5 +1,5 @@
 # me028 – Waiting Room (Rise Again Club, EN)
-Stand 28.12.2026: **geplant in Postiz**, 29.12.2026 16:00 UTC (17:00 Uhr), `cmy7m78tp05ocpr079ug6ukpb`.
+Stand 28.12.2026: **veröffentlicht 29.12.2026**, geplant für 16:00 UTC (17:00 Uhr), `cmy7m78tp05ocpr079ug6ukpb`.
 
 - **Einstiegs-Art:** **normal** (kein Zeitdruck)
 - **Idee:** Du wartest so lange darauf, dich bereit zu fühlen, dass eine Spinne einzieht. Dann geht einer ohne Nummer und mit zitternden Knien einfach durch die Tür.

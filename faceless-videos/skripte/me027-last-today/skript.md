@@ -1,5 +1,5 @@
 # me027 – Last Today (Rise Again Club, EN)
-Stand 28.12.2026: **geplant in Postiz**, 29.12.2026 11:00 UTC (12:00 Uhr), `cmy7m78ri05obpr07ya6zx12m`.
+Stand 28.12.2026: **veröffentlicht 29.12.2026**, geplant für 11:00 UTC (12:00 Uhr), `cmy7m78ri05obpr07ya6zx12m`.
 
 - **Einstiegs-Art:** **Zeitdruck**, direkt und zeitlos („This is the last time you'll ever see today“)
 - **Idee:** Heute ist eine Figur mit Sonnenkopf und steht mit einem Koffer voller Stunden vor deiner Tür. Du sagst „One minute“, dann „Later“, und der Koffer wird leerer (16, 14, 12, 1, 0 Stunden).

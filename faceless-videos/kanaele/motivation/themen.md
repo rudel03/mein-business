@@ -38,6 +38,8 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - Du streitest im Kopf mit einem, der längst schläft; er geht nicht, also gehst du raus ✅ me026 „He Isn't Here“ (EN, 45 s, 28.12. 17:00)
 - Heute steht mit einem Koffer voller Stunden vor deiner Tür, und du sagst „One minute“ ✅ me027 „Last Today“ (EN, 42 s, Zeitdruck, 29.12. 12:00)
 - Du wartest darauf, dich bereit zu fühlen, bis eine Spinne einzieht; der Schalter war nie besetzt ✅ me028 „Waiting Room“ (EN, 39 s, 29.12. 17:00)
+- Dein Ja geht ohne dich aus und schickt dir Bilder; auf der Karaoke-Liste bist du als Nächstes dran ✅ me029 „Your Yes“ (EN, 40 s, FOMO, 30.12. 12:00)
+- Schlechte Laune ist eine Wolke, die du mit Meckern fütterst, bis du jemanden findest, der Regen braucht ✅ me030 „Little Cloud“ (EN, 43 s, 30.12. 17:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
 - ✅ (me025) **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
@@ -47,5 +49,5 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - ⏳ „Your Saturday leaves in ten seconds.“ Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig.
 - 👀 „Your friends are making a memory right now. You're not in it.“ Auf dem Gruppenfoto klafft eine Lücke in deiner Form.
 - ⏳ „You have one hour of daylight left. And you're saving it.“ Du hältst die Sonne im Einmachglas, sie wird schwächer.
-- 👀 „Somebody just took your spot. It was you, if you'd gone.“ Das Ich, das losging, winkt dir aus dem Fitnessstudio zu.
+- ✅ (me029, abgewandelt) „Somebody just took your spot. It was you, if you'd gone.“ Das Ich, das losging, winkt dir aus dem Fitnessstudio zu.
 - ⏳ „Your good mood expires tonight.“ Milchkarton mit Ablaufdatum im Kühlschrank, du hebst ihn für später auf.
