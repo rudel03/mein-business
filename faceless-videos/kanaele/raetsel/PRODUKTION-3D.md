@@ -38,6 +38,7 @@ Quelle: `PRODUKTIONSREGELN.md` §00. Wortlaut: „geh das ruhiger und klarer an.
 - Nach dem Rendern `pipeline/klar_test.py <mp4> --en --n 6` (klar ≥ 8, überreizt ≤ 5). Mit nur 2 Antworten schwankt der Wert um rund 2 Punkte. Vergleich: Folge 14 mit Ton 9,0, ohne Ton 7,7. Kontingent ist knapp und gilt für alle Kanäle: pro Folge höchstens zwei Läufe.
 - **Rätselwahl:** Nur Rätsel nehmen, deren Lösung in einem Satz und einem Bild erklärt ist. 18 (Toasts tauschen, drei Schritte) kam in fünf Fassungen nie sicher auf 8, egal ob langsamer oder vereinfacht. Lösung vor dem Bauen in einem Satz aufschreiben; braucht sie „dann … dann …“, anderes Rätsel nehmen.
 - **Bestes Rezept bisher (19: klar 9,8 mit Ton):** Die ganze Regel steht als großes Schild in der Szene (Vertrag, Tafel des Bären), bleibt beim Countdown sichtbar, und die Lösung ist ein stehendes Bild (Kalender, offene Scheune). 20 (Kerzen brennen im Zeitraffer ab) fiel zweimal durch: Zeitsprünge und Zeitraffer in der Lösung verwirren, auch langsam.
+- **Alle Figuren vor dem Countdown zeigen (22):** In der ersten Fassung tauchte die Eule erst in der Lösung auf, klar 6,7 mit Ton. Mit einer Übersicht aller vier Läufer vorher, aus derselben Kamera wie die Lösung, 8,2.
 - Was bei 17/18 durchfiel: Auflösung mit mehreren Handgriffen in einem Satz (→ ein Bild pro Schritt), falscher Versuch mitten in den Regeln (→ streichen), harter Schnitt auf die Totale (→ ruhige Rückfahrt), Rechnung statt Frage auf dem Schild (→ Frage in Worten).
 - Alle Punkte unten zu „zweiter Knall“, „Bild 0 = Schaden“ und „höchstens 2,5 s“ sind damit gestrichen.
 
@@ -104,3 +105,5 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 19 | Contract With a Bear | Badezimmer, Bär in der Wanne, Wandkalender | Sprachfalle | 12: jeder Monat hat 28 Tage, 28 = vier volle Kalenderreihen (Falle: 1) |
 | 20 | Ten Candles, One Sneeze (nicht eingeplant) | Geburtstagstisch, Fenster und Uhr | Denkfalle | 3: sieben brennen ganz herunter, die drei ausgegangenen bleiben (Falle: 7) |
 | 21 | Watch the Sheep | Weide mit Scheune, Phils Schlafzimmer | Sprachfalle | 9: „alle bis auf 9“ laufen weg, 9 bleiben (Falle: 8) |
+| 22 | You Passed Second Place | Laufbahn im Wald, vier Läufer | Denkfalle | 2. Platz: Phil nimmt den Platz des Fuchses, die Eule bleibt Erste (Falle: 1.) |
+| 23 | Babysitting a Bear | Esszimmer der Bärenfamilie | Sprachfalle | 5: vier Töchter teilen sich einen Bruder (Falle: 8) |

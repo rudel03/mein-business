@@ -36,3 +36,12 @@ Nur Aufrufe, Likes, Kommentare; Wiedergabedauer und Wegwisch-Quote zeigt nur You
 
 17 liegt nach 7 Stunden etwas über 15 (1164 nach rund 7 Stunden) und hat 7 Kommentare, die Folgen 12–16 hatten je 0 bis 1. Eine einzelne Folge beweist noch nichts, 19 und 21 abwarten.
 Die Klarheits-Tests vom 28.12. abends liefen nur mit dem kleineren Gemini-Modell (Tageskontingent des großen war leer), Werte daher nicht genau mit denen von 17/18 vergleichbar.
+
+## Stand 29.12.2026, ca. 18:45 Uhr deutscher Zeit
+| Folge | online seit (UTC) | Aufrufe | Likes | Kommentare |
+|---|---|---|---|---|
+| 17 Bär auf dem Sofa | 28.12. 11:00 | 1338 | 8 | 7 |
+| 19 Vertrag mit dem Bären | 29.12. 11:00 | 288 (nach knapp 7 Stunden) | 1 | 2 |
+| 21 Schafe | 29.12. 16:00 | 460 (nach knapp 2 Stunden) | 9 | 0 |
+
+19 liegt weit hinter 15 (1164) und 17 (1330) nach rund 7 Stunden, obwohl sie im Klarheits-Test die beste war (9,8). Der Test misst also Verständlichkeit, nicht Reichweite. Vermutung, nicht belegt: Der Einstieg zeigt ein Blatt mit viel Text statt einer Handlung. Deshalb beginnen 22 und 23 mit sichtbarer Handlung (Rennen, Bär in der Tür). Quoten aus YouTube Studio fehlen noch.
