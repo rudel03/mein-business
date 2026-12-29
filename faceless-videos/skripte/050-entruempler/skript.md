@@ -63,7 +63,7 @@ Ehrlich dazu: Gegen Opa (47,3) liegt H knapp darunter. Das Skript `hook_test.py`
 | **050 v5** | **7,25** | **6,75** | **6,25** | **8,0** |
 | 040 Wutraum | 7,25 | 8,0 | 3,5 | 8,75 |
 
-**050 v5 besteht die Regel nicht.** Der Umbau hat die Noten nicht verbessert, die Hinweise auf die Flohmarkt-Fremden sind aber weg, übrig ist der Ex im Keller (59 s). Wutraum fällt durch denselben Test. Deshalb nicht geplant, der Inhaber entscheidet nach Ansicht.
+**050 v5 besteht die Regel nicht.** Der Umbau hat die Noten nicht verbessert, die Hinweise auf die Flohmarkt-Fremden sind aber weg, übrig ist der Ex im Keller (59 s). Wutraum fällt durch denselben Test. Der Inhaber hat danach entschieden: „poste heute“ (29.12., 17:00 Uhr).
 
 # Ältere kurze Fassungen (30 s)
 
