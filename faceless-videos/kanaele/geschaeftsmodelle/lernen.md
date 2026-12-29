@@ -116,3 +116,15 @@ Aufrufe liegen bei allen zwischen rund 1.000 und 2.100. Deutung: Lang war kein N
 
 ## Einstiege für 050 im Blindtest (29.12.2026)
 Vier Einstiege mit dem Geschäft im ersten Satz („… gibt dir 900 Euro“) lagen bei 32 bis 42 und fielen durch. **„Deine Oma klaut dir das Klo unterm Arsch weg. Und du hast es ihr erlaubt!“** kam im Schnitt auf 44,7 (Oma 42,3, Klo-Verleih 34,7, Haufen 26,7, Opa 47,3) und bestand die Regel. Vermutung: Eine Tat, die **dir** passiert, zieht mehr als eine Summe. Der Test ist nur ungefähr, also nach 48 h mit der echten Quote vergleichen.
+
+## 050 in echt: Flop (29.12.2026, vidIQ, 1,5 h nach dem Posten)
+| Video | Länge | Aufrufe nach 1,5 h |
+|---|---|---|
+| 044 Parmesan | 0:48 | 598 |
+| 045 Opa-Parkhaus | 0:45 | 545 |
+| **050 Oma klaut dein Klo** | **2:08** | **30** |
+
+Inhaber: Oma-Stimme schlecht, 2 Minuten keine gute Idee. Der Klarheits-Test war vorher durchgefallen (7,25 / 6,75), gepostet wurde trotzdem. **Lehre:** Der Vergleich mit Wutraum (auch durchgefallen, trotzdem 71 %) war kein guter Grund für eine Ausnahme. Ein einzelnes starkes Video beweist nicht, dass die Hürde bei langen Folgen falsch ist. Ob Länge, Stimme oder Klarheit schuld war, lässt sich aus einem Video nicht trennen. Nach 48 h noch einmal ansehen.
+
+## Angesehen-Quoten aus vidIQ (engaged ÷ Aufrufe, Stand 29.12.2026)
+Wutraum 71 %, Klo 65 %, Läuse 65 %, Oma-Automat 63 %, Eiswürfel 63 %, Rohrreiniger 56 %, Parmesan 55 %, Hundehaufen 38 %. 045, 048, 049 und 047 fehlen noch (Daten kommen rund 2 Tage später).
