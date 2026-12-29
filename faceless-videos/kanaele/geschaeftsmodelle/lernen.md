@@ -113,3 +113,6 @@ Kakao auf dem Sofa 21 · „auf Omas Sofa geschissen“ 38 und 18 · Oma mit Fle
 | 049 Katzenklappe | 0:39 | offen | offen | 9 | offen | 1 von 8 |
 
 Aufrufe liegen bei allen zwischen rund 1.000 und 2.100. Deutung: Lang war kein Nachteil, und die Folge mit den meisten schreienden Figuren wurde am meisten gemocht. Wenige Videos, also Hinweis und kein Beweis. Folge 050 prüft genau das. Nach 48 h vergleichen: Ø gesehen gegen 64 s, Likes gegen 51.
+
+## Einstiege für 050 im Blindtest (29.12.2026)
+Vier Einstiege mit dem Geschäft im ersten Satz („… gibt dir 900 Euro“) lagen bei 32 bis 42 und fielen durch. **„Deine Oma klaut dir das Klo unterm Arsch weg. Und du hast es ihr erlaubt!“** kam im Schnitt auf 44,7 (Oma 42,3, Klo-Verleih 34,7, Haufen 26,7, Opa 47,3) und bestand die Regel. Vermutung: Eine Tat, die **dir** passiert, zieht mehr als eine Summe. Der Test ist nur ungefähr, also nach 48 h mit der echten Quote vergleichen.

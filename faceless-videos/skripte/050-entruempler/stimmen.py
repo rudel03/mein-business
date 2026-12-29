@@ -4,13 +4,16 @@ import sys,json,subprocess,os
 from concurrent.futures import ThreadPoolExecutor
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",O="2u6kiLUHZQyWv9FSjahn")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf)
-T=[('E', 'Diese Oma gibt dir 900 Euro. Damit du sie ausraubst!', '[amused] [shocked] ', 0.2),
-('O', 'Nimm alles mit! Den ganzen Scheiß!', '[shouting] [delighted] ', 0.35),
-('E', 'Kein Witz! Oma will ihren Krempel seit dreißig Jahren loswerden. Also landet alles auf deinem Laster.', '[excited] [amused] ', 0.4),
-('E', 'Und ihre hässliche Lampe verkaufst du auf dem Flohmarkt. Noch mal 80 Euro!', '[amused] [excited] ', 0.2),
+T=[('E', 'Deine Oma klaut dir das Klo unterm Arsch weg. Und du hast es ihr erlaubt!', '[amused] [shocked] ', 0.45),
+('O', 'Du hast gesagt: Nimm dir, was du brauchst! Und ich brauch verdammt viel!', '[innocent] [cheerful] ', 0.6),
+('E', 'Und das Klo ist nur der Anfang. Dein Bett ist weg. Dein Kühlschrank ist weg. Deine ganze Wohnung ist leer!', '[shocked] [amused] ', 0.35),
+('E', 'Du rennst raus. Und da steht Omas neuer Laster!', '[excited] [shocked] ', 0.3),
+('D', 'Oma! Was soll der Scheiß?!', '[shouting] [desperate] ', 0.3),
+('O', 'Meine neue Firma! Die Leute zahlen mir 900 Euro, damit ich ihren ganzen Scheiß wegbringe!', '[proud] [excited] ', 0.4),
+('D', '900 Euro?! Ich mach mit!', '[shocked] [excited] ', 0.4),
+('E', 'Und deine Lampe verkauft Oma gleich auf dem Flohmarkt. Noch mal 80 Euro!', '[amused] [excited] ', 0.2),
 ('F', 'Finger weg, du Arsch! Das ist meine Lampe!', '[shouting] [angry] ', 0.45),
-('E', 'Das hat der Nachbar gesehen:', '[curious] ', 0.12),
-('K', 'Mach das auch bei mir!', '[shouting] [excited] ', 0.4),
+('K', 'Macht das auch bei mir!', '[shouting] [excited] ', 0.4),
 ('E', 'Bei dem stehen vierzig kaputte Fernseher im Wohnzimmer. Vierzig!', '[shocked] [amused] ', 0.35),
 ('K', 'Die heb ich auf! Falls mal einer kaputtgeht!', '[proud] ', 0.5),
 ('E', 'Alle vierzig kommen auf den Laster. Und zum ersten Mal seit Jahren sieht er sein Sofa. Er heult vor Glück!', '[excited] [touched] ', 0.6),
@@ -20,20 +23,15 @@ T=[('E', 'Diese Oma gibt dir 900 Euro. Damit du sie ausraubst!', '[amused] [shoc
 ('F', 'Das war vor drei Jahren, du Idiot!', '[angry] [shouting] ', 0.45),
 ('E', 'Den trägst du natürlich auch raus. Und den Stuhl gleich mit!', '[deadpan] ', 0.6),
 ('E', 'Am Freitag hast du 4500 Euro in der Tasche. Und der Laster ist so voll, dass der Ex ganz oben sitzt.', '[excited] [amused] ', 0.6),
-('E', 'Nur Oma steht in ihrer leeren Wohnung. Und guckt ein bisschen traurig.', '[calm] [sad] ', 0.35),
-('O', 'Und wo setz ich mich jetzt hin?', '[sad] ', 0.4),
-('D', 'Ach Oma! Nimm dir einfach, was du brauchst!', '[warm] [generous] ', 0.5),
-('E', 'Diesen Satz wirst du noch bereuen.', '[ominous] [quietly] ', 0.7),
-('E', 'Denn abends kommst du heim. Und deine Wohnung ist leer! Kein Bett. Kein Kühlschrank. Nicht mal das verfickte Klo ist noch da!', '[calm] [shocked] ', 0.45),
-('E', 'Und Oma trägt gerade dein Sofa raus.', '[stunned] ', 0.35),
-('D', 'Oma! Das ist meine Wohnung!', '[shouting] [desperate] ', 0.35),
-('O', 'Du hast gesagt: Nimm dir, was du brauchst! Und ich brauch verdammt viel!', '[innocent] [cheerful] ', 0.6),
-('E', 'Aber draußen steht schon ihr eigener Laster. Und am Steuer sitzt der Ex!', '[shocked] ', 0.35),
+('E', 'Und wer fährt den Laster? Der Ex!', '[curious] [amused] ', 0.25),
 ('C', 'Sie hat mich eingestellt!', '[proud] [excited] ', 0.5),
-('E', 'Oma hat jetzt nämlich selbst eine Firma. Und Oma ist verdammt schnell.', '[amused] [ominous] ', 0.55),
-('E', 'Am nächsten Morgen ist die ganze Straße leer. Die Autos sind weg. Die Bäume sind weg. Und Oma rollt gerade den Zebrastreifen auf!', '[calm] [shocked] ', 0.6),
-('E', 'In der Nacht wirst du wach. Irgendwas quietscht da draußen. Du guckst hoch. Da steht Oma auf einer riesigen Leiter. Und schraubt gerade den Mond ab!', '[quietly] [suspenseful] [shocked] ', 0.45),
-('O', 'Was denn? Meine Lampe hast du ja verkauft!', '[innocent] [cheerful] ', 0)]
+('F', 'Moment. Kevin hat einen Job?! Schatz, komm zurück!', '[shocked] [sweetly shouting] ', 0.5),
+('E', 'Zu dritt seid ihr verdammt schnell. Am nächsten Morgen ist die ganze Straße leer. Die Autos sind weg. Die Bäume sind weg. Und Oma rollt gerade den Zebrastreifen auf!', '[amused] [shocked] ', 0.6),
+('E', 'Nur bei dir zu Hause ist es jetzt stockdunkel.', '[calm] [sad] ', 0.35),
+('D', 'Oma! Wo ist meine Lampe?', '[shouting] [desperate] ', 0.3),
+('O', 'Verkauft! Aber ich besorg dir eine neue.', '[cheerful] [innocent] ', 0.6),
+('E', 'Nachts wirst du wach. Irgendwas quietscht da draußen. Du guckst hoch. Da steht Oma auf einer riesigen Leiter. Und schraubt gerade den Mond ab!', '[quietly] [suspenseful] [shocked] ', 0.45),
+('O', 'Was denn? Du wolltest doch eine Lampe!', '[innocent] [cheerful] ', 0)]
 if "--neu" in sys.argv:
     nr=[int(a) for a in sys.argv[2:]] or range(len(T))
     def go(i):

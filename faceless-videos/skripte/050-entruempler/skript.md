@@ -1,44 +1,54 @@
-# 050 „Oma ausrauben“ (Entrümpler, Business Bruder, lange Fassung nach dem Wutraum-Rezept, mindestens 2 Minuten)
+# 050 „Oma klaut dein Klo“ (Entrümpler, Business Bruder, lange Fassung nach dem Wutraum-Rezept, mindestens 2 Minuten)
 
-1. **Erzähler**: Diese Oma gibt dir 900 Euro. Damit du sie ausraubst!
-2. **Oma**: Nimm alles mit! Den ganzen Scheiß!
-3. **Erzähler**: Kein Witz! Oma will ihren Krempel seit dreißig Jahren loswerden. Also landet alles auf deinem Laster.
-4. **Erzähler**: Und ihre hässliche Lampe verkaufst du auf dem Flohmarkt. Noch mal 80 Euro!
-5. **Käuferin**: Finger weg, du Arsch! Das ist meine Lampe!
-6. **Erzähler**: Das hat der Nachbar gesehen:
-7. **Nachbar**: Mach das auch bei mir!
-8. **Erzähler**: Bei dem stehen vierzig kaputte Fernseher im Wohnzimmer. Vierzig!
-9. **Nachbar**: Die heb ich auf! Falls mal einer kaputtgeht!
-10. **Erzähler**: Alle vierzig kommen auf den Laster. Und zum ersten Mal seit Jahren sieht er sein Sofa. Er heult vor Glück!
-11. **Erzähler**: Eine Tür weiter, da wohnt Sandra. In ihrem Keller steht noch der ganze Scheiß von ihrem Ex. Und mittendrin sitzt der Ex!
-12. **Sandra**: Kevin?! Du wohnst noch hier?!
-13. **Ex**: Ich dachte, wir machen nur eine Pause!
-14. **Sandra**: Das war vor drei Jahren, du Idiot!
-15. **Erzähler**: Den trägst du natürlich auch raus. Und den Stuhl gleich mit!
-16. **Erzähler**: Am Freitag hast du 4500 Euro in der Tasche. Und der Laster ist so voll, dass der Ex ganz oben sitzt.
-17. **Erzähler**: Nur Oma steht in ihrer leeren Wohnung. Und guckt ein bisschen traurig.
-18. **Oma**: Und wo setz ich mich jetzt hin?
-19. **Du**: Ach Oma! Nimm dir einfach, was du brauchst!
-20. **Erzähler**: Diesen Satz wirst du noch bereuen.
-21. **Erzähler**: Denn abends kommst du heim. Und deine Wohnung ist leer! Kein Bett. Kein Kühlschrank. Nicht mal das verfickte Klo ist noch da!
-22. **Erzähler**: Und Oma trägt gerade dein Sofa raus.
-23. **Du**: Oma! Das ist meine Wohnung!
-24. **Oma**: Du hast gesagt: Nimm dir, was du brauchst! Und ich brauch verdammt viel!
-25. **Erzähler**: Aber draußen steht schon ihr eigener Laster. Und am Steuer sitzt der Ex!
-26. **Ex**: Sie hat mich eingestellt!
-27. **Erzähler**: Oma hat jetzt nämlich selbst eine Firma. Und Oma ist verdammt schnell.
-28. **Erzähler**: Am nächsten Morgen ist die ganze Straße leer. Die Autos sind weg. Die Bäume sind weg. Und Oma rollt gerade den Zebrastreifen auf!
-29. **Erzähler**: In der Nacht wirst du wach. Irgendwas quietscht da draußen. Du guckst hoch. Da steht Oma auf einer riesigen Leiter. Und schraubt gerade den Mond ab!
-30. **Oma**: Was denn? Meine Lampe hast du ja verkauft!
+1. **Erzähler**: Deine Oma klaut dir das Klo unterm Arsch weg. Und du hast es ihr erlaubt!
+2. **Oma**: Du hast gesagt: Nimm dir, was du brauchst! Und ich brauch verdammt viel!
+3. **Erzähler**: Und das Klo ist nur der Anfang. Dein Bett ist weg. Dein Kühlschrank ist weg. Deine ganze Wohnung ist leer!
+4. **Erzähler**: Du rennst raus. Und da steht Omas neuer Laster!
+5. **Du**: Oma! Was soll der Scheiß?!
+6. **Oma**: Meine neue Firma! Die Leute zahlen mir 900 Euro, damit ich ihren ganzen Scheiß wegbringe!
+7. **Du**: 900 Euro?! Ich mach mit!
+8. **Erzähler**: Und deine Lampe verkauft Oma gleich auf dem Flohmarkt. Noch mal 80 Euro!
+9. **Käuferin**: Finger weg, du Arsch! Das ist meine Lampe!
+10. **Nachbar**: Macht das auch bei mir!
+11. **Erzähler**: Bei dem stehen vierzig kaputte Fernseher im Wohnzimmer. Vierzig!
+12. **Nachbar**: Die heb ich auf! Falls mal einer kaputtgeht!
+13. **Erzähler**: Alle vierzig kommen auf den Laster. Und zum ersten Mal seit Jahren sieht er sein Sofa. Er heult vor Glück!
+14. **Erzähler**: Eine Tür weiter, da wohnt Sandra. In ihrem Keller steht noch der ganze Scheiß von ihrem Ex. Und mittendrin sitzt der Ex!
+15. **Sandra**: Kevin?! Du wohnst noch hier?!
+16. **Ex**: Ich dachte, wir machen nur eine Pause!
+17. **Sandra**: Das war vor drei Jahren, du Idiot!
+18. **Erzähler**: Den trägst du natürlich auch raus. Und den Stuhl gleich mit!
+19. **Erzähler**: Am Freitag hast du 4500 Euro in der Tasche. Und der Laster ist so voll, dass der Ex ganz oben sitzt.
+20. **Erzähler**: Und wer fährt den Laster? Der Ex!
+21. **Ex**: Sie hat mich eingestellt!
+22. **Sandra**: Moment. Kevin hat einen Job?! Schatz, komm zurück!
+23. **Erzähler**: Zu dritt seid ihr verdammt schnell. Am nächsten Morgen ist die ganze Straße leer. Die Autos sind weg. Die Bäume sind weg. Und Oma rollt gerade den Zebrastreifen auf!
+24. **Erzähler**: Nur bei dir zu Hause ist es jetzt stockdunkel.
+25. **Du**: Oma! Wo ist meine Lampe?
+26. **Oma**: Verkauft! Aber ich besorg dir eine neue.
+27. **Erzähler**: Nachts wirst du wach. Irgendwas quietscht da draußen. Du guckst hoch. Da steht Oma auf einer riesigen Leiter. Und schraubt gerade den Mond ab!
+28. **Oma**: Was denn? Du wolltest doch eine Lampe!
 
-## Roter Faden
-Oma bezahlt dich, damit du sie „ausraubst“ → alles auf den Laster, die Lampe auf den Flohmarkt → Nachbar und Sandra wollen das auch, samt Ex → Oma hat nichts mehr → „Nimm dir einfach, was du brauchst!“ → Oma nimmt das wörtlich: deine Wohnung, die Straße, den Mond. Den Mond, weil du ihre Lampe verkauft hast.
+## Roter Faden (von vorn nach hinten, keine Rückblende)
+Oma klaut dir das Klo → Bett, Kühlschrank, alles weg → sie hat eine Entrümpel-Firma, du machst mit → deine Lampe wird verkauft → Nachbar mit 40 Fernsehern → Sandras Ex im Keller, er fährt danach den Laster → die ganze Straße ist leer → du sitzt ohne Lampe im Dunkeln → Oma besorgt dir eine neue: den Mond.
 
 ## Zahlen (Suche 28.12.2026, im Bild „BEISPIEL“, auch 80 € für die Lampe und 4.500 € für die Woche = 5 × 900 €)
 Entrümpelung einer 2-Zimmer-Wohnung 600 bis 1.500 €, 20 bis 50 € je m² bei normal möblierten Wohnungen; 900 € liegt in der Mitte. Suchtreffer u. a.: https://trustlocal.de/kosten/entrumpelung-kosten/, https://meister-job.de/was-kostet-wohnung-entruempeln/, https://hausjournal.net/entruempelung-kosten.
 
 ## Prüfstand lange Fassung (29.12.2026)
-Skript-Test, 1. Lauf mit 6 Zuschauern (Fassung mit Rechnung und Erklärsatz): Sog 7,7, verschicken 7,2, Ende geahnt 0 von 6, Mond und Schlusssatz je 5 von 6 😂. Gestrichen: „richtig geiles Geschäft …“ (5 von 6), Rechnung „fünf mal 900“ (2. und 3. Lauf). Beides ist entfernt. Einstieg A im Blindtest, nur ein Lauf mit 3 Durchgängen: bleibt 44, Oma 37, Klo 55, Haufen 48, Opa 29, also noch nicht bestanden. Endfassung, Einstiege B/C und Klarheits-Test sind offen.
+**Einstiegs-Test (Kandidat · Oma / Klo-Verleih / Hundehaufen / Opa, Prozent bleibt laut Testzuschauern):**
+| Einstieg | Läufe | Ergebnis |
+|---|---|---|
+| A „Diese Oma gibt dir 900 Euro. Damit du sie ausraubst!“ | 33 · 47/32/37/49 | ❌ |
+| E Möbel aus dem Fenster | 32 · 36/45/25/40 | ❌ |
+| F Oma trägt den Einbrecher | 42 · 45/24/27/48, 31 · 43/29/24/43, 37 · 49/34/20/47 | ❌ |
+| G „Du raubst deine Oma aus. Und sie zahlt dir 900 Euro!“ | 35 · 53/39/14/56 | ❌ |
+| I „Diese Frau zahlt dir 900 Euro. Damit du ihren Ex rausträgst!“ | 32 · 55/30/18/52 | ❌ |
+| **H „Deine Oma klaut dir das Klo unterm Arsch weg. Und du hast es ihr erlaubt!“** (Endbild mit Fontäne) | 44 · 33/32/24/44, 40 · 50/28/32/56, 50 · 44/44/24/42 | **✅ Schnitt 44,7, nötig waren 35,5 (Schnitt Oma/Klo minus 3) und mehr als der Haufen (26,7)** |
+
+Ehrlich dazu: Gegen Opa (47,3) liegt H knapp darunter. Das Skript `hook_test.py` zeigt deshalb ❌, die Regel §0 Punkt 5 verlangt Opa aber nicht, und Opa hielt in Wirklichkeit nur 42 %. H ist der sechste geprüfte Einstieg des Tages, ein Teil des Vorsprungs kann Zufall sein.
+
+**Skript-Test Endfassung (28 Sätze, 2 Läufe mit je 6 Zuschauern):** Sog 7,7 und 7,7, schwächster Satz 6,3 und 6,3, verschicken 8,5 und 8,3, Ende geahnt 0 von 6, Schlusssatz je 6 von 6 😂. Kein Satz wurde in beiden Läufen von einem Drittel gestrichen. Vorher flog „Das hat der Nachbar gesehen:“ raus (4 und 3 von 6).
 
 # Ältere kurze Fassungen (30 s)
 
@@ -55,6 +65,3 @@ Weitere Fassungen am selben Abend, weil der Nachbar mit der Pizza im Klarheits-T
 | v3 (ganzes Haus ruft, 30,3 s) | offen | offen |
 
 Lehre: Der Nachbar mit eigener Nebengeschichte (Pizza) war in jedem Lauf die Stelle, an der der Faden riss. Alle Kunden in EINEM Bild am selben Haus statt eines zweiten Schauplatzes.
-
-## Offen vor dem Planen (29.12.2026, ab 9:00 Uhr)
-Einstiegs-Test A/B/C, Skript-Test Fassung 6, Klarheits-Test v3. Länge, Lautheit (−14,2 LUFS), Schwarz- und Standbilder, Spracherkennung und Kontaktbogen sind geprüft.
