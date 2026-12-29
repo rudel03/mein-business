@@ -18,7 +18,9 @@
 | pe006 Große Wörter | https://uploads.postiz.com/HaIFcs9E0t.mp4 | 27.12.2026, 17:00 | geplant (Post `cmy4xqwun0b86pi07lx78q007`), 41,1 s, ruhige Fassung nach §00 |
 | pe008 One Sentence | https://uploads.postiz.com/QX2pHT52nX.mp4 | 28.12.2026, 12:00 | veröffentlicht (Post `cmy5vsbyf0pkppi071ialwf7c`), 53,4 s, erste Folge im neuen Stil |
 | pe009 Nice Jacket | https://uploads.postiz.com/bFC9SUMXLR.mp4 | 28.12.2026, 17:00 | veröffentlicht, 50,5 s, neuer Stil |
-| pe010 Pickle Jar | https://uploads.postiz.com/7R7vaHvLGT.mp4 | 29.12.2026, 12:00 | geplant (Post `cmy7shnw309komx07pq4ta62c`), 45,3 s |
-| pe011 Two AM Movie | https://uploads.postiz.com/FWinxoPqFh.mp4 | 29.12.2026, 17:00 | geplant (Post `cmy7shnwn09kpmx07hnbzfq6u`), 44,4 s |
+| pe010 Pickle Jar | https://uploads.postiz.com/7R7vaHvLGT.mp4 | 29.12.2026, 12:00 | veröffentlicht (Post `cmy7shnw309komx07pq4ta62c`), 45,3 s |
+| pe011 Two AM Movie | https://uploads.postiz.com/FWinxoPqFh.mp4 | 29.12.2026, 17:00 | veröffentlicht (Post `cmy7shnwn09kpmx07hnbzfq6u`), 44,4 s |
+| pe012 Maybe | https://uploads.postiz.com/kqcCrE07hO.mp4 | 30.12.2026, 12:00 | geplant (Post `cmy982z4k0gd3nw070qvbh5iv`), 44,5 s |
+| pe013 Weather | https://uploads.postiz.com/4QqiYfQ0cr.mp4 | 30.12.2026, 17:00 | geplant (Post `cmy982z580gd4nw07ca2wmrov`), 42,8 s |
 
 Alte pe003-Fassung mit Glasköpfen (Post `cmy24bct811ripc08zspzw3se`) am 25.12. gelöscht.
