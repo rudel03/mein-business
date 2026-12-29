@@ -73,6 +73,8 @@ Eine Umfrage von Animoto (Anbieter von Videosoftware, also mit Eigeninteresse): 
 
 **Prompt-Baustein Look A „Nachtwerkstatt“:** „Cinematic documentary still, 16:9. [GEGENSTAND] on a dark walnut workbench in a workshop at night. One warm low-hanging lamp above makes a tight cone of light, everything else falls into near-black shadow. Brushed metal, brass, black; signal orange as the only strong colour. Realistic product photography, 50mm lens, calm composition, dark empty space on the left. No text, no letters, no logos, no brand, no people.“
 
+**Für andere Orte** nur Gegenstand und Ort tauschen, der Rest bleibt: „[SZENE] at [ORT] at night. One warm lamp makes a tight cone of light, everything else falls into near-black. Warm black, brown and metal tones, no blue. Exactly one object in signal orange, the only strong colour. Calm composition, uncluttered. No text, no letters, no logos, no brand.“ Geprüfte Orte mit Auftrags-IDs: `skripte/lang-test-zapfpistole/README.md`.
+
 - **B „Dunkles Studio“:** seamless dark charcoal studio backdrop, soft vignette, crisp photorealistic cut-out objects, one soft top spotlight, faint reflection.
 - **C „Kino in 3D“:** cinematic 3D animation still, very wide film look, faceless matte grey mannequin figures, cold blue-black night, one red light as the only strong colour, volumetric mist, film grain.
 - **D „Alter Technikdruck“:** mid-century technical print on aged cream paper, halftone, only three inks: dark navy, old rose, muted teal, engraved hatching.

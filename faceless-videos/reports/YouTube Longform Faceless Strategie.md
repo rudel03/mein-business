@@ -102,7 +102,7 @@ Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets
 
 ## Der Look: Nachtwerkstatt statt Knete
 
-**Vorgabe des Inhabers (29.12.2026):** Langvideos bekommen nicht den Look der Shorts. Dafür habe ich 641 Kanäle mit 5.763 echten Standbildern verglichen und die wichtigsten selbst angesehen. Vorschlag, noch nicht freigegeben: **ein echter Gegenstand auf einer dunklen Werkbank, eine warme Lampe, eine Signalfarbe.**
+**Vorgabe des Inhabers (29.12.2026):** Langvideos bekommen nicht den Look der Shorts. Dafür habe ich 641 Kanäle mit 5.763 echten Standbildern verglichen und die wichtigsten selbst angesehen. Ergebnis: **echte Gegenstände im Dunkeln, eine warme Lampe, eine Signalfarbe.** Der Inhaber hat diesen Look für den ersten Test gewählt und korrigiert: Ein einziger Ort wird bei langen Videos langweilig. Deshalb gilt jetzt **ein Look, viele Orte**.
 
 **Was die Daten zeigen [gemessen]:**
 
@@ -121,7 +121,7 @@ Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets
 
 **Die Regeln für unseren Look:**
 
-1. **Ort:** immer dieselbe dunkle Werkbank bei Nacht, eine warme Lampe von oben.
+1. **Licht bleibt, Orte wechseln:** immer eine warme Lampe und fast schwarzer Hintergrund, aber spätestens nach 2 bis 3 Einstellungen ein neuer Ort (Tankstelle, im Tank, Werkstatt, Fasshalle, Schreibtisch, Bad). Jeder Ort kommt mit dem Wort, das ihn erklärt, nie davor.
 2. **Farben:** Schwarz, Nussbaum, Metall, Messing. **Orange** nur für das, worauf man gerade schauen soll.
 3. **Ein Gegenstand je Bild,** groß und hell genug fürs Handy, dazu viel leere Fläche.
 4. **Fünf Bildarten im Wechsel:** Gegenstand, Schnittmodell, Beweis (echtes Foto, Patentzeichnung, Dokument mit Quelle), Mensch ohne Gesicht, Zahl.
@@ -129,6 +129,12 @@ Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets
 6. **Technik muss stimmen:** Schnittmodelle nach Patent oder Herstellerzeichnung in der eigenen 3D-Engine bauen. KI-Bilder erfinden Bauteile.
 7. **Schrift:** wenige Wörter, eine schlichte Schrift, nie zwei Texte gleichzeitig.
 8. **Bewegung:** langsame Kamerafahrt, Licht geht an, Teil öffnet sich. Kein Wackeln, kein Dauerfeuer.
+
+**Test in Bewegung (29.12.2026):** eine Minute Zapfpistole, 6 Orte, 17 Einstellungen. Schnittplan, Belege, Kosten und Skripte: `skripte/lang-test-zapfpistole/README.md`. Die wichtigsten Erkenntnisse:
+
+- Der Look hält über alle Orte zusammen, weil Licht und Orange gleich bleiben.
+- KI-Clips mit Start- und Endbild zeigen Abläufe erstaunlich genau (Wasser steigt, Gehäuse öffnet sich). Trotzdem jede Bewegung prüfen: Ein Hebel schnappte in die falsche Richtung.
+- Echte Patentzeichnungen kosten nichts und geben die Beweise, die reinen KI-Kanälen fehlen.
 
 **Alternativen:** B „Dunkles Studio“ (am klarsten, aber nah an Wirtschaftswelle), C „Kino in 3D“ (stark bei Unfällen, am aufwendigsten), D „Alter Technikdruck“ (sehr eigen, wirkt aber weniger echt). Bilder: `research_notes/YouTube Longform Faceless Strategie/looks/`, Zahlen und Prompts: `looks.md` im selben Notizordner.
 
@@ -218,8 +224,9 @@ Weitere Einnahmen kommen später: Sponsoren in der Videomitte (macht Casual Fina
 |---|---|---|
 | **Stimme** | 20.416 von 131.000 Zeichen in rund 4,6 Tagen verbraucht | Hochgerechnet füllen die Shorts das Monatskontingent allein. Vier Langvideos brauchen rund 60.000 zusätzlich |
 | **Rendern** | 4,9 Bilder pro Sekunde | Ein 13-Minuten-Video braucht rund 80 Minuten Rechenzeit, machbar |
-| **Bilder** | 2,25 Higgsfield-Credits je Bild (hohe Qualität, 2k) | 100 neue Bilder je Video wären rund 225 Credits. Gegenstände und Werkbank deshalb mehrfach nutzen |
-| **Querformat** | Engine kann nur Hochformat | Einmal umbauen, danach Kamera und Schilder anpassen |
+| **Bilder** | 2,25 Higgsfield-Credits je Bild (hohe Qualität, 2k) | 100 neue Bilder je Video wären rund 225 Credits |
+| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Die Testminute kostete zusammen mit den Bildern 121,5 Credits | 13 Minuten in gleicher Dichte wären rund 1.580 Credits, zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video |
+| **Querformat** | Die 3D-Engine kann nur Hochformat, der Test lief ohne sie (`film.py`) | Umbau nur nötig, wenn Mechanik in echtem 3D gezeigt werden soll |
 | **Szenen** | Ein 51-Sekunden-Short hat rund 14 Einstellungen | Der echte Engpass: Modelle bauen, die man in vielen Videos wiederverwendet |
 
 Bei der Stimme gibt es zwei Wege: ElevenLabs Pro für 99 $ im Monat mit 600.000 Zeichen (Preis aus Suchergebnissen, bitte prüfen) oder weniger Shorts pro Tag.
@@ -252,7 +259,7 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 ## Fahrplan mit klarer Entscheidung
 
 1. **Vorbereiten:** Kanalname, Querformat in der Engine, Stimm-Kontingent klären.
-2. **Bewegungstest:** 10 bis 15 Sekunden im gewählten Look, vom Inhaber abnehmen lassen.
+2. **Bewegungstest:** eine Minute im gewählten Look ist fertig (29.12.2026), Abnahme durch den Inhaber offen.
 3. **Pilot:** Thema 1 komplett bauen, 10–12 Minuten. Du nimmst Look, Stimme und Skript ab, erst danach geht es in Serie.
 4. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Etwa zwei Drittel „wie funktioniert“, ein Drittel „warum verschwand“, alles im selben Look.
 5. **Nach 10 Videos:** nur nachbessern (Einstieg, Titel, Thumbnail), noch nicht urteilen. HYPEARCHIV hatte seinen ersten Treffer erst mit Video 17.
@@ -269,7 +276,7 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 - vidIQ sieht nur öffentliche Zahlen. Echte Einnahmen fremder Kanäle kennt niemand außer ihnen selbst.
 - Die Bindungswerte stammen von vier Kanälen, die RPM-Werte von AIR aus dem eigenen Kundenstamm.
 - Preise, Steuerangaben und die Regeln zur Werbefreundlichkeit habe ich nur in Suchergebnissen gesehen und nicht auf der Originalseite gelesen.
-- Der Look „Nachtwerkstatt“ ist bisher nur in Standbildern erprobt, nicht in Bewegung. Erst ein kurzer Bewegungstest, dann der Pilot.
+- Der Look „Nachtwerkstatt“ ist über eine Minute erprobt, nicht über 13 Minuten. Ob er lange trägt, zeigt erst der Pilot. Klickrate und Sehdauer sind völlig offen.
 - Der Look-Vergleich misst Aufrufe, keine Sehdauer. Die automatische Einteilung der Looks stimmte in der Probe zu 69 %, mit Zweit-Look zu 82 %.
 
 Rohdaten und alle weiteren Quellen: `faceless-videos/research_notes/YouTube Longform Faceless Strategie/`.
