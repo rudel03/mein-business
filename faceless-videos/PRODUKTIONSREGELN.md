@@ -29,6 +29,19 @@ Wortlaut: „es ist alles irgendwie so unklar und undeutlich was da überhaupt p
 **Was aus §0 bis §9 dadurch wegfällt:** Pflicht zu 25 % Bewegung in der ersten halben Sekunde, „zweiter Knall bei Sekunde 4“, Höchstdauer 2,5 s zwischen Sekunde 3 und 10, „jeder Satz ein neuer Knall“, „Bild 0 muss der Schaden sein“, „verrücktestes Bild“ um jeden Preis. **Was bleibt:** Du im ersten Satz, der erste Satz macht neugierig, kein Aufruf am Ende, unter 1 Minute, Schockwörter bei Business Bruder, eine feste Figur, 20 Folgen, dann urteilen.
 **Ehrlich:** Ob ruhiger bei uns wirklich mehr Leute hält, zeigen erst die Quoten. 044 v6 ist die erste ruhige Folge, danach mit Klo-Verleih (65,7 %) und Hundehaufen (36,4 %) vergleichen.
 
+## 🔴 00b. Lange Folgen: mindestens 2 Minuten, 1 Video am Tag (29.12.2026, gilt bei Business Bruder)
+Inhaber, 29.12.2026: „mach alle videos länger mindestens 2 minuten und dafür nur eins am tag“. Geht dort allen älteren Längen vor („unter 1 Minute“, „Richtwert 40–50 s“, Kurz-Test). Andere Kanäle: erst, wenn der Inhaber es für sie bestätigt.
+- **2:00 bis 2:50 Minuten** (Shorts gehen bis 3 Minuten; über 60 s lässt sich in der App kein Sound unterlegen, wir nutzen ohnehin keine Musik). Rund 300 Wörter bei ruhigem Tempo.
+- **Kein Auffüllen.** Länger heißt mehr Geschichte, nicht mehr Erklärung. Rechnen und Geschäft-Erklären strich der Skript-Test bei 050 in jedem Lauf.
+- **Bauweise (Vorlage 050 lang):** Wer zahlt wofür → 2 bis 3 kurze Kunden, jeder mit eigenem Witz → ein harmloser Satz in der Mitte, der sich rächt („Nimm dir einfach, was du brauchst!“) → der Satz wird immer größer wahr (Wohnung, Straße, Mond) → letzter Satz greift den Anfang auf.
+- Alle 10 bis 15 s ein neuer Ort oder eine neue Figur, jede Nebenfigur kommt später wieder vor (der Ex aus dem Keller fährt Omas Laster).
+- **🔴 Wutraum-Rezept, Pflicht bei Business Bruder (Inhaber, 29.12.2026: „du siehst doch das die letzten videos scheiße waren. du musst die wieder verbessern“).** Wutraum (040) ist bisher am stärksten: 71 % geblieben, 64 s im Schnitt gesehen, 51 Likes, 6 Abos. Danach redete fast nur noch der Erzähler, und die Likes fielen auf 3 bis 13 (Ausnahme 048 mit 31).
+  1. **Mindestens jeder dritte Satz kommt von einer Figur**, groß im Bild, mit eigener Stimme und eigenem Ausbruch („Friss Papier, du Arschloch“ wurde von einem Zuschauer zitiert). Geht §00 Punkt 2 vor.
+  2. **Satz 1: ein echtes, kaum glaubliches Geschäft samt Zahlendem** („Diese Oma gibt dir 900 Euro. Damit du sie ausraubst!“), Satz 2 brüllt schon eine Figur.
+  3. **Die Pointe hat einen Grund, den man gesehen hat** (Oma schraubt den Mond ab, weil du ihre Lampe verkauft hast).
+  4. §00 bleibt für das Bild: ein Satz = ein Bild, kein Wackeln, kein Dauerfeuer.
+- **Messen:** Gehalten wird bei langen Videos prozentual weniger. Vergleichen mit der Wiedergabedauer in Sekunden und den Aufrufen, nicht mit der Prozentzahl der kurzen Folgen.
+
 ## 🔴🔴 0. Einstiegs-Sperre (Inhaber, 25.12.2026 abends: „wir müssen drastische regeln aufstellen damit sowas nicht passiert“)
 Anlass: 043 Hundehaufen, **nur 36,4 % geblieben** (nach rund 3 Stunden). Klo-Verleih hatte 65,7 %. **Ohne bestandene Sperre wird nichts gerendert und nichts geplant, der Platz bleibt lieber leer.** §00 geht vor.
 

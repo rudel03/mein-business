@@ -97,3 +97,19 @@ Kakao auf dem Sofa 21 · „auf Omas Sofa geschissen“ 38 und 18 · Oma mit Fle
 - **Jede Folge bekommt 566 bis 2.102 Aufrufe, meist 1.000 bis 1.700, egal wie gut die Quote ist:** 043 mit 38 % kam auf 1.235, 040 mit 71 % auf 1.629, 035 mit 63 % auf 2.102. 97 % der Aufrufe (21.898 von 22.554, 15. bis 28.12.) kommen aus dem Shorts-Feed.
 - **Was bei allen fehlt:** geteilt wurde 18 Videos lang nur 6-mal bei rund 22.500 Aufrufen, dazu 26 neue Abos. Angesehen im Schnitt meist nur 45 bis 57 %; über 70 % nur 038, 042, 043, Reifenwechsel (024) und Schlüsseldienst (017).
 - **Deutung (YouTube nennt keine Schwellen):** Der Einstieg ist mit 71 % gelöst, der nächste Hebel ist bis zum Ende schauen und verschicken. Kürzer (30 bis 35 s) und eine Pointe, die man jemandem schicken will.
+
+## Warum die letzten Folgen schwächer waren (29.12.2026, vidIQ 15 Credits)
+| Folge | Länge | geblieben | Ø gesehen | Likes | Abos | Sätze von Figuren |
+|---|---|---|---|---|---|---|
+| **040 Wutraum** | 2:04 | **71 %** | **64 s** | **51** | **6** | 13 von 33 |
+| 035 Oma im Automaten | 0:56 | 63 % | 31 s | 19 | 1 | 8 von 17 |
+| 038 Klo-Verleih | 0:54 | 65 % | 39 s | 19 | 3 | 5 von 17 |
+| 041 Läuse | 0:56 | 65 % | 29 s | 16 | 1 | – |
+| 044 Fuß | 0:48 | 55 % | 26 s | 11 | 1 | – |
+| 043 Haufen | 0:29 | 38 % | 21 s | 9 | 3 | – |
+| 042 Rohr | 0:35 | 56 % | 25 s | 3 | 0 | – |
+| 048 Opa Zigaretten | 0:57 | offen | offen | 31 | offen | 2 von 11 |
+| 047 Papa stinkt | 0:38 | 71 % (Studio) | offen | 13 | offen | 1 von 8 |
+| 049 Katzenklappe | 0:39 | offen | offen | 9 | offen | 1 von 8 |
+
+Aufrufe liegen bei allen zwischen rund 1.000 und 2.100. Deutung: Lang war kein Nachteil, und die Folge mit den meisten schreienden Figuren wurde am meisten gemocht. Wenige Videos, also Hinweis und kein Beweis. Folge 050 prüft genau das. Nach 48 h vergleichen: Ø gesehen gegen 64 s, Likes gegen 51.
