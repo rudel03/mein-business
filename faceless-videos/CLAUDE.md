@@ -18,6 +18,7 @@ Anlass: Inhaber will auch Langvideos auf YouTube. Bisher **nur Recherche**, nich
 - **Skript:** ≈ 1.950 Wörter für 13 min (150/min, 10–11 Wörter je Satz), ein Weg von Anfang bis Ende, offene Schlussfrage bis 0:50. Vorbild: visou „Was passiert nach der Toilettenspülung?“.
 - **Vor dem Start lösen:** (1) Querformat in `engine/knete.mjs` + `knete.html` (rechnen fest mit 16/9 hoch); (2) ElevenLabs: Shorts füllen die 131.000 Zeichen hochgerechnet allein, ein Langvideo braucht ≈ 15.000; (3) Pilot vom Inhaber abnehmen lassen. Rendern: 13 min ≈ 80 min Rechenzeit (gemessen).
 - **Erstes Thema (auf Lücke geprüft):** „Woher weiß die Zapfpistole, dass der Tank voll ist?“ Meiden: Geldautomat, Aufzug, Steckdose, Pfandautomat.
+- **Zuschauer gewinnen (29.12., Frage des Inhabers, inkl. Creator-Meinungen):** Langvideos werden angezeigt und müssen angeklickt werden (Startseite, Vorschläge, Suche). Vorschlag, noch nicht entschieden: auf dem Langvideo-Kanal nur 4–5 Shorts im Monat aus dem Langvideo mit „Zugehöriges Video“ (geht nur auf demselben Kanal), also Ausnahme vom Takt 2 pro Tag. Erwartung: erste Videos im Median ≈ 180 Aufrufe nach 30 Tagen. Quellen: `research_notes/…/zuschauer_gewinnen.md`, Bericht Abschnitt „Woher die Zuschauer kommen“.
 - **Partnerprogramm ab 01.02.2027:** 8.000 Stunden ≈ 84.000–132.000 Aufrufe bei 13-min-Videos. Urteil nach 20 Videos (Schwellen im Bericht).
 
 ## 🆕 Business Bruder · Knet-Look (Vorlage des Inhabers, 22.12.2026)

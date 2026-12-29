@@ -147,8 +147,33 @@ Deine Regel „kein Aufruf am Ende“ gilt bisher für Kurzvideos. Bei Langvideo
 - **Titel:** eine konkrete Frage zu einem Ding, das jeder kennt. Bis 60 Zeichen, das Wichtigste in den ersten 40.
 - **Thumbnail:** ein echtes Ding, aufgeschnitten, dunkler Hintergrund, 2–3 Wörter, eines davon rot. Nie den Titel wiederholen.
 - **Beispiel:** Titel „Woher weiß die Zapfpistole, dass der Tank voll ist?“, Bild: aufgeschnittene Zapfpistole, Text „OHNE STROM“.
+- **Fragen im Titel sind in Ordnung:** Manche Creator raten davon ab. Bei visou liegen 36 Titel mit Fragezeichen im Median bei 31.658 Aufrufen, 12 ohne bei 21.366 **[gemessen]**.
 - **Drei Fassungen testen:** YouTube vergleicht bis zu drei Titel und Thumbnails und wählt nach **Wiedergabezeit**, nicht nach Klicks ([YouTube](https://support.google.com/youtube/answer/16391400?hl=en)) **[offiziell]**.
 - **Alte Videos neu verpacken:** Ein Güterzug-Video von Exploded Works bekam 56 Tage nach dem Upload ein neues Bild und danach 28,6-mal so viele Aufrufe. Das ist ein zeitlicher Zusammenhang, kein Beweis.
+
+## Woher die Zuschauer kommen
+
+Ein Short wird beim Wischen abgespielt. Ein Langvideo wird **angezeigt und muss angeklickt werden**. YouTube schlägt auch Langvideos automatisch vor, aber nur Leuten, deren Verlauf dazu passt, und nur solange genug davon klicken und bleiben ([YouTube](https://support.google.com/youtube/answer/11914225?hl=en)) **[offiziell]**.
+
+| Quelle | Was dort passiert | Was wir dafür tun |
+|---|---|---|
+| **Startseite** | YouTube testet das Video bei passenden Leuten | Thema, das viele kennen, starkes Bild, klarer Titel |
+| **Vorschläge** neben anderen Videos | „Wer A sah, sah auch B“ | Themen dicht beieinander, damit unsere Videos und die von visou und Co. zusammenpassen |
+| **Suche** | Leute tippen eine Frage ein | Frage im Titel; wenig, aber dauerhaft |
+| **Eigene Shorts** | Link „Zugehöriges Video“ | 1 Short je Langvideo zum selben Thema |
+
+**Der Anfang ist leer.** Bei 137.355 neuen Langvideo-Kanälen hatte das erste Video nach 30 Tagen im Median 180 Aufrufe, das zehnte 272. Das beste der ersten zehn kam auf 1.948, und 30,8 % der Kanäle hatten darunter ein Video ab 10.000 ([vidIQ](https://vidiq.com/research/youtube-first-10-videos-study/)). Kanäle, die vorher aufgaben, fehlen in dieser Zahl.
+
+**Was andere Creator sagen:** Einig sind sie sich bei Thema, Titel und Bild als erstem Hebel, bei einem klaren Kanalthema und beim Verweis auf das nächste Video. [Jan Faßbender](https://www.youtube.com/watch?v=f6O7r0T5m2c) (So geht YouTube) sieht die großen Zahlen eher in den Vorschlägen als in der Suche. [Paddy Galloway](https://www.youtube.com/watch?v=WyiGFFTnIS4) bestätigt, dass die Startseite weniger Platz für Langvideos hat, sieht bei seinen Kunden aber keinen deutlichen Rückgang. Uneinig sind sie sich bei Shorts: [John Scott](https://www.youtube.com/watch?v=66KR6W5T_ho) rät außer bei Podcasts und Streams zu getrennten Kanälen, [vidIQ](https://www.youtube.com/watch?v=A6nGdWlcdaE) zu Shorts mit genau demselben Thema.
+
+**Warnung aus zwei KI-Kanälen:** [93 Videos in 44 Tagen](https://www.youtube.com/watch?v=Ni018NW9J5M) brachten 21 Abos und im Median 15 Aufrufe. Bei zwei Videos, deren Aufrufe fast nur über Links von außen kamen, waren nach 30 Sekunden noch 6 und 4 % der Zuschauer da. Menge und gestreute Links ersetzen kein gutes Video.
+
+**Für uns heißt das:**
+
+1. **Shorts sparsam:** rund 4 bis 5 im Monat, jeder aus dem passenden Langvideo, mit „Zugehöriges Video“. Der Link geht nur auf demselben Kanal, die Shorts der anderen Kanäle helfen also nicht direkt. Der Takt von 2 Shorts am Tag sollte für diesen Kanal **nicht** gelten: Bei Metricool verschwindet der Vorteil ab etwa 35 Shorts im Monat ([Metricool](https://metricool.com/youtube-trends/)).
+2. **Jedes Video endet mit dem nächsten:** Abspann, angepinnter Kommentar, Playlist. Keine Folgen mit „Teil 2“.
+3. **Zapfpistole trägt sich nicht über die Suche:** unter 750 Suchen im Monat **[gemessen]**. Titel und Bild müssen auf der Startseite gewinnen.
+4. **In Studio lesen:** wenig Impressionen = Thema oder Zuordnung unklar; viele Impressionen, wenig Klicks = Titel und Bild; Klicks, aber früher Abbruch = Einstieg. Klickrate grob zwischen 2 und 10 % ist normal ([YouTube](https://support.google.com/youtube/answer/7628154?hl=en)) **[offiziell]**.
 
 ## Geld: was realistisch ist
 
