@@ -21,3 +21,6 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 
 ## Umsetzung in unserer Engine
 (welche Einstellungen in kanal.json / make_video.py / index.html dafür gesetzt werden)
+
+## Langvideos (eigener Look, Freigabe des Inhabers offen)
+Langvideos bekommen **nicht** den Look der Kurzvideos (Inhaber, 29.12.2026). Vorschlag „Nachtwerkstatt“: Regeln in `reports/YouTube Longform Faceless Strategie.md`, Abschnitt „Der Look“; Prompts und Stilproben in `research_notes/YouTube Longform Faceless Strategie/looks.md`.

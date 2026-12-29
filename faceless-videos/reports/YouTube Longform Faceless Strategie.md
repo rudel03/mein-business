@@ -1,6 +1,6 @@
 # Deutsch starten, 12 bis 15 Minuten, 3D-Blick ins Innere, keine Kinderinhalte
 
-**Kurzfassung:** Langvideos zahlen je Aufruf grob das 28-Fache eines Shorts (Schätzung von vidIQ), aber die meisten neuen Videos sieht fast niemand. In unseren Stichproben lag der Median neuer Faceless-Videos bei 56 bis 256 Aufrufen. Geld verdienen die wenigen, die mit einem guten Thema, einem starken Bild und einem sauberen Skript herausstechen. Meine Empfehlung: **ein deutscher Kanal, der in 12 bis 15 Minuten zeigt, was im Inneren alltäglicher Dinge passiert**, gebaut mit der eigenen 3D-Engine. Dazu passt der schon geplante Kanal `wie-gemacht`. Ein gutes Video pro Woche, nach 20 Videos wird entschieden. Englisch kommt später als zweite Tonspur auf dieselben Videos. Kinderinhalte, stundenlange Einschlaf-Videos und KI-Ratgeber zu Geld oder Gesundheit würde ich lassen. Vor dem Start sind drei Dinge zu lösen: Querformat in der Engine, mehr Stimm-Kontingent und ein eigener Look, denn seit November starten sehr viele deutsche 3D-Erklärkanäle mit fast gleichen Videos.
+**Kurzfassung:** Langvideos zahlen je Aufruf grob das 28-Fache eines Shorts (Schätzung von vidIQ), aber die meisten neuen Videos sieht fast niemand. In unseren Stichproben lag der Median neuer Faceless-Videos bei 56 bis 256 Aufrufen. Geld verdienen die wenigen, die mit einem guten Thema, einem starken Bild und einem sauberen Skript herausstechen. Meine Empfehlung: **ein deutscher Kanal, der in 12 bis 15 Minuten zeigt, was im Inneren alltäglicher Dinge passiert**, gezeigt in einem eigenen dunklen Werkstatt-Look (nicht im Knet-Look der Shorts). Dazu passt der schon geplante Kanal `wie-gemacht`. Ein gutes Video pro Woche, nach 20 Videos wird entschieden. Englisch kommt später als zweite Tonspur auf dieselben Videos. Kinderinhalte, stundenlange Einschlaf-Videos und KI-Ratgeber zu Geld oder Gesundheit würde ich lassen. Vor dem Start sind drei Dinge zu lösen: Querformat in der Engine, mehr Stimm-Kontingent und ein eigener Look, denn seit November starten sehr viele deutsche 3D-Erklärkanäle mit fast gleichen Videos.
 
 **Belegstärke:** **[offiziell]** = Angabe von YouTube. **[gemessen]** = von mir aus vidIQ-Daten oder in unserer Engine gemessen, Stand 29.12.2026. **[Schätzung]** = Modellwert. **unbelegt** = Behauptung ohne Quelle. Ohne Zeichen ist es meine Ableitung. RPM heißt: Einnahmen je 1.000 Aufrufe.
 
@@ -11,7 +11,7 @@
 | Deutsch oder Englisch? | **Deutsch starten**, Englisch als zweite Tonspur nachziehen | Viel weniger Konkurrenz, du kannst Skript und Stimme selbst beurteilen |
 | Wie lang? | **12 bis 15 Minuten**, nie unter 8 | Ab 8 Minuten gibt es Werbung in der Mitte; ab 25 Minuten bricht die Bindung ein |
 | Ultra-lang (1–3 Stunden)? | **Nein**, höchstens später als Zusammenschnitt | Niedrigster geschätzter Verdienst je Aufruf außer Kinderinhalten, kleine Kanäle gehen unter |
-| Welche Nische? | **Technik des Alltags von innen, in 3D** | Passt zur eigenen Engine und zur Nische mit dem höchsten gemessenen RPM |
+| Welche Nische? | **Technik des Alltags von innen** | Passt zur Nische mit dem höchsten gemessenen RPM |
 | Kinderinhalte? | **Nein** | Rund 0,33 $ je 1.000 Aufrufe, viele Funktionen gesperrt, KI steht dort besonders unter Beobachtung |
 | Wie oft? | **1 Video pro Woche**, später 2 | Qualität schlägt Menge, Massenware gefährdet die Monetarisierung |
 | Wie viel Geld? | Für 1.000 $ im Monat grob **280.000 bis 750.000 Aufrufe** auf Deutsch | [Schätzung], Rechnung weiter unten |
@@ -98,18 +98,41 @@ Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets
 - Bei „speziell für Kinder“ fallen weg: personalisierte Werbung, Kommentare, Endbildschirm, Infokarten, Mitgliedschaften und Benachrichtigungen ([YouTube](https://support.google.com/youtube/answer/9632097?hl=en)) **[offiziell]**.
 - Schwache Massenware für Kinder kann den ganzen Kanal die Monetarisierung kosten ([YouTube](https://support.google.com/youtube/answer/10774223?hl=en)) **[offiziell]**. Über 200 Organisationen fordern ein Verbot von KI-Videos für Kinder ([TechCrunch](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/)).
 
-**Achtung bei unserem Knet-Look:** Er kann nach Kindersendung aussehen. Animation allein macht ein Video nicht zum Kindervideo ([YouTube](https://support.google.com/youtube/answer/9528076?hl=en)) **[offiziell]**. Trotzdem gehören Sprache, Themen und Thumbnails klar zu Erwachsenen.
+**Folge für den Look:** Animation allein macht ein Video nicht zum Kindervideo ([YouTube](https://support.google.com/youtube/answer/9528076?hl=en)) **[offiziell]**. Trotzdem spricht das gegen Knetfiguren in Langvideos. Sprache, Themen, Bilder und Thumbnails gehören klar zu Erwachsenen.
 
-## Der Look: eigener Stil statt der zehnten Kopie
+## Der Look: Nachtwerkstatt statt Knete
 
-Die erfolgreichen 3D-Kanäle benutzen einfache 3D-Modelle, aufgeschnittene Häuser und Beschriftungen. Das kann unsere Engine. Genau deshalb kann es inzwischen jeder: Der Kanal zeigora verkauft sogar einen fertigen Baukasten für diesen Look. YouTube zahlt nicht für „generic/repetitive“ Inhalte, also Vorlagen ohne eigene Einsicht. Serien sind erlaubt, wenn jede Folge eine eigene Geschichte hat ([YouTube](https://support.google.com/youtube/answer/1311392?hl=en)) **[offiziell]**.
+**Vorgabe des Inhabers (29.12.2026):** Langvideos bekommen nicht den Look der Shorts. Dafür habe ich 641 Kanäle mit 5.763 echten Standbildern verglichen und die wichtigsten selbst angesehen. Vorschlag, noch nicht freigegeben: **ein echter Gegenstand auf einer dunklen Werkbank, eine warme Lampe, eine Signalfarbe.**
 
-Unser Unterschied:
+**Was die Daten zeigen [gemessen]:**
 
-1. **Der Knet-Look** mit einer festen Figur, die den Zuschauer durch das Innere führt. Bisher nur in Kurzvideos erprobt, also in den ersten Videos testen.
-2. **Eine unerwartete Frage** statt „Wie funktioniert X?“.
-3. **Ein Mensch im Spiel:** wer es erfand, wer es heute repariert, wer dabei scheiterte.
-4. **Quellen** im Video und in der Beschreibung.
+| Look | Beispiel | Median je Video |
+|---|---|---|
+| Echte Fabrikaufnahmen | MaschinenWerk (deutsch) | 504.664 |
+| Dunkle Studio-Bühne mit echten Gegenständen | Wirtschaftswelle (deutsch), seit November | 330.676 |
+| Kino-3D, dunkel | Wyngx auf Deutsch | 146.103 |
+| Archivfotos auf dunklem Grund | Elias Richters Dokus (deutsch) | 44.967 |
+| Einfache 3D-Erklärung | 66 Kanäle zusammen (mittlerer Kanal) | 171 |
+| Stockvideos | FinanzDoku (deutsch, erst einen Monat alt, 84 Abos) | 62 |
+
+- **Bestes Vorher/Nachher:** Wirtschaftswelle zeigte bis Juli KI-Figuren aus glänzendem Plastik und lag bei 1.601 bis 4.063 Aufrufen. Seit dem Wechsel auf die dunkle Bühne sind es 22.688 bis 914.443. Gleichzeitig wechselten aber auch die Themen, von Börse auf Marken.
+- **Einfaches 3D ist überlaufen:** 47 von 66 Kanälen liegen unter 1.000 Aufrufen, nur drei über 20.000.
+- **Der Look allein reicht nicht:** Dieselbe dunkle Foto-Collage bringt anderen Kanälen nur 109 oder 137 Aufrufe. Er hebt ein gutes Thema, er rettet kein schwaches.
+
+**Die Regeln für unseren Look:**
+
+1. **Ort:** immer dieselbe dunkle Werkbank bei Nacht, eine warme Lampe von oben.
+2. **Farben:** Schwarz, Nussbaum, Metall, Messing. **Orange** nur für das, worauf man gerade schauen soll.
+3. **Ein Gegenstand je Bild,** groß und hell genug fürs Handy, dazu viel leere Fläche.
+4. **Fünf Bildarten im Wechsel:** Gegenstand, Schnittmodell, Beweis (echtes Foto, Patentzeichnung, Dokument mit Quelle), Mensch ohne Gesicht, Zahl.
+5. **Echt schlägt erfunden:** Wo es freie Fotos oder Aufnahmen gibt, kommen sie zuerst. KI-Bilder nie als echtes Archivfoto ausgeben, sondern als „Nachgestellte Szene“ beschriften.
+6. **Technik muss stimmen:** Schnittmodelle nach Patent oder Herstellerzeichnung in der eigenen 3D-Engine bauen. KI-Bilder erfinden Bauteile.
+7. **Schrift:** wenige Wörter, eine schlichte Schrift, nie zwei Texte gleichzeitig.
+8. **Bewegung:** langsame Kamerafahrt, Licht geht an, Teil öffnet sich. Kein Wackeln, kein Dauerfeuer.
+
+**Alternativen:** B „Dunkles Studio“ (am klarsten, aber nah an Wirtschaftswelle), C „Kino in 3D“ (stark bei Unfällen, am aufwendigsten), D „Alter Technikdruck“ (sehr eigen, wirkt aber weniger echt). Bilder: `research_notes/YouTube Longform Faceless Strategie/looks/`, Zahlen und Prompts: `looks.md` im selben Notizordner.
+
+Der Look ist aber nur die Hälfte. YouTube zahlt nicht für „generic/repetitive“ Inhalte, also Vorlagen ohne eigene Einsicht. Serien sind erlaubt, wenn jede Folge eine eigene Geschichte hat ([YouTube](https://support.google.com/youtube/answer/1311392?hl=en)) **[offiziell]**. Deshalb gehören dazu eine **unerwartete Frage** statt „Wie funktioniert X?“, ein **Mensch im Spiel** (wer es erfand, wer daran scheiterte) und **Quellen** im Video und in der Beschreibung.
 
 ## So wird ein Skript gebaut
 
@@ -195,6 +218,7 @@ Weitere Einnahmen kommen später: Sponsoren in der Videomitte (macht Casual Fina
 |---|---|---|
 | **Stimme** | 20.416 von 131.000 Zeichen in rund 4,6 Tagen verbraucht | Hochgerechnet füllen die Shorts das Monatskontingent allein. Vier Langvideos brauchen rund 60.000 zusätzlich |
 | **Rendern** | 4,9 Bilder pro Sekunde | Ein 13-Minuten-Video braucht rund 80 Minuten Rechenzeit, machbar |
+| **Bilder** | 2,25 Higgsfield-Credits je Bild (hohe Qualität, 2k) | 100 neue Bilder je Video wären rund 225 Credits. Gegenstände und Werkbank deshalb mehrfach nutzen |
 | **Querformat** | Engine kann nur Hochformat | Einmal umbauen, danach Kamera und Schilder anpassen |
 | **Szenen** | Ein 51-Sekunden-Short hat rund 14 Einstellungen | Der echte Engpass: Modelle bauen, die man in vielen Videos wiederverwendet |
 
@@ -214,7 +238,7 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 
 | Nr. | Frage | Warum |
 |---|---|---|
-| 1 | Woher weiß die Zapfpistole, dass der Tank voll ist? | ✅ geprüft: kein neues deutsches Langvideo gefunden, auf Englisch 677.000 Aufrufe bei 1.000 Abos |
+| 1 | Woher weiß die Zapfpistole, dass der Tank voll ist? | geprüft: auf Deutsch ab 3 Minuten nur Die Maus (2022), brainfaqt (2017) und ein kleines Video von 2026. Auf Englisch einmal 677.000 Aufrufe bei 1.000 Abos, seit November aber von 3D-Shorts überlaufen |
 | 2 | Was passiert, wenn du im Zug die Notbremse ziehst? | Bahn ist visous stärkstes Thema |
 | 3 | Wohin verschwindet dein Koffer am Flughafen? | klarer Weg von A nach B |
 | 4 | Woran erkannte die Telefonzelle eine echte Münze? | Technik plus Erinnerung |
@@ -228,10 +252,11 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 ## Fahrplan mit klarer Entscheidung
 
 1. **Vorbereiten:** Kanalname, Querformat in der Engine, Stimm-Kontingent klären.
-2. **Pilot:** Thema 1 komplett bauen, 10–12 Minuten. Du nimmst Look, Stimme und Skript ab, erst danach geht es in Serie.
-3. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Etwa zwei Drittel „wie funktioniert“, ein Drittel „warum verschwand“, alles im selben Look.
-4. **Nach 10 Videos:** nur nachbessern (Einstieg, Titel, Thumbnail), noch nicht urteilen. HYPEARCHIV hatte seinen ersten Treffer erst mit Video 17.
-5. **Nach 20 Videos entscheiden** (Schwellen sind mein Vorschlag, abgeleitet aus den Quoten oben):
+2. **Bewegungstest:** 10 bis 15 Sekunden im gewählten Look, vom Inhaber abnehmen lassen.
+3. **Pilot:** Thema 1 komplett bauen, 10–12 Minuten. Du nimmst Look, Stimme und Skript ab, erst danach geht es in Serie.
+4. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Etwa zwei Drittel „wie funktioniert“, ein Drittel „warum verschwand“, alles im selben Look.
+5. **Nach 10 Videos:** nur nachbessern (Einstieg, Titel, Thumbnail), noch nicht urteilen. HYPEARCHIV hatte seinen ersten Treffer erst mit Video 17.
+6. **Nach 20 Videos entscheiden** (Schwellen sind mein Vorschlag, abgeleitet aus den Quoten oben):
 
 | Ergebnis | Entscheidung |
 |---|---|
@@ -244,6 +269,7 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 - vidIQ sieht nur öffentliche Zahlen. Echte Einnahmen fremder Kanäle kennt niemand außer ihnen selbst.
 - Die Bindungswerte stammen von vier Kanälen, die RPM-Werte von AIR aus dem eigenen Kundenstamm.
 - Preise, Steuerangaben und die Regeln zur Werbefreundlichkeit habe ich nur in Suchergebnissen gesehen und nicht auf der Originalseite gelesen.
-- Der Knet-Look in Langform ist ungetestet. Der Pilot ist genau dafür da.
+- Der Look „Nachtwerkstatt“ ist bisher nur in Standbildern erprobt, nicht in Bewegung. Erst ein kurzer Bewegungstest, dann der Pilot.
+- Der Look-Vergleich misst Aufrufe, keine Sehdauer. Die automatische Einteilung der Looks stimmte in der Probe zu 69 %, mit Zweit-Look zu 82 %.
 
 Rohdaten und alle weiteren Quellen: `faceless-videos/research_notes/YouTube Longform Faceless Strategie/`.
