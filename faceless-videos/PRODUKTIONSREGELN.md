@@ -40,6 +40,7 @@ Inhaber, 29.12.2026: „mach alle videos länger mindestens 2 minuten und dafür
   2. **Satz 1: eine verrückte Tat, die dir passiert, und eine offene Frage** („Deine Oma klaut dir das Klo unterm Arsch weg. Und du hast es ihr erlaubt!“), Satz 2 sagt schon eine Figur. Vermutung aus den Blindtests vom 29.12.2026 (050): Vier Einstiege, die das Geschäft samt 900 € im ersten Satz nannten, lagen bei 32 bis 42 und fielen durch, die Tat ohne Geschäft bei 44,7 und bestand. Mit echten Zahlen prüfen.
   3. **Die Pointe hat einen Grund, den man gesehen hat** (Oma schraubt den Mond ab, weil du ihre Lampe verkauft hast).
   4. §00 bleibt für das Bild: ein Satz = ein Bild, kein Wackeln, kein Dauerfeuer.
+- **Klarheits-Test bei langen Folgen (29.12.2026, Entscheidung des Inhabers offen):** Die Hürde klar ≥ 8 / überreizt ≤ 5 stammt von Videos unter 1 Minute. Wutraum (71 % geblieben) kommt nur auf 7,25 / 8,0 mit Ton und 3,5 / 8,75 ohne Ton. **Vorschlag:** lange Folgen müssen mindestens so gut sein wie Wutraum. **Bis der Inhaber zustimmt, gilt die alte Hürde.**
 - **Messen:** Gehalten wird bei langen Videos prozentual weniger. Vergleichen mit der Wiedergabedauer in Sekunden und den Aufrufen, nicht mit der Prozentzahl der kurzen Folgen.
 
 ## 🔴🔴 0. Einstiegs-Sperre (Inhaber, 25.12.2026 abends: „wir müssen drastische regeln aufstellen damit sowas nicht passiert“)
