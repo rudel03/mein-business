@@ -30,4 +30,12 @@ Fassung 2 („Du solltest Mamas Pudel nur kämmen“) war im Klarheits-Test star
 Offen, 30.12.2026 ab 9:00 Uhr (Tagesgrenze von 12 Läufen am 29.12. erreicht). Sätze: A „Du rasierst deinem schlafenden Opa den Kopf. Weil Mamas Pudel nackt ist!“ · B „Mamas Pudel trägt jetzt Opas Haare. Und Opa weiß es noch nicht!“ · C „Du klaust deinem schlafenden Opa die Haare. Für Mamas nackten Pudel!“
 
 ## Klarheits-Test (Fassung 3)
-@@KLAR@@
+| Lauf | mit Ton klar / überreizt | ohne Ton klar / überreizt |
+|---|---|---|
+| 1 | 9,5 / 4,5 ✅ | 10,0 / 2,0 ✅ |
+| 2 | 10,0 / 3,0 ✅ | 10,0 / 2,5 ✅ |
+
+Bester Wert aller Folgen. Technik ✅: 37,3 s, −14,1 LUFS, kein Stillstand, Spracherkennung versteht alle Sätze, Kontaktbogen angesehen.
+
+## Offen
+Nur der Einstiegs-Test. Aufgabe am 30.12.2026, 9:04 Uhr: bestanden → 12:00 Uhr planen, sonst nichts hochladen.
