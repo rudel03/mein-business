@@ -95,3 +95,7 @@ hat28 = [m for m in range(1, 13) if calendar.monthrange(2027, m)[1] >= 28]; asse
 k20 = [i for i in range(10) if i >= 7]; assert len(k20) == 3; print('20: am Morgen übrig', len(k20), '(Falle: 7)')
 # 21: 17 Schafe, alle bis auf 9 laufen weg: 8 weg, 9 bleiben
 weg = 17 - 9; assert 17 - weg == 9 and weg == 8; print('21: es bleiben', 17 - weg, '(Falle: 8)')
+# 22: Phil (3.) überholt den Fuchs (2.) → Reihenfolge nachspielen
+reihe = ['Eule', 'Fuchs', 'Phil', 'Bär']; i = reihe.index('Phil'); reihe[i - 1], reihe[i] = reihe[i], reihe[i - 1]; assert reihe.index('Phil') + 1 == 2 and reihe.index('Fuchs') + 1 == 3; print('22: Phil ist', reihe.index('Phil') + 1, '. (Falle: 1.)')
+# 23: Geschwister mit gemeinsamen Eltern: Anzahl Jungen b so, dass jede der 4 Töchter genau 1 Bruder hat
+loes = [b for b in range(10) if all(b == 1 for _ in range(4))]; assert loes == [1]; print('23: Kinder', 4 + loes[0], '(Falle: 8)')

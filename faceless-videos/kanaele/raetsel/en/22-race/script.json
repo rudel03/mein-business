@@ -1,0 +1,13 @@
+{"title":"You Passed Second Place",
+"end":37.8, "count":12.6,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're in a race. And there's a hungry bear behind you!"],
+["why", 3.95, "Phil runs as fast as he can."],
+["rule", 6.65, "And now, he passes the runner in second place."],
+["ask", 10.1, "So what place is Phil in now? Go!"],
+["ans", 22.9, "Not first. Second!"],
+["why1", 25.1, "He took the fox's place. So the fox is third."],
+["owl", 29.5, "And the owl? Still in first place."],
+["last", 32.55, "And the bear in last place? He's not here to win. He's here for lunch!"]
+]}

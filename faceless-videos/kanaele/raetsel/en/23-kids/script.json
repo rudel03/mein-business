@@ -1,0 +1,13 @@
+{"title":"Babysitting a Bear",
+"end":36.6, "count":13.9,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're babysitting tonight. For a bear!"],
+["why", 3.35, "Phil has to make dinner for all his kids."],
+["rule", 6.7, "The bear has four daughters. And each daughter has one brother."],
+["ask", 11.5, "So how many kids are coming to dinner? Go!"],
+["ans", 24.2, "Not eight. Five!"],
+["why1", 26.25, "Four daughters. And one brother."],
+["same", 29.3, "All four sisters share the same brother."],
+["last", 32.6, "And the three extra plates? Those are for the bear."]
+]}
