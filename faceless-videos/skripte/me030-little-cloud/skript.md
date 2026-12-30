@@ -1,5 +1,5 @@
 # me030 – Little Cloud (Rise Again Club, EN)
-Stand 29.12.2026: **geplant in Postiz**, 30.12.2026 16:00 UTC (17:00 Uhr), `cmy91mexf0c2pnw07s4dnqoiy`.
+Stand 30.12.2026: **veröffentlicht** (457 Aufrufe nach 2 h), 30.12.2026 16:00 UTC (17:00 Uhr), `cmy91mexf0c2pnw07s4dnqoiy`.
 
 - **Einstiegs-Art:** **normal** (kein Zeitdruck)
 - **Idee:** Schlechte Laune ist eine kleine Wolke über deinem Bett. Du fütterst sie mit Meckern, bis es donnert und keiner mehr neben dir sitzt.

@@ -22,6 +22,6 @@ if __name__=="__main__":
             print(f"\n== {os.path.basename(f)} · {'mit' if ton else 'ohne'} Ton · klar {m('klar'):.1f} · überreizt {m('ueberreizt'):.1f} · Faden verloren {sum(len(d['faden_verloren']) for d in r)/len(r):.1f}×")
             print("  Anfang: "+" | ".join(d["anfang"] for d in r)); print("  Geschichte: "+r[0].get("geschichte","(keine Antwort)"))
             for d in r:
-                for q in d["faden_verloren"]: print(f"  ⚠️ {q['sekunde']} s: {q['warum']}")
+                for q in d["faden_verloren"]: print(f"  ⚠️ {q.get('sekunde', '?')} s: {q.get('warum', '')}")
             print("  undeutlich: "+" | ".join(d["undeutlich"] for d in r if d["undeutlich"]))
     sys.stdout.flush(); os._exit(0)

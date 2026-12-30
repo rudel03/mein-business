@@ -1,5 +1,5 @@
 # me029 – Your Yes (Rise Again Club, EN)
-Stand 29.12.2026: **geplant in Postiz**, 30.12.2026 11:00 UTC (12:00 Uhr), `cmy91mewa0c2onw07gfzycu74`.
+Stand 30.12.2026: **veröffentlicht** (850 Aufrufe nach 7 h), 30.12.2026 11:00 UTC (12:00 Uhr), `cmy91mewa0c2onw07gfzycu74`.
 
 - **Einstiegs-Art:** **FOMO** („Your yes just left without you“)
 - **Idee:** Dein Ja ist eine zweite Ausgabe von dir mit YES-Shirt. Du sagst „Maybe next time“, also geht es allein aus und schickt dir Bilder.
