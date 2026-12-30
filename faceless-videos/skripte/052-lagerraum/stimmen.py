@@ -8,7 +8,7 @@ T=[('E', 'Deine Nachbarin sperrt ihren Mann in deine Garage. Und zahlt dir dafü
 ('E', 'Du willst den armen Kerl befreien. Aber der sitzt da mit Bier und Fernseher.', '[nervous] [amused] ', 0.2),
 ('K', 'Tor zu, verdammt! Hier drin ist endlich Ruhe!', '[furious] [shouting] ', 0.35),
 ('E', 'Das spricht sich rum. Am nächsten Tag stehen vier Frauen in der Einfahrt. Jede mit ihrem Alten auf der Sackkarre!', '[curious] [excited] ', 0.35),
-('E', 'Also baust du sechs Lagerboxen. Und jede bringt dir 90 Euro. Jeden scheiß Monat!', '[proud] [excited] ', 0.35),
+('E', 'Aber in deine Garage passt nur einer. Also baust du sechs Boxen davor. Jede bringt dir 90 Euro. Jeden scheiß Monat!', '[proud] [excited] ', 0.35),
 ('E', 'Nach einer Woche haben die Kerle einen Grill, einen Kicker und ein Fass Bier. Und keiner will mehr raus!', '[amused] [excited] ', 0.35),
 ('E', 'Sogar Papa wohnt jetzt in Box fünf. Aber Mama darf das auf keinen Fall wissen!', '[amused] [whispers] ', 0.4),
 ('E', 'Und dann dröhnt laute Musik aus Box sechs. Dabei hast du da gar keinen Mann drin!', '[curious] [suspenseful] ', 0.3),

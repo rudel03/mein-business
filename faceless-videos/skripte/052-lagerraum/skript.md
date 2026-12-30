@@ -4,7 +4,7 @@
 2. **Erzähler**: Du willst den armen Kerl befreien. Aber der sitzt da mit Bier und Fernseher.
 3. **Mann**: Tor zu, verdammt! Hier drin ist endlich Ruhe!
 4. **Erzähler**: Das spricht sich rum. Am nächsten Tag stehen vier Frauen in der Einfahrt. Jede mit ihrem Alten auf der Sackkarre!
-5. **Erzähler**: Also baust du sechs Lagerboxen. Und jede bringt dir 90 Euro. Jeden scheiß Monat!
+5. **Erzähler**: Aber in deine Garage passt nur einer. Also baust du sechs Boxen davor. Jede bringt dir 90 Euro. Jeden scheiß Monat!
 6. **Erzähler**: Nach einer Woche haben die Kerle einen Grill, einen Kicker und ein Fass Bier. Und keiner will mehr raus!
 7. **Erzähler**: Sogar Papa wohnt jetzt in Box fünf. Aber Mama darf das auf keinen Fall wissen!
 8. **Erzähler**: Und dann dröhnt laute Musik aus Box sechs. Dabei hast du da gar keinen Mann drin!
@@ -13,7 +13,7 @@
 11. **Papa**: Mach die Musik leiser, verdammt! Ich versteck mich hier vor meiner Frau!
 
 ## Stand 30.12.2026: Einstieg offen, nichts hochgeladen
-Länge 55,5 s (Fassung 4). Szene `engine/scenes/lager_knete.js`.
+Länge 57,7 s (Fassung 5). Szene `engine/scenes/lager_knete.js`.
 
 ## Zahlen
 90 € im Monat pro Box ist ein BEISPIEL (so im Bild). Beleg: ZDFheute, 5 m² desselben Anbieters 94 € in Berlin, 151 € in Frankfurt am Main (https://www.zdfheute.de/ratgeber/lagerraum-mieten-self-storage-lagerhalle-lagerabteile-100.html). Stiftung Warentest: in Berlin bis zu 40 € pro m² und Monat (https://www.test.de/Selfstorage-So-schaffen-Sie-schnell-mal-Platz-4745489-0/). Boxie24: im Schnitt 26 € pro m² (https://www.boxie24.com/en-de/rent-storage/costs/).
@@ -53,9 +53,13 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 | 2 | 2 | 9,0 / 2,5 ✅ | 9,0 / 3,0 ✅ |
 | 3 | 1 | 8,0 / 6,0 ❌ | 7,0 / 6,0 ❌ |
 | 3 | 2 | 8,5 / 5,0 ✅ | 7,5 / 5,0 ❌ |
+| 4 | 1 | 7,5 / 5,5 ❌ | 9,5 / 2,5 ✅ |
+| 4 | 2 | 8,5 / 4,0 ✅ | 8,5 / 3,0 ✅ |
 
 Kritik an Fassung 1: „Plötzlich ein ganz anderes Gebäude“ (22 s), Musik aus Box 10 kommt plötzlich. Fassung 2: Der Turm wächst vor derselben Garage (Schild, Tor, rotes Dach), Mamas Yogamatte liegt vor Box 10, weniger Geräusche.
 
 Fassung 3: Kamera bleibt erst an der Garage und fährt mit dem Turm zurück; half nicht.
 
-Fassung 4: vier Paare statt acht, sechs Boxen statt zehn, dieselben vier Männer später am Grill, kaum noch Kamerafahrt. Test steht noch aus.
+Fassung 4: vier Paare statt acht, sechs Boxen statt zehn, dieselben vier Männer später am Grill, kaum noch Kamerafahrt. Deutlich besser, aber eine Messung knapp daneben.
+
+Fassung 5: Der Grund für die Boxen fehlte in allen Fassungen („Plot wechselt plötzlich“). Neuer Satz: „Aber in deine Garage passt nur einer.“ Test steht noch aus.
