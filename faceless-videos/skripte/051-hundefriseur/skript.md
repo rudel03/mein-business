@@ -37,5 +37,16 @@ Offen, 30.12.2026 ab 9:00 Uhr (Tagesgrenze von 12 Läufen am 29.12. erreicht). S
 
 Bester Wert aller Folgen. Technik ✅: 37,3 s, −14,1 LUFS, kein Stillstand, Spracherkennung versteht alle Sätze, Kontaktbogen angesehen.
 
-## Offen
-Nur der Einstiegs-Test. Aufgabe am 30.12.2026, 9:04 Uhr: bestanden → 12:00 Uhr planen, sonst nichts hochladen.
+## Einstiegs-Test 30.12.2026: durchgefallen, nicht hochgeladen ❌
+| Einstieg | bleibt | Oma | Klo | Haufen | Opa |
+|---|---|---|---|---|---|
+| A | 34 | 52 | 41 | 30 | 46 |
+| A (2. Lauf) | 35 | 56 | 43 | 28 | 56 |
+| B | 26 | 52 | 32 | 29 | 58 |
+| C | 27 | 55 | 37 | 31 | 45 |
+| D „klatscht dem Kunden die Haare auf“ (…70 Euro) | 26 | 56 | 46 | 25 | 56 |
+| D (…Opa schläft noch) | 26 | 57 | 43 | 31 | 55 |
+| G „Opa wacht auf…“ | 35 | 57 | 37 | 36 | 40 |
+| M „Deine Mama war beim Friseur…“ | 26 | 54 | 35 | 28 | 47 |
+
+Kritik der Tester: „Kinderkram“, „passiert nichts“, „Mobile-Game“. **Lehre:** Die Folge war fertig gebaut, bevor der Einstieg getestet war. Erst der Einstieg, dann bauen (§0).

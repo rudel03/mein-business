@@ -1,0 +1,41 @@
+# 052 „Mann im Lager“ (Lagerraum vermieten, Business Bruder, 30.12.2026)
+
+1. **Erzähler**: Deine Nachbarin sperrt ihren Mann in deine Garage. Und zahlt dir dafür 90 Euro im Monat!
+2. **Erzähler**: Du willst den armen Kerl befreien. Aber der sitzt da mit Bier und Fernseher.
+3. **Mann**: Tor zu, verdammt! Hier drin ist endlich Ruhe!
+4. **Erzähler**: Das spricht sich rum. Am nächsten Tag stehen acht Frauen in der Einfahrt. Jede mit ihrem Alten auf der Sackkarre!
+5. **Erzähler**: Also baust du zehn Lagerboxen. Und jede bringt dir 90 Euro. Jeden scheiß Monat!
+6. **Erzähler**: Nach einer Woche haben die Kerle einen Grill, einen Kicker und ein Fass Bier. Und keiner will mehr raus!
+7. **Erzähler**: Sogar Papa wohnt jetzt in Box neun. Aber Mama darf das auf keinen Fall wissen!
+8. **Erzähler**: Und dann dröhnt laute Musik aus Box zehn. Dabei hast du da gar keinen Mann drin!
+9. **Erzähler**: Du ziehst langsam das Tor hoch.
+10. **Mama**: Tor zu! Papa denkt, ich bin beim Yoga!
+11. **Papa**: Mach die Musik leiser, verdammt! Ich versteck mich hier vor meiner Frau!
+
+## Stand 30.12.2026: Einstieg offen, nichts hochgeladen
+Länge 56,9 s. Szene `engine/scenes/lager_knete.js`.
+
+## Zahlen
+90 € im Monat pro Box ist ein BEISPIEL (so im Bild). Beleg: ZDFheute, 5 m² desselben Anbieters 94 € in Berlin, 151 € in Frankfurt am Main (https://www.zdfheute.de/ratgeber/lagerraum-mieten-self-storage-lagerhalle-lagerabteile-100.html). Stiftung Warentest: in Berlin bis zu 40 € pro m² und Monat (https://www.test.de/Selfstorage-So-schaffen-Sie-schnell-mal-Platz-4745489-0/). Boxie24: im Schnitt 26 € pro m² (https://www.boxie24.com/en-de/rent-storage/costs/).
+
+## Skript-Test
+| Fassung | Sog | Schluss erraten | Lacher Mama / Papa |
+|---|---|---|---|
+| 1 | 8,0 | 5 von 6 | 6 / 6 |
+| 2 | 8,6 und 8,4 | 4 bis 5 | – |
+| 3 | 8,5 und 8,3 | 2 und 3 | 6 und 5 / 6 und 5 |
+
+Danach nur geändert: Zeile „Nehmt ihr auch Schwiegermütter?“ gestrichen (2 und 3 von 6 hatten sie gekürzt), „zehn Frauen“ → „acht Frauen“ (so viele sind zu sehen; Papa und Mama nehmen Box 9 und 10).
+
+## Einstiegs-Test
+Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer bei dir eingelagert. Und jede zahlt dir 90 Euro im Monat!“
+| Lauf | bleibt | Oma | Klo | Haufen | Opa |
+|---|---|---|---|---|---|
+| 1 | 49 | 42 | 22 | 34 | 49 |
+| 2 | 43 | 54 | 24 | 22 | 47 |
+| 3 | 42 | 55 | 34 | 32 | 41 |
+| **Schnitt** | **44,7** | 50,3 | 26,7 | 29,3 | **45,7** |
+
+**❌ knapp durchgefallen** (muss auch über Opa liegen). Kritik: Idee absurd, Optik „lahm“, „Mobile-Game“. Diese Läufe lagen über der Tagesgrenze von 12, das war ein Fehler. C passt außerdem nicht zum Skript (Rücksprung zur Nachbarin, §00 Punkt 1) und bräuchte einen neuen Skript-Test.
+
+**Offen, ab 31.12. 9:00 Uhr:** B (Nachbarin zieht das Tor über dem schreienden Mann herunter), dann A (Mann festgeschnallt auf der Sackkarre), beide mit Zeile 1 des Skripts, je drei Läufe, zusammen höchstens 12.

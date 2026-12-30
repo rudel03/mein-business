@@ -128,3 +128,21 @@ Inhaber: Oma-Stimme schlecht, 2 Minuten keine gute Idee. Der Klarheits-Test war 
 
 ## Angesehen-Quoten aus vidIQ (engaged ÷ Aufrufe, Stand 29.12.2026)
 Wutraum 71 %, Klo 65 %, Läuse 65 %, Oma-Automat 63 %, Eiswürfel 63 %, Rohrreiniger 56 %, Parmesan 55 %, Hundehaufen 38 %. 045, 048, 049 und 047 fehlen noch (Daten kommen rund 2 Tage später).
+
+## Zahlen aus vidIQ, Stand 30.12.2026
+| Folge | Aufrufe | Angesehen (engaged ÷ Aufrufe) | Ø gesehen | Likes | Abos |
+|---|---|---|---|---|---|
+| 035 Oma-Automat | 2.101 | 63 % | 30 s | 19 | 1 |
+| 034 Eiswürfel | 1.632 | 63 % | 33 s | | |
+| 040 Wutraum | 1.623 | 71 % | 64 s | 51 | 6 |
+| 041 Läuse | 1.554 | 67 % | 30 s | | |
+| 038 Klo | 1.438 | 65 % | 39 s | | |
+| **048 Opa Zigaretten** | 1.418 (öffentlich 1.854) | 56 % | 36 s (64 %) | 31 | 6 |
+| 043 Hundehaufen | 1.224 | 38 % | | | |
+| 044 Parmesan | 1.209 | 55 % | | | |
+| 045 Opa-Parkhaus | 1.188 | 46 % | 27 s | | |
+| 042 Rohrreiniger | 1.126 | 56 % | | | |
+
+Öffentlich: 047 1.093, 049 980, 050 220 nach 16 Stunden. Die zuletzt stärksten Folgen sind 54 bis 57 s lang, Folgen mit 29 bis 39 s liegen meist bei 1.000 bis 1.250. Das passt zum Wunsch des Inhabers (rund 1 Minute), beweist es bei so wenigen Folgen aber nicht.
+
+**30.12.: kein Video.** 051 fiel im Einstieg klar durch (26 bis 35), 052 Einstieg C knapp (44,7 gegen 45,7). „Menschen als eingelagertes Ding“ ist der beste Einstieg seit 048, harmloses Haareschneiden zieht nicht.
