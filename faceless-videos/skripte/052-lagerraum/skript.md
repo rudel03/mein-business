@@ -12,8 +12,8 @@
 10. **Mama**: Tor zu! Papa denkt, ich bin beim Yoga!
 11. **Papa**: Mach die Musik leiser, verdammt! Ich versteck mich hier vor meiner Frau!
 
-## Stand 30.12.2026: Einstieg offen, nichts hochgeladen
-Länge 57,7 s (Fassung 5). Szene `engine/scenes/lager_knete.js`.
+## Stand 30.12.2026: alles bestanden bis auf den Einstieg, nichts hochgeladen
+Länge 57,7 s (Fassung 6). Szene `engine/scenes/lager_knete.js`.
 
 ## Zahlen
 90 € im Monat pro Box ist ein BEISPIEL (so im Bild). Beleg: ZDFheute, 5 m² desselben Anbieters 94 € in Berlin, 151 € in Frankfurt am Main (https://www.zdfheute.de/ratgeber/lagerraum-mieten-self-storage-lagerhalle-lagerabteile-100.html). Stiftung Warentest: in Berlin bis zu 40 € pro m² und Monat (https://www.test.de/Selfstorage-So-schaffen-Sie-schnell-mal-Platz-4745489-0/). Boxie24: im Schnitt 26 € pro m² (https://www.boxie24.com/en-de/rent-storage/costs/).
@@ -60,6 +60,8 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 | 4 | 2 | 8,5 / 4,0 ✅ | 8,5 / 3,0 ✅ |
 | 5 | 1 | 7,5 / 4,0 ❌ | 8,0 / 3,0 ✅ |
 | 5 | 2 | 8,0 / 3,5 ✅ | 8,0 / 3,0 ✅ |
+| **6** | 1 | **8,5 / 3,0 ✅** | **9,0 / 4,5 ✅** |
+| **6** | 2 | **9,5 / 4,0 ✅** | **9,0 / 2,5 ✅** |
 
 Kritik an Fassung 1: „Plötzlich ein ganz anderes Gebäude“ (22 s), Musik aus Box 10 kommt plötzlich. Fassung 2: Der Turm wächst vor derselben Garage (Schild, Tor, rotes Dach), Mamas Yogamatte liegt vor Box 10, weniger Geräusche.
 
@@ -69,4 +71,6 @@ Fassung 4: vier Paare statt acht, sechs Boxen statt zehn, dieselben vier Männer
 
 Fassung 5: Der Grund für die Boxen fehlte in allen Fassungen („Plot wechselt plötzlich“). Neuer Satz: „Aber in deine Garage passt nur einer.“ Überreizt überall im grünen Bereich, Klarheit knapp.
 
-Fassung 6: Die vier Paare bleiben beim Boxenbau im Bild, kein Schnitt mehr zwischen Schlange und Turm. Test steht noch aus.
+Fassung 6: Die vier Paare bleiben beim Boxenbau im Bild, kein Schnitt mehr zwischen Schlange und Turm. **Bestanden ✅**, Technik ✅ (57,7 s, −14,1 LUFS, kein Stillstand, Spracherkennung versteht alle Sätze, Kontaktbogen angesehen).
+
+**Fertig im Scratchpad:** `h52/h52v6.mp4` (Einstieg A), `h52/h52v6B.mp4` (Einstieg B, Mann wird vom Tor zusammengequetscht). Besteht am 31.12. nur einer, wird genau diese Datei genommen; mit B vorher noch klar_test zweimal und endpruefung.sh.
