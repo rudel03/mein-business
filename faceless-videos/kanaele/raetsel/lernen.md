@@ -45,3 +45,13 @@ Die Klarheits-Tests vom 28.12. abends liefen nur mit dem kleineren Gemini-Modell
 | 21 Schafe | 29.12. 16:00 | 460 (nach knapp 2 Stunden) | 9 | 0 |
 
 19 liegt weit hinter 15 (1164) und 17 (1330) nach rund 7 Stunden, obwohl sie im Klarheits-Test die beste war (9,8). Der Test misst also Verständlichkeit, nicht Reichweite. Vermutung, nicht belegt: Der Einstieg zeigt ein Blatt mit viel Text statt einer Handlung. Deshalb beginnen 22 und 23 mit sichtbarer Handlung (Rennen, Bär in der Tür). Quoten aus YouTube Studio fehlen noch.
+
+## Stand 30.12.2026, ca. 18:45 Uhr deutscher Zeit
+| Folge | online seit (UTC) | Aufrufe | Likes | Kommentare |
+|---|---|---|---|---|
+| 19 Vertrag mit dem Bären | 29.12. 11:00 | 388 | 1 | 2 |
+| 21 Schafe | 29.12. 16:00 | 1082 | 10 | 1 |
+| 22 Wettrennen | 30.12. 11:00 | 1009 (nach knapp 7 Stunden) | 12 | 1 |
+| 23 Babysitten beim Bären | 30.12. 16:00 | 318 (nach knapp 2 Stunden) | 4 | 1 |
+
+21 und 22 beginnen mit sichtbarer Handlung und liegen bei rund 1000, 19 mit dem Textblatt bleibt bei 388. Das passt zur Vermutung vom 29.12., vier Folgen beweisen sie aber nicht. 24 und 25 beginnen deshalb wieder mit Handlung (Bär springt aufs Boot, Bär holt mit dem Krug aus).
