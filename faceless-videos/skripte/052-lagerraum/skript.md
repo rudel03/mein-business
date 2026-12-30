@@ -26,6 +26,9 @@ Länge 57,7 s (Fassung 5). Szene `engine/scenes/lager_knete.js`.
 | 3 | 8,5 und 8,3 | 2 und 3 | 6 und 5 / 6 und 5 |
 
 | 4 (vier Frauen, sechs Boxen) | 8,0 und 7,7 | 4 von 5 und 4 von 6 | 5 und 4 / 4 und 4 |
+| 5 (mit „passt nur einer“) | 8,2 und 8,1 | 3 und 5 | 4 und 5 / 4 und 5 |
+
+Fassung 5 ✅, nichts unklar. „Tor zu, verdammt! Hier drin ist endlich Ruhe!“ strichen in beiden Läufen zwei Tester. Der Satz bleibt mit Begründung: drei Lacher je Lauf, und Mamas „Tor zu!“ am Schluss baut darauf auf.
 
 Fassung 4: nichts unklar, kein Satz in beiden Läufen von einem Drittel gestrichen ✅. Schluss wird öfter geahnt als in Fassung 3.
 
@@ -55,6 +58,8 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 | 3 | 2 | 8,5 / 5,0 ✅ | 7,5 / 5,0 ❌ |
 | 4 | 1 | 7,5 / 5,5 ❌ | 9,5 / 2,5 ✅ |
 | 4 | 2 | 8,5 / 4,0 ✅ | 8,5 / 3,0 ✅ |
+| 5 | 1 | 7,5 / 4,0 ❌ | 8,0 / 3,0 ✅ |
+| 5 | 2 | 8,0 / 3,5 ✅ | 8,0 / 3,0 ✅ |
 
 Kritik an Fassung 1: „Plötzlich ein ganz anderes Gebäude“ (22 s), Musik aus Box 10 kommt plötzlich. Fassung 2: Der Turm wächst vor derselben Garage (Schild, Tor, rotes Dach), Mamas Yogamatte liegt vor Box 10, weniger Geräusche.
 
@@ -62,4 +67,6 @@ Fassung 3: Kamera bleibt erst an der Garage und fährt mit dem Turm zurück; hal
 
 Fassung 4: vier Paare statt acht, sechs Boxen statt zehn, dieselben vier Männer später am Grill, kaum noch Kamerafahrt. Deutlich besser, aber eine Messung knapp daneben.
 
-Fassung 5: Der Grund für die Boxen fehlte in allen Fassungen („Plot wechselt plötzlich“). Neuer Satz: „Aber in deine Garage passt nur einer.“ Test steht noch aus.
+Fassung 5: Der Grund für die Boxen fehlte in allen Fassungen („Plot wechselt plötzlich“). Neuer Satz: „Aber in deine Garage passt nur einer.“ Überreizt überall im grünen Bereich, Klarheit knapp.
+
+Fassung 6: Die vier Paare bleiben beim Boxenbau im Bild, kein Schnitt mehr zwischen Schlange und Turm. Test steht noch aus.
