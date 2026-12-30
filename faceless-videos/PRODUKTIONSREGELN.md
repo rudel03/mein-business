@@ -139,6 +139,15 @@ Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist m
 - Eintragen in `kanaele/<id>/lernen.md`. Postiz liefert nur Aufrufe, Likes und Kommentare je Video, Zahl 1 kommt nur aus YouTube Studio (Bildschirmfoto vom Inhaber).
 - **Das sind Muster aus 16 Videos eines einzigen Kanals mit einem großen Treffer, kein Gesetz.** Deshalb nach 20 Folgen urteilen (§3).
 
+## 9b. vidIQ entscheidet mit, nicht nur messen (Inhaber, 30.12.2026: „warum wird vid iq nicht benutzt um bessere zahlen zu bekommen“)
+Gilt bei Business Bruder. Höchstens rund 20 Credits je Folge (alle Kanäle teilen sich 2.000 im Monat). Reihenfolge **vor** dem Thema:
+1. **Letzte Folge auswerten** (`vidiq_channel_analytics`, 5 Credits): Angesehen = engagedViews ÷ views, Daten kommen rund 2 Tage später.
+2. **Haltekurve der letzten Folge mit Daten** (`report: audience_retention`, `filters: video==ID`, 5 Credits). Umrechnen: audienceWatchRatio × Angesehen = Anteil aller Anzeigen. Vergleichswert: wie viele der Leute von Sekunde 3 sind bei Sekunde 12 noch da. Bestwerte: Wutraum 74 %, Oma-Automat 70 %, Klo 68 %. **Ziel ab 65 %.**
+3. **Treffer der Woche ansehen** (`vidiq_outliers`, Shorts, `language: de`, `publishedWithin: thisMonth`, 5 Credits), vom besten verwandten den Text lesen (`vidiq_video_transcript`, 5 Credits). Nur Bauweise und Situationsart übernehmen, nie Geschichte, Figuren oder Sätze.
+4. **Im Skript in einem Satz begründen**, welche Zahl zu diesem Thema und zu Satz 2 geführt hat.
+
+**Test über die nächsten 5 Folgen (Vermutung, kein Beweis):** Satz 1 höchstens 4 Sekunden. **Satz 2 erklärt nichts**, sondern zeigt gleich die nächste Handlung oder eine Figur, die reagiert (Klo-Verleih: „Ey! Ich war noch nicht fertig!“, Wutraum: „Stirb, du Mistding!“). Verboten als Satz 2: „Das ist Opa“, „Den Job gibt’s wirklich“, „Sowas gibt’s wirklich“. Bei fast allen Folgen fällt die Kurve genau dort am steilsten. Ausreißer dagegen: Hundehaufen hatte auch eine Figur in Satz 2 und lief schlecht, Oma-Automat hielt ohne.
+
 ## Keine Zeit verschwenden mit
 Uhrzeit, Wochentag, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)
 

@@ -146,3 +146,28 @@ Wutraum 71 %, Klo 65 %, Läuse 65 %, Oma-Automat 63 %, Eiswürfel 63 %, Rohrrein
 Öffentlich: 047 1.093, 049 980, 050 220 nach 16 Stunden. Die zuletzt stärksten Folgen sind 54 bis 57 s lang, Folgen mit 29 bis 39 s liegen meist bei 1.000 bis 1.250. Das passt zum Wunsch des Inhabers (rund 1 Minute), beweist es bei so wenigen Folgen aber nicht.
 
 **30.12.: kein Video.** 051 fiel im Einstieg klar durch (26 bis 35), 052 Einstieg C knapp (44,7 gegen 45,7). „Menschen als eingelagertes Ding“ ist der beste Einstieg seit 048, harmloses Haareschneiden zieht nicht.
+
+## Was die Aufrufe wirklich bestimmt (vidIQ, 30.12.2026 abends, 20 Videos, 10 Haltekurven)
+- **97 % der Aufrufe kommen aus dem Shorts-Feed** (17.126 von rund 17.600), Suche nur 346. Titel und Hashtags bewegen kaum etwas.
+- **Angesehen hängt mit den Aufrufen zusammen** (Rang-Korrelation 0,67). Ø gesehene Sekunden (−0,06), Prozent (−0,23) und Likes (0,0) hängen nicht damit zusammen. Alle 5 Folgen ab 63 % Angesehen haben 1.438 bis 2.101 Aufrufe; darunter schaffte das nur 048 (öffentlich 1.875).
+- **Steilster Abfall fast immer bei Sekunde 4 bis 11**, also am Ende von Satz 1 und in Satz 2. Hinten sind die Folgen meist besser als vergleichbar lange Videos (045 und 048: Platz 0,8 von 1), vorn schlechter (0,37 bis 0,39).
+
+| Folge | Angesehen | von allen noch da: 3 s | 12 s | 20 s | von 3 bis 12 s bleiben | Satz 2 |
+|---|---|---|---|---|---|---|
+| 040 Wutraum | 71 % | 79 % | 58 % | 52 % | **74 %** | Figur schreit |
+| 035 Oma-Automat | 63 % | 68 % | 48 % | 37 % | **70 %** | Erzähler |
+| 038 Klo | 65 % | 82 % | 56 % | 48 % | **68 %** | Figur ruft |
+| 034 Eiswürfel | 63 % | 67 % | 44 % | 40 % | 66 % | Figur ruft |
+| 041 Läuse | 67 % | 71 % | 45 % | 41 % | 63 % | Erklärung |
+| 043 Hundehaufen | 38 % | 48 % | 29 % | 22 % | 61 % | Figur ruft |
+| 045 Opa-Parkhaus | 46 % | 54 % | 30 % | 27 % | 57 % | Erklärung |
+| 048 Opa Zigaretten | 56 % | 67 % | 38 % | 35 % | 56 % | Erklärung |
+| 044 Parmesan | 55 % | 63 % | 34 % | 26 % | 55 % | Erklärung |
+| 042 Rohrreiniger | 56 % | 74 % | 40 % | 33 % | 54 % | Figur ruft |
+
+
+Umrechnung: audienceWatchRatio × Angesehen, Werte gerundet. Die Rohkurve allein täuscht: Je mehr Leute wegwischen, desto höher sieht ihr Anfang aus.
+
+**Deutsche Treffer des Monats, verwandt:** „In meiner Stadt zahlt der Pfandautomat für alles“ (Kubix Stadt, 5.100 Abos, 1,3 Mio.; Satz 1: Oma steckt Opa in den Automaten, danach sofort das Missgeschick), „Der Chef spart 180 € für den Kran“ (Pfusch & Pöbelei, 794 Abos, 340.000; nur Dialog, ein Konflikt ab der ersten Sekunde), „Der Burger kommt mit dem Boot“ (Glückwunsch, Gebaut!, 74.000; Kette „Aber/Also“). Kleine Kanäle können also große Treffer haben. Gemeinsam: Familie oder Kollegen, ein Alltagsding, sofort ein Problem, keine Vorstellung eines Berufs.
+
+**Folgerung:** weg von „ekliger Job, der wirklich existiert“ (042, 043, 044: 1.125 bis 1.245 Aufrufe), hin zu „Familie + Alltagsding + daraus wird ein Geschäft“ (035 und 048 = unsere zwei meistgesehenen).
