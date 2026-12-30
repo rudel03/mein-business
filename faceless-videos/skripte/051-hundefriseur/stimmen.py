@@ -3,7 +3,7 @@ stimmen.py --neu [Zeilennummern]   nimmt auf -> stimmen/r00.mp3 …   |   stimme
 import sys,json,subprocess,os
 from concurrent.futures import ThreadPoolExecutor
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
-V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",O="2u6kiLUHZQyWv9FSjahn",N="gDQfVolj9RbmXgumLcOq")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf)
+V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",O="p2Wol3C7j3rHbfOrbL18",N="gDQfVolj9RbmXgumLcOq")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf)
 T=[('E', 'Du rasierst deinem schlafenden Opa den Kopf. Weil Mamas Pudel nackt ist!', '[amused] [shocked] ', 0.25),
 ('E', 'Und gleich kommt Mama vom Friseur. Scheiße!', '[panicked] ', 0.3),
 ('E', 'Also klebst du Opas Haare auf den Hund. Aber die reichen nur für Kopf und Arsch!', '[amused] ', 0.3),
