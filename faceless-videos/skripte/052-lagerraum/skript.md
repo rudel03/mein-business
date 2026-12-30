@@ -45,5 +45,9 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 |---|---|---|---|
 | 1 | 1 | 7,0 / 6,5 ❌ | 8,0 / 3,0 ✅ |
 | 1 | 2 | 9,0 / 4,5 ✅ | 8,5 / 3,5 ✅ |
+| 2 | 1 | 8,5 / 5,5 ❌ | 7,5 / 4,5 ❌ |
+| 2 | 2 | 9,0 / 2,5 ✅ | 9,0 / 3,0 ✅ |
 
 Kritik an Fassung 1: „Plötzlich ein ganz anderes Gebäude“ (22 s), Musik aus Box 10 kommt plötzlich. Fassung 2: Der Turm wächst vor derselben Garage (Schild, Tor, rotes Dach), Mamas Yogamatte liegt vor Box 10, weniger Geräusche.
+
+Fassung 3: Bei 22 s bleibt die Kamera zuerst an der Garage und fährt erst mit dem wachsenden Turm zurück. Test steht noch aus.

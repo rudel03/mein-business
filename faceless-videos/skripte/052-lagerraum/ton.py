@@ -6,7 +6,7 @@ v0=len(L)-11; z=lambda k:k+v0   # Einstieg C hat eine Zeile mehr
 put("schritt",e(0)+.1,-28,.9); put("kasse",w(0,"90")-.05,-19)
 put("motor",w(z(1),"aber")-.2,-29,.7,1.6); put("plopp",w(z(1),"bier")-.05,-23)
 put("schritt",w(z(3),"nächsten")+.2,-28,.9)
-for k in range(3): put("klopf",e(z(4))+.15+k*.5,-28,.3)
+for k in range(4): put("klopf",e(z(4))+.6+k*.45,-28,.3)
 put("kasse",w(z(4),"jede"),-17)
 put("plopp",w(z(5),"fass")-.25,-24)
 put("schritt",e(z(6))+.05,-25,.9); put("motor",w(z(6),"mama")-.4,-30,.4,1.6)
