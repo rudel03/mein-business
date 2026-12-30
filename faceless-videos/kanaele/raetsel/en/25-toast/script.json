@@ -1,0 +1,14 @@
+{"title":"Clink Glasses With a Bear",
+"end":45.2, "count":14.8,
+"fast":[],
+"lines":[
+["hook", 0.12, "You have to clink glasses with a bear. Good luck!"],
+["why", 3.95, "It's a party for four. Phil, the bear, the fox, and the owl."],
+["rule", 9.45, "Everyone clinks once with everyone else."],
+["ask", 12.5, "So how many clinks do you hear? Go!"],
+["ans", 25.1, "Not twelve. Six!"],
+["why1", 27.4, "Phil clinks with all three."],
+["two", 32.2, "The bear still needs the fox and the owl."],
+["one", 36.6, "And the fox clinks with the owl. That's six!"],
+["last", 40.9, "Happy New Year! But Phil needs a new glass."]
+]}

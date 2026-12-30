@@ -1,0 +1,12 @@
+{"title":"A Bear Jumped on Your Boat",
+"end":39.2, "count":16.6,
+"fast":[],
+"lines":[
+["hook", 0.12, "A bear just jumped on your boat. And the water is rising!"],
+["why", 4.6, "Phil's boat has a ladder with six rungs."],
+["rule", 8.2, "Every hour, the water rises by the height of two rungs."],
+["ask", 12.5, "So how many rungs are under water after three hours? Go!"],
+["ans", 26.9, "Not six. Zero!"],
+["why1", 29.3, "The boat floats. When the water goes up, the boat goes up too."],
+["last", 33.9, "So Phil stays dry. Until the bear's mom jumps in!"]
+]}

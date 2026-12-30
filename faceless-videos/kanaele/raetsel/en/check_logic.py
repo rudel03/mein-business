@@ -99,3 +99,7 @@ weg = 17 - 9; assert 17 - weg == 9 and weg == 8; print('21: es bleiben', 17 - we
 reihe = ['Eule', 'Fuchs', 'Phil', 'Bär']; i = reihe.index('Phil'); reihe[i - 1], reihe[i] = reihe[i], reihe[i - 1]; assert reihe.index('Phil') + 1 == 2 and reihe.index('Fuchs') + 1 == 3; print('22: Phil ist', reihe.index('Phil') + 1, '. (Falle: 1.)')
 # 23: Geschwister mit gemeinsamen Eltern: Anzahl Jungen b so, dass jede der 4 Töchter genau 1 Bruder hat
 loes = [b for b in range(10) if all(b == 1 for _ in range(4))]; assert loes == [1]; print('23: Kinder', 4 + loes[0], '(Falle: 8)')
+# 24: Boot schwimmt: Wasser und Leiter steigen gleich, 3 h * 2 Sprossen; trocken zu Beginn → 0 (Falle: 6)
+wasser = 3 * 2; leiter = wasser; unter = sum(1 for i in range(6) if leiter + i + .5 < wasser); assert unter == 0; print('24: Sprossen unter Wasser', unter, '(Falle: 6)')
+# 25: 4 Freunde, jedes Paar einmal
+import itertools; n = len(list(itertools.combinations(['Phil', 'Bär', 'Fuchs', 'Eule'], 2))); assert n == 6 == 3 + 2 + 1; print('25: Anstoßen', n, '(Falle: 12)')
