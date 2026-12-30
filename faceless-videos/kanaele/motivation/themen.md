@@ -40,6 +40,7 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - Du wartest darauf, dich bereit zu fühlen, bis eine Spinne einzieht; der Schalter war nie besetzt ✅ me028 „Waiting Room“ (EN, 39 s, 29.12. 17:00)
 - Dein Ja geht ohne dich aus und schickt dir Bilder; auf der Karaoke-Liste bist du als Nächstes dran ✅ me029 „Your Yes“ (EN, 40 s, FOMO, 30.12. 12:00)
 - Schlechte Laune ist eine Wolke, die du mit Meckern fütterst, bis du jemanden findest, der Regen braucht ✅ me030 „Little Cloud“ (EN, 43 s, 30.12. 17:00)
+- Der Neujahrsvorsatz ist ein Feuerwerk, ein Wenn-dann-Plan ist ein Lichtschalter ✅ me031 „Firework“ (EN, 54 s, 31.12. 12:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
 - ✅ (me025) **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
