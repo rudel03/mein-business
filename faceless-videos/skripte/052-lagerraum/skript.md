@@ -62,6 +62,8 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 | 5 | 2 | 8,0 / 3,5 ✅ | 8,0 / 3,0 ✅ |
 | **6** | 1 | **8,5 / 3,0 ✅** | **9,0 / 4,5 ✅** |
 | **6** | 2 | **9,5 / 4,0 ✅** | **9,0 / 2,5 ✅** |
+| **6 mit Einstieg B** | 1 | 10,0 / 3,5 ✅ | 8,5 / 4,0 ✅ |
+| **6 mit Einstieg B** | 2 | 8,0 / 5,0 ✅ (genau an der Grenze) | 9,0 / 3,0 ✅ |
 
 Kritik an Fassung 1: „Plötzlich ein ganz anderes Gebäude“ (22 s), Musik aus Box 10 kommt plötzlich. Fassung 2: Der Turm wächst vor derselben Garage (Schild, Tor, rotes Dach), Mamas Yogamatte liegt vor Box 10, weniger Geräusche.
 
@@ -73,4 +75,4 @@ Fassung 5: Der Grund für die Boxen fehlte in allen Fassungen („Plot wechselt 
 
 Fassung 6: Die vier Paare bleiben beim Boxenbau im Bild, kein Schnitt mehr zwischen Schlange und Turm. **Bestanden ✅**, Technik ✅ (57,7 s, −14,1 LUFS, kein Stillstand, Spracherkennung versteht alle Sätze, Kontaktbogen angesehen).
 
-**Fertig im Scratchpad:** `h52/h52v6.mp4` (Einstieg A), `h52/h52v6B.mp4` (Einstieg B, Mann wird vom Tor zusammengequetscht). Besteht am 31.12. nur einer, wird genau diese Datei genommen; mit B vorher noch klar_test zweimal und endpruefung.sh.
+**Fertig im Scratchpad:** `h52/h52v6.mp4` (Einstieg A), `h52/h52v6B.mp4` (Einstieg B, Mann wird vom Tor zusammengequetscht). Besteht am 31.12. nur einer, wird genau diese Datei genommen, beide sind fertig geprüft. Fehlt das Scratchpad: aus Szene, stimmen/ und den Skripten neu rendern (B über `hook: "B"` in der ersten Zeile von plan.json) und neu prüfen.
