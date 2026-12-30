@@ -39,3 +39,11 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 **❌ knapp durchgefallen** (muss auch über Opa liegen). Kritik: Idee absurd, Optik „lahm“, „Mobile-Game“. Diese Läufe lagen über der Tagesgrenze von 12, das war ein Fehler. C passt außerdem nicht zum Skript (Rücksprung zur Nachbarin, §00 Punkt 1) und bräuchte einen neuen Skript-Test.
 
 **Offen, ab 31.12. 9:00 Uhr:** B (Nachbarin zieht das Tor über dem schreienden Mann herunter), dann A (Mann festgeschnallt auf der Sackkarre), beide mit Zeile 1 des Skripts, je drei Läufe, zusammen höchstens 12.
+
+## Klarheits-Test (mit Einstieg A)
+| Fassung | Lauf | mit Ton klar / überreizt | ohne Ton klar / überreizt |
+|---|---|---|---|
+| 1 | 1 | 7,0 / 6,5 ❌ | 8,0 / 3,0 ✅ |
+| 1 | 2 | 9,0 / 4,5 ✅ | 8,5 / 3,5 ✅ |
+
+Kritik an Fassung 1: „Plötzlich ein ganz anderes Gebäude“ (22 s), Musik aus Box 10 kommt plötzlich. Fassung 2: Der Turm wächst vor derselben Garage (Schild, Tor, rotes Dach), Mamas Yogamatte liegt vor Box 10, weniger Geräusche.
