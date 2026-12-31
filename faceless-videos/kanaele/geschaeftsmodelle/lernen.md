@@ -171,3 +171,19 @@ Umrechnung: audienceWatchRatio × Angesehen, Werte gerundet. Die Rohkurve allein
 **Deutsche Treffer des Monats, verwandt:** „In meiner Stadt zahlt der Pfandautomat für alles“ (Kubix Stadt, 5.100 Abos, 1,3 Mio.; Satz 1: Oma steckt Opa in den Automaten, danach sofort das Missgeschick), „Der Chef spart 180 € für den Kran“ (Pfusch & Pöbelei, 794 Abos, 340.000; nur Dialog, ein Konflikt ab der ersten Sekunde), „Der Burger kommt mit dem Boot“ (Glückwunsch, Gebaut!, 74.000; Kette „Aber/Also“). Kleine Kanäle können also große Treffer haben. Gemeinsam: Familie oder Kollegen, ein Alltagsding, sofort ein Problem, keine Vorstellung eines Berufs.
 
 **Folgerung:** weg von „ekliger Job, der wirklich existiert“ (042, 043, 044: 1.125 bis 1.245 Aufrufe), hin zu „Familie + Alltagsding + daraus wird ein Geschäft“ (035 und 048 = unsere zwei meistgesehenen).
+
+## 🔴 Der Einstiegs-Test sagt die echte Quote nicht voraus (31.12.2026)
+Alle Videos mit bekannter Quote gegen das, was `hook_test.py` heute gesagt hat (Vergleichsvideos: Schnitt aus 15 Läufen vom 30. und 31.12.; Wutraum, Läuse, Rohr: je ein Lauf, also grob):
+
+| Video | echt geblieben (vidIQ) | Test |
+|---|---|---|
+| Wutraum | **71 %** | 39 ❌ |
+| Läuse | **67 %** | 32 ❌ |
+| Klo | **65 %** | 31 |
+| Oma-Automat | 63 % | 52 |
+| Rohrreiniger | 56 % | 42 ❌ |
+| Opa-Parkhaus | **46 %** | **52** |
+| Hundehaufen | 38 % | 25 |
+
+Rang-Korrelation rund −0,1: praktisch Zufall. Der Test erkennt nur den Haufen als schwach. Unsere zwei besten Videos hätte er gesperrt, und 048 (Test 38,7, durchgefallen) wurde das meistgesehene seit dem 24.12. Außerdem schwankt er stark (Klo 22 bis 50, Oma 38 bis 66). **Folge:** 051 und der Platz am 30.12. sind wegen eines Tests ausgefallen, der nichts beweist. Skript- und Klarheits-Test sind so noch nicht geprüft.
+**Ändern darf das nur der Inhaber** (Regel „keine Ausnahme“). Vorschlag an ihn: Einstiegs-Test nur noch als Ideengeber, Sperre bleiben Skript, Klarheit und Technik; geurteilt wird nach 2 Tagen mit der echten Quote aus vidIQ (§9b, Ziel 63 %).

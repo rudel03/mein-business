@@ -3,7 +3,7 @@ s=open(__file__.replace("052-lagerraum","034-eiswuerfel-pinguine")).read()
 exec(s[:s.index('bed("raum",0')])   # Werkzeuge load/put/bed/w/e aus Folge 034
 bed("raum",0,T,-34)
 v0=len(L)-11; z=lambda k:k+v0   # Einstieg C hat eine Zeile mehr
-put("schritt",e(0)+.1,-28,.9); put("kasse",w(0,"90")-.05,-19)
+put("schritt",e(0)+.1,-28,.9); put("klopf",w(0,"karton")-.05,-19,.3)
 put("motor",w(z(1),"aber")-.2,-29,.7,1.6); put("plopp",w(z(1),"bier")-.05,-23)
 put("schritt",w(z(3),"nächsten")+.2,-28,.9)
 for k in range(4): put("klopf",w(z(4),"also")+.15+k*.45,-28,.3)

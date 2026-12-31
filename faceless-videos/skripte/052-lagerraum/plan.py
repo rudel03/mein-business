@@ -1,5 +1,6 @@
 import json,subprocess,numpy as np
-L=json.load(open("lines.json")); T=L[-1]["start"]+L[-1]["dur"]+1.0
+L=json.load(open("lines.json")); L[0]["hook"]="D";   # Einstieg D: Mann im Karton
+T=L[-1]["start"]+L[-1]["dur"]+1.0
 y=np.zeros(int((T+1)*48000),np.float32)
 for l in L:
     a=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f"t{l['i']:02d}.wav","-ac","1","-ar","48000","-f","f32le","-"],capture_output=True).stdout,np.float32); s=int(l["start"]*48000); y[s:s+len(a)]+=a

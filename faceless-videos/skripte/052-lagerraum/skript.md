@@ -1,6 +1,6 @@
 # 052 „Mann im Lager“ (Lagerraum vermieten, Business Bruder, 30.12.2026)
 
-1. **Erzähler**: Deine Nachbarin sperrt ihren Mann in deine Garage. Und zahlt dir dafür 90 Euro im Monat!
+1. **Erzähler**: Deine Nachbarin lagert ihren Mann bei dir ein. Im Karton!
 2. **Erzähler**: Du willst den armen Kerl befreien. Aber der sitzt da mit Bier und Fernseher.
 3. **Mann**: Tor zu, verdammt! Hier drin ist endlich Ruhe!
 4. **Erzähler**: Das spricht sich rum. Am nächsten Tag stehen vier Frauen in der Einfahrt. Jede mit ihrem Alten auf der Sackkarre!
@@ -12,8 +12,8 @@
 10. **Mama**: Tor zu! Papa denkt, ich bin beim Yoga!
 11. **Papa**: Mach die Musik leiser, verdammt! Ich versteck mich hier vor meiner Frau!
 
-## Stand 30.12.2026: alles bestanden bis auf den Einstieg, nichts hochgeladen
-Länge 57,7 s (Fassung 6). Szene `engine/scenes/lager_knete.js`.
+## Stand 31.12.2026: Fassung 7 mit Einstieg D, Einstiegs-Test nicht bestanden, nichts hochgeladen
+Länge 55,8 s (Fassung 7; Fassung 6 mit Einstieg A und B: 57,7 s). Szene `engine/scenes/lager_knete.js`.
 
 ## Zahlen
 90 € im Monat pro Box ist ein BEISPIEL (so im Bild). Beleg: ZDFheute, 5 m² desselben Anbieters 94 € in Berlin, 151 € in Frankfurt am Main (https://www.zdfheute.de/ratgeber/lagerraum-mieten-self-storage-lagerhalle-lagerabteile-100.html). Stiftung Warentest: in Berlin bis zu 40 € pro m² und Monat (https://www.test.de/Selfstorage-So-schaffen-Sie-schnell-mal-Platz-4745489-0/). Boxie24: im Schnitt 26 € pro m² (https://www.boxie24.com/en-de/rent-storage/costs/).
@@ -27,6 +27,7 @@ Länge 57,7 s (Fassung 6). Szene `engine/scenes/lager_knete.js`.
 
 | 4 (vier Frauen, sechs Boxen) | 8,0 und 7,7 | 4 von 5 und 4 von 6 | 5 und 4 / 4 und 4 |
 | 5 (mit „passt nur einer“) | 8,2 und 8,1 | 3 und 5 | 4 und 5 / 4 und 5 |
+| 6 (Satz 1 kurz, „Im Karton!“) | 8,2 und 8,2 | 3 von 6 und 2 von 4 | 6 und 3 / 4 und 3 |
 
 Fassung 5 ✅, nichts unklar. „Tor zu, verdammt! Hier drin ist endlich Ruhe!“ strichen in beiden Läufen zwei Tester. Der Satz bleibt mit Begründung: drei Lacher je Lauf, und Mamas „Tor zu!“ am Schluss baut darauf auf.
 
@@ -45,7 +46,23 @@ Nur C getestet: Turm mit Männern in Boxen, „Acht Frauen haben ihre Männer be
 
 **❌ knapp durchgefallen** (muss auch über Opa liegen). Kritik: Idee absurd, Optik „lahm“, „Mobile-Game“. Diese Läufe lagen über der Tagesgrenze von 12, das war ein Fehler. C passt außerdem nicht zum Skript (Rücksprung zur Nachbarin, §00 Punkt 1) und bräuchte einen neuen Skript-Test.
 
-**Offen, ab 31.12. 9:00 Uhr:** B (Nachbarin zieht das Tor über dem schreienden Mann herunter), dann A (Mann festgeschnallt auf der Sackkarre), beide mit Zeile 1 des Skripts, je drei Läufe, zusammen höchstens 12.
+## Einstiegs-Test 31.12.2026 (12 von 12 Läufen verbraucht)
+| Einstieg | Lauf | bleibt | Oma | Klo | Haufen | Opa |
+|---|---|---|---|---|---|---|
+| B Tor fällt | 1 | 27 | 48 | 29 | 24 | 56 |
+| B  | 2 | 23 | 50 | 39 | 24 | 54 |
+| B  | 3 | 33 | 58 | 27 | 16 | 58 |
+| B **Schnitt** | | 27,7 | 52,0 | 31,7 | 21,3 | 56,0 |
+| A festgeschnallt | 1 | 44 | 48 | 32 | 23 | 58 |
+| A  | 2 | 31 | 60 | 26 | 19 | 52 |
+| A  | 3 | 39 | 48 | 29 | 32 | 50 |
+| A **Schnitt** | | 38,0 | 52,0 | 29,0 | 24,7 | 53,3 |
+| D **Mann im Karton**, „Deine Nachbarin lagert ihren Mann bei dir ein. Im Karton!“ | 1 | 39 | 54 | 30 | 27 | 50 |
+| D  | 2 | 42 | 66 | 22 | 16 | 66 |
+| D  | 3 | 54 | 38 | 41 | 26 | 52 |
+| D **Schnitt** | | 45,0 | 52,7 | 31,0 | 23,0 | 56,0 |
+
+**❌ Alle drei nach der Regel durchgefallen**, D nur an „Opa-Parkhaus“ (Oma/Klo minus 3 und Haufen sind geschafft). Nicht hochgeladen. Die letzten drei Läufe gingen in die Prüfung des Tests selbst, siehe `kanaele/geschaeftsmodelle/lernen.md`. D ist fertig gebaut (Satz 1 jetzt 3,8 s statt 5,6 s), damit der Inhaber sie ansehen und entscheiden kann.
 
 ## Klarheits-Test (mit Einstieg A)
 | Fassung | Lauf | mit Ton klar / überreizt | ohne Ton klar / überreizt |

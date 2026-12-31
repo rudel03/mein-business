@@ -4,7 +4,7 @@ import sys,json,subprocess,os
 from concurrent.futures import ThreadPoolExecutor
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",N="gDQfVolj9RbmXgumLcOq",O="p2Wol3C7j3rHbfOrbL18")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf), O = Lisa (Oma, vom Inhaber gewählt 30.12.2026)
-T=[('E', 'Deine Nachbarin sperrt ihren Mann in deine Garage. Und zahlt dir dafür 90 Euro im Monat!', '[shocked] [amused] ', 0.3),
+T=[('E', 'Deine Nachbarin lagert ihren Mann bei dir ein. Im Karton!', '[shocked] [amused] ', 0.3),
 ('E', 'Du willst den armen Kerl befreien. Aber der sitzt da mit Bier und Fernseher.', '[nervous] [amused] ', 0.2),
 ('K', 'Tor zu, verdammt! Hier drin ist endlich Ruhe!', '[furious] [shouting] ', 0.35),
 ('E', 'Das spricht sich rum. Am nächsten Tag stehen vier Frauen in der Einfahrt. Jede mit ihrem Alten auf der Sackkarre!', '[curious] [excited] ', 0.35),
