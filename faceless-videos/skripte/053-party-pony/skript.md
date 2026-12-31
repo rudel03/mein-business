@@ -5,20 +5,21 @@
 3. **Erzähler**: Gestern war deine Party. Jetzt liegt überall Müll. Und im Klo steckt ein Schuh!
 4. **Erzähler**: Da klingelt es. Oma steht vor der Tür. Mit Eimer und Besen!
 5. **Oma**: Ich putz dir das weg! Für 200 Euro!
-6. **Erzähler**: Oma putzt wie verrückt. Sie putzt sogar das Pony. Und es schläft einfach weiter!
+6. **Erzähler**: Oma putzt wie verrückt. Sie putzt sogar das Pony. Mit der Klobürste!
 7. **Nachbar**: Hey! Könnt ihr auch zu mir kommen? Bei mir klebt eine Pizza an der Decke!
 8. **Erzähler**: Klar! Für 200 Euro! Denn das ganze Haus hat gestern gefeiert. Also putzt ihr alle Wohnungen. Jede bringt euch 200 Euro. Das ist ja verdammt leicht!
-9. **Erzähler**: Ganz oben schläft noch der DJ. Den putzt Oma einfach mit!
-10. **Erzähler**: Aber dann hält unten ein Taxi. Mama ist da! Und das Pony muss weg!
-11. **Du**: Oma! Gib mir deine Brille!
+9. **Erzähler**: Aber dann hält unten ein Taxi. Mama ist da! Und das Pony muss weg!
+10. **Du**: Oma! Gib mir deine Brille!
+11. **Erzähler**: Schnell! Du verkleidest das Pony als Oma!
 12. **Erzähler**: Die Tür geht auf. Mama guckt aufs Sofa.
 13. **Mama**: Hallo Oma! Hast du neue Zähne?
 14. **Erzähler**: Du sagst nichts. Das Pony sagt auch nichts.
-15. **Mama**: Moment mal! Das ist ja mein Pony! Das such ich seit gestern Nacht!
+15. **Mama**: Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!
+16. **Pony**: Nö!
 
-## Stand 31.12.2026
-Länge 48,2 s, 172 Wörter, rund 219 Wörter/min, eine Pause über 0,2 s (§00c). Szene `engine/scenes/pony_knete.js`, Einstiege A, B, C (Standard A). Passt zu Neujahr: „Gestern war deine Party.“
-Grund fürs Ende: Pony und Mama tragen denselben pinken Partyhut. Man sieht ihn im ersten Bild am Pony, im Taxi und an der Tür an Mama.
+## Stand 31.12.2026: Fassung 3 (Video h53v2)
+Länge 48,5 s, rund 215 Wörter/min (§00c). Szene `engine/scenes/pony_knete.js`, Einstiege A, B, C (Standard A). Passt zu Neujahr: „Gestern war deine Party.“
+Grund fürs Ende: Pony und Mama tragen denselben pinken Partyhut. Man sieht ihn im ersten Bild am Pony, im Taxi an Mama und am Schluss auf Mamas Suchplakat.
 
 ## Warum dieses Thema (vidIQ, 20 Credits, 31.12.)
 - Am besten laufen Oma/Familie plus ein Ding aus dem Alltag (035, 048). 048: 1.856 Aufrufe, 56 % angesehen. 050: 64 % angesehen, aber nur 227 Aufrufe. 047: 1.098 Aufrufe, 54 % angesehen, von den Zuschauern bei Sekunde 3 sind bei Sekunde 12 noch rund 71 % da.
@@ -30,5 +31,17 @@ Grund fürs Ende: Pony und Mama tragen denselben pinken Partyhut. Man sieht ihn 
 ## Skript-Test
 | Fassung | Sog | Schluss erraten | Ergebnis |
 |---|---|---|---|
-| 1 | 7,7 und 8,0 | – | ❌ zwei Sätze von der Hälfte gestrichen |
-| 2 (endgültig) | 8,2 und 8,1 | 4 von 6, 4 von 6 | ✅ kein Satz in beiden Läufen von einem Drittel gestrichen |
+| 1 | 7,7 / 8,0 | – | ❌ zwei Sätze von der Hälfte gestrichen |
+| 2 (mit DJ, Ende „Das ist ja mein Pony!“) | 8,2 / 8,1 | 4 von 6 / 4 von 6 | Skript ✅, Video in der Klarheit ❌ |
+| Zwischenfassungen (Nachbar mit Pizza am Kopf, Pony im Bett, Pony auf dem Klo) | 7,0 bis 8,2 | meist 5 bis 6 von 6 | ❌ „warum zahlen Nachbarn für fremden Ponydreck?“ |
+| 3a (Klobürste, Verkleiden, Ende „Habt ihr mein Pony gesehen?“) | 8,4 / 8,3 | 3 von 6 / 5 von 6 | ✅ |
+| **3b = 3a plus „Nö!“** | 7,9 / 8,1 | 3 von 6 / 3 von 6 | ✅ Klobürste 6 / 6 Lacher, „Nö!“ 5 / 6 Lacher |
+
+Satz 3 strichen in 3b beide Male genau zwei von sechs. Er bleibt mit Begründung: Der Schuh im Klo bereitet die Klobürste vor, den stärksten Lacher. „Unklar“ einmal: „Warum redet das Pony?“ Das ist der Witz selbst.
+
+## Klarheits-Test (klar / überreizt)
+| Video | mit Ton | ohne Ton | Ergebnis |
+|---|---|---|---|
+| h53v1 (Fassung 2) | 7,0 / 5,0 und 8,0 / 5,0 | 6,0 / 7,5 und 7,0 / 6,0 | ❌ Tester dachten, Oma verkleide sich als Pony; Klo, Decke und DJ waren zu viele Orte; Geldscheine am Haus sahen aus wie ein Handyspiel |
+
+Geändert: DJ gestrichen, Verkleiden in eigener Einstellung gezeigt, echte Oma lugt hinter dem Sofa hervor, Nachbarn halten die Scheine selbst, Schuh und Pizza größer, Mamas Haare heller (ein Tester sah einen „Kackhaufen-Hut“).

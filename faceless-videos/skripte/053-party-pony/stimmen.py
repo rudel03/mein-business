@@ -9,16 +9,17 @@ T=[('E', 'Auf deinem Sofa schläft ein Pony. Und Mama kommt in einer Stunde!', '
 ('E', 'Gestern war deine Party. Jetzt liegt überall Müll. Und im Klo steckt ein Schuh!', '[amused] [speaking fast] ', .12),
 ('E', 'Da klingelt es. Oma steht vor der Tür. Mit Eimer und Besen!', '[excited] [speaking fast] ', .12),
 ('O', 'Ich putz dir das weg! Für 200 Euro!', '[proud] [excited] ', .12),
-('E', 'Oma putzt wie verrückt. Sie putzt sogar das Pony. Und es schläft einfach weiter!', '[amused] [speaking fast] ', .12),
+('E', 'Oma putzt wie verrückt. Sie putzt sogar das Pony. Mit der Klobürste!', '[amused] [speaking fast] ', .12),
 ('K', 'Hey! Könnt ihr auch zu mir kommen? Bei mir klebt eine Pizza an der Decke!', '[desperate] [shouting] [speaking fast] ', .12),
 ('E', 'Klar! Für 200 Euro! Denn das ganze Haus hat gestern gefeiert. Also putzt ihr alle Wohnungen. Jede bringt euch 200 Euro. Das ist ja verdammt leicht!', '[proud] [excited] [speaking fast] ', .12),
-('E', 'Ganz oben schläft noch der DJ. Den putzt Oma einfach mit!', '[amused] [speaking fast] ', .12),
 ('E', 'Aber dann hält unten ein Taxi. Mama ist da! Und das Pony muss weg!', '[shocked] [speaking fast] ', .12),
 ('D', 'Oma! Gib mir deine Brille!', '[panicked] [shouting] ', .12),
+('E', 'Schnell! Du verkleidest das Pony als Oma!', '[excited] [speaking fast] ', .25),
 ('E', 'Die Tür geht auf. Mama guckt aufs Sofa.', '[suspenseful] [speaking fast] ', .15),
 ('F', 'Hallo Oma! Hast du neue Zähne?', '[cheerful] ', .2),
 ('E', 'Du sagst nichts. Das Pony sagt auch nichts.', '[whispers] [nervous] ', .25),
-('F', 'Moment mal! Das ist ja mein Pony! Das such ich seit gestern Nacht!', '[surprised] [excited] ', 0)]
+('F', 'Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!', '[cheerful] [speaking fast] ', .3),
+('C', 'Nö!', '[deadpan] ', 0)]
 if "--neu" in sys.argv:
     nr=[int(a) for a in sys.argv[2:]] or range(len(T))
     def go(i):
