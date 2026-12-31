@@ -6,12 +6,12 @@ H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeli
 V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",N="gDQfVolj9RbmXgumLcOq",O="p2Wol3C7j3rHbfOrbL18")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf), O = Lisa (Oma, vom Inhaber gewählt 30.12.2026)
 T=[('E', 'Auf deinem Sofa schläft ein Pony. Und Mama kommt in einer Stunde!', '[shocked] [speaking fast] ', .12),
 ('D', 'Scheiße! Wer hat das Pony eingeladen?!', '[shocked] [shouting] ', .12),
-('E', 'Gestern war deine Party. Jetzt liegt überall Müll. Und im Klo steckt ein Schuh!', '[amused] [speaking fast] ', .12),
+('E', 'Gestern war deine Party. Jetzt liegt überall Müll!', '[amused] [speaking fast] ', .12),
 ('E', 'Da klingelt es. Oma steht vor der Tür. Mit Eimer und Besen!', '[excited] [speaking fast] ', .12),
 ('O', 'Ich putz dir das weg! Für 200 Euro!', '[proud] [excited] ', .12),
 ('E', 'Oma putzt wie verrückt. Sie putzt sogar das Pony. Mit der Klobürste!', '[amused] [speaking fast] ', .12),
-('K', 'Hey! Könnt ihr auch zu mir kommen? Bei mir klebt eine Pizza an der Decke!', '[desperate] [shouting] [speaking fast] ', .12),
-('E', 'Klar! Für 200 Euro! Denn das ganze Haus hat gestern gefeiert. Also putzt ihr alle Wohnungen. Jede bringt euch 200 Euro. Das ist ja verdammt leicht!', '[proud] [excited] [speaking fast] ', .12),
+('K', 'Hey! Könnt ihr auch bei mir putzen? Ich geb euch 200 Euro!', '[desperate] [shouting] [speaking fast] ', .12),
+('E', 'Klar! Denn das ganze Haus hat gestern gefeiert. Vier Wohnungen! Das macht 800 Euro! Verdammt leicht!', '[proud] [excited] [speaking fast] ', .12),
 ('E', 'Aber dann hält unten ein Taxi. Mama ist da! Und das Pony muss weg!', '[shocked] [speaking fast] ', .12),
 ('D', 'Oma! Gib mir deine Brille!', '[panicked] [shouting] ', .12),
 ('E', 'Schnell! Du verkleidest das Pony als Oma!', '[excited] [speaking fast] ', .25),
@@ -24,7 +24,7 @@ if "--neu" in sys.argv:
     nr=[int(a) for a in sys.argv[2:]] or range(len(T))
     def go(i):
         s,x,r,_=T[i]; f=f"{H}/stimmen/r{i:02d}.mp3"
-        c=subprocess.run(["curl","-sS","-m","50","-o",f,"-w","%{http_code}","-X","POST","-H","Content-Type: application/json","--data-binary",json.dumps(dict(text=r+x.replace("200 Euro","zweihundert Euro").replace("…"," …"),model_id="eleven_v3")),f"https://api.elevenlabs.io/v1/text-to-speech/{V[s]}?output_format=mp3_44100_128"],capture_output=True,text=True).stdout; return i,c
+        c=subprocess.run(["curl","-sS","-m","50","-o",f,"-w","%{http_code}","-X","POST","-H","Content-Type: application/json","--data-binary",json.dumps(dict(text=r+x.replace("200 Euro","zweihundert Euro").replace("800 Euro","achthundert Euro").replace("…"," …"),model_id="eleven_v3")),f"https://api.elevenlabs.io/v1/text-to-speech/{V[s]}?output_format=mp3_44100_128"],capture_output=True,text=True).stdout; return i,c
     with ThreadPoolExecutor(4) as p: print(*p.map(go,nr)); sys.exit()
 def dehne(f,x,w,L):   # kurze Atempause vor einem Wort einfügen, damit das Bild Zeit für den Weg hat
     import wave,numpy as np
