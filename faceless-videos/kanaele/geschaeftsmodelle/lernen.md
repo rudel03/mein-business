@@ -187,3 +187,6 @@ Alle Videos mit bekannter Quote gegen das, was `hook_test.py` heute gesagt hat (
 
 Rang-Korrelation rund −0,1: praktisch Zufall. Der Test erkennt nur den Haufen als schwach. Unsere zwei besten Videos hätte er gesperrt, und 048 (Test 38,7, durchgefallen) wurde das meistgesehene seit dem 24.12. Außerdem schwankt er stark (Klo 22 bis 50, Oma 38 bis 66). **Folge:** 051 und der Platz am 30.12. sind wegen eines Tests ausgefallen, der nichts beweist. Skript- und Klarheits-Test sind so noch nicht geprüft.
 **Ändern darf das nur der Inhaber** (Regel „keine Ausnahme“). Vorschlag an ihn: Einstiegs-Test nur noch als Ideengeber, Sperre bleiben Skript, Klarheit und Technik; geurteilt wird nach 2 Tagen mit der echten Quote aus vidIQ (§9b, Ziel 63 %).
+
+## Sprechtempo und Sprache (Inhaber zu 052, 31.12.2026)
+052: 149 Wörter in 54,8 s = 163 Wörter/min, 19 % Stille, 24 Pausen über 0,2 s. Dieselben Aufnahmen mit `pipeline/straff.py` (0,12 s, Tempo 1,18): 41,8 s, 214 Wörter/min, 6 % Stille. Ursache: Das alte Kürzen sah Atmer als Ton, dazu 0,3 bis 0,4 s Abstand je Zeile. Regel: PRODUKTIONSREGELN §00c.

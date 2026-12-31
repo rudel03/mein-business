@@ -14,7 +14,7 @@ Wortlaut: „es ist alles irgendwie so unklar und undeutlich was da überhaupt p
 5. **Wer oder was später wichtig wird, ist vorher zu sehen** (Opa sitzt schon am Nebentisch, bevor er spricht; „linker Fuß“, bevor der rechte kommt).
 6. **Kein Dauerfeuer:** kein Wackeln, kein Weißblitz, kein Zoom-Ruck, kein Flockenregen und Fliegenschwarm über dem Bild, höchstens zwei leise Geräusche je Einstellung. Bewegt wird nur, was die Handlung zeigt.
 7. **Wenig Text im Bild:** Untertitel in ganzen Satzteilen (bis 5 Wörter), ein Schild nur für Zahlen. Geld wird in der Szene gezeigt (Opa bezahlt), nicht auf einer Rechentafel.
-8. **Rund 100 Wörter in 40–45 s**, natürliches Sprechtempo, kurze Pause nach jedem Satz. Einfache Wörter, „aber“ und „deshalb“ statt „und dann“.
+8. (Business Bruder: es gilt §00c) **Rund 100 Wörter in 40–45 s**, natürliches Sprechtempo, kurze Pause nach jedem Satz. Einfache Wörter, „aber“ und „deshalb“ statt „und dann“.
 9. **Eine überraschende Wendung am Schluss reicht.** Sie muss aus dem folgen, was man gesehen hat.
 10. **Prüfung:** `python3 -I pipeline/klar_test.py <video.mp4>` (kostenlos, rund 1 Minute). Die Nacherzählung muss mit und ohne Ton stimmen, „klar“ mindestens 8, „überreizt“ höchstens 5. Zum Vergleich: alte 044 (v4) klar 7,7 und überreizt 7,3, ohne Ton 6,0 und 8,0. Danach selbst den Bilderbogen ansehen: Erklärt jedes Bild sich allein?
 
@@ -36,6 +36,15 @@ Inhaber, 29.12.2026: „die 2 Minuten waren keine gute Idee das video hat garkei
   Anlass: 050 „Oma klaut dein Klo“ (2:08 min) wurde trotz nicht bestandenem Klarheits-Test (7,25 / 6,75) auf Empfehlung von Claude gepostet. Nach 1,5 Stunden 30 Aufrufe, gleich alte Folgen hatten 545 und 598.
 - **Oma-Stimme ist seit 30.12.2026 „Lisa“ (`p2Wol3C7j3rHbfOrbL18`)**, vom Inhaber aus fünf Hörproben gewählt (Nr. 4). „Barbel“ (`2u6kiLUHZQyWv9FSjahn`) nicht mehr benutzen, auch nicht beim Kopieren alter `stimmen.py` (047 bis 050 enthalten sie noch). Oma-Folgen sind damit wieder erlaubt.
 - **Bleibt aus dem Wutraum-Rezept:** Figuren reden selbst, groß im Bild, mit eigenem Ausbruch. Satz 1 ist eine verrückte Tat, die dir passiert, mit offener Frage. Die Pointe hat einen Grund, den man gesehen hat. Ein Satz = ein Bild, wenige Orte, wenige Figuren.
+
+## 🔴🔴 00c. Schnell reden, einfach reden (Inhaber, 31.12.2026, gilt bei Business Bruder)
+Inhaber zu 052: „es wird doch viel zu langsam geredet mit zu vielen pausen. versuch auch leichteres deutsch zu sprechen als würdest du etwas für dumme erklären“. **Ersetzt für diesen Kanal §00 Punkt 8 und die 2,6 bis 2,8 Wörter je Sekunde.** Das Bild bleibt ruhig, nur die Stimme wird schneller.
+Gemessen: 052 hatte 163 Wörter/min, 19 % Stille und 24 Pausen über 0,2 s. Erfolgreiche Shorts aus unseren Analysen: 207 bis 264 Wörter/min, fast ohne Pausen.
+- **Tempo rund 200 bis 220 Wörter/min**, für 50 bis 59 s also rund 175 bis 200 Wörter. Trägt die Geschichte das nicht, lieber kürzer als aufgefüllt (dann gern 45 s).
+- **Pausen 0,12 s**, auch zwischen den Zeilen. Eine einzige Pause bis 0,3 s darf vor der Schluss-Pointe stehen. Stille höchstens 8 %.
+- **Werkzeug `pipeline/straff.py`:** `straff(roh.mp3, t00.wav, .12, 1.18)` statt des alten `silenceremove` in `stimmen.py` (das ließ Atempausen bis 0,55 s stehen), danach `python3 pipeline/straff.py messen <datei>`. Aufnahme mit `[speaking fast]`, nie `[slowly]`.
+- **Leichtes Deutsch, als erklärst du es einem Kind:** höchstens 8 Wörter je Satz, eine Sache je Satz, Wörter, die ein Zehnjähriger benutzt. Sagen, was passiert: „bringt dir ihren Mann“ statt „lagert ihren Mann bei dir ein“, „Garage ist voll“ statt „passt nur einer“, „kommen vier Frauen“ statt „spricht sich rum, stehen in der Einfahrt“. Keine Fachwörter, keine Bilder um die Ecke, kein „dabei“, „sogar“, „dröhnt“, „Sackkarre“.
+- **Probe:** Jeden Satz einzeln lesen. Muss man ihn zweimal lesen, neu schreiben.
 
 ## 🔴🔴 0. Einstiegs-Sperre (Inhaber, 25.12.2026 abends: „wir müssen drastische regeln aufstellen damit sowas nicht passiert“)
 Anlass: 043 Hundehaufen, **nur 36,4 % geblieben** (nach rund 3 Stunden). Klo-Verleih hatte 65,7 %. **Ohne bestandene Sperre wird nichts gerendert und nichts geplant, der Platz bleibt lieber leer.** §00 geht vor.
