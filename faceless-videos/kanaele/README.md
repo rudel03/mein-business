@@ -10,7 +10,7 @@ Ein Video liegt wie bisher in `../skripte/<nr>-<thema>/` und bekommt zusätzlich
 | geschaeftsmodelle | Geschäftsmodelle, auf die keiner kommt | Orion 🔒 | aktiv, Stil freigegeben, Videos 009–014 |
 | absurde-gesetze | Das ist wirklich verboten | Marcus oder Julian (Test ok) | Profil, Probevideo offen |
 | wie-gemacht | Wie wird das gemacht? | Max (Caspian verschluckt Wörter) | Profil, Probevideo offen |
-| der-siebte-hinweis (Arbeitsname, **Langvideos**, rund 12 min) | Berühmte Rätsel der Geschichte am echten Fundstück | Marcel | Folge 1 Bernsteinzimmer: Skript und Anfang (2:25) fertig, Abnahme offen |
+| der-siebte-hinweis (Arbeitsname, **Langvideos**, rund 12 min) | Berühmte Rätsel der Geschichte am echten Fundstück | Marcel | Folge 1 Bernsteinzimmer: Skript und Anfang (2:37, mit Musik) fertig, Abnahme offen |
 | tier-fakten | Krasse Tier-Fakten | Zoe oder Skye (Test ok) | Profil, Probevideo offen |
 | medizin-phaenomene | Krasse Körper-Phänomene | Sterling oder Gideon (Test) | Profil angelegt 15.12., Probevideo offen |
 | true-crime | True Crime in 60 Sekunden | Sterling, Gideon oder Andre (Test) | Profil angelegt 15.12., Probevideo offen; vorher Anwalt (Persönlichkeitsrechte) |

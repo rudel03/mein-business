@@ -13,7 +13,7 @@ json.dump(W,open('voice/worte.json','w'),ensure_ascii=False)
 O=json.load(open('voice/worte_alt.json')); n=lambda s:re.sub(r'\W','',s.lower()); K=[(0.0,0.0)]
 for i,j,k in difflib.SequenceMatcher(None,[n(x[0]) for x in W],[n(x[0]) for x in O],autojunk=False).get_matching_blocks():
     if k>=2 or (k==1 and len(O[j][0])>5): K+=[(W[i+q][1],O[j+q][1]) for q in range(k)]
-K+=[(W[-1][2],O[-1][2]),(W[-1][2]+1.5,O[-1][2]+1.5)]
+K+=[(W[-1][2],O[-1][2]),(W[-1][2]+3.2,O[-1][2]+1.5)]
 R=[K[0]]
 for a,b in K[1:]:
     if a>R[-1][0]+.25 and b>R[-1][1]+.25: R.append((a,b))

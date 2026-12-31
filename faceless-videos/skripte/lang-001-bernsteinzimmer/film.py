@@ -131,7 +131,7 @@ E_=[s[0] for s in S[1:]]+[END]
 # --- Zeitkarte: neue Aufnahme -> Schnittplan. Anker nur an Schnitten und Ereignissen, damit Fahrten ruhig bleiben
 from karte import K as _K
 _n,_a=zip(*[p for i,p in enumerate(_K) if i==0 or (p[0]>_K[i-1][0] and p[1]>_K[i-1][1])]); neu=lambda t:float(np.interp(t,_a,_n))
-EIN=(21.52,25.60)   # neuer Satz „Klingt ausgedacht? Genau das ist einer Familie passiert.“
+EIN=(22.22,26.30)   # neuer Satz „Klingt ausgedacht? Genau das ist einer Familie passiert.“
 HAND={8.10:10.02,20.92:EIN[0],21.45:EIN[1]}
 _e=sorted(set([s[0] for s in S]+[16.05,w(86)+.12,38.9,39.55,39.9,40.55,41.05,41.85,w(114),w(115),w(117)-.15,w(118),w(146),w(158),w(159),w(160),w(163),w(199),98.6,100.5,w(271)+.02,w(278)-.12,w(311),w(315),w(316)-.1,136.6,20.92,END]))
 AN=[]

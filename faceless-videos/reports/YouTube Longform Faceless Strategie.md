@@ -159,6 +159,8 @@ Neuer Look, Abnahme offen: **echte Gegenstände auf einer einfarbigen Bühne, he
 
 **Test 2 (31.12.2026):** 53 Sekunden Zapfpistole. Im Blindtest gaben KI-Testzuschauer dem Ton des ersten Tests 50 und 75 von 100 Punkten für True Crime, dem neuen keinen einzigen. Schnittplan, Belege, Kosten und Skripte: `skripte/lang-test-farbbuehne/README.md`.
 
+**Ton:** Vier deutsche Rätsel-Videos haben laut KI-Analyse in den ersten vier Minuten zu rund 95 % Musik, erfolgreiche wie gefloppte, dazu 2 bis 10 Geräusche pro Minute und keine Stille. Musik ist also Pflicht, aber kein Vorsprung. Unser Unterschied: helle statt düstere Musik, jede Szene mit eigenem Stück, jeder Ort mit eigenem Klang und bewusste Stille vor jeder Pointe. Messwerte und Bauplan: `skripte/lang-001-bernsteinzimmer/README.md` **[gemessen, KI-Analyse]**.
+
 **Andere Looks aus dem Vergleich:** „Kino in 3D“ (stark bei Unfällen, am aufwendigsten) und „Alter Technikdruck“ (sehr eigen, wirkt aber weniger echt). Zahlen und Bilder: `research_notes/YouTube Longform Faceless Strategie/looks.md`.
 
 Der Look ist aber nur die Hälfte. YouTube zahlt nicht für „generic/repetitive“ Inhalte, also Vorlagen ohne eigene Einsicht. Serien sind erlaubt, wenn jede Folge eine eigene Geschichte hat ([YouTube](https://support.google.com/youtube/answer/1311392?hl=en)) **[offiziell]**. Deshalb gehören dazu eine **unerwartete Frage** statt „Wie funktioniert X?“, ein **Mensch im Spiel** (wer es erfand, wer daran scheiterte) und **Quellen** im Video und in der Beschreibung.
@@ -247,7 +249,7 @@ Weitere Einnahmen kommen später: Sponsoren in der Videomitte (macht Casual Fina
 | **Stimme** | 20.416 von 131.000 Zeichen in rund 4,6 Tagen verbraucht | Hochgerechnet füllen die Shorts das Monatskontingent allein. Vier Langvideos brauchen rund 60.000 zusätzlich |
 | **Rendern** | 4,9 Bilder pro Sekunde | Ein 13-Minuten-Video braucht rund 80 Minuten Rechenzeit, machbar |
 | **Bilder** | 2,25 Higgsfield-Credits je Bild (hohe Qualität, 2k) | 100 neue Bilder je Video wären rund 225 Credits |
-| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Test 1 kostete zusammen mit den Bildern 121,5 Credits, Test 2 mit mehr eigener Animation 69,75 | 13 Minuten in gleicher Dichte wie Test 2 wären rund 900 Credits, immer noch zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video. **Folge 1:** Der Anfang (2:25) kostete 75,25 Credits (21 Bilder, 3 Clips). In dieser Dichte wären 12 Minuten rund 390 |
+| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Test 1 kostete zusammen mit den Bildern 121,5 Credits, Test 2 mit mehr eigener Animation 69,75 | 13 Minuten in gleicher Dichte wie Test 2 wären rund 900 Credits, immer noch zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video. **Folge 1:** Der Anfang (2:37) kostete 75,25 Credits (21 Bilder, 3 Clips). In dieser Dichte wären 12 Minuten rund 390 |
 | **Querformat** | Die 3D-Engine kann nur Hochformat, der Test lief ohne sie (`film.py`) | Umbau nur nötig, wenn Mechanik in echtem 3D gezeigt werden soll |
 | **Szenen** | Ein 51-Sekunden-Short hat rund 14 Einstellungen | Der echte Engpass: Modelle bauen, die man in vielen Videos wiederverwendet |
 
@@ -275,7 +277,7 @@ Bei der Stimme gibt es zwei Wege: ElevenLabs Pro für 99 $ im Monat mit 600.000 
 ## Fahrplan mit klarer Entscheidung
 
 1. **Vorbereiten:** Kanalname (Arbeitsname „Der siebte Hinweis“), Stimm-Kontingent klären.
-2. **Filmproben:** dunkler Test verworfen, Look „Farbbühne“ erprobt, Anfang von Folge 1 (2:25) fertig (31.12.2026), Abnahme durch den Inhaber offen.
+2. **Filmproben:** dunkler Test verworfen, Look „Farbbühne“ erprobt, Anfang von Folge 1 (2:37, mit Musik) fertig (31.12.2026), Abnahme durch den Inhaber offen.
 3. **Pilot:** Folge 1 (Bernsteinzimmer) fertig bauen, rund 12 Minuten, Skript liegt vor. Erst nach deiner Abnahme geht es in Serie.
 4. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Jede Folge ein Rätsel mit Fundstück, alles im selben Look.
 5. **Nach 10 Videos:** nur nachbessern (Einstieg, Titel, Thumbnail), noch nicht urteilen. HYPEARCHIV hatte seinen ersten Treffer erst mit Video 17.
