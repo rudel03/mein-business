@@ -40,6 +40,7 @@ Quelle: `PRODUKTIONSREGELN.md` §00. Wortlaut: „geh das ruhiger und klarer an.
 - **Bestes Rezept bisher (19: klar 9,8 mit Ton):** Die ganze Regel steht als großes Schild in der Szene (Vertrag, Tafel des Bären), bleibt beim Countdown sichtbar, und die Lösung ist ein stehendes Bild (Kalender, offene Scheune). 20 (Kerzen brennen im Zeitraffer ab) fiel zweimal durch: Zeitsprünge und Zeitraffer in der Lösung verwirren, auch langsam.
 - **Alle Figuren vor dem Countdown zeigen (22):** In der ersten Fassung tauchte die Eule erst in der Lösung auf, klar 6,7 mit Ton. Mit einer Übersicht aller vier Läufer vorher, aus derselben Kamera wie die Lösung, 8,2.
 - Aus 24/25: Zähl-Lösungen Schritt für Schritt mit gut 1 s je Linie zeigen, Kamera hoch über dem Tisch (0,25 s je Linie fiel mit 7,7 durch, 1,1 s bestand mit 8,5). Zeigt ein Vergleichs-Einstieg schon das Lösungsbild, zählt sein Wert nicht. Eine Messlatte neben dem Gegenstand verwirrt ohne Ton (24: 6,7).
+- Aus 26/27: Eine Kulisse für fast das ganze Video (27) ergab die ausgeglichensten Werte (9,0 mit, 8,8 ohne Ton). Ein Ortswechsel mitten in der Aufgabe (26, Bäckerei → Wiese) überrascht ohne Ton (7,8), wird aber richtig nacherzählt. Zahlen als Plaketten direkt auf die Gegenstände, nicht darüber.
 - Was bei 17/18 durchfiel: Auflösung mit mehreren Handgriffen in einem Satz (→ ein Bild pro Schritt), falscher Versuch mitten in den Regeln (→ streichen), harter Schnitt auf die Totale (→ ruhige Rückfahrt), Rechnung statt Frage auf dem Schild (→ Frage in Worten).
 - Alle Punkte unten zu „zweiter Knall“, „Bild 0 = Schaden“ und „höchstens 2,5 s“ sind damit gestrichen.
 
@@ -110,3 +111,5 @@ Länge höchstens 58 s, Bild und Ton gleich lang · Kontaktbogen aus dem **ferti
 | 23 | Babysitting a Bear | Esszimmer der Bärenfamilie | Sprachfalle | 5: vier Töchter teilen sich einen Bruder (Falle: 8) |
 | 24 | A Bear Jumped on Your Boat | Hafen mit Boot, Leiter und Pegelstab | Denkfalle | 0: Das Boot schwimmt und steigt mit (Falle: 6) |
 | 25 | Clink Glasses With a Bear | Silvesterparty am runden Tisch | Zählfalle | 6 = 3 + 2 + 1, jedes Paar einmal (Falle: 12) |
+| 26 | Bears in Your Bakery | Phils Bäckerei, Wiese mit 100 Bären | Denkfalle | 5 Minuten: Jeder Bär isst seinen eigenen Kuchen, alle gleichzeitig (Falle: 100) |
+| 27 | Honey From a Sleeping Bear | Blockhütte bei Nacht | Sprachfalle | 3: Du nimmst 3, also hast du 3 (Falle: 2) |

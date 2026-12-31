@@ -55,3 +55,13 @@ Die Klarheits-Tests vom 28.12. abends liefen nur mit dem kleineren Gemini-Modell
 | 23 Babysitten beim Bären | 30.12. 16:00 | 318 (nach knapp 2 Stunden) | 4 | 1 |
 
 21 und 22 beginnen mit sichtbarer Handlung und liegen bei rund 1000, 19 mit dem Textblatt bleibt bei 388. Das passt zur Vermutung vom 29.12., vier Folgen beweisen sie aber nicht. 24 und 25 beginnen deshalb wieder mit Handlung (Bär springt aufs Boot, Bär holt mit dem Krug aus).
+
+## Stand 31.12.2026, ca. 18:45 Uhr deutscher Zeit
+| Folge | online seit (UTC) | Aufrufe | Likes | Kommentare |
+|---|---|---|---|---|
+| 22 Wettrennen | 30.12. 11:00 | 1192 | 13 | 1 |
+| 23 Babysitten beim Bären | 30.12. 16:00 | 1152 | 10 | 3 |
+| 24 Bär springt aufs Boot | 31.12. 11:00 | 106 (nach knapp 7 Stunden) | 0 | 0 |
+| 25 Anstoßen mit dem Bären | 31.12. 16:00 | 230 (nach knapp 2 Stunden) | 2 | 0 |
+
+24 ist die bisher schwächste Folge, obwohl sie mit Handlung beginnt und im Klarheits-Test 9,7 hatte. Handlung am Anfang reicht also nicht als Erklärung. Mögliche Gründe, nicht belegt: Silvester, oder das Wort „rungs“ und die Messlatte sind zu sperrig. Morgen noch einmal ansehen. 26 und 27 nutzen nur Alltagswörter (Kuchen, Gläser).
