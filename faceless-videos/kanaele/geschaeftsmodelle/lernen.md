@@ -190,3 +190,6 @@ Rang-Korrelation rund −0,1: praktisch Zufall. Der Test erkennt nur den Haufen 
 
 ## Sprechtempo und Sprache (Inhaber zu 052, 31.12.2026)
 052: 149 Wörter in 54,8 s = 163 Wörter/min, 19 % Stille, 24 Pausen über 0,2 s. Dieselben Aufnahmen mit `pipeline/straff.py` (0,12 s, Tempo 1,18): 41,8 s, 214 Wörter/min, 6 % Stille. Ursache: Das alte Kürzen sah Atmer als Ton, dazu 0,3 bis 0,4 s Abstand je Zeile. Regel: PRODUKTIONSREGELN §00c.
+
+## Einwand kommt immer wieder = Skript ändern (053, 31.12.2026)
+Sechs Video-Fassungen mit gleichem Text und neuen Bildern brachten in jedem Lauf denselben Einwand („plötzlich Putzgeschäft im ganzen Haus“). Regel: Kommt ein Einwand in der zweiten Fassung wieder, zuerst den Satz ändern und mit `skript_test.py` prüfen, dann rendern. Außerdem Kontingent einteilen: Klarheits-Test höchstens 3 Fassungen am Abend, sonst fehlt er für die letzte.

@@ -48,4 +48,11 @@ Zu 3b: Satz 3 strichen beide Male genau zwei von sechs. Er bleibt mit Begründun
 |---|---|---|---|
 | h53v1 (Fassung 2) | 7,0 / 5,0 und 8,0 / 5,0 | 6,0 / 7,5 und 7,0 / 6,0 | ❌ Tester dachten, Oma verkleide sich als Pony; Klo, Decke und DJ waren zu viele Orte; Geldscheine am Haus sahen aus wie ein Handyspiel |
 
+| h53v3 (Fassung 3b, Türenflur) | 8,5 / 6,0 und 8,0 / 4,5 | 8,0 / 3,0 und 8,5 / 3,5 | ❌ knapp, ein Lauf überreizt 6,0 |
+| h53v2, v4, v5, v6 (Fassung 3b, andere Bilder) | 7,0 bis 8,5 / 3,5 bis 6,5 | 6,0 bis 8,0 / 3,5 bis 6,0 | ❌ |
+| **h53v7 (Fassung 4)** | 8,0 / 5,0 (nur ein Tester) | keine Antwort | ⏳ Tageskontingent leer, am 1.1. ab 9:00 Uhr zweimal vollständig nachholen |
+
+h53v7 Technik ✅: 45,5 s, −14,3 LUFS, 9 Einstellungen, 8 % Stille, 3 Pausen über 0,2 s, Kontaktbogen gesehen.
+Einstiegs-Test A, B, C: ⏳ am 1.1. ab 9:00 Uhr. **Bis alles bestanden ist, wird nichts hochgeladen.**
+
 Geändert: DJ gestrichen, Verkleiden in eigener Einstellung gezeigt, echte Oma lugt hinter dem Sofa hervor, Nachbarn halten die Scheine selbst, Schuh und Pizza größer, Mamas Haare heller (ein Tester sah einen „Kackhaufen-Hut“).
