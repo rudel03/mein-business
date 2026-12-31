@@ -1,6 +1,6 @@
-# Deutsch starten, 12 bis 15 Minuten, 3D-Blick ins Innere, keine Kinderinhalte
+# Deutsch starten, rund 12 Minuten, berühmte Rätsel am echten Fundstück, keine Kinderinhalte
 
-**Kurzfassung:** Langvideos zahlen je Aufruf grob das 28-Fache eines Shorts (Schätzung von vidIQ), aber die meisten neuen Videos sieht fast niemand. In unseren Stichproben lag der Median neuer Faceless-Videos bei 56 bis 256 Aufrufen. Geld verdienen die wenigen, die mit einem guten Thema, einem starken Bild und einem sauberen Skript herausstechen. Meine Empfehlung: **ein deutscher Kanal, der in 12 bis 15 Minuten zeigt, was im Inneren alltäglicher Dinge passiert**, gezeigt in einem eigenen dunklen Werkstatt-Look (nicht im Knet-Look der Shorts). Dazu passt der schon geplante Kanal `wie-gemacht`. Ein gutes Video pro Woche, nach 20 Videos wird entschieden. Englisch kommt später als zweite Tonspur auf dieselben Videos. Kinderinhalte, stundenlange Einschlaf-Videos und KI-Ratgeber zu Geld oder Gesundheit würde ich lassen. Vor dem Start sind drei Dinge zu lösen: Querformat in der Engine, mehr Stimm-Kontingent und ein eigener Look, denn seit November starten sehr viele deutsche 3D-Erklärkanäle mit fast gleichen Videos.
+**Kurzfassung (neu gefasst am 31.12.2026):** Langvideos zahlen je Aufruf grob das 28-Fache eines Shorts (Schätzung von vidIQ), aber die meisten neuen Videos sieht fast niemand. In unseren Stichproben lag der Median neuer Faceless-Videos bei 56 bis 256 Aufrufen. Entscheidung: **ein deutscher Kanal, der berühmte Rätsel der Geschichte an einem echten Fundstück löst**, eine Folge pro Woche, rund 12 Minuten, sieben Hinweise mit je einer eigenen kleinen Geschichte, heller Look „Farbbühne“, Stimme „Marcel“. Erste Folge: Bernsteinzimmer. Die frühere Empfehlung „Technik des Alltags von innen“ ist gestrichen: Fragen mit einer Antwort („Woher weiß die Zapfpistole …?“) tragen keine 12 Minuten, das sind Shorts. Geurteilt wird nach 20 Videos.
 
 **Belegstärke:** **[offiziell]** = Angabe von YouTube. **[gemessen]** = von mir aus vidIQ-Daten oder in unserer Engine gemessen, Stand 29.12.2026. **[Schätzung]** = Modellwert. **unbelegt** = Behauptung ohne Quelle. Ohne Zeichen ist es meine Ableitung. RPM heißt: Einnahmen je 1.000 Aufrufe.
 
@@ -9,9 +9,9 @@
 | Frage | Antwort | Warum |
 |---|---|---|
 | Deutsch oder Englisch? | **Deutsch starten**, Englisch als zweite Tonspur nachziehen | Viel weniger Konkurrenz, du kannst Skript und Stimme selbst beurteilen |
-| Wie lang? | **12 bis 15 Minuten**, nie unter 8 | Ab 8 Minuten gibt es Werbung in der Mitte; ab 25 Minuten bricht die Bindung ein |
+| Wie lang? | **Rund 12 Minuten**, nie unter 8 | Ab 8 Minuten gibt es Werbung in der Mitte; ab 25 Minuten bricht die Bindung ein |
 | Ultra-lang (1–3 Stunden)? | **Nein**, höchstens später als Zusammenschnitt | Niedrigster geschätzter Verdienst je Aufruf außer Kinderinhalten, kleine Kanäle gehen unter |
-| Welche Nische? | **Technik des Alltags von innen** | Passt zur Nische mit dem höchsten gemessenen RPM |
+| Welche Nische? | **Berühmte Rätsel der Geschichte, gelöst an einem echten Fundstück** | Viele kleine Geschichten je Folge; Rätsel-Kanäle liegen im Median bei 31.000 bis 106.000 Aufrufen, „Wie funktioniert“ bei 780, es gibt aber auch Rätsel-Kanäle mit 49 |
 | Kinderinhalte? | **Nein** | Rund 0,33 $ je 1.000 Aufrufe, viele Funktionen gesperrt, KI steht dort besonders unter Beobachtung |
 | Wie oft? | **1 Video pro Woche**, später 2 | Qualität schlägt Menge, Massenware gefährdet die Monetarisierung |
 | Wie viel Geld? | Für 1.000 $ im Monat grob **280.000 bis 750.000 Aufrufe** auf Deutsch | [Schätzung], Rechnung weiter unten |
@@ -39,7 +39,7 @@ Zwei Dinge lese ich daraus:
 
 ## Deutsch ist der bessere Start, Englisch der größere Markt
 
-**Für Deutsch:** Die 50 neuesten englischen Treffer zu „how it actually works 3D animation“ stammten aus nur **zwei Tagen**. Für 49 vergleichbare deutsche brauchte es **vier Wochen** **[gemessen]**. Dazu kommen Themen, die nur hier funktionieren (ICE, Pfandautomat, deutsche Marken), und du hörst sofort, ob ein Satz holpert.
+**Für Deutsch:** Die 50 neuesten englischen Treffer zu „how it actually works 3D animation“ stammten aus nur **zwei Tagen**. Für 49 vergleichbare deutsche brauchte es **vier Wochen** **[gemessen]**. Dazu kommen Themen, die nur hier funktionieren (Bernsteinzimmer, Störtebeker, Rattenfänger), und du hörst sofort, ob ein Satz holpert.
 
 **Für Englisch:** Je Aufruf bringt Deutsch nach vidIQ nur rund 65 % des US-Werts **[Schätzung]**, und die Decke liegt höher. Der englische 3D-Kanal Exploded Works kommt auf 112.709 Aufrufe im Median, visou auf 26.722.
 
@@ -58,15 +58,37 @@ Wenn die Bindung hält, darf es länger werden. Exploded Works wuchs von etwa 10
 
 Die Regel „alle Videos unter 1 Minute“ gilt weiter für die Kurzvideos. Langvideos sind ein eigenes Format auf einem eigenen Kanal.
 
-## Nische: Alltagstechnik zuerst, deutsche Marken als zweite Spur
+## Nische: berühmte Rätsel am echten Fundstück
+
+**Entscheidung vom 31.12.2026.** Der Inhaber fragte, ob die Zapfpistole nicht ein Thema für ein Short ist und ob es Themen gibt, die Zuschauer die ganze Zeit mit Geschichten und Fakten versorgen. Die Prüfung ergab: Eine Frage mit einer Antwort trägt keine 12 Minuten. Ein Rätsel mit vielen Spuren schon.
+
+Deutsche Kanäle, nur Langvideos ab 7 Tagen Alter, Flops mitgezählt **[gemessen]**:
+
+| Kanal | Machart | Median | ab 10.000 |
+|---|---|---|---|
+| Professor Momento | ein Rätsel, echte Funde | 106.021 | 17 von 18 |
+| Fundus (rund 6.000 Abos) | berühmte deutsche Rätsel, bestes Video: Bernsteinzimmer mit 386.120 | 59.996 | 16 von 17 |
+| Rätsel der Erde (2.370 Abos) | ein Fund, eine Frage | 31.421 | 19 von 23 |
+| Zurückgespult (674 Abos) | ein Rätsel | 2.320 | 4 von 12 |
+| Technikspur | „Wie funktioniert …“ | 780 | 5 von 32 |
+| Verschlusssache (577 Abos) | „Rätsel endlich gelöst“, Fließband | 670 | 4 von 50 |
+| Akte Rätsel | „5 Erklärungen – nur eine bleibt stehen“ | 49 | 0 von 25 |
+
+**Das Thema allein reicht also nicht.** Akte Rätsel hat fast dieselben Themen wie Fundus und bekommt fast nichts. Der sichtbare Unterschied ist die Verpackung: ein konkreter Fund und ein helles Bild gegen eine Zahl von Erklärungen und einen braunen Stich. Bei vier von fünf Kanälen lagen Titel mit einem konkreten Fund vorn, die Zahlen sind klein. Deshalb unsere Regeln: kein Video ohne Fundstück, nie eine Zahl von Hinweisen im Titel, helles Vorschaubild.
+
+Alle Belege und Grenzen: `research_notes/YouTube Longform Faceless Strategie/nische_entscheidung.md`. Regeln des Kanals und Themen: `kanaele/der-siebte-hinweis/`.
+
+## Ältere Auswertung: Nischen im Vergleich (29.12.2026)
+
+Diese Zahlen führten zuerst zu „Alltagstechnik“. Sie gelten weiter, die Schlussfolgerung daraus nicht: Sie messen Aufrufe erfolgreicher Kanäle, aber nicht, ob ein einzelnes Thema ein langes Video trägt.
 
 Vergleich erfolgreicher junger Faceless-Kanäle, Englisch, je Suche bis zu 50 Kanäle **[gemessen]**, RPM **[Schätzung]**. Hier fehlen die Verlierer, die Tabelle zeigt also das Potenzial und nicht die Chance:
 
 | Nische | Aufrufe je Video (Median) | Typische Länge | RPM geschätzt | Urteil für uns |
 |---|---|---|---|---|
-| **Technik/3D „wie funktioniert“** | 32.500 | 13 min | 2,42 $ | ✅ erste Wahl |
-| Business/Marken | 7.600 | 17 min | 3,50 $ | ✅ zweite Spur, auf Deutsch stark |
-| Geschichte | 10.800 | 25 min | 2,77 $ | möglich, viel Recherche |
+| **Technik/3D „wie funktioniert“** | 32.500 | 13 min | 2,42 $ | als Short stark, als Langvideo zu dünn |
+| Business/Marken | 7.600 | 17 min | 3,50 $ | auf Deutsch stark, Ausweichspur |
+| Geschichte | 10.800 | 25 min | 2,77 $ | ✅ unsere Wahl, als Rätsel mit Fundstück |
 | Psychologie | 15.600 | 12 min | 3,48 $ | heikel (KI als Experte) |
 | Weltraum | 4.300 | 31 min | 3,26 $ | überlaufen |
 | Private Finanzen | 7.400 | 14 min | 3,44 $ | ❌ KI-Ratgeber nicht monetarisierbar |
@@ -76,9 +98,9 @@ Vergleich erfolgreicher junger Faceless-Kanäle, Englisch, je Suche bis zu 50 Ka
 | Einschlaf-Geschichte | 24.000 | 155 min | 0,98 $ | ❌ |
 | Kinder | 11.600 | 8 min | 0,87 $ | ❌ |
 
-Ein zweiter Datensatz stützt die Wahl: Die Netzwerkagentur AIR Media-Tech misst bei ihren Kunden für **Bildung und Wissenschaft 10,22 $** im Median, den höchsten Wert aller Nischen, für Kinder 0,33 $ ([AIR](https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm)). Bei Business widersprechen sich die Quellen: AIR nennt 2,01 $ aus weniger als zehn Kanälen, vidIQ schätzt deutlich mehr. Verlass dich deshalb auf keine einzelne RPM-Zahl.
+Ein zweiter Datensatz: Die Netzwerkagentur AIR Media-Tech misst bei ihren Kunden für **Bildung und Wissenschaft 10,22 $** im Median, den höchsten Wert aller Nischen, für Kinder 0,33 $ ([AIR](https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm)). Bei Business widersprechen sich die Quellen: AIR nennt 2,01 $ aus weniger als zehn Kanälen, vidIQ schätzt deutlich mehr. Verlass dich deshalb auf keine einzelne RPM-Zahl.
 
-**Was innerhalb der Nische zieht** (visou, Median je Thema) **[gemessen]**:
+**Was bei Alltagstechnik zieht** (visou, Median je Thema) **[gemessen]**:
 
 | Thema | Median | Videos |
 |---|---|---|
@@ -90,7 +112,7 @@ Ein zweiter Datensatz stützt die Wahl: Die Netzwerkagentur AIR Media-Tech misst
 
 Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets floppen. Die Regel dahinter: **Dinge, die jeder benutzt, aber niemand von innen kennt.**
 
-**Zweite Spur, deutsche Marken und Industrie:** Industrie Akte kommt auf 42.452 Aufrufe im Median und 12 von 38 Videos über 100.000. Einzelne Marken mit Fangemeinde laufen am besten (Schlüter, Magirus, Märklin, Zündapp). Risiken: Bildrechte an Logos und Fotos und falsche Aussagen über Firmen. Am besten verbindet man beides auf einem Kanal, etwa „Woran erkannte die Telefonzelle eine echte Münze, und warum verschwand sie?“.
+**Ausweichspur, deutsche Marken und Industrie:** Industrie Akte kommt auf 42.452 Aufrufe im Median und 12 von 38 Videos über 100.000. Einzelne Marken mit Fangemeinde laufen am besten (Schlüter, Magirus, Märklin, Zündapp). Risiken: Bildrechte an Logos und Fotos und falsche Aussagen über Firmen.
 
 ## Kinderinhalte: nein
 
@@ -126,7 +148,7 @@ Neuer Look, Abnahme offen: **echte Gegenstände auf einer einfarbigen Bühne, he
 **Die Regeln für unseren Look:**
 
 1. **Bühne:** Boden und Hintergrund in einer satten Farbe, helles Licht, ein klarer Schatten, viel freie Fläche.
-2. **Jeder Ort hat seine Farbe:** Tankstelle gelb, Zapfpistole hellblau, Bad mintgrün, Schreibtisch korallenrot. Spätestens nach 2 bis 3 Einstellungen ein neuer Ort, und er kommt mit dem Wort, das ihn erklärt.
+2. **Jeder Ort hat seine Farbe:** Wohnzimmer grün, Dachboden flieder, Bernsteinzimmer türkis, die vier Bilder violett. Kommt ein Ort wieder, kommt seine Farbe wieder. Spätestens nach 2 bis 3 Einstellungen ein neuer Ort, und er kommt mit dem Wort, das ihn erklärt.
 3. **Orange** nur für das, worauf man gerade schauen soll.
 4. **Echt schlägt erfunden:** echte Gegenstände, echte Patentzeichnungen und Dokumente mit Quelle. Nachgestellte historische Szenen als „Nachgestellte Szene“ beschriften.
 5. **Technik muss stimmen:** Mechanik nach Patent oder Herstellerzeichnung selbst animieren. KI-Bilder erfinden Bauteile.
@@ -145,17 +167,16 @@ Der Look ist aber nur die Hälfte. YouTube zahlt nicht für „generic/repetitiv
 
 Bestes deutsches Vorbild ist „Was passiert nach der Toilettenspülung?“ mit 1,41 Millionen Aufrufen: 2.397 Wörter, 16 Minuten, 149 Wörter pro Minute, im Schnitt 10,6 Wörter je Satz **[gemessen]**.
 
-Für 13 Minuten sind das rund **1.950 Wörter** oder 11.700 Zeichen:
+Für unsere Rätsel-Folgen gilt daraus abgeleitet dieser Aufbau. Unsere Stimme „Marcel“ spricht mit Pausen gemessen 141 Wörter pro Minute, 12 Minuten sind also rund **1.700 Wörter** oder 10.700 Zeichen:
 
 | Zeit | Was passiert |
 |---|---|
-| 0:00–0:15 | Handlung, die der Zuschauer selbst kennt, dann der Widerspruch |
-| 0:15–0:35 | Was man auf der Reise sieht, eine große Zahl mit Vergleich |
-| 0:35–0:50 | Die Schlussfrage, die offen bleibt |
-| 0:50–11:00 | **Ein Weg von Anfang bis Ende.** Jede Station: Problem → Lösung → neues Problem |
-| etwa bei 4:00 | Nebenfaden mit einem Menschen, der später zurückkommt |
-| 11:00–12:30 | Auflösung der Schlussfrage |
-| 12:30–13:00 | Kurzer Rückblick, Kreis zum ersten Bild |
+| 0:00–0:25 | Das Fundstück an einem alltäglichen Ort, das nicht zur bekannten Geschichte passt |
+| 0:25–1:05 | Das Rätsel, drei Möglichkeiten zum Mittippen, drei Hinweise, die nicht zusammenpassen |
+| 1:05–8:00 | **Hinweise 1 bis 5:** jeder ein eigener Ort, ein eigenes Jahr, eine kleine Geschichte mit Pointe. Nach jedem steht der Tipp anders |
+| 8:00–10:00 | Hinweis 6 dreht die Geschichte |
+| 10:00–11:00 | Hinweis 7 löst sie mit etwas, das der Zuschauer schon kannte |
+| 11:00–12:00 | Sicher ist, wahrscheinlich ist, offen bleibt. Letztes Bild führt zum Anfang zurück |
 
 Dazu die Handwerksregeln:
 
@@ -168,15 +189,15 @@ Dazu die Handwerksregeln:
 
 Deine Regel „kein Aufruf am Ende“ gilt bisher für Kurzvideos. Bei Langvideos würde ich nur eine echte Frage zum Thema und den Verweis auf das nächste passende Video erlauben.
 
-**Beispiel für einen Einstieg** (technische Fakten vor der Produktion belegen):
+**Beispiel für einen Einstieg** (Folge 1, Quellen in `skripte/lang-001-bernsteinzimmer/quellen.md`):
 
-> „Du stehst an der Tankstelle und schaust auf dein Handy. Klack. Die Zapfpistole ist von allein ausgegangen, kurz bevor es überläuft. Da drin ist kein Chip und keine Batterie. Woher weiß ein Stück Metall, dass dein Tank voll ist?“
+> „Stell dir vor, bei deinen Eltern hängt ein Bild im Wohnzimmer. Schon immer. Es ist aus Stein, so groß wie ein kleines Poster: zwei Paare in einem Garten. Irgendwann stellst du es auf den Dachboden. Fünf Jahre später sitzt du vor dem Fernseher. Da läuft was über einen verschwundenen Schatz. Und du denkst: Moment mal! Das ist doch unser Bild! Klingt ausgedacht? Genau das ist einer Familie passiert.“
 
 ## Titel und Thumbnail entscheiden über den Klick
 
-- **Titel:** eine konkrete Frage zu einem Ding, das jeder kennt. Bis 60 Zeichen, das Wichtigste in den ersten 40.
-- **Thumbnail:** ein echtes Ding, aufgeschnitten, dunkler Hintergrund, 2–3 Wörter, eines davon rot. Nie den Titel wiederholen.
-- **Beispiel:** Titel „Woher weiß die Zapfpistole, dass der Tank voll ist?“, Bild: aufgeschnittene Zapfpistole, Text „OHNE STROM“.
+- **Titel:** das Fundstück oder die Überraschung, dazu das bekannte Rätsel. Bis 60 Zeichen, das Wichtigste in den ersten 40. Nie die Zahl der Hinweise.
+- **Thumbnail:** das Fundstück groß vorne auf heller, einfarbiger Bühne, 0–3 Wörter. Nie den Titel wiederholen, kein brauner Stich.
+- **Beispiel:** Titel „Das Bernsteinzimmer hing in einem Wohnzimmer“, Bild: das Steinbild über dem Sofa. Der Titel spitzt zu (es war ein Stück davon), deshalb vor dem Hochladen gegen „Ein Stück Bernsteinzimmer hing im Wohnzimmer“ abwägen. Empfehlung: die genaue Fassung.
 - **Fragen im Titel sind in Ordnung:** Manche Creator raten davon ab. Bei visou liegen 36 Titel mit Fragezeichen im Median bei 31.658 Aufrufen, 12 ohne bei 21.366 **[gemessen]**.
 - **Drei Fassungen testen:** YouTube vergleicht bis zu drei Titel und Thumbnails und wählt nach **Wiedergabezeit**, nicht nach Klicks ([YouTube](https://support.google.com/youtube/answer/16391400?hl=en)) **[offiziell]**.
 - **Alte Videos neu verpacken:** Ein Güterzug-Video von Exploded Works bekam 56 Tage nach dem Upload ein neues Bild und danach 28,6-mal so viele Aufrufe. Das ist ein zeitlicher Zusammenhang, kein Beweis.
@@ -188,7 +209,7 @@ Ein Short wird beim Wischen abgespielt. Ein Langvideo wird **angezeigt und muss 
 | Quelle | Was dort passiert | Was wir dafür tun |
 |---|---|---|
 | **Startseite** | YouTube testet das Video bei passenden Leuten | Thema, das viele kennen, starkes Bild, klarer Titel |
-| **Vorschläge** neben anderen Videos | „Wer A sah, sah auch B“ | Themen dicht beieinander, damit unsere Videos und die von visou und Co. zusammenpassen |
+| **Vorschläge** neben anderen Videos | „Wer A sah, sah auch B“ | Themen dicht beieinander, damit unsere Videos und die von Fundus, Professor Momento und Rätsel der Erde zusammenpassen |
 | **Suche** | Leute tippen eine Frage ein | Frage im Titel; wenig, aber dauerhaft |
 | **Eigene Shorts** | Link „Zugehöriges Video“ | 1 Short je Langvideo zum selben Thema |
 
@@ -202,7 +223,7 @@ Ein Short wird beim Wischen abgespielt. Ein Langvideo wird **angezeigt und muss 
 
 1. **Shorts sparsam:** rund 4 bis 5 im Monat, jeder aus dem passenden Langvideo, mit „Zugehöriges Video“. Der Link geht nur auf demselben Kanal, die Shorts der anderen Kanäle helfen also nicht direkt. Der Takt von 2 Shorts am Tag sollte für diesen Kanal **nicht** gelten: Bei Metricool verschwindet der Vorteil ab etwa 35 Shorts im Monat ([Metricool](https://metricool.com/youtube-trends/)).
 2. **Jedes Video endet mit dem nächsten:** Abspann, angepinnter Kommentar, Playlist. Keine Folgen mit „Teil 2“.
-3. **Zapfpistole trägt sich nicht über die Suche:** unter 750 Suchen im Monat **[gemessen]**. Titel und Bild müssen auf der Startseite gewinnen.
+3. **Nachfrage zum ersten Thema:** Bei Kanälen bis 20.000 Abos lagen neun Bernsteinzimmer-Videos aus 2026 im Median bei 11.877 Aufrufen, sechs davon ab 10.000 **[gemessen]**. Klicken muss man trotzdem uns, also entscheiden Titel und Bild.
 4. **In Studio lesen:** wenig Impressionen = Thema oder Zuordnung unklar; viele Impressionen, wenig Klicks = Titel und Bild; Klicks, aber früher Abbruch = Einstieg. Klickrate grob zwischen 2 und 10 % ist normal ([YouTube](https://support.google.com/youtube/answer/7628154?hl=en)) **[offiziell]**.
 
 ## Geld: was realistisch ist
@@ -226,7 +247,7 @@ Weitere Einnahmen kommen später: Sponsoren in der Videomitte (macht Casual Fina
 | **Stimme** | 20.416 von 131.000 Zeichen in rund 4,6 Tagen verbraucht | Hochgerechnet füllen die Shorts das Monatskontingent allein. Vier Langvideos brauchen rund 60.000 zusätzlich |
 | **Rendern** | 4,9 Bilder pro Sekunde | Ein 13-Minuten-Video braucht rund 80 Minuten Rechenzeit, machbar |
 | **Bilder** | 2,25 Higgsfield-Credits je Bild (hohe Qualität, 2k) | 100 neue Bilder je Video wären rund 225 Credits |
-| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Test 1 kostete zusammen mit den Bildern 121,5 Credits, Test 2 mit mehr eigener Animation 69,75 | 13 Minuten in gleicher Dichte wie Test 2 wären rund 900 Credits, immer noch zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video |
+| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Test 1 kostete zusammen mit den Bildern 121,5 Credits, Test 2 mit mehr eigener Animation 69,75 | 13 Minuten in gleicher Dichte wie Test 2 wären rund 900 Credits, immer noch zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video. **Folge 1:** Der Anfang (2:25) kostete 75,25 Credits (21 Bilder, 3 Clips). In dieser Dichte wären 12 Minuten rund 390 |
 | **Querformat** | Die 3D-Engine kann nur Hochformat, der Test lief ohne sie (`film.py`) | Umbau nur nötig, wenn Mechanik in echtem 3D gezeigt werden soll |
 | **Szenen** | Ein 51-Sekunden-Short hat rund 14 Einstellungen | Der echte Engpass: Modelle bauen, die man in vielen Videos wiederverwendet |
 
@@ -242,27 +263,21 @@ Bei der Stimme gibt es zwei Wege: ElevenLabs Pro für 99 $ im Monat mit 600.000 
 
 ## Themenliste für den Start
 
-Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion auf YouTube suchen und recherchieren.
+50 Themen stehen in `kanaele/der-siebte-hinweis/themen.md`. Bei 14 ist das Fundstück durch eine Websuche bestätigt, 36 sind noch ungeprüfte Kandidaten. Die ersten vier:
 
-| Nr. | Frage | Warum |
+| Nr. | Rätsel | Fundstück |
 |---|---|---|
-| 1 | Woher weiß die Zapfpistole, dass der Tank voll ist? | geprüft: auf Deutsch ab 3 Minuten nur Die Maus (2022), brainfaqt (2017) und ein kleines Video von 2026. Auf Englisch einmal 677.000 Aufrufe bei 1.000 Abos, seit November aber von 3D-Shorts überlaufen |
-| 2 | Was passiert, wenn du im Zug die Notbremse ziehst? | Bahn ist visous stärkstes Thema |
-| 3 | Wohin verschwindet dein Koffer am Flughafen? | klarer Weg von A nach B |
-| 4 | Woran erkannte die Telefonzelle eine echte Münze? | Technik plus Erinnerung |
-| 5 | Was passiert nachts mit deinem Brief? | klarer Weg, viele Menschen |
-| 6 | Was passiert im Auto, bevor der Airbag aufgeht? | wenige Millisekunden, gut in Zeitlupe |
-| 7 | Warum ist der Paternoster fast verschwunden? | Technik plus Geschichte |
-| 8 | Wohin geht dein Müll, wenn der Wagen weg ist? | Weg wie bei der Toilettenspülung |
-
-**Vorerst meiden:** Geldautomat, Aufzug, Steckdose und Pfandautomat. Dort gibt es schon viele fast gleiche neue Videos.
+| 1 | Bernsteinzimmer | Steinbild aus einem Wohnzimmer |
+| 2 | Himmelsscheibe von Nebra | Bronzescheibe, in einem Basler Hotel sichergestellt |
+| 3 | Ötzi | Pfeilspitze, die zehn Jahre niemand sah |
+| 4 | Der Schatz von Rügen | ein Stück „Alu-Schrott“ |
 
 ## Fahrplan mit klarer Entscheidung
 
-1. **Vorbereiten:** Kanalname, Querformat in der Engine, Stimm-Kontingent klären.
-2. **Bewegungstest:** Test 1 (dunkel) verworfen, Test 2 im Look „Farbbühne“ fertig (31.12.2026), Abnahme durch den Inhaber offen.
-3. **Pilot:** Thema 1 komplett bauen, 10–12 Minuten. Du nimmst Look, Stimme und Skript ab, erst danach geht es in Serie.
-4. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Etwa zwei Drittel „wie funktioniert“, ein Drittel „warum verschwand“, alles im selben Look.
+1. **Vorbereiten:** Kanalname (Arbeitsname „Der siebte Hinweis“), Stimm-Kontingent klären.
+2. **Filmproben:** dunkler Test verworfen, Look „Farbbühne“ erprobt, Anfang von Folge 1 (2:25) fertig (31.12.2026), Abnahme durch den Inhaber offen.
+3. **Pilot:** Folge 1 (Bernsteinzimmer) fertig bauen, rund 12 Minuten, Skript liegt vor. Erst nach deiner Abnahme geht es in Serie.
+4. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Jede Folge ein Rätsel mit Fundstück, alles im selben Look.
 5. **Nach 10 Videos:** nur nachbessern (Einstieg, Titel, Thumbnail), noch nicht urteilen. HYPEARCHIV hatte seinen ersten Treffer erst mit Video 17.
 6. **Nach 20 Videos entscheiden** (Schwellen sind mein Vorschlag, abgeleitet aus den Quoten oben):
 
@@ -277,7 +292,10 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 - vidIQ sieht nur öffentliche Zahlen. Echte Einnahmen fremder Kanäle kennt niemand außer ihnen selbst.
 - Die Bindungswerte stammen von vier Kanälen, die RPM-Werte von AIR aus dem eigenen Kundenstamm.
 - Preise, Steuerangaben und die Regeln zur Werbefreundlichkeit habe ich nur in Suchergebnissen gesehen und nicht auf der Originalseite gelesen.
-- Der Look „Farbbühne“ ist über knapp eine Minute erprobt, nicht über 13 Minuten. Ob er lange trägt, zeigt erst der Pilot. Klickrate und Sehdauer sind völlig offen.
+- Der Look „Farbbühne“ ist über gut zwei Minuten erprobt, nicht über 12 Minuten.
+- Die Kanäle im Rätsel-Vergleich wurden gefunden, weil einige ihrer Videos liefen. Kanäle, die nie auffielen, fehlen.
+- Unsere KI-Testzuschauer erkennen Langeweile und falsches Genre, aber sie sagen keine Aufrufe voraus.
+- Ob der Look lange trägt, zeigt erst der Pilot. Klickrate und Sehdauer sind völlig offen.
 - Der Look-Vergleich misst Aufrufe, keine Sehdauer. Die automatische Einteilung der Looks stimmte in der Probe zu 69 %, mit Zweit-Look zu 82 %.
 
 Rohdaten und alle weiteren Quellen: `faceless-videos/research_notes/YouTube Longform Faceless Strategie/`.

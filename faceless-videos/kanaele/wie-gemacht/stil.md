@@ -22,5 +22,5 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 ## Umsetzung in unserer Engine
 (welche Einstellungen in kanal.json / make_video.py / index.html dafür gesetzt werden)
 
-## Langvideos (eigener Look „Farbbühne“, Test 2 fertig, Abnahme offen)
-Langvideos bekommen **nicht** den Look der Kurzvideos (Inhaber, 29.12.2026). **Ein Look, viele Orte:** Machart, Licht, Orange, Schrift und Stimme bleiben gleich, der Ort wechselt und bringt seine eigene Farbe mit. **Hell und freundlich, nie düster:** Der dunkle Test 1 wirkte wie True Crime und ist verworfen (Inhaber, 31.12.2026). Test und Rezept: `skripte/lang-test-farbbuehne/README.md`. Regeln in `reports/YouTube Longform Faceless Strategie.md`, Abschnitt „Der Look“; Prompts und Stilproben in `research_notes/YouTube Longform Faceless Strategie/looks.md`.
+## Langvideos
+Nicht auf diesem Kanal. Fragen mit einer Antwort („Wie funktioniert …?“) bleiben Kurzvideos (Inhaber, 31.12.2026). Langvideos laufen als eigener Kanal: `kanaele/der-siebte-hinweis/`.
