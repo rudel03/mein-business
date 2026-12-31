@@ -29,8 +29,9 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 - ☑ pe013 · Ask a real question: tiefere Gespräche laufen besser als erwartet (Kardas, Kumar & Epley 2021, Pressemitteilung gelesen)
 - ☑ pe014 · Don't say calm down: abgetane Gefühle wecken Widerstand (Tian, Solomon & Brisini 2020, Zusammenfassung gelesen)
 - ☑ pe015 · Say thank you late: Dank freut mehr und ist weniger peinlich als erwartet (Kumar & Epley 2018, Zusammenfassung gelesen)
+- ☑ pe016 · Give the late present: Schenkende fürchten mehr Schaden, als Beschenkte empfinden (Haltman u. a. 2024, Pressemitteilung gelesen)
+- ☑ pe017 · Let it be quiet: Pausen verbinden Freunde, Fremde nicht (Templeton u. a. 2023)
 - ☐ Ask for a small favor: der Benjamin-Franklin-Effekt (Jecker & Landy 1969, zu prüfen, alte und kleine Studie; nur ehrlich gemeinte Bitten)
-- ☐ The awkward silence is shorter than you think (Quelle suchen)
 
 ## Nicht verwenden
 Zeigarnik-Mythen, „Goldfisch“-Aufmerksamkeit, „Dopamin pro Wisch“, Spiegeln als Geheimwaffe, Ignorieren, Eifersucht, Überreden nach einem Nein. Studien mit Francesca Gino nur nach Einzelprüfung.
