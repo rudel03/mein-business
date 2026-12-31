@@ -103,3 +103,7 @@ loes = [b for b in range(10) if all(b == 1 for _ in range(4))]; assert loes == [
 wasser = 3 * 2; leiter = wasser; unter = sum(1 for i in range(6) if leiter + i + .5 < wasser); assert unter == 0; print('24: Sprossen unter Wasser', unter, '(Falle: 6)')
 # 25: 4 Freunde, jedes Paar einmal
 import itertools; n = len(list(itertools.combinations(['Phil', 'Bär', 'Fuchs', 'Eule'], 2))); assert n == 6 == 3 + 2 + 1; print('25: Anstoßen', n, '(Falle: 12)')
+# 26: 5 Bären, 5 Kuchen, 5 Minuten → 100 Bären, 100 Kuchen
+rate = 5 / (5 * 5); assert abs(100 / (100 * rate) - 5) < 1e-9; print('26: Minuten', round(100 / (100 * rate)), '(Falle: 100)')
+# 27: 5 Gläser, du nimmst 3 → du hast 3, 2 bleiben beim Bären
+tisch, du = 5 - 3, 3; assert tisch + du == 5 and du == 3; print('27: Du hast', du, '(Falle: 2)')

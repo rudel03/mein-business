@@ -1,0 +1,13 @@
+{"title":"Bears in Your Bakery",
+"end":39.3, "count":13.7,
+"fast":[],
+"lines":[
+["hook", 0.12, "Five bears just broke into your bakery!"],
+["rule", 3.3, "They eat five cakes in five minutes."],
+["why", 7.3, "Tomorrow, a hundred bears want a hundred cakes."],
+["ask", 11.2, "So how many minutes do they need? Go!"],
+["ans", 24.0, "Not a hundred. Five!"],
+["why1", 26.3, "One bear eats one cake in five minutes."],
+["two", 30.2, "And a hundred bears all eat at the same time."],
+["last", 34.6, "The cakes are gone. Now they're all looking at Phil!"]
+]}

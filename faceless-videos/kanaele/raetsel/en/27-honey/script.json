@@ -1,0 +1,13 @@
+{"title":"Honey From a Sleeping Bear",
+"end":34.8, "count":11.7,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're stealing honey from a sleeping bear. Shh!"],
+["why", 3.5, "There are five jars on the table."],
+["rule", 6.3, "You take three of them."],
+["ask", 8.9, "So how many jars do you have now? Go!"],
+["ans", 21.95, "Not two. Three!"],
+["why1", 24.3, "You took three, so you have three."],
+["two", 27.2, "The other two still belong to the bear."],
+["last", 30.3, "Then he wakes up. Now you have zero!"]
+]}
