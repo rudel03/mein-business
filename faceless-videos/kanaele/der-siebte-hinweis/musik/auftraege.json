@@ -1,0 +1,83 @@
+{
+ "cues3": {
+  "grund": "Instrumental film music cue for a warm, funny, sunny feel-good documentary, real acoustic instruments. No vocals. ",
+  "stuecke": {
+   "a_sonnig": [
+    19,
+    "100 BPM, D major. Cosy sunny living room: relaxed fingerpicked nylon guitar with a smiling glockenspiel melody, light and friendly. After eleven seconds brushes and upright bass join, it becomes more excited and playful, a happy crescendo until the last beat, then it stops dead."
+   ],
+   "c_sonnig": [
+    13,
+    "112 BPM, D major. Bright, cheeky, swinging: brushed snare, upright bass, clarinet and glockenspiel, amused and light like a clever comedy. From second five it builds with rising major-key strings and a cymbal swell to an exciting happy peak."
+   ],
+   "i_warm": [
+    15,
+    "96 BPM, G major to E minor. Road movie feeling in a small toy truck: gentle strummed acoustic guitar, soft brushes like wheels, warm cello melody, adventurous and a little lonely, never threatening."
+   ]
+  },
+  "datei": {
+   "a_sonnig": "a_sonnig_1",
+   "c_sonnig": "c_sonnig_2",
+   "i_warm": "i_warm_1"
+  }
+ },
+ "cues2": {
+  "grund": "Instrumental film score cue for a warm, witty history documentary, recorded with real acoustic instruments. No vocals, no horror, no gloom. ",
+  "stuecke": {
+   "d_bernstein": [
+    12,
+    "Slow, D major. Majestic full symphony orchestra: harp glissando and shimmering chimes, then a huge warm legato string and french horn chord blooms, golden light, awe and wonder, like doors opening to a treasure palace. Only sustained notes, no pizzicato, no rhythm, no percussion."
+   ],
+   "f_drei": [
+    9,
+    "Suspense, extremely sparse. One single very high violin harmonic held quietly the whole time. Every two seconds one deep soft piano note. Nothing else. No rhythm, no pizzicato, no melody."
+   ],
+   "h_vier": [
+    17,
+    "Slow, D major. Solo celesta and harp only, tender four-note melody, one note at a time with long pauses, resonant like in a museum hall. No pizzicato, no percussion, no bass line."
+   ],
+   "i_kolonne": [
+    15,
+    "96 BPM, D minor. Deep cello ostinato bowed, soft timpani heartbeat, icy tremolo violins, a lonely french horn melody. A long journey through snow, tension and distance. Bowed strings only, no pizzicato."
+   ],
+   "k_zeitschrift": [
+    16,
+    "D minor. Hushed tremolo violins, almost nothing at first, a ticking clock-like muted piano note repeats, slowly one instrument after another joins, one long swelling crescendo of curiosity over the full length, very loud and bright at the end, then stops abruptly. No pizzicato."
+   ],
+   "l_frage": [
+    22,
+    "96 BPM, D minor to D major. Begins with single vibraphone and glass harmonica notes, floating and thoughtful. After seven seconds a warm legato cello melody enters, violins join, soft timpani pulse, it grows with hope and determination to a big full orchestra chord that stays unresolved and rings out like a cliffhanger. No pizzicato."
+   ]
+  },
+  "datei": {
+   "d_bernstein": "d1 und d2",
+   "f_drei": "f",
+   "h_vier": "h",
+   "i_kolonne": "i1 und i2",
+   "k_zeitschrift": "k",
+   "l_frage": "l"
+  }
+ },
+ "cues": {
+  "grund": "Instrumental underscore for a witty history mystery documentary. Same small chamber ensemble in every cue: pizzicato strings, celesta, harp, clarinet, soft hand percussion, close and dry recording. 96 BPM, D minor. Not dark, not sad, no horror, no true crime, no vocals. ",
+  "stuecke": {
+   "e_schatzsucher": [
+    12,
+    "Playful quirky treasure hunt march: bouncy pizzicato bass, marimba, clarinet melody, light brushes, humorous and confident from the very first beat."
+   ],
+   "g_sieben": [
+    13,
+    "Momentum: driving pizzicato ostinato starts at once, a new layer enters every two seconds, bass clarinet, light percussion, excited anticipation, ends with one clean orchestral pizzicato hit and silence."
+   ],
+   "j_andenken": [
+    13,
+    "Sly and funny: sneaky bassoon and clarinet over tiptoe pizzicato, raised-eyebrow humour, grows bigger and more pompous like counting money, then stops dead mid-phrase."
+   ]
+  },
+  "datei": {
+   "e_schatzsucher": "e",
+   "g_sieben": "g",
+   "j_andenken": "j"
+  }
+ }
+}

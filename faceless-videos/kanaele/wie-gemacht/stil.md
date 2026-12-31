@@ -21,3 +21,6 @@ Wird aus Referenzvideos des Inhabers abgeleitet (`referenzen/<nr>/analyse.md` + 
 
 ## Umsetzung in unserer Engine
 (welche Einstellungen in kanal.json / make_video.py / index.html dafür gesetzt werden)
+
+## Langvideos
+Nicht auf diesem Kanal. Fragen mit einer Antwort („Wie funktioniert …?“) bleiben Kurzvideos (Inhaber, 31.12.2026). Langvideos laufen als eigener Kanal: `kanaele/der-siebte-hinweis/`.
