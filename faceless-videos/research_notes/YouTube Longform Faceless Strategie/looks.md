@@ -71,7 +71,9 @@ Eine Umfrage von Animoto (Anbieter von Videosoftware, also mit Eigeninteresse): 
 ## Stilproben (Higgsfield, gpt_image_2_5 flare, high, 2k, 16:9, je 2,25 Credits)
 `looks/vergleich-4-looks.jpg`, `looks/nachtwerkstatt.jpg`. Es sind KI-Bilder, die gezeigte Mechanik ist nicht geprüft.
 
-**Prompt-Baustein Look A „Nachtwerkstatt“:** „Cinematic documentary still, 16:9. [GEGENSTAND] on a dark walnut workbench in a workshop at night. One warm low-hanging lamp above makes a tight cone of light, everything else falls into near-black shadow. Brushed metal, brass, black; signal orange as the only strong colour. Realistic product photography, 50mm lens, calm composition, dark empty space on the left. No text, no letters, no logos, no brand, no people.“
+**🔴 Look A ist verworfen (Inhaber, 31.12.2026: wirkt wie True Crime, passt nicht zum Thema). Neuer Look „Farbbühne“ mit Prompt: `skripte/lang-test-farbbuehne/README.md`.** Look A bleibt hier nur als Notiz, höchstens für wirklich ernste Themen (Unglücke, Unfälle).
+
+**Prompt-Baustein Look A „Nachtwerkstatt“ (verworfen):** „Cinematic documentary still, 16:9. [GEGENSTAND] on a dark walnut workbench in a workshop at night. One warm low-hanging lamp above makes a tight cone of light, everything else falls into near-black shadow. Brushed metal, brass, black; signal orange as the only strong colour. Realistic product photography, 50mm lens, calm composition, dark empty space on the left. No text, no letters, no logos, no brand, no people.“
 
 **Für andere Orte** nur Gegenstand und Ort tauschen, der Rest bleibt: „[SZENE] at [ORT] at night. One warm lamp makes a tight cone of light, everything else falls into near-black. Warm black, brown and metal tones, no blue. Exactly one object in signal orange, the only strong colour. Calm composition, uncluttered. No text, no letters, no logos, no brand.“ Geprüfte Orte mit Auftrags-IDs: `skripte/lang-test-zapfpistole/README.md`.
 

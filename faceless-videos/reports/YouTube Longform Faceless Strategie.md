@@ -100,9 +100,13 @@ Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets
 
 **Folge für den Look:** Animation allein macht ein Video nicht zum Kindervideo ([YouTube](https://support.google.com/youtube/answer/9528076?hl=en)) **[offiziell]**. Trotzdem spricht das gegen Knetfiguren in Langvideos. Sprache, Themen, Bilder und Thumbnails gehören klar zu Erwachsenen.
 
-## Der Look: Nachtwerkstatt statt Knete
+## Der Look: Farbbühne statt Knete
 
-**Vorgabe des Inhabers (29.12.2026):** Langvideos bekommen nicht den Look der Shorts. Dafür habe ich 641 Kanäle mit 5.763 echten Standbildern verglichen und die wichtigsten selbst angesehen. Ergebnis: **echte Gegenstände im Dunkeln, eine warme Lampe, eine Signalfarbe.** Der Inhaber hat diesen Look für den ersten Test gewählt und korrigiert: Ein einziger Ort wird bei langen Videos langweilig. Deshalb gilt jetzt **ein Look, viele Orte**.
+**Vorgaben des Inhabers:** Langvideos bekommen nicht den Look der Shorts (29.12.2026), der Ort muss wechseln (29.12.2026), und der erste dunkle Test ist verworfen: Er sah aus und klang wie eine True-Crime-Folge (31.12.2026).
+
+Der dunkle Look war mein Fehler. Er kam aus dem Vergleich von 641 Kanälen, dort lief die dunkle Bühne bei Marken- und Wirtschaftsthemen stark. Bei einer Zapfpistole erzählen Nacht, tiefe Stimme und Stille aber eine andere Geschichte als der Text.
+
+Neuer Look, Abnahme offen: **echte Gegenstände auf einer einfarbigen Bühne, helles Sonnenlicht, jeder Ort eine eigene Farbe.** Für diesen Look habe ich noch keine Aufrufzahlen anderer Kanäle. Er ist nach Gefühl und Verständlichkeit gewählt, nicht nach Reichweite.
 
 **Was die Daten zeigen [gemessen]:**
 
@@ -121,22 +125,19 @@ Bei Exploded Works dasselbe Bild: WLAN, Erdöl und Internet laufen, Militärjets
 
 **Die Regeln für unseren Look:**
 
-1. **Licht bleibt, Orte wechseln:** immer eine warme Lampe und fast schwarzer Hintergrund, aber spätestens nach 2 bis 3 Einstellungen ein neuer Ort (Tankstelle, im Tank, Werkstatt, Fasshalle, Schreibtisch, Bad). Jeder Ort kommt mit dem Wort, das ihn erklärt, nie davor.
-2. **Farben:** Schwarz, Nussbaum, Metall, Messing. **Orange** nur für das, worauf man gerade schauen soll.
-3. **Ein Gegenstand je Bild,** groß und hell genug fürs Handy, dazu viel leere Fläche.
-4. **Fünf Bildarten im Wechsel:** Gegenstand, Schnittmodell, Beweis (echtes Foto, Patentzeichnung, Dokument mit Quelle), Mensch ohne Gesicht, Zahl.
-5. **Echt schlägt erfunden:** Wo es freie Fotos oder Aufnahmen gibt, kommen sie zuerst. KI-Bilder nie als echtes Archivfoto ausgeben, sondern als „Nachgestellte Szene“ beschriften.
-6. **Technik muss stimmen:** Schnittmodelle nach Patent oder Herstellerzeichnung in der eigenen 3D-Engine bauen. KI-Bilder erfinden Bauteile.
-7. **Schrift:** wenige Wörter, eine schlichte Schrift, nie zwei Texte gleichzeitig.
-8. **Bewegung:** langsame Kamerafahrt, Licht geht an, Teil öffnet sich. Kein Wackeln, kein Dauerfeuer.
+1. **Bühne:** Boden und Hintergrund in einer satten Farbe, helles Licht, ein klarer Schatten, viel freie Fläche.
+2. **Jeder Ort hat seine Farbe:** Tankstelle gelb, Zapfpistole hellblau, Bad mintgrün, Schreibtisch korallenrot. Spätestens nach 2 bis 3 Einstellungen ein neuer Ort, und er kommt mit dem Wort, das ihn erklärt.
+3. **Orange** nur für das, worauf man gerade schauen soll.
+4. **Echt schlägt erfunden:** echte Gegenstände, echte Patentzeichnungen und Dokumente mit Quelle. Nachgestellte historische Szenen als „Nachgestellte Szene“ beschriften.
+5. **Technik muss stimmen:** Mechanik nach Patent oder Herstellerzeichnung selbst animieren. KI-Bilder erfinden Bauteile.
+6. **Stimme:** freundlich und neugierig, wie ein Nachbar, der sich auskennt. Keine tiefe Doku-Stimme.
+7. **Witz:** trocken und klein, zum Beispiel eine Ente auf dem Spülkasten. Für Erwachsene, keine Kindersprache.
+8. **Schrift und Bewegung:** wenige Wörter, ruhige Kamera, kein Dauerfeuer.
+9. **Vor dem Bezahlen von Clips:** Blindtest mit `pipeline/genre_test.py`. Das gefühlte Genre muss zum Thema passen.
 
-**Test in Bewegung (29.12.2026):** eine Minute Zapfpistole, 6 Orte, 17 Einstellungen. Schnittplan, Belege, Kosten und Skripte: `skripte/lang-test-zapfpistole/README.md`. Die wichtigsten Erkenntnisse:
+**Test 2 (31.12.2026):** 53 Sekunden Zapfpistole. Im Blindtest gaben KI-Testzuschauer dem Ton des ersten Tests 50 und 75 von 100 Punkten für True Crime, dem neuen keinen einzigen. Schnittplan, Belege, Kosten und Skripte: `skripte/lang-test-farbbuehne/README.md`.
 
-- Der Look hält über alle Orte zusammen, weil Licht und Orange gleich bleiben.
-- KI-Clips mit Start- und Endbild zeigen Abläufe erstaunlich genau (Wasser steigt, Gehäuse öffnet sich). Trotzdem jede Bewegung prüfen: Ein Hebel schnappte in die falsche Richtung.
-- Echte Patentzeichnungen kosten nichts und geben die Beweise, die reinen KI-Kanälen fehlen.
-
-**Alternativen:** B „Dunkles Studio“ (am klarsten, aber nah an Wirtschaftswelle), C „Kino in 3D“ (stark bei Unfällen, am aufwendigsten), D „Alter Technikdruck“ (sehr eigen, wirkt aber weniger echt). Bilder: `research_notes/YouTube Longform Faceless Strategie/looks/`, Zahlen und Prompts: `looks.md` im selben Notizordner.
+**Andere Looks aus dem Vergleich:** „Kino in 3D“ (stark bei Unfällen, am aufwendigsten) und „Alter Technikdruck“ (sehr eigen, wirkt aber weniger echt). Zahlen und Bilder: `research_notes/YouTube Longform Faceless Strategie/looks.md`.
 
 Der Look ist aber nur die Hälfte. YouTube zahlt nicht für „generic/repetitive“ Inhalte, also Vorlagen ohne eigene Einsicht. Serien sind erlaubt, wenn jede Folge eine eigene Geschichte hat ([YouTube](https://support.google.com/youtube/answer/1311392?hl=en)) **[offiziell]**. Deshalb gehören dazu eine **unerwartete Frage** statt „Wie funktioniert X?“, ein **Mensch im Spiel** (wer es erfand, wer daran scheiterte) und **Quellen** im Video und in der Beschreibung.
 
@@ -225,7 +226,7 @@ Weitere Einnahmen kommen später: Sponsoren in der Videomitte (macht Casual Fina
 | **Stimme** | 20.416 von 131.000 Zeichen in rund 4,6 Tagen verbraucht | Hochgerechnet füllen die Shorts das Monatskontingent allein. Vier Langvideos brauchen rund 60.000 zusätzlich |
 | **Rendern** | 4,9 Bilder pro Sekunde | Ein 13-Minuten-Video braucht rund 80 Minuten Rechenzeit, machbar |
 | **Bilder** | 2,25 Higgsfield-Credits je Bild (hohe Qualität, 2k) | 100 neue Bilder je Video wären rund 225 Credits |
-| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Die Testminute kostete zusammen mit den Bildern 121,5 Credits | 13 Minuten in gleicher Dichte wären rund 1.580 Credits, zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video |
+| **Bewegte KI-Clips** | 8 Credits für 4 s, 10 für 5 s (`minimax_h3`, 2K). Test 1 kostete zusammen mit den Bildern 121,5 Credits, Test 2 mit mehr eigener Animation 69,75 | 13 Minuten in gleicher Dichte wie Test 2 wären rund 900 Credits, immer noch zu viel. Vorschlag: bewegte Clips vor allem in der ersten Minute und an Höhepunkten, sonst Kamerafahrten, Zeichnungen und eigene Animation. Geschätzt 325 bis 350 Credits je Video |
 | **Querformat** | Die 3D-Engine kann nur Hochformat, der Test lief ohne sie (`film.py`) | Umbau nur nötig, wenn Mechanik in echtem 3D gezeigt werden soll |
 | **Szenen** | Ein 51-Sekunden-Short hat rund 14 Einstellungen | Der echte Engpass: Modelle bauen, die man in vielen Videos wiederverwendet |
 
@@ -259,7 +260,7 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 ## Fahrplan mit klarer Entscheidung
 
 1. **Vorbereiten:** Kanalname, Querformat in der Engine, Stimm-Kontingent klären.
-2. **Bewegungstest:** eine Minute im gewählten Look ist fertig (29.12.2026), Abnahme durch den Inhaber offen.
+2. **Bewegungstest:** Test 1 (dunkel) verworfen, Test 2 im Look „Farbbühne“ fertig (31.12.2026), Abnahme durch den Inhaber offen.
 3. **Pilot:** Thema 1 komplett bauen, 10–12 Minuten. Du nimmst Look, Stimme und Skript ab, erst danach geht es in Serie.
 4. **Videos 2 bis 10:** eines pro Woche, fester Wochentag. Etwa zwei Drittel „wie funktioniert“, ein Drittel „warum verschwand“, alles im selben Look.
 5. **Nach 10 Videos:** nur nachbessern (Einstieg, Titel, Thumbnail), noch nicht urteilen. HYPEARCHIV hatte seinen ersten Treffer erst mit Video 17.
@@ -276,7 +277,7 @@ Nur das erste Thema ist auf Konkurrenz geprüft. Die anderen vor der Produktion 
 - vidIQ sieht nur öffentliche Zahlen. Echte Einnahmen fremder Kanäle kennt niemand außer ihnen selbst.
 - Die Bindungswerte stammen von vier Kanälen, die RPM-Werte von AIR aus dem eigenen Kundenstamm.
 - Preise, Steuerangaben und die Regeln zur Werbefreundlichkeit habe ich nur in Suchergebnissen gesehen und nicht auf der Originalseite gelesen.
-- Der Look „Nachtwerkstatt“ ist über eine Minute erprobt, nicht über 13 Minuten. Ob er lange trägt, zeigt erst der Pilot. Klickrate und Sehdauer sind völlig offen.
+- Der Look „Farbbühne“ ist über knapp eine Minute erprobt, nicht über 13 Minuten. Ob er lange trägt, zeigt erst der Pilot. Klickrate und Sehdauer sind völlig offen.
 - Der Look-Vergleich misst Aufrufe, keine Sehdauer. Die automatische Einteilung der Looks stimmte in der Probe zu 69 %, mit Zweit-Look zu 82 %.
 
 Rohdaten und alle weiteren Quellen: `faceless-videos/research_notes/YouTube Longform Faceless Strategie/`.

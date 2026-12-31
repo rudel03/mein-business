@@ -1,5 +1,7 @@
 # Langvideo-Test: Zapfpistole, 1 Minute (29.12.2026)
 
+> **🔴 Look, Stimme und Text verworfen (Inhaber, 31.12.2026: „wie eine true crime geschichte“).** Nachfolger: `skripte/lang-test-farbbuehne/`. Gültig bleiben die Technik-Learnings und die Patent-Belege.
+
 Auftrag des Inhabers: „mach eine Minute test mit a Motiv aber warum immer der selbe Ort bei langen videos wird es doch total langweilig“. Ergebnis: 60 s, 1920×1080, 24 B/s, Look A „Nachtwerkstatt“, **ein Look, viele Orte**. Nicht gepostet, nichts geplant. Das fertige Video ging als Datei an den Inhaber (Regel: keine Videos im Repository).
 
 ## Was gleich bleibt und was wechselt
