@@ -43,6 +43,13 @@ def untertitel(g, P, T):
                 g.pop()
             x += wd + 28 * big
 
+_gx, _gy = np.meshgrid(np.arange(0, W, 8, dtype=np.float32), np.arange(0, H, 8, dtype=np.float32))
+def faerben(o, Z):
+    """optional: Szene liefert FARBE(T, P) -> [(x, y, rx, ry, (r, g, b), staerke)]; toent Weiss in weichen Zonen, Untertitel bleiben weiss"""
+    k = np.ones(_gx.shape + (3,), np.float32)
+    for x, y, rx, ry, c, a in Z: m = (a * np.exp(-((_gx - x) / rx) ** 2 - ((_gy - y) / ry) ** 2))[..., None]; k = k * (1 - m) + m * np.float32(c[::-1]) / 255
+    u = np.clip((_gy - 1210) / 90, 0, 1)[..., None]; k = k * (1 - u) + u
+    return o[..., None] * cv2.resize(k, (W, H), interpolation=cv2.INTER_LINEAR)
 def frame(g, M, P, n):
     T = n / FPS; S = P['shots']; i = max(k for k, s in enumerate(S) if s['t0'] <= T + 1e-6); s = S[i]; t = T - s['t0']
     bild(g, M, P, i, T); nm = s['name']; F = M.WEICH.get(nm, 0)
@@ -56,11 +63,12 @@ def frame(g, M, P, n):
     g.arr[:, :, :3] = (g.arr[:, :, :3] * FUSS).astype(np.uint8)
     untertitel(g, P, T); o = g.finish()
     r = np.random.RandomState(n % 24); gr = cv2.resize(r.normal(0, 1, (H // 2, W // 2)).astype(np.float32), (W, H)); o = o + gr * 1.0
+    if hasattr(M, 'FARBE'): o = faerben(np.clip(o, 0, 255), M.FARBE(T, P))
     return np.clip(o, 0, 255).astype(np.uint8)
 
 def teil(plan, a, b, out):
     cv2.setNumThreads(1); P = json.load(open(plan)); M = importlib.import_module(P['szene']); g = G()
-    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "gray", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", os.environ.get("CRF", "20"), "-threads", "1", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24" if hasattr(M, "FARBE") else "gray", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", os.environ.get("CRF", "20"), "-threads", "1", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for n in range(a, b): p.stdin.write(frame(g, M, P, n).tobytes())
     p.stdin.close(); p.wait()
 
