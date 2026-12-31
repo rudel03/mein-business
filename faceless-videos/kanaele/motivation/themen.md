@@ -42,6 +42,9 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - Schlechte Laune ist eine Wolke, die du mit Meckern fütterst, bis du jemanden findest, der Regen braucht ✅ me030 „Little Cloud“ (EN, 43 s, 30.12. 17:00)
 - Der Neujahrsvorsatz ist ein Feuerwerk, ein Wenn-dann-Plan ist ein Lichtschalter ✅ me031 „Firework“ (EN, 54 s, 31.12. 12:00)
 - Die nie abgeschickte Nachricht hat Beine und wartet seit März ✅ me032 „Last Chance to Say It“ (EN, 41 s, 31.12. 17:00)
+- ⏳ Vollgas gegen fünf Minuten am Tag, 100 Tage in einem Bild: me033 „The Boring One“ (EN, 24 s, Probefolge neues Format, wartet auf Freigabe)
+- Gute Laune ist Milch mit Ablaufdatum, die du für später aufhebst ✅ me034 „Good Mood“ (EN, 27 s, 01.01. 12:00)
+- Die letzte Stunde Tageslicht im Einmachglas wird mit jeder Ausrede dunkler ✅ me035 „Sun Jar“ (EN, 26 s, 01.01. 17:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
 - ✅ (me025) **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
@@ -50,6 +53,6 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - ✅ (me027) **Direkt, zeitlos:** „This is the last time today will ever happen.“ Der Tag steht mit Koffer an deiner Tür und will gehen.
 - ⏳ „Your Saturday leaves in ten seconds.“ Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig.
 - 👀 „Your friends are making a memory right now. You're not in it.“ Auf dem Gruppenfoto klafft eine Lücke in deiner Form.
-- ⏳ „You have one hour of daylight left. And you're saving it.“ Du hältst die Sonne im Einmachglas, sie wird schwächer.
+- ✅ (me035) „You have one hour of daylight left. And you're saving it.“ Du hältst die Sonne im Einmachglas, sie wird schwächer.
 - ✅ (me029, abgewandelt) „Somebody just took your spot. It was you, if you'd gone.“ Das Ich, das losging, winkt dir aus dem Fitnessstudio zu.
-- ⏳ „Your good mood expires tonight.“ Milchkarton mit Ablaufdatum im Kühlschrank, du hebst ihn für später auf.
+- ✅ (me034) „Your good mood expires tonight.“ Milchkarton mit Ablaufdatum im Kühlschrank, du hebst ihn für später auf.
