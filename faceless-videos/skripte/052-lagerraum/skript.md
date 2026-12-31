@@ -12,7 +12,7 @@
 10. **Mama**: Tor zu! Papa denkt, ich bin beim Yoga!
 11. **Papa**: Mach die Musik leiser, verdammt! Ich versteck mich hier vor meiner Frau!
 
-## Stand 31.12.2026: Fassung 7 mit Einstieg D, Einstiegs-Test nicht bestanden, nichts hochgeladen
+## Stand 31.12.2026: Fassung 7 eingeplant für 31.12.2026, 17:00 Uhr (Postiz)
 Länge 55,8 s (Fassung 7; Fassung 6 mit Einstieg A und B: 57,7 s). Szene `engine/scenes/lager_knete.js`.
 
 ## Zahlen
@@ -98,4 +98,4 @@ Fassung 6: Die vier Paare bleiben beim Boxenbau im Bild, kein Schnitt mehr zwisc
 
 
 ## Endprüfung Fassung 7 (31.12.2026)
-55,8 s, −14,1 LUFS, kein Stillstand, kein Aufruf, Spracherkennung stimmt, Kontaktbogen angesehen ✅. Offen ist nur die Entscheidung des Inhabers zum Einstiegs-Test.
+55,8 s, −14,1 LUFS, kein Stillstand, kein Aufruf, Spracherkennung stimmt, Kontaktbogen angesehen ✅. Einstiegs-Test ❌, trotzdem eingeplant auf Ansage des Inhabers vom 31.12.: „warum wurde seit 2 tagen nichts mehr gepostet. plan das beste video ein das du hast“. Nach 2 Tagen echte Quote aus vidIQ hier eintragen (Test sagte 45).
