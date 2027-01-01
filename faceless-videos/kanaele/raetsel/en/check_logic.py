@@ -107,3 +107,7 @@ import itertools; n = len(list(itertools.combinations(['Phil', 'Bär', 'Fuchs', 
 rate = 5 / (5 * 5); assert abs(100 / (100 * rate) - 5) < 1e-9; print('26: Minuten', round(100 / (100 * rate)), '(Falle: 100)')
 # 27: 5 Gläser, du nimmst 3 → du hast 3, 2 bleiben beim Bären
 tisch, du = 5 - 3, 3; assert tisch + du == 5 and du == 3; print('27: Du hast', du, '(Falle: 2)')
+# 28: Ohne brennendes Streichholz lässt sich nichts anzünden → einzig mögliche erste Handlung
+braucht = {'Streichholz': [], 'Kerze': ['Streichholz'], 'Lampe': ['Streichholz'], 'Kamin': ['Streichholz']}; zuerst = [k for k, v in braucht.items() if not v]; assert zuerst == ['Streichholz']; print('28: zuerst', zuerst[0], '(Falle: Kerze)')
+# 29: gleiche Gewichtsangabe → gleich schwer
+federn, ziegel = 10, 10; assert federn == ziegel; print('29: gleich schwer (Falle: Federn)')

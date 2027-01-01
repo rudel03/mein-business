@@ -1,0 +1,12 @@
+{"title":"Carry the Bear's Bags",
+"end":32.8, "count":12.6,
+"fast":[],
+"lines":[
+["hook", 0.12, "You have to carry the lighter bag. Careful!"],
+["why", 3.7, "This bag has ten pounds of feathers."],
+["rule", 6.9, "And this bag has ten pounds of bricks."],
+["ask", 10.5, "So which bag is lighter? Go!"],
+["ans", 22.8, "Not the feathers. They weigh the same!"],
+["why1", 25.6, "Ten pounds are always ten pounds."],
+["last", 29.1, "So you can carry both. And the bear!"]
+]}

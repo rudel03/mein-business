@@ -65,3 +65,13 @@ Die Klarheits-Tests vom 28.12. abends liefen nur mit dem kleineren Gemini-Modell
 | 25 Anstoßen mit dem Bären | 31.12. 16:00 | 230 (nach knapp 2 Stunden) | 2 | 0 |
 
 24 ist die bisher schwächste Folge, obwohl sie mit Handlung beginnt und im Klarheits-Test 9,7 hatte. Handlung am Anfang reicht also nicht als Erklärung. Mögliche Gründe, nicht belegt: Silvester, oder das Wort „rungs“ und die Messlatte sind zu sperrig. Morgen noch einmal ansehen. 26 und 27 nutzen nur Alltagswörter (Kuchen, Gläser).
+
+## Stand 1.1.2027, rund 18:45 deutscher Zeit
+| Folge | Aufrufe | Likes | Kommentare |
+|---|---|---|---|
+| 24 Boot | 233 (nach rund 31 Stunden) | 1 | 0 |
+| 25 Anstoßen | 319 (nach rund 26 Stunden) | 3 | 0 |
+| 26 Bäckerei | 251 (nach rund 7 Stunden) | 4 | 0 |
+| 27 Honig | 561 (nach rund 2 Stunden) | 7 | 0 |
+
+24 bleibt schwach, und 25 auch. Beide liefen an Silvester, das kann der Grund sein, belegt ist es nicht. 27 startet deutlich besser.
