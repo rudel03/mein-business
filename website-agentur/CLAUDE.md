@@ -40,6 +40,9 @@ Quelle: kostenlose CSV-Suche auf find-and-update.company-information.service.gov
 - Wer keine E-Mail-Adresse hat, kann **per Post** angeschrieben werden. Das ist in UK erlaubt, aber nicht an Steuerberater-Adressen.
 - Die API (`api.company-information.service.gov.uk`) braucht einen kostenlosen Schlüssel. Für den Anfang reicht die CSV-Suche.
 
+## Recherche
+- `recherche/laendervergleich-2027-01-01.md`: Firmen ohne Website, KI-Nutzung und B2B-Mail-Regeln je Land. Vorschlag (noch nicht entschieden): Irland zusätzlich zu UK testen.
+
 ## Werkzeuge
 - `tools/neue_firmen.sh VON BIS SIC...` lädt die CSVs nach `daten_roh/`.
 - `tools/webcheck.py datei.csv N` prüft für die ersten N Firmen, ob eine passende Domain existiert.
