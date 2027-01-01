@@ -45,11 +45,13 @@ DU_UNTERNEHMER = re.compile(r"\b(du verdienst|du kassierst|du nimmst|deine kunde
 CTA = re.compile(r"\b(comments?|follow|save this|subscribe|tell me|kommentar\w*|kommentier\w*|schreib\S*\s.{0,25}(drunter|runter|rein|unten|kommentar)|folgt? (uns|mir|für)|abonnier\w*|teil das|schick das)\b", re.I)
 
 
-def format_regeln(beats, dauer):
-    out = []
+def format_regeln(beats, dauer, kanal=None):
+    out = []; von, bis = (kanal or {}).get("laenge_s", [60, 75]); geschaeft = (kanal or {}).get("id", "geschaeftsmodelle") == "geschaeftsmodelle"
     dritte = [(i + 1, m.group(0)) for i, b in enumerate(beats) for m in DRITTE.finditer(b["text"])]
     du = sum(1 for b in beats if DU_UNTERNEHMER.search(b["text"]))
-    if dritte or du < 3:
+    if not geschaeft:
+        pass  # Unternehmer-Perspektive gilt nur für Geschäftsmodelle
+    elif dritte or du < 3:
         out.append(f"❌ Perspektive: Zuschauer muss das Geschäft SELBST machen („Du kaufst…, du kassierst…“). Dritte Person gefunden: {dritte or '–'}; Unternehmer-Du-Zeilen: {du} (mind. 3)")
     else:
         out.append(f"✅ Perspektive: Du = Unternehmer ({du} Zeilen)")
@@ -64,7 +66,7 @@ def bild_texte(scene):
     src = open(os.path.join(ROOT, "engine", "scenes", scene + ".js"), encoding="utf-8").read()
     t = re.findall(r"tag\(ctx, scene, '[^']+', '([^']+)'", src)
     t += re.findall(r"W\.tag\(['`]([^'`]+)['`]", src)
-    t += re.findall(r"(?:signBoard|sign|label|paper)\(['`]([^'`]{3,})['`]", src)
+    t += re.findall(r"(?:signBoard|sign|schild|blase|label|paper)\(['`]([^'`]{3,})['`]", src)
     return sorted(set(t))
 
 
@@ -78,6 +80,8 @@ def post_text(cfg_path):
 
 def subs_text(tmp):
     p = os.path.join(tmp, "subs.ass")
+    if not os.path.exists(p):  # Knet-Look: Untertitel zeichnet knete.html direkt aus plan.json
+        return " ".join(w[0] for l in json.load(open(os.path.join(tmp, "plan.json"), encoding="utf-8"))["lines"] for w in l["words"])
     lines = [l for l in open(p, encoding="utf-8") if l.startswith("Dialogue:")]
     clean = lambda l: re.sub(r"\{[^}]*\}", "", l.split(",", 9)[-1]).replace("\\N", " ").strip()
     build = [clean(l) for l in lines if l.startswith("Dialogue: 5,") and ",Build," in l]
@@ -168,11 +172,11 @@ def kontaktbogen(video, plan, ziel):
     os.rmdir(d)
 
 
-def animation_gemini(video, beats):
+def animation_gemini(video, beats, stil="3D-animiertes Kurzvideo (Low-Poly, Comedy)"):
     klein = video + ".qa_klein.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-vf", "scale=480:-2", "-r", "30", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast", "-c:a", "aac", "-b:a", "96k", klein], check=True)
     b64 = base64.b64encode(open(klein, "rb").read()).decode(); os.remove(klein)
-    frage = ("Du bist strenger Qualitätsprüfer für ein 3D-animiertes Kurzvideo (Low-Poly, Comedy). Sieh dir das GANZE Video an "
+    frage = (f"Du bist strenger Qualitätsprüfer für ein {stil}. Sieh dir das GANZE Video an "
              "und liste JEDEN Animations- und Logikfehler mit Zeitstempel (mm:ss): Objekte, die fliegen/schweben, durch andere "
              "Objekte gehen, plötzlich auftauchen oder verschwinden (Teleport), Autos/Figuren, die sich unphysikalisch bewegen, "
              "Kamera in einem Objekt/hinter einer Wand, schwarze oder leere Bilder, abgeschnittene oder verdeckte Etiketten, "
@@ -184,11 +188,13 @@ def animation_gemini(video, beats):
 
 def main():
     cfg_path = os.path.abspath(sys.argv[1]); base = os.path.dirname(cfg_path); cfg = json.load(open(cfg_path)); os.environ["VIDEO_LANG"] = cfg.get("lang", "de")
-    beats = cfg["beats"]; tmp = os.path.join(base, "_tmp"); video = os.path.normpath(os.path.join(base, cfg["out"]))
-    plan = json.load(open(os.path.join(tmp, "plan.json"))); mit_gemini = "--ohne-gemini" not in sys.argv
+    kj = os.path.join(ROOT, "kanaele", cfg.get("kanal") or "geschaeftsmodelle", "kanal.json"); kanal = json.load(open(kj, encoding="utf-8")) if os.path.exists(kj) else {}
+    stil = kanal.get("look", {}).get("qa_stil", "3D-animiertes Kurzvideo (Low-Poly, Comedy)")
+    beats = cfg.get("beats") or [l for l in cfg["lines"] if not l.get("weg")]; tmp = os.path.join(base, "_tmp"); video = os.path.normpath(os.path.join(base, cfg["out"]))
+    plan = json.load(open(os.path.join(tmp, "plan.json"))); plan.setdefault("shots", [{"start": l["start"], "dur": l["dur"]} for l in plan.get("lines", [])]); mit_gemini = "--ohne-gemini" not in sys.argv
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video], capture_output=True, text=True).stdout)
     rep = [f"# Endkontrolle {os.path.basename(base)}", f"Video: `{os.path.relpath(video, ROOT)}`", ""]
-    rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer)], ""]
+    rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer, kanal)], ""]
     if mit_gemini:
         m, txt = rechtschreibung(beats, cfg["scene"], cfg_path, tmp)
         rep += [f"## 2. Rechtschreibung + Grammatik ({m or 'Gemini nicht erreichbar'})", (txt or "⚠️ nicht geprüft – selbst gegenlesen!").strip(), ""]
@@ -200,7 +206,7 @@ def main():
     kb = os.path.join(base, "qa_kontaktbogen.jpg"); kontaktbogen(video, plan, kb)
     rep += ["## 5. Kontaktbogen (4 Bilder je Einstellung, Zeilen = 2 Einstellungen)", f"`{os.path.relpath(kb, ROOT)}` – **ansehen** (Read) und jede Einstellung abhaken: Bewegung physikalisch? Etiketten ganz im Bild? Passt zum Satz?", ""]
     if mit_gemini:
-        m, txt = animation_gemini(video, beats)
+        m, txt = animation_gemini(video, beats, stil)
         rep += [f"## 6. Animation + Logik ({m or 'Gemini nicht erreichbar'})", (txt or "⚠️ nicht geprüft – Video selbst ansehen!").strip(), ""]
     ziel = os.path.join(base, "qa_bericht.md"); open(ziel, "w", encoding="utf-8").write("\n".join(rep))
     print("\n".join(rep)); print(f"\n→ {os.path.relpath(ziel, ROOT)}")

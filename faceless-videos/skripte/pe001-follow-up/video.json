@@ -1,0 +1,401 @@
+{
+ "kanal": "psychotricks",
+ "lang": "en",
+ "titel": "You slammed the door in your crush's head",
+ "scene": "pe001_kopf",
+ "out": "../../ausgabe/pe001-follow-up.mp4",
+ "voice": "audio/voice.mp3",
+ "max_pause": 0.5,
+ "tempo": 0.96,
+ "ende": 0.7,
+ "lines": [
+  {
+   "s": "E",
+   "text": "Your crush just let you into their head."
+  },
+  {
+   "s": "E",
+   "text": "And you slammed the door!"
+  },
+  {
+   "s": "E",
+   "text": "They tell you,"
+  },
+  {
+   "s": "A",
+   "text": "\"I went climbing this weekend!\""
+  },
+  {
+   "s": "E",
+   "text": "And you go,"
+  },
+  {
+   "s": "D",
+   "text": "\"Oh, me too! I LOVE climbing!\""
+  },
+  {
+   "s": "E",
+   "text": "Feels like a connection, right?"
+  },
+  {
+   "s": "E",
+   "text": "But look inside their head."
+  },
+  {
+   "s": "E",
+   "text": "There was a whole movie in there!"
+  },
+  {
+   "s": "E",
+   "text": "The cliff. The storm. The moment they almost let go!"
+  },
+  {
+   "s": "E",
+   "text": "And you just switched it off."
+  },
+  {
+   "s": "E",
+   "text": "Now it's YOUR movie."
+  },
+  {
+   "s": "E",
+   "text": "So next time, don't tell your story."
+  },
+  {
+   "s": "E",
+   "text": "Grab their last word."
+  },
+  {
+   "s": "D",
+   "text": "\"Climbing? What was the scariest part?\""
+  },
+  {
+   "s": "E",
+   "text": "And look at that! The movie starts again!"
+  },
+  {
+   "s": "E",
+   "text": "They talk, they laugh,"
+  },
+  {
+   "s": "E",
+   "text": "and you didn't need one clever line."
+  },
+  {
+   "s": "E",
+   "text": "But if they never ask you anything back?"
+  },
+  {
+   "s": "E",
+   "text": "That's an answer too."
+  },
+  {
+   "s": "E",
+   "text": "So, your crush says,"
+  },
+  {
+   "s": "A",
+   "text": "\"I baked a cake!\""
+  },
+  {
+   "s": "E",
+   "text": "What do you ask? Tell me in the comments!"
+  }
+ ],
+ "ton": [
+  [
+   "rums",
+   1,
+   "slammed",
+   0.17,
+   0.3
+  ],
+  [
+   "plopp",
+   3,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "ding",
+   3,
+   "climbing",
+   0,
+   0.05
+  ],
+  [
+   "wusch",
+   5,
+   "",
+   -0.05,
+   0.12
+  ],
+  [
+   "rums",
+   5,
+   "love",
+   0,
+   0.16
+  ],
+  [
+   "plopp",
+   6,
+   "",
+   0,
+   0.08
+  ],
+  [
+   "schnipp",
+   6,
+   "right",
+   0.15,
+   0.12
+  ],
+  [
+   "wusch",
+   7,
+   "inside",
+   -0.1,
+   0.14
+  ],
+  [
+   "plopp",
+   8,
+   "whole",
+   0,
+   0.06
+  ],
+  [
+   "rums",
+   9,
+   "storm",
+   -0.05,
+   0.2
+  ],
+  [
+   "fall",
+   9,
+   "let",
+   0,
+   0.07
+  ],
+  [
+   "klick",
+   10,
+   "switched",
+   0.05,
+   0.2
+  ],
+  [
+   "zisch",
+   10,
+   "switched",
+   0.12,
+   0.14
+  ],
+  [
+   "plopp",
+   11,
+   "your",
+   0,
+   0.12
+  ],
+  [
+   "jubel",
+   11,
+   "your",
+   0,
+   0.02
+  ],
+  [
+   "wusch",
+   12,
+   "don't",
+   -0.05,
+   0.12
+  ],
+  [
+   "fall",
+   12,
+   "story",
+   0,
+   0.06
+  ],
+  [
+   "rums",
+   12,
+   "story",
+   0.44,
+   0.12
+  ],
+  [
+   "wusch",
+   13,
+   "last",
+   0,
+   0.14
+  ],
+  [
+   "plopp",
+   13,
+   "word",
+   0.35,
+   0.12
+  ],
+  [
+   "plopp",
+   14,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   14,
+   "what",
+   -0.1,
+   0.08
+  ],
+  [
+   "ding",
+   14,
+   "scariest",
+   0,
+   0.05
+  ],
+  [
+   "wusch",
+   15,
+   "look",
+   0,
+   0.1
+  ],
+  [
+   "ding",
+   15,
+   "movie",
+   -0.1,
+   0.09
+  ],
+  [
+   "jubel",
+   15,
+   "movie",
+   0,
+   0.04
+  ],
+  [
+   "plopp",
+   16,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   16,
+   "",
+   0.28,
+   0.1
+  ],
+  [
+   "plopp",
+   16,
+   "",
+   0.55,
+   0.1
+  ],
+  [
+   "ding",
+   17,
+   "one",
+   -0.1,
+   0.05
+  ],
+  [
+   "plopp",
+   18,
+   "",
+   0.1,
+   0.08
+  ],
+  [
+   "plopp",
+   18,
+   "",
+   0.7,
+   0.08
+  ],
+  [
+   "plopp",
+   18,
+   "",
+   1.2,
+   0.08
+  ],
+  [
+   "rums",
+   19,
+   "answer",
+   -0.05,
+   0.12
+  ],
+  [
+   "plopp",
+   21,
+   "",
+   0,
+   0.12
+  ],
+  [
+   "jubel",
+   21,
+   "",
+   0,
+   0.04
+  ],
+  [
+   "ding",
+   21,
+   "cake",
+   0,
+   0.06
+  ],
+  [
+   "plopp",
+   22,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "plopp",
+   22,
+   "tell",
+   0,
+   0.1
+  ]
+ ],
+ "raum": [
+  [
+   "wind",
+   8,
+   9,
+   0.03
+  ],
+  [
+   "regen",
+   9,
+   10,
+   0.035
+  ],
+  [
+   "wind",
+   15,
+   17,
+   0.025
+  ]
+ ],
+ "seite": "kopf.html"
+}

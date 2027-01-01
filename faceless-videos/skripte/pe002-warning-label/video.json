@@ -1,0 +1,385 @@
+{
+ "kanal": "psychotricks",
+ "lang": "en",
+ "titel": "Don't think of a pink elephant",
+ "scene": "pe002_kopf",
+ "out": "../../ausgabe/pe002-warning-label.mp4",
+ "voice": "audio/voice.mp3",
+ "max_pause": 0.5,
+ "tempo": 0.96,
+ "ende": 0.7,
+ "lines": [
+  {
+   "s": "E",
+   "text": "Don't think of a pink elephant."
+  },
+  {
+   "s": "E",
+   "text": "Too late! It's already in your head."
+  },
+  {
+   "s": "E",
+   "text": "And you do this to people all the time."
+  },
+  {
+   "s": "D",
+   "text": "\"I don't want to sound arrogant, but...\""
+  },
+  {
+   "s": "E",
+   "text": "Boom! Now it's in every head in the room. ARROGANT!"
+  },
+  {
+   "s": "E",
+   "text": "Nobody was thinking it. YOU put it there!"
+  },
+  {
+   "s": "E",
+   "text": "Then you say,"
+  },
+  {
+   "s": "D",
+   "text": "\"I got the job!\""
+  },
+  {
+   "s": "E",
+   "text": "And all they hear is,"
+  },
+  {
+   "s": "K",
+   "text": "\"Wow. What a show-off.\""
+  },
+  {
+   "s": "E",
+   "text": "So cut everything before the \"but\"!"
+  },
+  {
+   "s": "E",
+   "text": "Just say it."
+  },
+  {
+   "s": "D",
+   "text": "\"I got the job! My knees were shaking!\""
+  },
+  {
+   "s": "E",
+   "text": "Same news. But now they see YOU."
+  },
+  {
+   "s": "E",
+   "text": "And then ask,"
+  },
+  {
+   "s": "D",
+   "text": "\"How was your week?\""
+  },
+  {
+   "s": "E",
+   "text": "Because respect isn't something you announce."
+  },
+  {
+   "s": "E",
+   "text": "It's something people notice."
+  },
+  {
+   "s": "E",
+   "text": "So, which warning do you always use? Tell me in the comments!"
+  }
+ ],
+ "ton": [
+  [
+   "quietsch",
+   0,
+   "don't",
+   0.1,
+   0.07
+  ],
+  [
+   "wusch",
+   0,
+   "pink",
+   -0.1,
+   0.12
+  ],
+  [
+   "plopp",
+   0,
+   "elephant",
+   0,
+   0.16
+  ],
+  [
+   "troete",
+   0,
+   "elephant",
+   0.15,
+   0.07
+  ],
+  [
+   "troete",
+   1,
+   "late",
+   0.25,
+   0.05
+  ],
+  [
+   "wusch",
+   1,
+   "it's",
+   0,
+   0.1
+  ],
+  [
+   "wusch",
+   2,
+   "",
+   0.2,
+   0.1
+  ],
+  [
+   "wusch",
+   2,
+   "",
+   0.5800000000000001,
+   0.1
+  ],
+  [
+   "wusch",
+   2,
+   "",
+   0.96,
+   0.1
+  ],
+  [
+   "plopp",
+   2,
+   "",
+   0.55,
+   0.13
+  ],
+  [
+   "plopp",
+   2,
+   "",
+   0.93,
+   0.13
+  ],
+  [
+   "plopp",
+   2,
+   "",
+   1.31,
+   0.13
+  ],
+  [
+   "plopp",
+   3,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "klick",
+   3,
+   "arrogant",
+   0,
+   0.1
+  ],
+  [
+   "rums",
+   4,
+   "boom",
+   0,
+   0.32
+  ],
+  [
+   "rums",
+   4,
+   "arrogant",
+   0,
+   0.26
+  ],
+  [
+   "plopp",
+   5,
+   "nobody",
+   0,
+   0.08
+  ],
+  [
+   "rums",
+   5,
+   "you",
+   0.06,
+   0.18
+  ],
+  [
+   "rums",
+   5,
+   "you",
+   0.247,
+   0.18
+  ],
+  [
+   "rums",
+   5,
+   "you",
+   0.434,
+   0.18
+  ],
+  [
+   "plopp",
+   7,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "jubel",
+   7,
+   "",
+   0,
+   0.03
+  ],
+  [
+   "wusch",
+   8,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "traurig",
+   9,
+   "what",
+   0.2,
+   0.035
+  ],
+  [
+   "schnipp",
+   10,
+   "everything",
+   0,
+   0.1
+  ],
+  [
+   "schnipp",
+   10,
+   "but",
+   0,
+   0.26
+  ],
+  [
+   "fall",
+   10,
+   "but",
+   0.25,
+   0.06
+  ],
+  [
+   "plopp",
+   12,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "jubel",
+   12,
+   "",
+   0,
+   0.04
+  ],
+  [
+   "zitter",
+   12,
+   "my",
+   0,
+   0.05
+  ],
+  [
+   "ding",
+   13,
+   "you",
+   -0.15,
+   0.09
+  ],
+  [
+   "plopp",
+   15,
+   "",
+   0,
+   0.1
+  ],
+  [
+   "ding",
+   15,
+   "week",
+   0,
+   0.07
+  ],
+  [
+   "quietsch",
+   16,
+   "respect",
+   0,
+   0.05
+  ],
+  [
+   "schritte",
+   17,
+   "",
+   0,
+   0.05
+  ],
+  [
+   "ding",
+   17,
+   "notice",
+   -0.15,
+   0.08
+  ],
+  [
+   "jubel",
+   17,
+   "notice",
+   -0.1,
+   0.03
+  ],
+  [
+   "plopp",
+   18,
+   "which",
+   -0.1,
+   0.1
+  ],
+  [
+   "plopp",
+   18,
+   "tell",
+   0,
+   0.1
+  ]
+ ],
+ "raum": [
+  [
+   "party",
+   4,
+   5,
+   0.012
+  ],
+  [
+   "cafe",
+   9,
+   10,
+   0.01
+  ],
+  [
+   "cafe",
+   14,
+   16,
+   0.01
+  ]
+ ],
+ "seite": "kopf.html"
+}

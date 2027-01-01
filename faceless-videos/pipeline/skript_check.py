@@ -15,7 +15,7 @@ WPM = 175  # Sprechtempo Orion bei tempo 1.15 (gemessen ~ 166–190)
 
 def lade(pfad):
     if pfad.endswith(".json"):
-        cfg = json.load(open(pfad)); return [b["text"] for b in cfg["beats"]]
+        cfg = json.load(open(pfad)); return [b["text"] for b in cfg.get("beats") or [l for l in cfg["lines"] if not l.get("weg")]]
     return [l.strip() for l in open(pfad) if l.strip()]
 
 
@@ -23,7 +23,7 @@ def saetze(t):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", t) if s.strip()]
 
 
-def regeln(beats):
+def regeln(beats, kanal=None):
     out, rot, gelb = [], 0, 0
     alle = [s for b in beats for s in saetze(b)]
     text = " ".join(beats); worte = text.split(); dauer = len(worte) / WPM * 60
@@ -43,10 +43,10 @@ def regeln(beats):
     ampel(fragen <= 3, fragen <= 5, f"{fragen} Fragen im Skript (Rückfrage+Antwort max. 2–3)")
     zahlen = [s for s in alle if len(re.findall(r"\d[\d.,]*", s)) > 2]
     ampel(not zahlen, len(zahlen) <= 1, f"{len(zahlen)} Sätze mit mehr als 2 Zahlen")
-    du = sum(1 for w in worte if w.lower().strip(",.!?") in ("du", "dich", "dir", "dein", "deine", "deinen", "you", "your", "you're", "yourself"))
+    du = sum(1 for w in worte if w.lower().strip(",.!?") in ("du", "dich", "dir", "dein", "deine", "deinen", "you", "your", "you're", "yours", "yourself"))
     ampel(du >= 2, du >= 1, f"Du-Ansprache {du}× (Zuschauer reinziehen, Ziel ≥ 2)")
     # Re-Hooks: Beats, die mit Wendungs-/Steigerungswort anfangen oder Zahl/Frage enthalten
-    rehook = [i for i, b in enumerate(beats) if re.search(r"\b(und das krasseste|und jetzt|aber|plötzlich|doch|der trick|pro-tipp|stell dir vor)\b|\?|\d", b.lower())]
+    rehook = [i for i, b in enumerate(beats) if re.search(r"\b(but|now|until|und das krasseste|und jetzt|aber|plötzlich|doch|der trick|pro-tipp|stell dir vor)\b|\?|\d", b.lower())]
     luecke = max((b - a for a, b in zip([0] + rehook, rehook + [len(beats)])), default=0) * (dauer / max(1, len(beats)))
     ampel(luecke <= 12, True, f"Längste Strecke ohne Re-Hook ≈ {luecke:.0f} s (Ziel ≤ 12 s, grobe Schätzung – nur Warnung)")
     # Regeln 16.12.2026 (Inhaber): Zuschauer macht das Geschäft SELBST. Seit 25.12.2026 KEIN Aufruf am Ende mehr (PRODUKTIONSREGELN §7)
@@ -54,7 +54,7 @@ def regeln(beats):
     ampel(bool(re.search(r"\b(du|dich|dir|dein\w*|you|your|you're|you've|yourself)\b", erst.lower())), True, f"Zuschauer im ersten Satz angesprochen: „{erst}“ (PRODUKTIONSREGELN §6)")
     dritte = re.findall(r"\b(dieser typ|der typ|dieser kerl|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", text.lower())
     unt = sum(1 for b in beats if re.search(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|du verlangst|du startest)\b", b.lower()))
-    ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
+    if kanal in (None, "geschaeftsmodelle"): ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
     cta = re.search(r"\b(kommentar\w*|kommentier\w*|schreib\S*\s.{0,25}(drunter|runter|rein|unten|kommentar)|folgt? (uns|mir|für)|abonnier\w*|teil das|schick das|comments?|follow|subscribe|tell me|save this)\b", " ".join(beats[-3:]).lower())
     ampel(not cta, False, "Kein Aufruf am Ende" if not cta else f"Aufruf am Ende gefunden („{cta.group(0)}“): streichen, die Frage gehört in die Beschreibung")
     return out, rot, gelb, dauer
@@ -132,7 +132,7 @@ def main():
                 "die nächste Frage. Markiere leere Versprechen, vorweggenommene Antworten "
                 "und offene Fragen. Würdest du auch ohne die Pointe bis zur Rechnung bleiben? "
                 "Ergibt sich der absurde Schluss aus einem schon gezeigten Detail?")
-    out, rot, gelb, dauer = regeln(beats)
+    out, rot, gelb, dauer = regeln(beats, k)
     noten = []
     bericht = ["# Skript-Check", "", f"Datei: `{pfad}` · {len(beats)} Beats · ≈ {dauer:.0f} s", "", "## Regeln (COPYWRITING.md)"] + out
     if "--ohne-gemini" not in sys.argv:
