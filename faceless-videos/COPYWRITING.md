@@ -152,6 +152,14 @@ Zahlen aus Creator-Blogs (z. B. „Ø Wegwischen nach 1,7 s“) sind **nicht bel
 - [ ] Ende: Loop zurück ins Anfangsbild (der letzte Satz führt in den ersten).
 - [ ] Keine echten Markenfabriken realistisch nachbauen (Logo, Deepfake-Risiko).
 
+**Warum ist das so (Erklärungen, breit, familienfreundlich)**
+- [ ] Hook: Alltagsding + Widerspruch oder echte Frage; konkrete Merkwürdigkeit statt Oberbegriff.
+- [ ] Naheliegende (falsche) Erklärung zuerst wegräumen, dann ein Detail, das man selbst nachsehen kann.
+- [ ] Aufschneiden spätestens bei Sekunde 15; ein Satz = ein sichtbarer Schritt, höchstens 5 Schritte.
+- [ ] Fachbegriff erst nach dem Aha, höchstens einer. Keine Kraftausdrücke.
+- [ ] Mythos-Check: Ist die bekannte Internet-Erklärung überhaupt richtig?
+- [ ] Ende: Bonus-Fakt als Pointe, dann „Was soll ich als Nächstes aufschneiden?“ (Wortlaut wechseln).
+
 **Wahre Storys (Thriller, 16–40)**
 - [ ] Nur wahre, belegte Fälle mit Quellenliste; Nachstellungen sichtbar als solche („nachgestellt“).
 - [ ] Hook mitten im Geschehen mit Ort, Uhrzeit und einer Figur (Transportation).

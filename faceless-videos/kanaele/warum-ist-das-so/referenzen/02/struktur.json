@@ -1,0 +1,128 @@
+{
+ "hook": {
+  "satz": "What if the color you've been calling red your entire life looks completely different to me?",
+  "bild_0_3s": "Comic-Figur schaut durch ein Vergrößerungsglas, das die Welt in anderen Farben zeigt; dynamischer Zoom.",
+  "text_overlay": "Is your RED my GREEN?",
+  "formel": "direkte_frage",
+  "warum_wirkt_er": "Er stellt eine fundamentale, fast existenzielle Gewissheit infrage, die jeder Mensch teilt. Das Gehirn will die Antwort auf dieses Paradoxon wissen."
+ },
+ "satz_kette": [
+  {
+   "t": "0:00",
+   "satz": "What if the color you've been calling red your entire life looks completely different to me?",
+   "liefert_info": "Einführung des Konzepts der Qualia/subjektiven Wahrnehmung.",
+   "oeffnet_frage": "Wie ist das möglich?"
+  },
+  {
+   "t": "0:05",
+   "satz": "Think about it.",
+   "liefert_info": "Aufforderung zur kognitiven Beteiligung.",
+   "oeffnet_frage": ""
+  },
+  {
+   "t": "0:06",
+   "satz": "When you were a kid, someone pointed at an apple and told you it was red.",
+   "liefert_info": "Erklärt die Konditionierung von Sprache auf Objekte.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:00"
+  },
+  {
+   "t": "0:15",
+   "satz": "Now imagine that what I see when I look at an apple is what you see when you look at grass.",
+   "liefert_info": "Konkretisierung des Gedankenexperiments durch Kontrastfarben.",
+   "oeffnet_frage": "Würden wir den Unterschied bemerken?"
+  },
+  {
+   "t": "0:25",
+   "satz": "We'd both stop at the same traffic lights, recognize the same colors, and never notice anything strange.",
+   "liefert_info": "Erklärt, warum das System trotz unterschiedlicher Wahrnehmung funktioniert.",
+   "oeffnet_frage": "",
+   "beantwortet_frage_von": "0:15"
+  },
+  {
+   "t": "0:38",
+   "satz": "Scientists can measure the light entering our eyes... but comparing what a color actually feels like... is much harder.",
+   "liefert_info": "Grenze der Wissenschaft bei subjektivem Erleben.",
+   "oeffnet_frage": ""
+  },
+  {
+   "t": "0:55",
+   "satz": "But are you really seeing the same thing?",
+   "liefert_info": "Abschlussfrage, die den Kreis zum Anfang schließt.",
+   "oeffnet_frage": "Die Frage bleibt offen für das Publikum."
+  }
+ ],
+ "offene_schleifen": [
+  {
+   "geoeffnet": "0:00",
+   "frage": "Sehen wir Farben alle gleich?",
+   "aufgeloest": "nie"
+  },
+  {
+   "geoeffnet": "0:32",
+   "frage": "Kann man eine Farbe beschreiben, ohne auf ein Objekt zu zeigen?",
+   "aufgeloest": "0:38"
+  }
+ ],
+ "re_hooks": [
+  {
+   "t": "0:15",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Plötzlicher Farbwechsel der gesamten Szene von Rot auf Grün."
+  },
+  {
+   "t": "0:26",
+   "mittel": "Wendung",
+   "beschreibung": "Beispiel mit der Ampel zeigt die praktische Konsequenzlosigkeit des Problems."
+  },
+  {
+   "t": "0:44",
+   "mittel": "Ortswechsel",
+   "beschreibung": "Wechsel ins Labor-Setting (Wissenschafts-Aspekt)."
+  },
+  {
+   "t": "0:56",
+   "mittel": "Bildwechsel",
+   "beschreibung": "Split-Screen beim Sonnenuntergang (emotionaler Anker)."
+  }
+ ],
+ "payoff": {
+  "wann": "0:43",
+  "was": "Die Erkenntnis, dass Wissenschaft zwar Wellenlängen messen kann, aber niemals das 'Gefühl' einer Farbe beweisen kann."
+ },
+ "techniken": [
+  "Du-Ansprache 0:00",
+  "Gedankenexperiment 0:15",
+  "Visualisierung abstrakter Konzepte (Farbfilter) 0:18",
+  "Analogien (Apfel/Gras) 0:17",
+  "Split-Screen Vergleich 0:56"
+ ],
+ "ende": {
+  "loop": true,
+  "cta": "keiner",
+  "pointe": "Die Abschlussfrage führt direkt zurück zur Hook-Frage."
+ },
+ "ton": "Nachdenklich, philosophisch, ruhig",
+ "zielgruppe_vermutet": "Neugierige, Psychologie-Interessierte, junge Erwachsene",
+ "laenge_s": 58,
+ "woerter_pro_satz_mittel": 12.8,
+ "uebernehmen": [
+  "Start mit einer 'Was wäre wenn'-Frage, die ein alltägliches Dogma angreift.",
+  "Komplexe philosophische Probleme (Qualia) durch simple Alltagsgegenstände (Apfel, Ampel) erklären.",
+  "Visuelle 'Aha'-Momente durch Farbfilter/Split-Screens erzeugen, die das Gesagte 1:1 spiegeln.",
+  "Emotionale Rahmung am Ende (Sonnenuntergang), um den Zuschauer zum Verweilen in Gedanken zu bewegen."
+ ],
+ "vermeiden": [
+  "Fehlender CTA (ein 'Schreib es in die Kommentare' hätte hier gut funktioniert).",
+  "Manchmal etwas zu langsames Sprechtempo für die heutige Aufmerksamkeitsspanne."
+ ],
+ "passt_zu_kanaelen": [
+  "psychotricks",
+  "wahre-storys",
+  "wie-gemacht"
+ ],
+ "_modell": "gemini-3-flash-preview",
+ "_quelle": "dea1437a-v26300gc0001dchpmdfog65g4qt1bn50.mp4",
+ "_kanal": "warum-ist-das-so",
+ "_datum": "2026-12-25"
+}
