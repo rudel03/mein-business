@@ -24,7 +24,9 @@
 | pe013 Weather | https://uploads.postiz.com/4QqiYfQ0cr.mp4 | 30.12.2026, 17:00 | veröffentlicht (Post `cmy982z580gd4nw07ca2wmrov`), 42,8 s |
 | pe014 Calm Down | https://uploads.postiz.com/PUj3HC0iPB.mp4 | 31.12.2026, 12:00 | veröffentlicht (Post `cmyanabcv00rsqo07u77amj26`), 42,0 s |
 | pe015 Dentist | https://uploads.postiz.com/zU02Zi73D5.mp4 | 31.12.2026, 17:00 | veröffentlicht (Post `cmyanabdk00rtqo07a59g649c`), 43,7 s |
-| pe016 Late Present | https://uploads.postiz.com/gvelivlVXM.mp4 | 01.01.2027, 12:00 | geplant (Post `cmyc3n75i0ajimr07nlwpkiso`), 40,8 s |
-| pe017 Quiet Couch | https://uploads.postiz.com/r1OsV2AhxL.mp4 | 01.01.2027, 17:00 | geplant (Post `cmyc3n7br0ajjmr07y068xa2i`), 42,5 s |
+| pe016 Late Present | https://uploads.postiz.com/gvelivlVXM.mp4 | 01.01.2027, 12:00 | veröffentlicht (Post `cmyc3n75i0ajimr07nlwpkiso`), 40,8 s |
+| pe017 Quiet Couch | https://uploads.postiz.com/r1OsV2AhxL.mp4 | 01.01.2027, 17:00 | veröffentlicht (Post `cmyc3n7br0ajjmr07y068xa2i`), 42,5 s |
+| pe018 Good News | https://uploads.postiz.com/j78y6uAK1c.mp4 | 02.01.2027, 12:00 | geplant (Post `cmydi2bb10csdqj06g6intf0g`), 42,6 s |
+| pe019 Just Call | https://uploads.postiz.com/VwOkczvaKZ.mp4 | 02.01.2027, 17:00 | geplant (Post `cmydi2bbt0cseqj06wyfy0uaz`), 41,8 s |
 
 Alte pe003-Fassung mit Glasköpfen (Post `cmy24bct811ripc08zspzw3se`) am 25.12. gelöscht.

@@ -31,6 +31,8 @@ Seit 22.12.2026 neu ausgerichtet: Tricks im Umgang mit Menschen. Status: ☐ off
 - ☑ pe015 · Say thank you late: Dank freut mehr und ist weniger peinlich als erwartet (Kumar & Epley 2018, Zusammenfassung gelesen)
 - ☑ pe016 · Give the late present: Schenkende fürchten mehr Schaden, als Beschenkte empfinden (Haltman u. a. 2024, Pressemitteilung gelesen)
 - ☑ pe017 · Let it be quiet: Pausen verbinden Freunde, Fremde nicht (Templeton u. a. 2023)
+- ☑ pe018 · Share your good news: verschwiegene Erfolge kränken Nahestehende (Roberts u. a. 2021)
+- ☑ pe019 · Call, don't type: Stimme verbindet mehr als Text und ist nicht peinlicher (Kumar & Epley 2021)
 - ☐ Ask for a small favor: der Benjamin-Franklin-Effekt (Jecker & Landy 1969, zu prüfen, alte und kleine Studie; nur ehrlich gemeinte Bitten)
 
 ## Nicht verwenden
