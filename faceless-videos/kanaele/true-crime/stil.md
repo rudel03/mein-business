@@ -7,5 +7,5 @@ Noch keine Referenzvideos. Wird aus Referenzen des Inhabers abgeleitet (Skill `r
 |---|---|---|---|
 
 ## Startstil (Annahme bis zur ersten Referenz)
-- 60–75 s, Hook = rätselhaftes Beweisstück, Zeitstempel-Etiketten (Ort · Datum · Uhrzeit), Pinnwand mit roten Fäden als roter Faden, „aber/deshalb“-Kette, Auflösung über den einen Beweis, ruhige ernste Stimme, dunkle Szenen mit einem Akzent.
+- 50–58 s, Hook = rätselhaftes Beweisstück, Zeitstempel-Etiketten (Ort · Datum · Uhrzeit), Pinnwand mit roten Fäden als roter Faden, „aber/deshalb“-Kette, Auflösung über den einen Beweis, ruhige ernste Stimme, dunkle Szenen mit einem Akzent.
 - Abgrenzung: `wahre-storys` = Coups/Hochstapler mit Augenzwinkern; `true-crime` = ernste Gewaltfälle, sachlich.

@@ -7,5 +7,5 @@ Noch keine Referenzvideos. Wird aus Referenzen des Inhabers abgeleitet (Skill `r
 |---|---|---|---|
 
 ## Startstil (Annahme bis zur ersten Referenz)
-- 60–75 s, Du-Situation-Hook („Stell dir vor, dir tut ein Arm weh, den du nicht mehr hast.“), „aber/deshalb“-Kette, Aufbrechen-Szene (Gehirn-Querschnitt, leuchtende Signale), Aha- oder Loop-Ende.
+- 50–58 s, Du-Situation-Hook („Stell dir vor, dir tut ein Arm weh, den du nicht mehr hast.“), „aber/deshalb“-Kette, Aufbrechen-Szene (Gehirn-Querschnitt, leuchtende Signale), Aha- oder Loop-Ende.
 - Übernimmt bestätigte Trends aus `wissen/stil-trends.md` (1-Wort-Untertitel, Abstraktes sichtbar machen, Einwand abräumen).

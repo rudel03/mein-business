@@ -25,7 +25,7 @@ Jedes neue Video wird **genau so** gemacht. Abweichungen nur, wenn der Inhaber e
 > - **Transkript (12 Beats, ≈ 240 Wörter):** 1 Hook „Digga, dieser Typ [macht X ganz Einfaches]. Und macht damit verfickt viel Kohle.“ → 2 Name + „Klingt scheiß langweilig, ist aber safe geil.“ → 3 „Pass auf, ganz easy:“ Alltagsszene des Zuschauers (Mama will …) → 4 Preis mit Quelle + frecher Nachsatz („Für nen scheiß Baum, der im Januar im Müll liegt.“) → 5 „Jetzt rechnen wir mal. Sagen wir …“ Menge × Preis = Summe „an einem verfickten Tag“ + Zeitraum → 6 „Aber ehrlich:“ alle Kosten in einem Satz (Einkauf, Miete, Mindestlohn) + „Der Rest gehört dem Chef.“ → 7 „Und das Krasseste:“ Kontrast-Fakt (8–12 Jahre wachsen vs. 2 Minuten verkauft) → 8 „Dann die Extras:“ Liste mit „extra. … extra. Alles scheiß extra.“ → 9 „Und der fetteste Trick:“ zweite Einnahme → 10 „Pro-Tipp:“ nützlich + derb → 11 „Und jetzt das Beste:“ Plotwist logisch aus dem Geschäft übertrieben → 12 trockene Pointe, die den Kunden trifft („verkauft dir deinen eigenen Baum … Zehn Euro teurer. Wegen Inflation, Alter.“).
 > - **Sinn:** Geschäft in Satz 1 klar, jeder Schritt realistisch und logisch, Absurdes NUR in Beat 11–12. Keine Nebenfiguren/Running Gags, die man erst erklären muss.
 > - **Frechheit:** Kraftausdruck („verfickt“, „scheiß“, „Scheiß-“, „geil“) in ≈ 10 von 12 Sätzen, „Digga“ 1× (Hook), „Bruder“/„Alter“ je 1×, nie am Zeilenende „Bruder“ (Akzent).
-> - **Tempo:** 73 s bei Orion-Rezept (🔒 unverändert). Länge vorab: fertig ≈ 0,76 × Summe der Roh-Sprachdateien → Ziel 60–75 s.
+> - **Tempo:** 73 s bei Orion-Rezept (🔒 unverändert). Länge vorab: fertig ≈ 0,76 × Summe der Roh-Sprachdateien → Ziel 50–58 s (unter 60 s, seit 22.12.2026).
 > - **Editing:** 18 Einstellungen, lange Sätze auf 2 Einstellungen, jede Zahl als 3D-Etikett am Objekt (gelb Zahl, grün Gewinn, rot Kosten), Zähler die hochlaufen (Kasse, Jahre), Szene passt wörtlich zum Satz, Stimmung passend zur Saison (Nacht + Schnee + Lichterkette), Figuren mit Mimik (`W.face`), Schilder/Etiketten nie am Bildrand abgeschnitten (Kontaktbogen prüfen).
 
 > ## 🔒 STIMM-REZEPT EINGEFROREN (27.11.2026) – NUR MIT AUSDRÜCKLICHEM OK DES INHABERS ÄNDERN
@@ -37,7 +37,7 @@ Jedes neue Video wird **genau so** gemacht. Abweichungen nur, wenn der Inhaber e
 > - **„Digga“ höchstens 1× pro Video** (am besten im Hook). Sonst „Bruder“, „Alter“, „safe“, „krass“ und die Kraftausdrücke.
 > - ~~Geschmeidig sprechen: ganzer Text in einem Sprach-Auftrag (`audio_full`)~~ → **ZURÜCKGENOMMEN** (siehe 🔒 oben). Weniger Kommas/Doppelpunkte im Sprechtext („Jetzt rechnen wir mal.“ statt „Jetzt rechnen wir, Digga:“), Rückfragen mit „?“ („Und das Krasseste?“).
 > **Länge & Tempo (Feedback 27.11.2026, gilt ab sofort):**
-> - **Ziel 60–70 Sekunden** („nur bisschen über eine Minute“) → **ca. 190–210 Wörter, 10 Sätze/Beats** statt 13. Bausteine zusammenfassen: Preis+Marge in einen Satz, Kosten+Ehrlichkeit in einen Satz.
+> - **Ziel 50–58 Sekunden, immer unter 1 Minute** (Inhaber 22.12.2026, ersetzt „bisschen über eine Minute“) → **ca. 160–185 Wörter, 8–9 Sätze/Beats**. Bausteine zusammenfassen: Preis+Marge in einen Satz, Kosten+Ehrlichkeit in einen Satz.
 > - **Stärkere Hooks:** erster Satz = überraschende Zahl oder Behauptung + Neugier-Lücke, die der Zuschauer sofort aufgelöst haben will. Formeln: „Ein Typ in Deutschland soll 15.000 X besitzen. Und du hast dich nie gefragt, warum.“ · „Dieses Teil an jeder Hauswand bringt mehr Geld als …“ · „Leute zahlen jeden Monat dafür, dass …“. Kein „Heute erkläre ich…“, kein Name des Geschäfts als erstes Wort.
 > - **Kein Gelaber, keine langweiligen Infos:** jeder Satz muss entweder eine überraschende Zahl, einen Aha-Moment oder einen Lacher bringen. Weg mit Aufzählungen ohne Zahl, Wiederholungen und Allgemeinplätzen.
 > - Referenz: `skripte/010-kaugummiautomaten/` (Hook, 10 Beats, ~65 s).
@@ -116,4 +116,4 @@ Weitere freigegebene Plotwist-Ideen: Callcenter ruft sich selbst an und wird „
 3. Jeden Satz/Beat einzeln mit Orion erzeugen (`generate_audio_batch`, Zahlen ausgeschrieben) → `audio/01.mp3 …`.
 4. Szenen: vorhandene Einstellungen aus `engine/scenes/*.js` und `_common.js` wiederverwenden (towersShot, tipShot …), neue nur bei Bedarf. Vorschau: `node engine/render3d.mjs plan.json st --stills 1,4,7`.
 5. `python3 -I pipeline/make_video.py skripte/<nr>-<thema>/video.json` (≈ 10 min). Neue Sitzung: vorher `bash pipeline/setup.sh`.
-6. Prüfen: Standbilder ansehen, Whisper-Transkript einer Zeile gegenlesen, Länge 60–85 s.
+6. Prüfen: Standbilder ansehen, Whisper-Transkript einer Zeile gegenlesen, Länge unter 60 s.
