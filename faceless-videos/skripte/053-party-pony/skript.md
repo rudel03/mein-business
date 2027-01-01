@@ -4,20 +4,20 @@
 2. **Du**: Scheiße! Mama darf das Pony nicht sehen!
 3. **Du:** Oma! Putz das weg! Ich zahl dir 200 Euro!
 4. **Oma**: Bin schon da, du Pfeife!
-5. **Erzähler**: Oma putzt wie verrückt. Sie wäscht sogar das Pony. Mit Shampoo!
+5. **Erzähler**: Oma putzt alles. Sogar das Pony!
 6. **Erzähler**: Dann ist die Stunde um. Mama klingelt! Und das Pony schläft immer noch!
-7. **Du**: Ich hab eine Idee! Wir verkleiden das Pony als Oma!
-8. **Erzähler**: Du nimmst Omas Brille. Dann ihr Kopftuch. Fertig ist die neue Oma!
+7. **Du**: Oma! Ich hab eine Idee! Wir verkleiden das Pony!
+8. **Erzähler**: Ihr setzt das Pony hin. Brille drauf. Kopftuch drauf. Fertig ist die neue Oma!
 9. **Erzähler**: Die Tür geht auf. Mama guckt aufs Sofa.
 10. **Mama**: Hallo Oma! Hast du neue Zähne?
 11. **Erzähler**: Oh nein! Keiner sagt was!
 12. **Mama**: Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!
 13. **Pony**: Nö!
 
-## Stand 1.1.2027, 11:41 Uhr: ❌ nicht hochgeladen, Platz 1.1. 12:00 Uhr frei gelassen
-Fassung im Ordner = v25, 13 Sätze, 32,7 s. Szene `engine/scenes/pony_knete.js`, Einstieg C.
-**Beste Fassung bisher: v23.** Sie unterscheidet sich nur in Satz 7: „Oma! Ich hab eine Idee! Wir verkleiden das Pony!“. Sie fiel wegen eines einzigen Werts durch (klar 7,5 statt 8).
-Nächster Ansatz: Satz 5 (Putzen) kürzen oder streichen, er wurde bei v25 in beiden Skript-Läufen von einem Drittel und mehr weggewischt. Und das Verkleiden langsamer zeigen: Das Pony schläft und sitzt im nächsten Bild plötzlich wach da. Das ist der letzte Einwand, der immer wiederkommt.
+## Stand 1.1.2027 abends: v26 fertig, ⏳ Test am 2.1. um 9:20 Uhr, Platz 12:00 Uhr
+Fassung im Ordner = **v26**, 13 Sätze, 31,4 s, 213 Wörter/min, −14,2 LUFS, 11 % Stille. Szene `engine/scenes/pony_knete.js`, Einstieg C (bestanden, Satz 1 und Bild 1 unverändert).
+Neu gegen v23 (dort fehlte nur ein Wert): Putz-Satz halb so lang („Oma putzt alles. Sogar das Pony!“), und man sieht, wie das Pony schlafend hingesetzt wird, erst mit der Brille geht es auf.
+Technik und Kontaktbogen ✅. Skript-Test zweimal und Klarheits-Test zweimal stehen noch aus. Am 2.1. höchstens 3 Fassungen, dann Platz frei lassen und die Idee wechseln.
 
 ## Warum dieses Thema (vidIQ, 20 Credits, 31.12.)
 - Am besten laufen Oma/Familie plus ein Ding aus dem Alltag (035, 048). 048: 1.856 Aufrufe, 56 % angesehen. 050: 64 % angesehen, aber nur 227 Aufrufe. 047: 1.098 Aufrufe, 54 % angesehen, von den Zuschauern bei Sekunde 3 sind bei Sekunde 12 noch rund 71 % da.
@@ -51,6 +51,8 @@ Klarheits-Test, je klar / überreizt (Hürde: jeder Wert klar ≥ 8 und überrei
 | **v23** | „Ich hab eine Idee!“ | 7,5/3,5 · 9,0/3,0 | 9,0/3,0 · 10/2,5 | ❌ **ein Wert (7,5)** |
 | v24 | „Dann erkennt Mama es nicht!“ | 8,5/5,5 · 8,5/6,0 | 10/3,0 · 10/3,0 | ❌ |
 | v25 | „… das Pony als Oma!“ | 9,0/3,5 · 7,0/4,5 | 8,0/4,0 · 8,0/4,5 | ❌ |
+
+v26 am Abend nur mit dem Reserve-Modell (Hauptmodelle leer): 7,5/7,5 mit Ton, 7,5/6,0 ohne Ton ❌. Dieses Modell urteilt gröber und strenger: Ein fast gleiches Skript bekam dort Sog 6,3 statt 7,6 bis 8,4. Die Werte sind nicht vergleichbar, es zählt der Test mit den Hauptmodellen. „Plötzlich verkleidet“ kam nicht mehr vor, neu: „zwei Omas im Bild“.
 
 Skript-Test (Sog, zwei Läufe): v20 8,6 / 8,5 · v21 7,7 / 8,1 · v23 8,2 / 8,4 (ein Lauf nur 4 Antworten) · v24 8,3 / 8,0 · v25 7,6 / 7,7. Lacher: „Neue Zähne?“ 5 bis 6 von 6, „Nö!“ 5 bis 6 von 6, „unklar“ immer leer. Satz „Oma putzt wie verrückt“ verliert in v23 (2 von 4, 2 von 6) und v25 (2 und 5 von 6) in beiden Läufen mindestens ein Drittel, Satz 2 und 3 und „Bin schon da“ teils auch. Nach §0b Nr. 8 ist das **noch offen**.
 
