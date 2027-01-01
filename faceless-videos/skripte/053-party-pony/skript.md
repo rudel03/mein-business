@@ -1,33 +1,62 @@
 # 053 „Pony auf dem Sofa“ (Putzdienst nach der Party, Business Bruder, 31.12.2026)
 
 1. **Erzähler**: Auf deinem Sofa schläft ein Pony. Und Mama kommt in einer Stunde!
-2. **Du**: Scheiße! Wer hat das Pony eingeladen?!
-3. **Erzähler**: Gestern war deine Party. Jetzt liegt überall Müll!
-4. **Erzähler**: Da klingelt es. Oma steht vor der Tür. Mit Eimer und Besen!
-5. **Oma**: Ich putz dir das weg! Für 200 Euro!
-6. **Erzähler**: Oma putzt wie verrückt. Sie putzt sogar das Pony. Mit der Klobürste!
-7. **Nachbar**: Hey! Könnt ihr auch bei mir putzen? Ich geb euch 200 Euro!
-8. **Erzähler**: Klar! Denn das ganze Haus hat gestern gefeiert. Vier Wohnungen! Das macht 800 Euro! Verdammt leicht!
-9. **Erzähler**: Aber dann hält unten ein Taxi. Mama ist da! Und das Pony muss weg!
-10. **Du**: Oma! Gib mir deine Brille!
-11. **Erzähler**: Schnell! Du verkleidest das Pony als Oma!
-12. **Erzähler**: Die Tür geht auf. Mama guckt aufs Sofa.
-13. **Mama**: Hallo Oma! Hast du neue Zähne?
-14. **Erzähler**: Du sagst nichts. Das Pony sagt auch nichts.
-15. **Mama**: Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!
-16. **Pony**: Nö!
+2. **Du**: Scheiße! Mama darf das Pony nicht sehen!
+3. **Du:** Oma! Putz das weg! Ich zahl dir 200 Euro!
+4. **Oma**: Bin schon da, du Pfeife!
+5. **Erzähler**: Oma putzt wie verrückt. Sie wäscht sogar das Pony. Mit Shampoo!
+6. **Erzähler**: Dann ist die Stunde um. Mama klingelt! Und das Pony schläft immer noch!
+7. **Du**: Ich hab eine Idee! Wir verkleiden das Pony als Oma!
+8. **Erzähler**: Du nimmst Omas Brille. Dann ihr Kopftuch. Fertig ist die neue Oma!
+9. **Erzähler**: Die Tür geht auf. Mama guckt aufs Sofa.
+10. **Mama**: Hallo Oma! Hast du neue Zähne?
+11. **Erzähler**: Oh nein! Keiner sagt was!
+12. **Mama**: Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!
+13. **Pony**: Nö!
 
-## Stand 31.12.2026: Fassung 4 (Video h53v7)
-Länge 45,5 s, rund 215 Wörter/min (§00c). Szene `engine/scenes/pony_knete.js`, Einstiege A, B, C (Standard A). Passt zu Neujahr: „Gestern war deine Party.“
-Grund fürs Ende: Pony und Mama tragen denselben pinken Partyhut. Man sieht ihn im ersten Bild am Pony, im Taxi an Mama und am Schluss auf Mamas Suchplakat.
+## Stand 1.1.2027, 11:41 Uhr: ❌ nicht hochgeladen, Platz 1.1. 12:00 Uhr frei gelassen
+Fassung im Ordner = v25, 13 Sätze, 32,7 s. Szene `engine/scenes/pony_knete.js`, Einstieg C.
+**Beste Fassung bisher: v23.** Sie unterscheidet sich nur in Satz 7: „Oma! Ich hab eine Idee! Wir verkleiden das Pony!“. Sie fiel wegen eines einzigen Werts durch (klar 7,5 statt 8).
+Nächster Ansatz: Satz 5 (Putzen) kürzen oder streichen, er wurde bei v25 in beiden Skript-Läufen von einem Drittel und mehr weggewischt. Und das Verkleiden langsamer zeigen: Das Pony schläft und sitzt im nächsten Bild plötzlich wach da. Das ist der letzte Einwand, der immer wiederkommt.
 
 ## Warum dieses Thema (vidIQ, 20 Credits, 31.12.)
 - Am besten laufen Oma/Familie plus ein Ding aus dem Alltag (035, 048). 048: 1.856 Aufrufe, 56 % angesehen. 050: 64 % angesehen, aber nur 227 Aufrufe. 047: 1.098 Aufrufe, 54 % angesehen, von den Zuschauern bei Sekunde 3 sind bei Sekunde 12 noch rund 71 % da.
 - Deutscher Ausreißer im Umfeld: „Was hat Oma unter der Haube?“ (kleiner Kanal, 1,6 Mio. Aufrufe, 1:01). Übernommen ist nur der Aufbau: Oma, ein klares Ziel mit Frist, Schluss durch ein Missverständnis. Hier: Frist „Mama kommt in einer Stunde“, Satz 2 ist sofort eine Reaktion.
 
 ## Zahlen
-200 € pro Wohnung, 4 × 200 € = 800 €, ist ein BEISPIEL (so im Bild). Beleg: Grund-/Endreinigung bei starker Verschmutzung 3 bis 10 € pro m² (https://meister-job.de/was-kosten-wohnung-reinigen/), 5 bis 10 € pro m² (https://www.hausjournal.net/grundreinigung-wohnung-kosten). Für 40 bis 50 m² sind 200 € realistisch.
+200 € für einmal Putzen ist ein BEISPIEL (steht so auf dem Schein). Beleg: Grund-/Endreinigung bei starker Verschmutzung 3 bis 10 € pro m² (https://meister-job.de/was-kosten-wohnung-reinigen/), 5 bis 10 € pro m² (https://www.hausjournal.net/grundreinigung-wohnung-kosten). Für 40 bis 50 m² sind 200 € realistisch.
 
+## Tests am 1.1.2027
+Einstieg C: 46 / 48 / 57 (Schnitt 50,3; Hürde 41) ✅. Einstieg A: Schnitt 43 ❌.
+
+Klarheits-Test, je klar / überreizt (Hürde: jeder Wert klar ≥ 8 und überreizt ≤ 5):
+| Video | Änderung | mit Ton | ohne Ton | |
+|---|---|---|---|---|
+| v7 | Fassung 4, Nachbarn | 7,5/6,0 · 7,5/4,0 | 6,0/7,5 · 7,5/6,0 | ❌ |
+| v8 | | 8,5/5,5 · 9,0/5,5 | 6,5/6,5 · 6,5/6,5 | ❌ |
+| v9 | Schild „Oma verdient 800 €“ | 9,0/6,5 · 8,5/5,0 | 6,0/6,0 · 6,0/8,0 | ❌ |
+| v10 | Pony kostet extra | 8,5/5,5 · 9,0/4,5 | 8,0/3,0 · 8,0/3,0 | ❌ |
+| v11 | | 8,0/6,0 · 7,0/6,0 | 8,0/3,0 · 7,5/3,5 | ❌ |
+| v12 | | 9,5/5,0 · 8,0/4,0 | 8,0/3,5 · 7,0/6,5 | ❌ |
+| v13 | Preisschild | 8,0/5,5 · 8,5/6,0 | 8,0/5,0 · 8,0/5,0 | ❌ |
+| v14 | „Mama darf das Pony nicht sehen“ | 9,0/4,5 · 9,0/4,5 | 8,0/3,0 · 7,5/3,0 | ❌ |
+| v15 | Schild um den Hals | 7,0/5,0 · 8,0/6,0 | 7,5/4,5 · 8,0/3,5 | ❌ |
+| v16 | Anruf | 7,5/6,0 · 8,0/6,0 | 8,5/5,0 · 7,5/6,0 | ❌ |
+| v17 | | 7,0/7,0 · 8,0/6,0 | 7,5/4,0 · 7,5/4,0 | ❌ |
+| v18 | 200 € am Telefon | 8,5/6,0 · 8,0/6,0 | 7,5/3,5 · 8,0/3,0 | ❌ |
+| v19 | | 7,5/7,0 · 7,5/6,5 | 7,0/6,5 · 8,5/3,5 | ❌ |
+| v20 | „Die Stunde ist um“ | 8,5/3,5 · 8,5/5,5 | 9,0/5,0 · 8,0/6,0 | ❌ |
+| v21 | Shampoo statt Klobürste | 9,0/5,5 · 9,0/3,5 | 9,0/3,0 · 8,5/2,5 | ❌ ein Wert (5,5) |
+| v22 | Oma bleibt im Bild | 8,0/6,0 · 8,0/4,5 | 8,0/3,0 · 8,5/3,0 | ❌ ein Wert (6,0) |
+| **v23** | „Ich hab eine Idee!“ | 7,5/3,5 · 9,0/3,0 | 9,0/3,0 · 10/2,5 | ❌ **ein Wert (7,5)** |
+| v24 | „Dann erkennt Mama es nicht!“ | 8,5/5,5 · 8,5/6,0 | 10/3,0 · 10/3,0 | ❌ |
+| v25 | „… das Pony als Oma!“ | 9,0/3,5 · 7,0/4,5 | 8,0/4,0 · 8,0/4,5 | ❌ |
+
+Skript-Test (Sog, zwei Läufe): v20 8,6 / 8,5 · v21 7,7 / 8,1 · v23 8,2 / 8,4 (ein Lauf nur 4 Antworten) · v24 8,3 / 8,0 · v25 7,6 / 7,7. Lacher: „Neue Zähne?“ 5 bis 6 von 6, „Nö!“ 5 bis 6 von 6, „unklar“ immer leer. Satz „Oma putzt wie verrückt“ verliert in v23 (2 von 4, 2 von 6) und v25 (2 und 5 von 6) in beiden Läufen mindestens ein Drittel, Satz 2 und 3 und „Bin schon da“ teils auch. Nach §0b Nr. 8 ist das **noch offen**.
+
+Technik v25 ✅: 32,7 s, −14,2 LUFS, 10 % Stille, 3 Pausen über 0,2 s, Kontaktbogen gesehen.
+
+# Ältere Fassungen (31.12.2026, nur zum Nachlesen)
 ## Skript-Test
 | Fassung | Sog | Schluss erraten | Ergebnis |
 |---|---|---|---|

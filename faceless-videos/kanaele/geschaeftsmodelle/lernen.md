@@ -193,3 +193,11 @@ Rang-Korrelation rund −0,1: praktisch Zufall. Der Test erkennt nur den Haufen 
 
 ## Einwand kommt immer wieder = Skript ändern (053, 31.12.2026)
 Sechs Video-Fassungen mit gleichem Text und neuen Bildern brachten in jedem Lauf denselben Einwand („plötzlich Putzgeschäft im ganzen Haus“). Regel: Kommt ein Einwand in der zweiten Fassung wieder, zuerst den Satz ändern und mit `skript_test.py` prüfen, dann rendern. Außerdem Kontingent einteilen: Klarheits-Test höchstens 3 Fassungen am Abend, sonst fehlt er für die letzte.
+
+## Was 053 klarer gemacht hat und was nicht (1.1.2027, 19 Fassungen)
+- **Ursache in die Geschichte legen, nicht erklären.** „Ich zahl dir 200 Euro!“ am Telefon, dann steht Oma in der Tür: verstanden. Der Erklärsatz „Die hat eine Putzfirma“ wurde von 5 von 5 und 5 von 6 weggewischt.
+- **Eingeblendete Schilder und Zahlen stören.** Geldpille, Preisschild und „Oma verdient 800 €“ wirkten wie Werbung oder Mathe. Besser: ein Schein in der Hand, „BEISPIEL“ klein darauf.
+- **Wer gleich wieder gebraucht wird, bleibt im Bild.** Oma fehlte zwischen Putzen und Verkleiden, das meldeten die Tester als „plötzlich steht Oma da“.
+- **Etwas Harmloses ist klarer als etwas Ekliges.** Shampoo statt Klobürste: klar 9,0 / 9,0 / 9,0 / 8,5.
+- **Der Klarheits-Test schwankt um etwa 1 Punkt**, auch beim selben Video (v25 mit Ton: 9,0 und 7,0). Wer oft genug testet, besteht irgendwann durch Zufall. Deshalb dieselbe Datei nie so lange neu testen, bis sie besteht.
+- **Zu viel an einem Tag:** 19 Fassungen einer Folge haben den Platz trotzdem nicht gerettet. Künftig nach 5 durchgefallenen Fassungen eine andere Idee nehmen.

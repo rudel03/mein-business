@@ -4,21 +4,18 @@ import sys,json,subprocess,os
 from concurrent.futures import ThreadPoolExecutor
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+"/../../pipeline")
 V=dict(E="aTTiK3YzK3dXETpuDE2h",D="VBhW9TV6mNHCxbcqSl17",C="8tJgFGd1nr7H5KLTvjjt",F="vPFocGjG5CEBbSByU2UY",K="tZPwJezAhAZUGGBZDmR0",N="gDQfVolj9RbmXgumLcOq",O="p2Wol3C7j3rHbfOrbL18")   # Ben, Basti Boom, Captain Comedy (Papa), Klara, Simon Deep (Opa/Maulwurf), O = Lisa (Oma, vom Inhaber gewählt 30.12.2026)
-T=[('E', 'Auf deinem Sofa schläft ein Pony. Und Mama kommt in einer Stunde!', '[shocked] [speaking fast] ', .12),
-('D', 'Scheiße! Wer hat das Pony eingeladen?!', '[shocked] [shouting] ', .12),
-('E', 'Gestern war deine Party. Jetzt liegt überall Müll!', '[amused] [speaking fast] ', .12),
-('E', 'Da klingelt es. Oma steht vor der Tür. Mit Eimer und Besen!', '[excited] [speaking fast] ', .12),
-('O', 'Ich putz dir das weg! Für 200 Euro!', '[proud] [excited] ', .12),
-('E', 'Oma putzt wie verrückt. Sie putzt sogar das Pony. Mit der Klobürste!', '[amused] [speaking fast] ', .12),
-('K', 'Hey! Könnt ihr auch bei mir putzen? Ich geb euch 200 Euro!', '[desperate] [shouting] [speaking fast] ', .12),
-('E', 'Klar! Denn das ganze Haus hat gestern gefeiert. Vier Wohnungen! Das macht 800 Euro! Verdammt leicht!', '[proud] [excited] [speaking fast] ', .12),
-('E', 'Aber dann hält unten ein Taxi. Mama ist da! Und das Pony muss weg!', '[shocked] [speaking fast] ', .12),
-('D', 'Oma! Gib mir deine Brille!', '[panicked] [shouting] ', .12),
-('E', 'Schnell! Du verkleidest das Pony als Oma!', '[excited] [speaking fast] ', .25),
-('E', 'Die Tür geht auf. Mama guckt aufs Sofa.', '[suspenseful] [speaking fast] ', .15),
-('F', 'Hallo Oma! Hast du neue Zähne?', '[cheerful] ', .2),
-('E', 'Du sagst nichts. Das Pony sagt auch nichts.', '[whispers] [nervous] ', .25),
-('F', 'Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!', '[cheerful] [speaking fast] ', .3),
+T=[('E', 'Auf deinem Sofa schläft ein Pony. Und Mama kommt in einer Stunde!', '[shocked] [speaking fast] ', 0.12),
+('D', 'Scheiße! Mama darf das Pony nicht sehen!', '[shocked] [speaking fast] ', 0.12),
+('D', 'Oma! Putz das weg! Ich zahl dir 200 Euro!', '[nervous] [speaking fast] ', 0.12),
+('O', 'Bin schon da, du Pfeife!', '[proud] [excited] ', 0.12),
+('E', 'Oma putzt wie verrückt. Sie wäscht sogar das Pony. Mit Shampoo!', '[amused] [speaking fast] ', 0.12),
+('E', 'Dann ist die Stunde um. Mama klingelt! Und das Pony schläft immer noch!', '[shocked] [speaking fast] ', 0.12),
+('D', 'Ich hab eine Idee! Wir verkleiden das Pony als Oma!', '[excited] [speaking fast] ', 0.12),
+('E', 'Du nimmst Omas Brille. Dann ihr Kopftuch. Fertig ist die neue Oma!', '[excited] [speaking fast] ', 0.25),
+('E', 'Die Tür geht auf. Mama guckt aufs Sofa.', '[suspenseful] [speaking fast] ', 0.15),
+('F', 'Hallo Oma! Hast du neue Zähne?', '[cheerful] ', 0.2),
+('E', 'Oh nein! Keiner sagt was!', '[whispers] [nervous] ', 0.25),
+('F', 'Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!', '[cheerful] [speaking fast] ', 0.3),
 ('C', 'Nö!', '[deadpan] ', 0)]
 if "--neu" in sys.argv:
     nr=[int(a) for a in sys.argv[2:]] or range(len(T))
