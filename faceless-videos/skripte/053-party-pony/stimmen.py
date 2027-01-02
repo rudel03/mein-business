@@ -8,13 +8,13 @@ T=[('E', 'Auf deinem Sofa schläft ein Pony. Und Mama kommt in einer Stunde!', '
 ('D', 'Scheiße! Mama darf das Pony nicht sehen!', '[shocked] [speaking fast] ', 0.12),
 ('D', 'Oma! Putz das weg! Ich zahl dir 200 Euro!', '[nervous] [speaking fast] ', 0.12),
 ('O', 'Bin schon da, du Pfeife!', '[proud] [excited] ', 0.12),
-('E', 'Oma putzt alles. Sogar das Pony!', '[amused] [speaking fast] ', 0.12),
+('E', 'Oma putzt alles. Auch das Pony!', '[amused] [speaking fast] ', 0.12),
 ('E', 'Dann ist die Stunde um. Mama klingelt! Und das Pony schläft immer noch!', '[shocked] [speaking fast] ', 0.12),
 ('D', 'Oma! Ich hab eine Idee! Wir verkleiden das Pony!', '[excited] [speaking fast] ', 0.12),
-('E', 'Ihr setzt das Pony hin. Brille drauf. Kopftuch drauf. Fertig ist die neue Oma!', '[excited] [speaking fast] ', 0.25),
-('E', 'Die Tür geht auf. Mama guckt aufs Sofa.', '[suspenseful] [speaking fast] ', 0.15),
-('F', 'Hallo Oma! Hast du neue Zähne?', '[cheerful] ', 0.2),
-('E', 'Oh nein! Keiner sagt was!', '[whispers] [nervous] ', 0.25),
+('E', 'Ihr setzt das Pony hin. Brille drauf. Kopftuch drauf. Fertig ist die neue Oma!', '[excited] [speaking fast] ', 0.12),
+('E', 'Die echte Oma versteckt sich. Die Tür geht auf. Mama guckt aufs Sofa.', '[suspenseful] [speaking fast] ', 0.12),
+('F', 'Hallo Oma! Hast du neue Zähne?', '[cheerful] ', 0.12),
+('E', 'Oh nein! Keiner sagt was!', '[whispers] [nervous] ', 0.12),
 ('F', 'Egal! Habt ihr mein Pony gesehen? Ich hab es auf der Party verloren!', '[cheerful] [speaking fast] ', 0.3),
 ('C', 'Nö!', '[deadpan] ', 0)]
 if "--neu" in sys.argv:
