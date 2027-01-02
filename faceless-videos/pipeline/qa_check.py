@@ -45,11 +45,14 @@ DU_UNTERNEHMER = re.compile(r"\b(du verdienst|du kassierst|du nimmst|deine kunde
 CTA = re.compile(r"\b(comments?|follow|save this|subscribe|tell me|kommentar\w*|kommentier\w*|schreib\S*\s.{0,25}(drunter|runter|rein|unten|kommentar)|folgt? (uns|mir|für)|abonnier\w*|teil das|schick das)\b", re.I)
 
 
-def format_regeln(beats, dauer):
+def format_regeln(beats, dauer, kanal=None, laenge=(60, 75)):
     out = []
+    beats = [b for b in beats if not b.get("pause")]
     dritte = [(i + 1, m.group(0)) for i, b in enumerate(beats) for m in DRITTE.finditer(b["text"])]
     du = sum(1 for b in beats if DU_UNTERNEHMER.search(b["text"]))
-    if dritte or du < 3:
+    if kanal not in (None, "geschaeftsmodelle"):
+        out.append(f"✅ Perspektive: Kanal {kanal} – Unternehmer-Regel gilt nur für Business Bruder")
+    elif dritte or du < 3:
         out.append(f"❌ Perspektive: Zuschauer muss das Geschäft SELBST machen („Du kaufst…, du kassierst…“). Dritte Person gefunden: {dritte or '–'}; Unternehmer-Du-Zeilen: {du} (mind. 3)")
     else:
         out.append(f"✅ Perspektive: Du = Unternehmer ({du} Zeilen)")
@@ -182,13 +185,20 @@ def animation_gemini(video, beats):
     return gemini([{"type": "text", "text": frage}, {"type": "image_url", "image_url": {"url": "data:video/mp4;base64," + b64}}], 900)
 
 
+def laenge_soll(cfg):
+    kj = os.path.join(ROOT, "kanaele", cfg.get("kanal") or "-", "kanal.json")
+    if cfg.get("kanal") not in (None, "geschaeftsmodelle") and os.path.exists(kj):
+        return tuple(json.load(open(kj)).get("laenge_s", (60, 75)))
+    return (60, 75)
+
+
 def main():
     cfg_path = os.path.abspath(sys.argv[1]); base = os.path.dirname(cfg_path); cfg = json.load(open(cfg_path)); os.environ["VIDEO_LANG"] = cfg.get("lang", "de")
     beats = cfg["beats"]; tmp = os.path.join(base, "_tmp"); video = os.path.normpath(os.path.join(base, cfg["out"]))
     plan = json.load(open(os.path.join(tmp, "plan.json"))); mit_gemini = "--ohne-gemini" not in sys.argv
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video], capture_output=True, text=True).stdout)
     rep = [f"# Endkontrolle {os.path.basename(base)}", f"Video: `{os.path.relpath(video, ROOT)}`", ""]
-    rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer)], ""]
+    rep += ["## 1. Format-Regeln", *[f"- {z}" for z in format_regeln(beats, dauer, cfg.get("kanal"), laenge_soll(cfg))], ""]
     if mit_gemini:
         m, txt = rechtschreibung(beats, cfg["scene"], cfg_path, tmp)
         rep += [f"## 2. Rechtschreibung + Grammatik ({m or 'Gemini nicht erreichbar'})", (txt or "⚠️ nicht geprüft – selbst gegenlesen!").strip(), ""]

@@ -15,7 +15,8 @@ WPM = 175  # Sprechtempo Orion bei tempo 1.15 (gemessen ~ 166–190)
 
 def lade(pfad):
     if pfad.endswith(".json"):
-        cfg = json.load(open(pfad)); return [b["text"] for b in cfg["beats"]]
+        cfg = json.load(open(pfad))
+        return [f"(DENKPAUSE {b['pause']} s – Countdown im Bild, keine Stimme)" if b.get("pause") else b["text"] for b in cfg["beats"]]
     return [l.strip() for l in open(pfad) if l.strip()]
 
 
@@ -23,16 +24,22 @@ def saetze(t):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", t) if s.strip()]
 
 
+KANAL, LAENGE = None, (40, 57)  # werden in main() aus kanal.json gesetzt
+
+
 def regeln(beats):
+    pausen = sum(float(re.search(r"[\d.]+", b).group(0)) for b in beats if b.startswith("(DENKPAUSE"))
+    beats = [b for b in beats if not b.startswith("(DENKPAUSE")]
     out, rot, gelb = [], 0, 0
     alle = [s for b in beats for s in saetze(b)]
-    text = " ".join(beats); worte = text.split(); dauer = len(worte) / WPM * 60
+    text = " ".join(beats); worte = text.split(); dauer = len(worte) / WPM * 60 + pausen
     h = saetze(beats[0])[0] if beats else ""; hw = len(h.split())
     def ampel(ok, warn, msg):
         nonlocal rot, gelb
         sym = "🟢" if ok else ("🟡" if warn else "🔴"); rot += sym == "🔴"; gelb += sym == "🟡"; out.append(f"{sym} {msg}")
     ampel(hw <= 12, hw <= 18, f"Erster Satz {hw} Wörter: „{h}“ (Ziel ≤ 12)")
-    ampel(40 <= dauer <= 57, 30 <= dauer <= 59, f"Geschätzte Länge {dauer:.0f} s bei {WPM} Wörtern/min")
+    lo, hi = LAENGE
+    ampel(lo <= dauer <= hi, lo - 10 <= dauer <= hi + 15, f"Geschätzte Länge {dauer:.0f} s bei {WPM} Wörtern/min (Soll {lo}–{hi} s)")
     lang = [s for s in alle if len(s.split()) > 16]
     ampel(not lang, len(lang) <= 2, f"{len(lang)} Sätze über 16 Wörter" + (f": „{lang[0][:70]}…“" if lang else ""))
     kurz = sum(1 for s in alle if len(s.split()) <= 3)
@@ -54,7 +61,7 @@ def regeln(beats):
     ampel(bool(re.search(r"\b(du|dich|dir|dein\w*|you|your|you're|you've|yourself)\b", erst.lower())), True, f"Zuschauer im ersten Satz angesprochen: „{erst}“ (PRODUKTIONSREGELN §6)")
     dritte = re.findall(r"\b(dieser typ|der typ|dieser kerl|er verdient|er kassiert|er macht|er darf|sein geld|seine kohle|der chef)\b", text.lower())
     unt = sum(1 for b in beats if re.search(r"\b(du verdienst|du kassierst|du nimmst|deine kunden|dein geschäft|du machst|du brauchst|du kaufst|du stellst|du fährst|du verlangst|du startest)\b", b.lower()))
-    ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
+    if KANAL in (None, "geschaeftsmodelle"): ampel(not dritte and unt >= 3, False, f"Perspektive: Du = Unternehmer ({unt} Zeilen, Ziel ≥ 3); dritte Person: {sorted(set(dritte)) or 'keine'}")
     cta = re.search(r"\b(kommentar\w*|kommentier\w*|schreib\S*\s.{0,25}(drunter|runter|rein|unten|kommentar)|folgt? (uns|mir|für)|abonnier\w*|teil das|schick das|comments?|follow|subscribe|tell me|save this)\b", " ".join(beats[-3:]).lower())
     ampel(not cta, False, "Kein Aufruf am Ende" if not cta else f"Aufruf am Ende gefunden („{cta.group(0)}“): streichen, die Frage gehört in die Beschreibung")
     return out, rot, gelb, dauer
@@ -123,7 +130,9 @@ def main():
             kj = os.path.join(os.path.dirname(__file__), "..", "kanaele", k, "kanal.json")
             if os.path.exists(kj):
                 kd = json.load(open(kj)); ton = kd.get("ton", ton)
-                global PFLICHT
+                global PFLICHT, KANAL, LAENGE
+                KANAL = k
+                if kd.get("laenge_s"): LAENGE = tuple(kd["laenge_s"])
                 if kd.get("aufbau"): PFLICHT = " → ".join(kd["aufbau"])
     business = k == "geschaeftsmodelle"
     if business:

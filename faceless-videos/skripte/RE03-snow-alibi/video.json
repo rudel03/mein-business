@@ -1,0 +1,174 @@
+{
+ "scene": "re03_alibi",
+ "kanal": "raetsel",
+ "lang": "en",
+ "captions": false,
+ "voice": {
+  "tempo": 1.0,
+  "tight": 0.4,
+  "gap": 0.4
+ },
+ "highlight": [],
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "tick": "sound/tick.mp3",
+  "ding": "sound/ding.mp3",
+  "wrong": "sound/wrong.mp3",
+  "right": "sound/right.mp3",
+  "db": {
+   "whoosh": -17,
+   "music": -22,
+   "tick": -13
+  },
+  "music": "../../kanaele/raetsel/musik/spy-glass.mp3",
+  "right_words": [
+   "lying"
+  ],
+  "wrong_words": []
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "tick": "epidemic_sound:a68267f3-d344-42a9-a31c-620eb4f11a22",
+  "ding": "epidemic_sound:06dbcd9d-b37e-4cca-bb9f-a959463fc220",
+  "wrong": "epidemic_sound:15fb5184-c52e-4dbf-ab44-b99879eb60ba",
+  "right": "epidemic_sound:c57e0ffa-5c60-4588-9792-5f8c8a58877f"
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "audio": "audio/s01.mp3",
+   "text": "A break-in at midnight, and one of these three neighbors is lying.",
+   "say": "A break-in at midnight, and one of these three neighbors is lying.",
+   "tiles": [
+    "BREAK-IN AT MIDNIGHT",
+    {
+     "text": "ONE OF THEM IS LYING",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "shot": "b2",
+   "audio": "audio/s02.mp3",
+   "text": "Here's what you need to know.",
+   "say": "Here's what you need to know."
+  },
+  {
+   "shot": "b3",
+   "audio": "audio/s03.mp3",
+   "text": "It snowed all evening, and the snow stopped at exactly ten p.m.",
+   "say": "It snowed all evening, and the snow stopped at exactly ten p.m."
+  },
+  {
+   "shot": "b4",
+   "audio": "audio/s04.mp3",
+   "text": "After that, not a single flake fell.",
+   "say": "After that, not a single flake fell."
+  },
+  {
+   "shot": "b5",
+   "audio": "audio/s05.mp3",
+   "text": "Anna says: I was home all evening, watching TV.",
+   "say": "Anna says: I was home all evening, watching TV."
+  },
+  {
+   "shot": "b6",
+   "audio": "audio/s06.mp3",
+   "text": "Ben says: I went jogging at nine, and then I went to bed.",
+   "say": "Ben says: I went jogging at nine, and then I went to bed."
+  },
+  {
+   "shot": "b7",
+   "audio": "audio/s07.mp3",
+   "text": "Carl says: I've been home since eight. I didn't leave the house once.",
+   "say": "Carl says: I've been home since eight. I didn't leave the house once."
+  },
+  {
+   "shot": "b8",
+   "audio": "audio/s08.mp3",
+   "text": "All three cars are parked outside on the street.",
+   "say": "All three cars are parked outside on the street."
+  },
+  {
+   "shot": "b9",
+   "audio": "audio/s09.mp3",
+   "text": "So, who is lying? Five seconds. Write the name in the comments.",
+   "say": "So, who is lying? Five seconds. Write the name in the comments."
+  },
+  {
+   "shot": "denk",
+   "pause": 5,
+   "text": "",
+   "overlay": "WHO IS LYING?"
+  },
+  {
+   "shot": "b11",
+   "audio": "audio/s11.mp3",
+   "text": "Time's up. You might think it's Ben, because he admits he was outside.",
+   "say": "Time's up. You might think it's Ben, because he admits he was outside."
+  },
+  {
+   "shot": "b12",
+   "audio": "audio/s12.mp3",
+   "text": "But look at his footprints. They're covered with fresh snow.",
+   "say": "But look at his footprints. They're covered with fresh snow."
+  },
+  {
+   "shot": "b13",
+   "audio": "audio/s13.mp3",
+   "text": "He was out at nine, while it was still snowing. That matches his story.",
+   "say": "He was out at nine, while it was still snowing. That matches his story."
+  },
+  {
+   "shot": "b14",
+   "audio": "audio/s14.mp3",
+   "text": "Anna's car is buried in snow. It hasn't moved since before ten. That matches too.",
+   "say": "Anna's car is buried in snow. It hasn't moved since before ten. That matches too."
+  },
+  {
+   "shot": "b15",
+   "audio": "audio/s15.mp3",
+   "text": "Now look at Carl's car.",
+   "say": "Now look at Carl's car."
+  },
+  {
+   "shot": "b16",
+   "audio": "audio/s16.mp3",
+   "text": "There's no snow on the roof, and there are fresh tire tracks in the snow.",
+   "say": "There's no snow on the roof, and there are fresh tire tracks in the snow."
+  },
+  {
+   "shot": "b17",
+   "audio": "audio/s17.mp3",
+   "text": "If Carl had been home since eight, his car would be buried in snow, just like Anna's.",
+   "say": "If Carl had been home since eight, his car would be buried in snow, just like Anna's."
+  },
+  {
+   "shot": "b18",
+   "audio": "audio/s18.mp3",
+   "text": "And if he had driven before ten, the falling snow would have covered his roof and his tracks again.",
+   "say": "And if he had driven before ten, the falling snow would have covered his roof and his tracks again."
+  },
+  {
+   "shot": "b19",
+   "audio": "audio/s19.mp3",
+   "text": "So Carl drove his car after ten p.m. He wasn't home all evening.",
+   "say": "So Carl drove his car after ten p.m. He wasn't home all evening."
+  },
+  {
+   "shot": "b20",
+   "audio": "audio/s20.mp3",
+   "text": "That means Carl is lying.",
+   "say": "That means Carl is lying."
+  },
+  {
+   "shot": "cta",
+   "audio": "audio/s21.mp3",
+   "text": "Did you spot the car right away? Tell me in the comments, and follow for the next case.",
+   "say": "Did you spot the car right away? Tell me in the comments, and follow for the next case."
+  }
+ ],
+ "out": "../../ausgabe/RE03-snow-alibi.mp4"
+}

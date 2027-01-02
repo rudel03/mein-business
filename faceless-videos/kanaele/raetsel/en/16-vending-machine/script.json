@@ -1,0 +1,18 @@
+{"title":"Stuck in a Vending Machine – The Right Answer",
+"end":52.9, "count":25.2,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're stuck in a vending machine. And a hungry bear just paid!"],
+["press", 4.64, "He pressed B four. That's Phil!"],
+["code", 7.53, "Only the right answer opens the door."],
+["ex1", 10.2, "The machine says twelve. The chips say six. They're free!"],
+["ex2", 14.22, "The machine says six. The candy says three. Free!"],
+["ten", 18.8, "Now it tells Phil: ten. He says five. Wrong!"],
+["ask", 23.22, "So what's the right answer? Go!"],
+["ans", 35.35, "Three!"],
+["why1", 36.24, "Don't cut it in half. Count the letters!"],
+["why2", 39.12, "Twelve has six. Six has three."],
+["why3", 42.11, "And T, E, N? Three letters!"],
+["free", 44.81, "The door opens. Phil is free!"],
+["last", 47.69, "But the bear wanted B five. So Phil goes back in."]
+]}

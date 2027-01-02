@@ -1,0 +1,18 @@
+{"title":"Phil Is Drowning in Rubber Ducks – Duck Flood",
+"end":57.8, "count":28.5,
+"fast":[],
+"lines":[
+["hook", 0.15, "Phil is drowning in rubber ducks."],
+["one", 2.4, "And a few minutes ago, there was only one."],
+["handle", 4.9, "He can still get out. But only while he can reach that door handle."],
+["half", 8.3, "It's exactly halfway up the wall. Once the ducks cover it, Phil lives here."],
+["copy", 12.7, "Here's the problem. Every minute, every duck makes a copy of itself."],
+["count", 16.8, "One. Two. Four. Eight. Still cute."],
+["full", 20.6, "But after twelve minutes, the whole room is full."],
+["ask", 23.3, "So when is it half full? After six minutes? Nine? Or eleven? Go!"],
+["ans", 38.65, "Eleven minutes! Here's why."],
+["why1", 40.7, "At twelve, the room is full. But the ducks just doubled."],
+["why2", 44.0, "So one minute earlier? Exactly half."],
+["six", 46.4, "And at six minutes? Only sixty-four ducks. So Phil relaxed, and took a bath."],
+["out", 51.55, "Big mistake. Go, go, go!"],
+["cta", 53.95, "What did you guess? Uh, Phil... what's in your hand?"]]}

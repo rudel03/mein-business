@@ -1,0 +1,104 @@
+{
+"title": "Phil, a Bear and a Fridge – Lava Bridge",
+"end": 122,
+"count": 66.2,
+"fast": [],
+"lines": [
+[
+"hook", 0.2,
+"Phil is stuck on a bridge over lava. With a bear. And a fridge."
+],
+[
+"blow", 4.0,
+"And in seventeen minutes, this volcano goes boom."
+],
+[
+"promise", 7.4,
+"There is a way to save everyone. But it looks completely wrong."
+],
+[
+"rewind", 11.4,
+"So let's rewind. Four friends. One very bad vacation."
+],
+[
+"phil", 15.4,
+"Phil runs across in one minute. Because he panics."
+],
+[
+"fox", 18.8,
+"The fox needs two. She stops for selfies."
+],
+[
+"owl", 21.9,
+"The owl needs five. Yes, she has wings. No, she's afraid of heights."
+],
+[
+"bear", 27.2,
+"And the bear needs ten. He refuses to leave his fridge."
+],
+[
+"two", 31.0,
+"The bridge holds only two at a time. And a pair is only as fast as the slower one."
+],
+[
+"lamp", 35.6,
+"It's dark, it's full of holes, and they have one lantern. So the lantern goes on every trip. And someone has to bring it back."
+],
+[
+"easy", 43.3,
+"Easy, right? Phil is the fastest. So Phil just walks everybody over."
+],
+[
+"try", 47.9,
+"Fox, two. Back, one. Owl, five. Back, one. Bear, ten."
+],
+[
+"fail", 55.3,
+"That's nineteen minutes. The volcano blows at seventeen. Everybody is toast."
+],
+[
+"ask", 61.7,
+"So how do all four get across in just seventeen? Ten seconds. Go!"
+],
+[
+"hint", 76.8,
+"Still stuck? Here is a hint. The owl and the bear are the slow ones. So hide one inside the other."
+],
+[
+"tog", 83.0,
+"If they cross together, the owl's five minutes cost nothing."
+],
+[
+"s1", 86.7,
+"So first, Phil and the fox go. Two minutes. Phil runs back. Three."
+],
+[
+"s2", 91.7,
+"Now the owl and the bear go together. Ten minutes. That makes thirteen."
+],
+[
+"wrong", 96.9,
+"And here's the part that looks wrong. Phil is not the one who comes back for the last trip. The fox is."
+],
+[
+"why", 102.7,
+"She was waiting over there the whole time. Two minutes back. Fifteen."
+],
+[
+"last", 106.7,
+"One last run. Phil and the fox. Two minutes. Seventeen!"
+],
+[
+"free", 112.0,
+"Everybody made it. Even the fridge."
+],
+[
+"cta", 114.9,
+"So, would you have saved them? Or were you toast?"
+],
+[
+"loop", 118.9,
+"Uh, Phil? The bear forgot his ketchup."
+]
+]
+}

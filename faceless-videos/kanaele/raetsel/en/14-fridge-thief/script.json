@@ -1,0 +1,18 @@
+{"title":"Stuck in a Fridge – Who Ate the Cake",
+"end":48.6, "count":24.4,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're stuck in a fridge. And the food is furious."],
+["cake", 4.5, "Somebody ate the cake. They all blame Phil."],
+["stake", 8.0, "Find the real thief, or Phil is dessert."],
+["night", 11.2, "It happened last night, with the door shut."],
+["milk", 14.05, "Milk says: I was asleep."],
+["pickle", 16.45, "Pickle says: I heard chewing."],
+["egg", 18.7, "Egg says: I saw Phil do it!"],
+["ask", 21.2, "One of them is lying. Who is it? Go!"],
+["ans", 34.55, "The egg!"],
+["why1", 35.5, "Door shut means the light is off."],
+["why2", 37.95, "It was pitch black. He saw nothing!"],
+["why3", 41.0, "And look what's on his back. Frosting."],
+["free", 43.75, "Phil is innocent!"],
+["last", 45.6, "So he grabs the last slice."]]}

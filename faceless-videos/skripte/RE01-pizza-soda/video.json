@@ -1,0 +1,177 @@
+{
+ "scene": "re01_pizza",
+ "kanal": "raetsel",
+ "lang": "en",
+ "captions": false,
+ "voice": {
+  "tempo": 1.0,
+  "tight": 0.4,
+  "gap": 0.4
+ },
+ "highlight": [],
+ "sound": {
+  "whoosh": "sound/whoosh.mp3",
+  "pop": "sound/pop.mp3",
+  "tick": "sound/tick.mp3",
+  "ding": "sound/ding.mp3",
+  "wrong": "sound/wrong.mp3",
+  "right": "sound/right.mp3",
+  "db": {
+   "whoosh": -17,
+   "music": -22,
+   "tick": -13
+  },
+  "music": "../../kanaele/raetsel/musik/lobby-time.mp3",
+  "right_words": [
+   "work",
+   "exactly"
+  ],
+  "wrong_words": [
+   "wrong"
+  ]
+ },
+ "sound_ids": {
+  "whoosh": "epidemic_sound:a1aeab5c-8490-4124-bee4-37b030d24bba",
+  "pop": "epidemic_sound:b359f164-2fc5-4d46-9442-6b155977b8ac",
+  "tick": "epidemic_sound:a68267f3-d344-42a9-a31c-620eb4f11a22",
+  "ding": "epidemic_sound:06dbcd9d-b37e-4cca-bb9f-a959463fc220",
+  "wrong": "epidemic_sound:15fb5184-c52e-4dbf-ab44-b99879eb60ba",
+  "right": "epidemic_sound:c57e0ffa-5c60-4588-9792-5f8c8a58877f"
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "audio": "audio/s01.mp3",
+   "text": "Most people get this riddle wrong, and it's just one line of math.",
+   "say": "Most people get this riddle wrong, and it's just one line of math.",
+   "tiles": [
+    "MOST PEOPLE GET",
+    {
+     "text": "THIS WRONG",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "shot": "b2",
+   "audio": "audio/s02.mp3",
+   "text": "A pizza and a soda cost eleven dollars together.",
+   "say": "A pizza and a soda cost eleven dollars together."
+  },
+  {
+   "shot": "b3",
+   "audio": "audio/s03.mp3",
+   "text": "The pizza costs ten dollars more than the soda.",
+   "say": "The pizza costs ten dollars more than the soda."
+  },
+  {
+   "shot": "b4",
+   "audio": "audio/s04.mp3",
+   "text": "So how much does the soda cost?",
+   "say": "So how much does the soda cost?"
+  },
+  {
+   "shot": "b5",
+   "audio": "audio/s05.mp3",
+   "text": "You've got five seconds. Write your answer in the comments.",
+   "say": "You've got five seconds. Write your answer in the comments."
+  },
+  {
+   "shot": "denk",
+   "pause": 5,
+   "text": "",
+   "overlay": "HOW MUCH IS THE SODA?"
+  },
+  {
+   "shot": "b7",
+   "audio": "audio/s07.mp3",
+   "text": "Time's up. Most people instantly say: one dollar.",
+   "say": "Time's up. Most people instantly say: one dollar."
+  },
+  {
+   "shot": "b8",
+   "audio": "audio/s08.mp3",
+   "text": "Sounds right, doesn't it? Let's check it.",
+   "say": "Sounds right, doesn't it? Let's check it."
+  },
+  {
+   "shot": "b9",
+   "audio": "audio/s09.mp3",
+   "text": "If the soda costs one dollar, the pizza costs ten dollars more. That's eleven dollars.",
+   "say": "If the soda costs one dollar, the pizza costs ten dollars more. That's eleven dollars."
+  },
+  {
+   "shot": "b10",
+   "audio": "audio/s10.mp3",
+   "text": "Eleven plus one is twelve dollars. But together, they only cost eleven. So one dollar is wrong.",
+   "say": "Eleven plus one is twelve dollars. But together, they only cost eleven. So one dollar is wrong."
+  },
+  {
+   "shot": "b11",
+   "audio": "audio/s11.mp3",
+   "text": "Here's how to solve it properly. Let's call the price of the soda S.",
+   "say": "Here's how to solve it properly. Let's call the price of the soda S."
+  },
+  {
+   "shot": "b12",
+   "audio": "audio/s12.mp3",
+   "text": "The pizza costs ten dollars more, so the pizza is S plus ten.",
+   "say": "The pizza costs ten dollars more, so the pizza is S plus ten."
+  },
+  {
+   "shot": "b13",
+   "audio": "audio/s13.mp3",
+   "text": "Together, that's S, plus S plus ten. And that has to equal eleven.",
+   "say": "Together, that's S, plus S plus ten. And that has to equal eleven."
+  },
+  {
+   "shot": "b14",
+   "audio": "audio/s14.mp3",
+   "text": "So two S plus ten equals eleven.",
+   "say": "So two S plus ten equals eleven."
+  },
+  {
+   "shot": "b15",
+   "audio": "audio/s15.mp3",
+   "text": "Take away the ten, and two S equals one dollar.",
+   "say": "Take away the ten, and two S equals one dollar."
+  },
+  {
+   "shot": "b16",
+   "audio": "audio/s16.mp3",
+   "text": "Split that in half, and the soda costs fifty cents.",
+   "say": "Split that in half, and the soda costs fifty cents."
+  },
+  {
+   "shot": "b17",
+   "audio": "audio/s17.mp3",
+   "text": "That means the pizza costs ten dollars and fifty cents.",
+   "say": "That means the pizza costs ten dollars and fifty cents."
+  },
+  {
+   "shot": "b18",
+   "audio": "audio/s18.mp3",
+   "text": "Let's double check. Ten fifty plus fifty cents is exactly eleven dollars.",
+   "say": "Let's double check. Ten fifty plus fifty cents is exactly eleven dollars."
+  },
+  {
+   "shot": "b19",
+   "audio": "audio/s19.mp3",
+   "text": "And ten fifty is exactly ten dollars more than fifty cents. Both rules work.",
+   "say": "And ten fifty is exactly ten dollars more than fifty cents. Both rules work."
+  },
+  {
+   "shot": "b20",
+   "audio": "audio/s20.mp3",
+   "text": "Your brain grabs the quick answer before it does the math. That's why this one catches so many people.",
+   "say": "Your brain grabs the quick answer before it does the math. That's why this one catches so many people."
+  },
+  {
+   "shot": "cta",
+   "audio": "audio/s21.mp3",
+   "text": "Did you get fifty cents? Tell me in the comments, and follow for the next riddle.",
+   "say": "Did you get fifty cents? Tell me in the comments, and follow for the next riddle."
+  }
+ ],
+ "out": "../../ausgabe/RE01-pizza-soda.mp4"
+}

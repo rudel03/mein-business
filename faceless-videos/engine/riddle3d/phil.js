@@ -1,0 +1,26 @@
+import { group, ball, cyl, rbox, mesh, mat, glow, THREE, S, prog, lerp, clamp } from './core.js';
+import { pose } from './animals.js';
+// Phil: feste Figur des Kanals. Erwachsener Pechvogel, gelber Pulli, runde Brille, zerzaustes Haar. Hat in JEDER Folge das Problem und verzweifelt daran. Etwa 1,8 m, Blick nach +z.
+export function phil() {
+  const skin = 0xf0b98d, hair = 0x5a3520, hood = 0xffc23d, jean = 0x3d5f9e, g = group(), A = { g }, legs = A.legs = group(0, 0, 0, g); // legs ausblenden, wenn er hinter einer Wand abtaucht
+  [-1, 1].forEach(s => { cyl(.12, .13, .36, 9, jean, s * .17, .24, 0, legs); rbox(.22, .13, .38, .05, 0xfffaf0, s * .17, .07, .06, legs); rbox(.23, .05, .39, .02, 0xe8604c, s * .17, .025, .06, legs); });
+  const b = A.body = group(0, .38, 0, g); cyl(.27, .33, .72, 12, hood, 0, .36, 0, b, { s: [1, 1, .85] }); ball(.29, hood, 0, .7, 0, b, { s: [1.05, .5, .85] }); mesh(new THREE.TorusGeometry(.2, .075, 7, 16), 0xe8a52a, 0, .8, -.02, b, { r: [Math.PI / 2 - .15, 0, 0] });
+  ball(.1, 0xfffaf0, 0, .47, .27, b, { s: [1, 1.1, .3], cast: false }); rbox(.09, .07, .05, .01, 0x17152a, 0, .335, .28, b, { cast: false }); // Glühbirne auf dem Pulli
+  const h = A.head = group(0, 1.12, 0, b); ball(.38, skin, 0, .16, 0, h, { s: [1, 1.04, .94] }); [-1, 1].forEach(s => ball(.09, skin, s * .38, .13, 0, h, { s: [.6, 1, .8] })); ball(.075, 0xe39a72, 0, .1, .37, h, { s: [.9, .9, 1] });
+  ball(.38, hair, 0, .27, -.07, h, { s: [1.05, .86, .98] }); [[0, .62, .06, 0, .1], [-.18, .6, .06, .45, .1], [.19, .59, .08, -.5, .1], [-.32, .48, 0, .95, .1], [.33, .47, 0, -1, .1], [.06, .64, -.14, -.15, .1], [-.12, .6, -.2, .3, .1]].forEach(([x, y, z, r, w]) => mesh(new THREE.ConeGeometry(w, .3, 5), hair, x, y, z, h, { r: [.15, 0, r] }));
+  A.eyes = [-1, 1].map(s => { const e = group(s * .15, .22, .335, h); ball(.095, 0xfffaf0, 0, 0, 0, e, { s: [1, 1, .4], cast: false }); const p = group(0, 0, .036, e); ball(.045, 0x17152a, 0, 0, 0, p, { s: [1, 1, .4], cast: false }); ball(.015, glow(0xffffff, .8), .016, .018, .018, p, { cast: false, d: 1 }); e.userData.p = p; mesh(new THREE.TorusGeometry(.128, .017, 6, 20), 0x17152a, s * .15, .22, .375, h, { cast: false }); return e; }); rbox(.06, .02, .02, .008, 0x17152a, 0, .23, .385, h, { cast: false });
+  A.brows = [-1, 1].map(s => rbox(.17, .042, .05, .02, hair, s * .155, .41, .345, h, { cast: false }));
+  A.mouth = group(0, -.06, .335, h); ball(.1, 0x6b1f2c, 0, 0, 0, A.mouth, { s: [1, 1, .35], cast: false }); A.tongue = ball(.055, 0xf07a86, 0, -.045, .02, A.mouth, { s: [1.1, .6, .4], cast: false });
+  const arm = s => { const a = group(s * .3, .68, 0, b), l = .52; cyl(.085, .1, l, 9, hood, 0, -l / 2, 0, a); ball(.1, hood, 0, 0, 0, a); cyl(.1, .1, .07, 9, 0xe8a52a, 0, -l + .02, 0, a); ball(.105, skin, 0, -l - .07, 0, a); return a; }; A.armL = arm(-1); A.armR = arm(1);
+  const wm = glow(0x6fd0ff, .5); A.sweat = [...Array(6)].map(() => mesh(new THREE.OctahedronGeometry(.05), wm, 0, 0, 0, h, { s: [.8, 1.5, .8], cast: false })); A.tears = [...Array(6)].map(() => mesh(new THREE.OctahedronGeometry(.042), wm, 0, 0, 0, h, { s: [.8, 1.4, .8], cast: false })); return A; }
+// Stimmung als Mischung 0…1: panic (Hände am Kopf, Mund offen, Schweiß), sad (Tränen), joy (Arme hoch), sleep. Dazu sink = Knie/Kinn auf die Kante, y über E.g.
+export function mood(A, t, o = {}) {
+  const p = o.panic || 0, s = o.sad || 0, j = o.joy || 0, z = o.sleep || 0, sh = Math.sin(t * 31) * .035 * p, br = Math.sin(t * 1.6) * .1 * z;
+  pose(A, t, { ph: .33, wide: z > .5 ? .07 : 1 + .28 * p, lx: o.lx || 0, ly: (o.ly || 0) - .5 * s, turn: (o.turn || 0) + Math.sin(t * 6.5) * .16 * p, tilt: (o.tilt || 0) + sh + .32 * z, nod: (o.nod || 0) + .16 * s + .22 * z + br, brow: -.5 * p - .45 * s + (o.brow || 0),
+    lax: lerp(o.lax || 0, -2.75, Math.max(p, j)), rax: lerp(o.rax || 0, -2.75, Math.max(p, j)), laz: .16 + p * .22 - j * .3 * Math.sin(t * 11), raz: .16 + p * .22 + j * .3 * Math.sin(t * 11) });
+  if (p > .01) [A.armL, A.armR].forEach((a, i) => { a.rotation.z = lerp(a.rotation.z, (i ? 1 : -1) * -.02, p); }); // Hände an den Schläfen
+  A.brows.forEach(b => b.position.y = .41 + .05 * p + .03 * j); const yell = p * (.75 + .25 * Math.sin(t * 9)); A.mouth.scale.set(.75 + .3 * j - .1 * p, clamp(.16 + yell * .95 + j * .75 + z * .3 * (1 + br * 5), .12, 1.3), 1); A.tongue.visible = yell > .4 || j > .4;
+  A.sweat.forEach((d, i) => { const u = (t * 1.5 + i / 6) % 1, a = i * 2.4, k = p * Math.sin(u * Math.PI); d.visible = k > .05; d.position.set(Math.cos(a) * (.4 + u * .32), .45 + u * .5 - u * u * .55, Math.sin(a) * .25 + .15); d.scale.set(.8 * k, 1.5 * k, .8 * k); });
+  A.tears.forEach((d, i) => { const u = (t * 1.1 + i / 3) % 1, x = i < 3 ? -1 : 1, k = s * Math.sin(u * Math.PI); d.visible = k > .05; d.position.set(x * (.17 + u * .05), .12 - u * .42, .37 + Math.sin(u * 3) * .04); d.scale.set(.8 * k, 1.4 * k, .8 * k); }); }
+// Laufen: Weg von a nach b zwischen t0 und t1, hüpfend; gibt [x,y,z,drehung] zurück
+export function run(t, a, b, t0, t1) { const p = prog(t, t0, t1), q = S(t, t0, t1), mv = p > 0 && p < 1; return [lerp(a[0], b[0], q), lerp(a[1], b[1], q) + (mv ? Math.abs(Math.sin((t - t0) * 13)) * .13 : 0), lerp(a[2], b[2], q), Math.atan2(b[0] - a[0], b[2] - a[2]), mv]; }

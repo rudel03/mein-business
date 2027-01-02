@@ -116,6 +116,7 @@ def main(cfg_path):
                      "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
 
     os.environ["VIDEO_LANG"] = cfg.get("lang", "de")  # Sprache für Whisper (de/en)
+    gap = float(v.get("gap", GAP))  # feste Pause zwischen Zeilen (Rätsel 18.12.: gleichmäßiges Tempo statt mal 0,06 s, mal 0,7 s)
     beats, t = [], 0.0
     if cfg.get("audio_full"):
         # GANZER Text in EINEM Stück gesprochen (natürlicher Fluss) -> per Whisper an den Beat-Grenzen schneiden
@@ -148,17 +149,31 @@ def main(cfg_path):
     else:
         for i, b in enumerate(cfg["beats"], 1):
             wav = os.path.join(tmp, f"beat{i}.wav")
+            if b.get("pause"):  # Denkpause/Countdown ohne Stimme (Rätsel-Kanal): Stille von "pause" Sekunden
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
+                                "-t", f"{b['pause']:.3f}", wav], check=True)
+                beats.append({**b, "text": b.get("text", ""), "wav": wav, "start": t, "dur": float(b["pause"])})
+                t += float(b["pause"])
+                continue
             if b.get("audio"):  # fertige Sprachdatei pro Zeile (z. B. ElevenLabs über Higgsfield)
                 src = b["audio"] if os.path.isabs(b["audio"]) else P(b["audio"])
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", voice_fx(), "-ar", "44100", wav], check=True)
             else:
                 tts(b.get("say", b["text"]), model, speed, wav)
-            d = dur(wav) + GAP
+            d = dur(wav) + (b.get("gap", gap) if i < len(cfg["beats"]) else 0)
             beats.append({**b, "wav": wav, "start": t, "dur": d})
             t += d
     total = t + 0.4
     beats[-1]["dur"] += 0.4
     print(f"Sprecher: {total:.1f} s, {len(beats)} Zeilen")
+
+    # 1b) Wortzeiten je Zeile (für Szenen: ctx.at('wort') und für Untertitel/Sounds)
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("small", device="cpu", compute_type="int8")
+    for b in beats:
+        if not b.get("pause") and b.get("text"):
+            b["times"] = word_times(wm, b["wav"], b["text"])
+            b["wt"] = [b["start"] + s0 for s0, _ in b["times"]]
 
     # 2) 3D-Aufnahme
     shots = []
@@ -183,7 +198,7 @@ def main(cfg_path):
     silent = os.path.join(tmp, "silent.mp4")
     scene_file = os.path.join(ENGINE, "scenes", cfg["scene"] + ".js")
     same = (os.path.exists(silent) and os.path.exists(plan_path) and json.load(open(plan_path)) == plan
-            and os.path.getmtime(silent) > max(os.path.getmtime(f) for f in [scene_file] + [os.path.join(ENGINE, x) for x in ("world.js", "detail.js", "index.html")] if os.path.exists(f)))
+            and os.path.getmtime(silent) > max(os.path.getmtime(f) for f in [scene_file] + [os.path.join(ENGINE, x) for x in os.listdir(ENGINE) if x.endswith((".js", ".html"))] + [os.path.join(ENGINE, "scenes", x) for x in os.listdir(os.path.join(ENGINE, "scenes")) if x.startswith("_")] if os.path.exists(f)))
     if same:  # abgebrochene Aufnahme (zu kurz) nie wiederverwenden
         try:
             sil_dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", silent], text=True).strip())
@@ -211,17 +226,37 @@ def main(cfg_path):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, narr], check=True)
 
     # 4) Untertitel (1 Wort) + Etiketten
-    from faster_whisper import WhisperModel
-    wm = WhisperModel("small", device="cpu", compute_type="int8")
     hl = {norm(w) for w in cfg.get("highlight", [])}
     ev = []
     wt = []  # (Zeit, Wort, hervorgehoben) für die Soundeffekte
+    countdowns = []  # (Start, Sekunden) für Tick-Sound + "Zeit um"-Ding
     build = cfg.get("caption_style") == "build"  # Kinetic Typography oben (Motivation): Satz baut sich Wort für Wort auf
     red = {norm(w) for w in cfg.get("highlight_red", [])}
     allw = []  # (Start, Wort, Beat-Nr.) für den build-Modus
     for bi, b in enumerate(beats, 1):
+        if b.get("pause"):
+            n = int(round(b["pause"])); s0 = b["start"]
+            if b.get("countdown", True):
+                countdowns.append((s0, n))
+                for k in range(n):  # großer Countdown-Kreis in der Bildmitte, Zahl poppt jede Sekunde
+                    num, a, e = n - k, s0 + k, s0 + k + 1
+                    col = "&H003C3CFF&" if num <= 3 else "&H0000D8FF&"
+                    cy = b.get("countdown_y", 1180)
+                    ev.append(f"Dialogue: 4,{ts(a)},{ts(e)},Ring,,0,0,0,,{{\\an5\\pos(540,{cy})\\3c{col}\\fscx85\\fscy85\\t(0,120,\\fscx100\\fscy100)\\p1}}"
+                              "m 150 0 b 233 0 300 67 300 150 b 300 233 233 300 150 300 b 67 300 0 233 0 150 b 0 67 67 0 150 0{\\p0}")  # Koordinaten ≥ 0, sonst verschiebt libass den Kreis
+                    ev.append(f"Dialogue: 5,{ts(a)},{ts(e)},Count,,0,0,0,,{{\\an5\\pos(540,{cy})\\c{col}\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{num}")
+            if b.get("overlay"):  # Rätselfrage groß während der Denkpause
+                ev.append(f"Dialogue: 3,{ts(s0)},{ts(s0 + b['dur'])},Pill,,0,0,0,,"
+                          f"{{\\pos(540,{b.get('overlay_y', 760)})\\fs84\\fscx60\\fscy60\\t(0,120,\\fscx100\\fscy100)}}{esc(b['overlay'])}")
+            continue
         words = b["text"].split()
-        times = word_times(wm, b["wav"], b["text"])
+        times = b["times"]
+        for li, tl in enumerate(b.get("tiles", [])):  # Hook-Kacheln oben links (Referenz Rätsel 01): schwarze Schrift auf weißen Kästen, Schlüsselwort gelb
+            txt, hlt = (tl, False) if isinstance(tl, str) else (tl["text"], tl.get("hl", False))
+            a = b["start"] + (times[min(len(times) - 1, tl.get("at", 0))][0] if isinstance(tl, dict) and "at" in tl else li * 0.18)
+            e = b["start"] + b.get("tiles_dur", b["dur"])
+            box = "&H0000D4FF&" if hlt else "&H00FFFFFF&"
+            ev.append(f"Dialogue: 6,{ts(a)},{ts(e)},Tile,,0,0,0,,{{\\an7\\pos(70,{150 + li * 118})\\3c{box}\\fscx70\\fscy70\\t(0,110,\\fscx100\\fscy100)}}{esc(txt.upper())}")
         for i, (w, (s, e)) in enumerate(zip(words, times)):
             st = b["start"] + s
             en = b["start"] + (times[i + 1][0] if i + 1 < len(times) else e + 0.15)
@@ -231,7 +266,7 @@ def main(cfg_path):
             sc = min(100, int(100 * 12 / max(12, len(disp))))  # lange Wörter verkleinern
             wt.append((st, w, col != "&H00FFFFFF&"))
             allw.append((st, w, bi))
-            if build:
+            if build or cfg.get("captions", True) is False:
                 continue
             ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},Word,,0,0,0,,{{\\c{col}\\fscx{int(sc*0.8)}\\fscy{int(sc*0.8)}\\t(0,80,\\fscx{sc}\\fscy{sc})}}{disp}")
         for lab in b.get("labels", []):
@@ -259,6 +294,9 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Word,{FONT},110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,9,4,2,40,40,{cfg.get('caption_margin', 540)},1
 Style: Build,{cfg.get('build_font', 'Anton')},{cfg.get('build_size', 118)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,0,8,60,60,{cfg.get('build_margin', 210)},1
 Style: Pill,{FONT},54,&H00101010,&H00FFFFFF,&H0000D8FF,&H00000000,-1,0,0,0,100,100,1,0,3,16,0,5,40,40,0,1
+Style: Ring,{FONT},20,&H78000000,&H00FFFFFF,&H0000D8FF,&H00000000,0,0,0,0,100,100,0,0,1,14,0,5,0,0,0,1
+Style: Count,{FONT},230,&H0000D8FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,10,0,5,0,0,0,1
+Style: Tile,Anton,92,&H00111111,&H00FFFFFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,1,0,3,18,0,7,40,40,0,1
 Style: Head,Inter Display SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,0,2,7,60,60,150,1
 Style: Src,Inter Display SemiBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,70,1
 
@@ -271,14 +309,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     afilter, ainputs = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]", []
     if cfg.get("sound"):
         import sound_mix
-        mix = sound_mix.build(cfg["sound"], P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats])
+        mix = sound_mix.build(cfg["sound"], P, tmp, total, [s_["start"] for s_ in shots], wt, narr, [b["start"] for b in beats], countdowns)
         ainputs = ["-i", mix]
         afilter = "[1:a][2:a]amix=inputs=2:normalize=0[m];[m]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
 
     # 5) Zusammensetzen
     out = P(cfg.get("out", "final.mp4"))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", narr, *ainputs, "-filter_complex",
-                    f"[0:v]ass='{ass}'[v];{afilter}", "-map", "[v]", "-map", "[a]",
+                    f"[0:v]ass='{ass}':fontsdir='{os.path.join(ENGINE, 'fonts')}'[v];{afilter}", "-map", "[v]", "-map", "[a]",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
                     "-shortest", "-movflags", "+faststart", out], check=True)
     print(f"fertig: {out} ({dur(out):.1f} s)")

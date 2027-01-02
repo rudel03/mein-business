@@ -1,0 +1,12 @@
+{"title":"One Match in a Dark Cabin",
+"end":32.3, "count":10.1,
+"fast":[],
+"lines":[
+["hook", 0.12, "You have one match left. And you're not alone!"],
+["rule", 3.9, "There's a candle, a lamp, and a fireplace."],
+["ask", 7.8, "So what do you light first? Go!"],
+["ans", 20.3, "Not the candle. The match!"],
+["why1", 22.9, "Without the match, nothing burns."],
+["two", 25.7, "Then you light the candle, the lamp, and the fire."],
+["last", 29.6, "And now you can see the bear!"]
+]}

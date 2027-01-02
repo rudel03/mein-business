@@ -1,0 +1,13 @@
+{"title":"Stuck in a Washing Machine – A Sure Pair",
+"end":36.2, "count":14.0,
+"fast":[],
+"lines":[
+["hook", 0.12, "You're stuck in a washing machine. And it's on!"],
+["deal", 3.45, "It only stops for two matching socks."],
+["socks", 6.45, "Ten red, ten blue. But Phil can't see a thing!"],
+["ask", 10.45, "How many must he grab to be sure of a pair? Go!"],
+["ans", 24.15, "Just three!"],
+["why1", 25.3, "Two could be one red and one blue."],
+["why2", 27.95, "But number three has to match one of them."],
+["stop", 30.85, "It stops! He's free!"],
+["pre", 33.35, "Oh... that was just the pre-wash."]]}

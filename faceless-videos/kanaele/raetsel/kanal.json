@@ -1,22 +1,20 @@
 {
  "id": "raetsel",
- "name": "Rätsel-Kanal (Arbeitstitel, Namensvorschläge siehe Chat/README)",
- "status": "Profil angelegt – Probevideo offen",
+ "name": "One Minute Riddle (@OneMinuteRiddle), vom Inhaber gewählt 21.12.2026; Logo/Banner/Texte in profil/",
+ "status": "Seit 22.12.2026 gilt PRODUKTION-3D.md (3D-Welten, Phil in jeder Folge, Humor, Stimme Kevin, etwas unter 60 s, eine Version, ohne Musik). Folgen 01–05 aus Codex, ab 06 hier. RE01–RE03 (Sticker-Stil) sind als Vorlage überholt.",
  "nische": "Kurze Rätsel zum Mitraten mit Countdown und Auflösung: Logik, Detektiv-Fälle, Bilderrätsel (Fehler finden), Denkfallen, Mathe ohne Rechnen",
- "zielgruppe": "breit 12–45, DE; Kommentare + Wiederholungen + Teilen als Hauptsignal",
- "ton": "spielerisch, fordernd ('Du hast 5 Sekunden'), kurze Sätze, keine Kraftausdrücke (familientauglich)",
+ "zielgruppe": "breit 12–45, englischsprachig (USA/UK/weltweit); Kommentare + Wiederholungen + Teilen als Hauptsignal",
+ "ton": "dry, playful, clear; erklärt jeden Schritt so, dass man ihn versteht (Inhaber 18.12.: „ausführlicher, man muss alles verstehen“); familientauglich, keine Kraftausdrücke",
  "aufbau": [
-  "Hook: Rätsel sofort zeigen + Herausforderung ('Die meisten liegen hier falsch')",
-  "Rätsel klar erklärt (Bild + Text)",
-  "Countdown 5–10 s mit Tick-Sound (Zuschauer pausieren/kommentieren)",
-  "Aufforderung: 'Schreib deine Antwort in die Kommentare'",
-  "Auflösung mit Animation (warum, Schritt für Schritt)",
-  "Bonus-Frage oder 'Teil 2' als Loop"
+  "0–3 Hook",
+  "3–12 Situation",
+  "12–27 Regeln und Hinweise animiert",
+  "27–32 Frage",
+  "32–42 Countdown 10 s mit Ticken",
+  "42–55 Lösung Schritt für Schritt",
+  "55–60 Überraschung, konkrete Frage, Loop"
  ],
- "laenge_s": [
-  25,
-  45
- ],
+ "laenge_s": [45, 58],
  "loop": "Ende führt zurück zum Anfang (Wiederholungen)",
  "formate": [
   "Detektiv-Fall (Wer war's? – passt zum Thriller-Look)",
@@ -27,18 +25,18 @@
   "Licht/Schalter-, Waage-, Hut-Rätsel"
  ],
  "look": {
-  "engine": "3D-Low-Poly",
-  "himmel": "indoor/Spielshow-Studio oder Detektivbüro",
-  "farben": "kräftig, Spielshow-Licht, Countdown-Ring groß in der Mitte",
+  "engine": "Three.js, engine/riddle3d/",
+  "stil": "3D-Low-Poly-Welt pro Rätsel, echte Kamerafahrten, warmes Licht, kühle Schatten; Details in PRODUKTION-3D.md",
+  "szenen": "engine/riddle3d/episodes/",
   "etiketten": true,
-  "extra": "Countdown-Ring, Tick-Sound, rot/grün für falsch/richtig, Lupen-Zoom auf Hinweise"
+  "untertitel": false
  },
  "stimme": {
-  "engine": "elevenlabs",
-  "name": "(Test offen – lebhaft, z. B. Max oder Zoe)",
-  "voice_id": null,
-  "tempo": 1.12,
-  "tight": true
+  "engine": "higgsfield text2speech_v2 (elevenlabs)",
+  "name": "Kevin",
+  "voice_id": "f1373f24-3b96-433f-9a68-e595810ef608",
+  "tempo": 1.0,
+  "einstellung": "Inhaber 22.12.2026: junge US-Stimme ohne Akzent (Kevin bestätigt, Dylan abgelehnt); trocken, kein Hall, kein Echo, keine Dopplung"
  },
  "quellen_pflicht": "Rätsel selbst ausdenken oder klassische gemeinfreie Rätsel neu erzählen; keine Rätsel 1:1 von anderen Kanälen übernehmen; Lösung immer eindeutig prüfen",
  "recht": "Keine erfundenen Statistiken als Hook ('Nur 1 % lösen das' ist unbelegt → stattdessen 'Die meisten liegen falsch' / 'Schaffst du's in 5 Sekunden?'). Keine Gewinnspiele ohne Teilnahmebedingungen.",
@@ -59,7 +57,9 @@
  ],
  "videos_pro_woche": 4,
  "ki_label": true,
- "untertitel": "unteres Drittel; Rätseltext zusätzlich groß in der Bildmitte",
- "text_oben_unten": false,
- "akzent_check": true
+ "untertitel": "keine Wort-Untertitel; kurze Tafeln (Barlow Condensed ExtraBold), Countdown-Kreis im unteren Drittel",
+ "text_oben_unten": true,
+ "akzent_check": true,
+ "sprache": "en",
+ "musik": "keine, auch keine Zweitfassung"
 }

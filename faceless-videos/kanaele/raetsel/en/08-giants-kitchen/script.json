@@ -1,0 +1,17 @@
+{"title":"Phil Is About to Be Soup – Giant's Kitchen",
+"end":57.8, "count":28.5,
+"fast":[],
+"lines":[
+["hook", 0.15, "Phil is about to be soup."],
+["one", 1.8, "And he only gets one sentence to talk his way out."],
+["carrot", 4.5, "The giant already added carrots. So begging is not working."],
+["weak", 8.1, "But this giant has one weakness. He never, ever breaks his own rule."],
+["true", 12.9, "Say one sentence. If it's true, you're soup."],
+["lie", 16.2, "If it's a lie, you're pie."],
+["either", 18.6, "So the truth is soup. A lie is pie. Either way, Phil is dinner."],
+["ask", 23.8, "But one of these three sentences saves him. Which one? Ten seconds. Go!"],
+["ans", 38.65, "It's C! \"You'll make me pie.\""],
+["why1", 41.2, "Make him pie, and it was true. But the truth means soup."],
+["why2", 45.1, "So make him soup? Then it was a lie. And a lie means pie."],
+["free", 49.0, "Soup. Pie. Soup. Pie. The giant's brain is cooked. Phil is free!"],
+["cta", 54.7, "What would you have said? Uh, Phil... that's not a hot tub."]]}

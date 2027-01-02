@@ -1,0 +1,16 @@
+{"title":"Phil Is Stuck in a Chimney – Wrong Labels",
+"end":57.8, "count":28.5,
+"fast":[],
+"lines":[
+["hook", 0.15, "Phil is stuck in a chimney. Upside down."],
+["bear", 3.26, "And the bear who lives here just got home."],
+["deal", 5.87, "He'll pull Phil out for cookies. But coal? He lights the fire."],
+["three", 9.98, "Three presents. One's all cookies, one's all coal, and one has both."],
+["wrong", 16.04, "Easy, just read the labels! But Phil wrote them, so every one is wrong."],
+["grab", 21.10, "And he can only pull one thing out of one box."],
+["ask", 24.47, "Which box? Cookies, coal, or both? Go!"],
+["ans", 38.65, "The one that says both!"],
+["why1", 40.54, "That label is wrong. So it's all one thing. And Phil grabs... coal."],
+["why2", 45.58, "Coal is taken. So the cookies box must be the mix."],
+["why3", 49.54, "And the box that says coal? All cookies!"],
+["cta", 52.71, "Phil's out! Which one did you pick? Uh, Phil... the door is over there."]]}
