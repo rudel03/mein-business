@@ -11,4 +11,4 @@ Regeln: `PRODUKTIONSREGELN.md` §00, §0 Nr. 1–4 und 6, §0b Nr. 1–6.
 „You have one match left. And you're not alone!“ bleibt 82, 4 von 5 auswertbaren Läufen vorn · „Don't waste it!“ 70 · Bär im Licht 71.
 
 ## Prüfung
-32,3 s, −17,3 LUFS. Technik sauber: 0 Standbilder, kein Schwarzbild, Spracherkennung stimmt, Bilderbogen angesehen. **Klarheits-Test offen** (Gemini-Tageslimit am 1.1. aufgebraucht, frei ab 2.1. 9:00 deutscher Zeit). Erst danach einplanen.
+32,3 s, −17,3 LUFS. Technik sauber: 0 Standbilder, kein Schwarzbild, Spracherkennung stimmt, Bilderbogen angesehen. Klarheits-Test erster Lauf 7,8/8,0, nicht bestanden (Bär im Schatten schwer erkennbar, Countdown ohne Handlung). Bär heller, Kerze, Lampe und Kamin hüpfen im Countdown nacheinander. Zweiter Lauf 10,0 mit, 9,0 ohne Ton, überreizt 1,5. Geplant 2.1.2027 17:00, Postiz `cmye5el75009zrv07l5v2ykxh`.

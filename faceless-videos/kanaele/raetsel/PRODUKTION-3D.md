@@ -43,6 +43,7 @@ Quelle: `PRODUKTIONSREGELN.md` §00. Wortlaut: „geh das ruhiger und klarer an.
 - Aus 26/27: Eine Kulisse für fast das ganze Video (27) ergab die ausgeglichensten Werte (9,0 mit, 8,8 ohne Ton). Ein Ortswechsel mitten in der Aufgabe (26, Bäckerei → Wiese) überrascht ohne Ton (7,8), wird aber richtig nacherzählt. Zahlen als Plaketten direkt auf die Gegenstände, nicht darüber.
 - Klarheits-Test zuerst mit `--n 2` anstoßen, bei Fehler 429 sofort aufhören: Das Gratis-Kontingent gilt pro Tag (20 Anfragen Flash, 500 Flash-Lite, frei ab 9:00 deutscher Zeit) und für alle Kanäle. Wiederholen hilft dann nicht.
 - Dunkle Szenen werden im Countdown schnell als Standbild gewertet (28): Schnee im Fenster, schleichender Bär und bewegter Arm haben gereicht.
+- Im Countdown die Auswahlmöglichkeiten nacheinander hüpfen lassen und Phil hinschauen lassen: 28 stieg damit und mit einem erkennbaren statt schwarzen Bären von 7,8 auf 10,0.
 - Was bei 17/18 durchfiel: Auflösung mit mehreren Handgriffen in einem Satz (→ ein Bild pro Schritt), falscher Versuch mitten in den Regeln (→ streichen), harter Schnitt auf die Totale (→ ruhige Rückfahrt), Rechnung statt Frage auf dem Schild (→ Frage in Worten).
 - Alle Punkte unten zu „zweiter Knall“, „Bild 0 = Schaden“ und „höchstens 2,5 s“ sind damit gestrichen.
 
