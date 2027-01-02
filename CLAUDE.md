@@ -39,6 +39,7 @@ Wird beim Start jeder Sitzung gelesen. Ein Repository, ein Ordner pro Projekt. P
 - **Higgsfield:** `gpt_image_2_5` als Standard, ungefähr 8 Jobs pro Batch (sonst Fehler 429), `jobs_wait` nimmt höchstens 12 Jobs. Referenzbilder mit Rolle `image_references`.
 - **Stimmen (alle Videokanäle):** ElevenLabs direkt über `api.elevenlabs.io` (Creator-Abo, Schlüssel als Network Secret, kommt automatisch über den Proxy), Skript `faceless-videos/werkzeuge/elevenlabs_dialog.py`.
 - **Meta-Anzeigen** laufen über den Windsor.ai-Connector.
+- **treg (Werkzeug-Katalog, kostet je Aufruf):** nur als Connector `https://treg.to/mcp/`, nie das Programm installieren. Bis 0,01 $ je Einzelaufruf ohne Rückfrage, darüber und bei Listen erst fragen. Kostenlose Quellen zuerst. Keine Schlüssel oder Kundendaten hinterlegen. Regeln: `sicherheit/BERICHT-2027-01-02-treg.md`.
 - Domains prüfen per RDAP: `rdap.denic.de/domain/<name>.de`; 404 bedeutet frei.
 
 ## Skills (`.claude/skills/`)
