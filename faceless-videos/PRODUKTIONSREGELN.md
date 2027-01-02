@@ -14,14 +14,37 @@ Wortlaut: „es ist alles irgendwie so unklar und undeutlich was da überhaupt p
 5. **Wer oder was später wichtig wird, ist vorher zu sehen** (Opa sitzt schon am Nebentisch, bevor er spricht; „linker Fuß“, bevor der rechte kommt).
 6. **Kein Dauerfeuer:** kein Wackeln, kein Weißblitz, kein Zoom-Ruck, kein Flockenregen und Fliegenschwarm über dem Bild, höchstens zwei leise Geräusche je Einstellung. Bewegt wird nur, was die Handlung zeigt.
 7. **Wenig Text im Bild:** Untertitel in ganzen Satzteilen (bis 5 Wörter), ein Schild nur für Zahlen. Geld wird in der Szene gezeigt (Opa bezahlt), nicht auf einer Rechentafel.
-8. **Rund 100 Wörter in 40–45 s**, natürliches Sprechtempo, kurze Pause nach jedem Satz. Einfache Wörter, „aber“ und „deshalb“ statt „und dann“.
+8. (Business Bruder: es gilt §00c) **Rund 100 Wörter in 40–45 s**, natürliches Sprechtempo, kurze Pause nach jedem Satz. Einfache Wörter, „aber“ und „deshalb“ statt „und dann“.
 9. **Eine überraschende Wendung am Schluss reicht.** Sie muss aus dem folgen, was man gesehen hat.
 10. **Prüfung:** `python3 -I pipeline/klar_test.py <video.mp4>` (kostenlos, rund 1 Minute). Die Nacherzählung muss mit und ohne Ton stimmen, „klar“ mindestens 8, „überreizt“ höchstens 5. Zum Vergleich: alte 044 (v4) klar 7,7 und überreizt 7,3, ohne Ton 6,0 und 8,0. Danach selbst den Bilderbogen ansehen: Erklärt jedes Bild sich allein?
+
+**🔴🔴 Geschichte zuerst, Pflicht bei Business Bruder ab 28.12. (Inhaber zu 045: „die geschichte ist scheiße und macht kein sinne“), ersetzt die Bauanleitung „Aber → Also“ weiter unten:** Format **„Missgeschick wird Firma“** aus `wissen/geschichten-recherche-2026-12-27.md`: Du baust Mist, den jeder kennt, und die Uhr läuft → erster Rettungsversuch macht es schlimmer → echte Lösung = echtes Geschäft → jemand sieht es und zahlt → komisches Fundstück → Pointe, die auf den Anfang zurückgreift. **Prüffrage je Satz: Könnte das wirklich passieren?** Unmögliches (Opa stemmt Autos) fliegt raus. Muster: 047, 048.
+
+**🔴 Neu nach 045 (27.12., 42,4 % geblieben trotz ✅ im Blindtest), Pflicht bei Business Bruder für die nächsten drei Folgen:** Satz 1 ist das Missgeschick (siehe oben), nichts Unmögliches. Im ersten Bild füllt **eine** Figur oder **ein** Gegenstand mindestens die halbe Bildhöhe, höchstens eine zweite Figur, kein Schild daneben. Kein Satzbau „Du vermietest deine/n … Als …“ mehr. Ein bestandener Blindtest ist nur eine Mindesthürde, kein Beweis.
+
+**Gemessen an 045 (27.12.), Hinweis für alle:** „Überreizt“ sank ohne Ton von 8 auf 4, ohne dass Text oder Tempo geändert wurden. Vier Mittel: die Hauptfigur in jedem frühen Bild zeigen, einen neuen Ort zusammen mit dem alten in einem Bild zeigen, Dinge einzeln ankommen lassen, und nur das Wichtige bunt machen, den Rest hell. Bei leerem Schnell-Modell `klar_test.py` je Aufruf nur mit einem Video starten.
 
 **Test ab der nächsten Folge (Nischen-Vergleich 26.12., `wissen/nischen-vergleich-2026-12-26.md`), Pflicht nur bei Business Bruder:** Kette „Aber → Also“ mit 4 bis 5 Schritten, ein Ziel, höchstens 2 Orte, eigener fester Schlusssatz mit Rückgriff auf Satz 1, 2,6 bis 2,8 Wörter je Sekunde (statt Punkt 8) bei ruhigem Bild. Drei Folgen so bauen, dann mit Klo-Verleih und 044 vergleichen.
 
 **Was aus §0 bis §9 dadurch wegfällt:** Pflicht zu 25 % Bewegung in der ersten halben Sekunde, „zweiter Knall bei Sekunde 4“, Höchstdauer 2,5 s zwischen Sekunde 3 und 10, „jeder Satz ein neuer Knall“, „Bild 0 muss der Schaden sein“, „verrücktestes Bild“ um jeden Preis. **Was bleibt:** Du im ersten Satz, der erste Satz macht neugierig, kein Aufruf am Ende, unter 1 Minute, Schockwörter bei Business Bruder, eine feste Figur, 20 Folgen, dann urteilen.
 **Ehrlich:** Ob ruhiger bei uns wirklich mehr Leute hält, zeigen erst die Quoten. 044 v6 ist die erste ruhige Folge, danach mit Klo-Verleih (65,7 %) und Hundehaufen (36,4 %) vergleichen.
+
+## 🔴 00b. Rund 1 Minute (50 bis 59 Sekunden), erst testen, dann hochladen (29.12.2026 abends, gilt bei Business Bruder)
+Inhaber, 29.12.2026: „die 2 Minuten waren keine gute Idee das video hat garkein views bekommen. teste das nächste video vor dem upload“. **Die Vorgabe „mindestens 2 Minuten“ vom selben Tag ist damit zurückgenommen**, ebenso die offene Frage nach einer eigenen Hürde für lange Folgen. Andere Kanäle: nichts ändert sich.
+- **Länge rund 1 Minute: 50 bis 59 Sekunden** (Inhaber, 30.12.2026: „kannst die videos 1 minute lang machen“). Unter 60 bleiben, dann lässt sich in der App noch ein Sound unterlegen. Mehr Geschichte, nicht mehr Erklärung: Trägt eine Idee keine 50 Sekunden, lieber kürzer als aufgefüllt. 1 Video am Tag, 12:00 Uhr. 051 (37 s) war schon fertig getestet und bleibt so.
+- **🔴 Keine Ausnahme von den Prüfungen, auch nicht auf eigene Empfehlung.** Vor dem Hochladen müssen alle bestanden sein: Einstieg (§0, drei Läufe), Skript (§0b, zwei Läufe), Klarheit (klar ≥ 8, überreizt ≤ 5, mit und ohne Ton, zwei Läufe), Technik (`endpruefung.sh`), Spracherkennung, Kontaktbogen selbst angesehen. Fällt etwas durch: nachbessern und neu testen, sonst bleibt der Platz leer.
+  Anlass: 050 „Oma klaut dein Klo“ (2:08 min) wurde trotz nicht bestandenem Klarheits-Test (7,25 / 6,75) auf Empfehlung von Claude gepostet. Nach 1,5 Stunden 30 Aufrufe, gleich alte Folgen hatten 545 und 598.
+- **Oma-Stimme ist seit 30.12.2026 „Lisa“ (`p2Wol3C7j3rHbfOrbL18`)**, vom Inhaber aus fünf Hörproben gewählt (Nr. 4). „Barbel“ (`2u6kiLUHZQyWv9FSjahn`) nicht mehr benutzen, auch nicht beim Kopieren alter `stimmen.py` (047 bis 050 enthalten sie noch). Oma-Folgen sind damit wieder erlaubt.
+- **Bleibt aus dem Wutraum-Rezept:** Figuren reden selbst, groß im Bild, mit eigenem Ausbruch. Satz 1 ist eine verrückte Tat, die dir passiert, mit offener Frage. Die Pointe hat einen Grund, den man gesehen hat. Ein Satz = ein Bild, wenige Orte, wenige Figuren.
+
+## 🔴🔴 00c. Schnell reden, einfach reden (Inhaber, 31.12.2026, gilt bei Business Bruder)
+Inhaber zu 052: „es wird doch viel zu langsam geredet mit zu vielen pausen. versuch auch leichteres deutsch zu sprechen als würdest du etwas für dumme erklären“. **Ersetzt für diesen Kanal §00 Punkt 8 und die 2,6 bis 2,8 Wörter je Sekunde.** Das Bild bleibt ruhig, nur die Stimme wird schneller.
+Gemessen: 052 hatte 163 Wörter/min, 19 % Stille und 24 Pausen über 0,2 s. Erfolgreiche Shorts aus unseren Analysen: 207 bis 264 Wörter/min, fast ohne Pausen.
+- **Tempo rund 200 bis 220 Wörter/min**, für 50 bis 59 s also rund 175 bis 200 Wörter. Trägt die Geschichte das nicht, lieber kürzer als aufgefüllt (dann gern 45 s).
+- **Pausen 0,12 s**, auch zwischen den Zeilen. Eine einzige Pause bis 0,3 s darf vor der Schluss-Pointe stehen. Stille höchstens 8 %.
+- **Werkzeug `pipeline/straff.py`:** `straff(roh.mp3, t00.wav, .12, 1.18)` statt des alten `silenceremove` in `stimmen.py` (das ließ Atempausen bis 0,55 s stehen), danach `python3 pipeline/straff.py messen <datei>`. Aufnahme mit `[speaking fast]`, nie `[slowly]`.
+- **Leichtes Deutsch, als erklärst du es einem Kind:** höchstens 8 Wörter je Satz, eine Sache je Satz, Wörter, die ein Zehnjähriger benutzt. Sagen, was passiert: „bringt dir ihren Mann“ statt „lagert ihren Mann bei dir ein“, „Garage ist voll“ statt „passt nur einer“, „kommen vier Frauen“ statt „spricht sich rum, stehen in der Einfahrt“. Keine Fachwörter, keine Bilder um die Ecke, kein „dabei“, „sogar“, „dröhnt“, „Sackkarre“.
+- **Probe:** Jeden Satz einzeln lesen. Muss man ihn zweimal lesen, neu schreiben.
 
 ## 🔴🔴 0. Einstiegs-Sperre (Inhaber, 25.12.2026 abends: „wir müssen drastische regeln aufstellen damit sowas nicht passiert“)
 Anlass: 043 Hundehaufen, **nur 36,4 % geblieben** (nach rund 3 Stunden). Klo-Verleih hatte 65,7 %. **Ohne bestandene Sperre wird nichts gerendert und nichts geplant, der Platz bleibt lieber leer.** §00 geht vor.
@@ -32,6 +55,8 @@ Anlass: 043 Hundehaufen, **nur 36,4 % geblieben** (nach rund 3 Stunden). Klo-Ver
    Am besten lief bei 044 die **Verwechslung**: Jemand freut sich riesig über etwas, und der Zuschauer sieht, was es wirklich ist (Koch schwärmt vom „Parmesan“, auf dem Eimer steht HORNHAUT).
 4. **Der Satz beschreibt nicht das Bild, er macht eine Frage auf.** „Fremde Leute scheißen. Und du kassierst!“ → wieso denn das? „Du steckst in Hundescheiße!“ → sehe ich doch, weiter.
 5. **Blindtest bestehen** (Business Bruder): `python3 -I pipeline/hook_test.py <bildstreifen.jpg|video> "<erster Satz>" …`. Jeder Einstieg tritt gegen Oma, Klo und Hundehaufen an. **Dreimal laufen lassen, der Schnitt entscheidet** (ein einzelner Lauf täuscht: derselbe Einstieg von 044 lag bei 44, 43, 32, 36 und 33). Schwelle: Schnitt aus Oma und Klo minus 3, und über dem Haufen. ❌ = nicht bauen, Schwelle nicht nachträglich verschieben. Andere Kanäle: erst eigene Videos mit bekannter Bleibequote als Maßstab hinterlegen, bis dahin gelten 1–4 und 6.
+   **Gemini-Kontingent (26.12.2026):** kostenlos am Tag 20 Anfragen (flash) und 500 (flash-lite), **für alle Kanäle zusammen**, neu ab 9 Uhr deutscher Zeit. Ein Einstieg kostet 12, ein Skript-Test 6, ein Klarheits-Test 4 je Video. Höchstens 12 Einstiegs-Läufe je Kanal und Tag. Leere Modelle überspringt `hook_test.py` selbst.
+   **Was bei 045 trug:** „Mensch als Ding“, passend zum echten Geschäft (Opa als Parkhaus). Ein absurdes Bild ohne Geschäftssinn (Auto in Papas Bett) fiel fünfmal durch („null Sinn“).
 6. **Nie zweimal hintereinander dieselbe Masche.** 042, 043 und 044 waren dreimal „eklige Sache an der Figur“. Höchstens jede dritte Folge lebt von Ekel.
 7. **Notbremse nach dem Posten** (Bildschirmfoto vom Inhaber, am besten nach einem Tag): **unter 50 %** → alle geplanten Folgen mit gleicher Machart prüfen und den Einstieg neu bauen. 50–60 % → nächster Einstieg muss deutlich anders sein. Ab 60 % → Machart behalten. Ziel 70 %. **Zwei Folgen hintereinander unter 50 %** → nichts Neues planen, dem Inhaber zuerst eine andere Richtung vorschlagen.
 
@@ -122,6 +147,15 @@ Wer eine Folge mag, muss auch die nächste mögen. Test vor jedem Thema: **Ist m
 - Zahl 1 niedrig → Bild 0 und erster Satz ändern. Zahl 2 niedrig → kürzen, Stillstand und Erklärsätze raus. Beides gut, trotzdem wenig Aufrufe → anderes Thema in der Spur.
 - Eintragen in `kanaele/<id>/lernen.md`. Postiz liefert nur Aufrufe, Likes und Kommentare je Video, Zahl 1 kommt nur aus YouTube Studio (Bildschirmfoto vom Inhaber).
 - **Das sind Muster aus 16 Videos eines einzigen Kanals mit einem großen Treffer, kein Gesetz.** Deshalb nach 20 Folgen urteilen (§3).
+
+## 9b. vidIQ entscheidet mit, nicht nur messen (Inhaber, 30.12.2026: „warum wird vid iq nicht benutzt um bessere zahlen zu bekommen“)
+Gilt bei Business Bruder. Höchstens rund 20 Credits je Folge (alle Kanäle teilen sich 2.000 im Monat). Reihenfolge **vor** dem Thema:
+1. **Letzte Folge auswerten** (`vidiq_channel_analytics`, 5 Credits): Angesehen = engagedViews ÷ views, Daten kommen rund 2 Tage später.
+2. **Haltekurve der letzten Folge mit Daten** (`report: audience_retention`, `filters: video==ID`, 5 Credits). Umrechnen: audienceWatchRatio × Angesehen = Anteil aller Anzeigen. Vergleichswert: wie viele der Leute von Sekunde 3 sind bei Sekunde 12 noch da. Bestwerte: Wutraum 74 %, Oma-Automat 70 %, Klo 68 %. **Ziel ab 65 %.**
+3. **Treffer der Woche ansehen** (`vidiq_outliers`, Shorts, `language: de`, `publishedWithin: thisMonth`, 5 Credits), vom besten verwandten den Text lesen (`vidiq_video_transcript`, 5 Credits). Nur Bauweise und Situationsart übernehmen, nie Geschichte, Figuren oder Sätze.
+4. **Im Skript in einem Satz begründen**, welche Zahl zu diesem Thema und zu Satz 2 geführt hat.
+
+**Test über die nächsten 5 Folgen (Vermutung, kein Beweis):** Satz 1 höchstens 4 Sekunden. **Satz 2 erklärt nichts**, sondern zeigt gleich die nächste Handlung oder eine Figur, die reagiert (Klo-Verleih: „Ey! Ich war noch nicht fertig!“, Wutraum: „Stirb, du Mistding!“). Verboten als Satz 2: „Das ist Opa“, „Den Job gibt’s wirklich“, „Sowas gibt’s wirklich“. Bei fast allen Folgen fällt die Kurve genau dort am steilsten. Ausreißer dagegen: Hundehaufen hatte auch eine Figur in Satz 2 und lief schlecht, Oma-Automat hielt ohne.
 
 ## Keine Zeit verschwenden mit
 Uhrzeit, Wochentag, Pausen. Ein Hashtag im Titel schadet nicht. (Die Grenze „unter 1 Minute“ bleibt.)

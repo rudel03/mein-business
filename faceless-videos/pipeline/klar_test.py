@@ -8,7 +8,7 @@ def klein(f,ton): return base64.b64encode(subprocess.run(["ffmpeg","-v","error",
 def lauf(j):
     f,ton,nr,b=j
     a=frage([{"type":"text","text":f"Du siehst dieses deutsche Kurzvideo genau EINMAL auf dem Handy, nebenbei auf dem Sofa{'' if ton else ', OHNE TON'}. Urteile streng und ehrlich als normaler Zuschauer, nicht als Fachmann. Kraftausdrücke gehören zum Kanal. Antworte NUR mit JSON: {{\"anfang\":\"was passiert in den ersten 3 Sekunden, höchstens 15 Wörter\",\"geschichte\":\"was passiert der Reihe nach, höchstens 60 Wörter\",\"faden_verloren\":[{{\"sekunde\":Zahl,\"warum\":\"höchstens 12 Wörter\"}}],\"klar\":0-10,\"ueberreizt\":0-10 (0 = ruhig, 10 = viel zu viel los),\"undeutlich\":\"welches Ding im Bild war schwer zu erkennen, sonst leer\"}}"},{"type":"image_url","image_url":{"url":"data:video/mp4;base64,"+b}}],nr)
-    try: return f,ton,json.loads(re.search(r"\{.*\}",a,re.S).group(0))
+    try: return f,ton,{"geschichte":"?","anfang":"?","undeutlich":"","faden_verloren":[],**json.loads(re.search(r"\{.*\}",a,re.S).group(0))}
     except Exception: print("unbrauchbar:",a[:150],file=sys.stderr); return f,ton,None
 if __name__=="__main__":
     V=sys.argv[1:]; J=[(f,ton,n,b) for f in V for ton in (True,False) for b in [klein(f,ton)] for n in range(2)]
@@ -22,6 +22,6 @@ if __name__=="__main__":
             print(f"\n== {os.path.basename(f)} · {'mit' if ton else 'ohne'} Ton · klar {m('klar'):.1f} · überreizt {m('ueberreizt'):.1f} · Faden verloren {sum(len(d['faden_verloren']) for d in r)/len(r):.1f}×")
             print("  Anfang: "+" | ".join(d["anfang"] for d in r)); print("  Geschichte: "+r[0]["geschichte"])
             for d in r:
-                for q in d["faden_verloren"]: print(f"  ⚠️ {q['sekunde']} s: {q['warum']}")
+                for q in d["faden_verloren"]: print(f"  ⚠️ {q.get('sekunde','?')} s: {q.get('warum','')}")
             print("  undeutlich: "+" | ".join(d["undeutlich"] for d in r if d["undeutlich"]))
     sys.stdout.flush(); os._exit(0)

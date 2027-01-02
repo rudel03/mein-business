@@ -49,7 +49,7 @@ def start_wucht(f):
 def pruefe(f, aus):
     n = Path(f).stem; D = probe(f); m, fl = bewegung(f); S, sp = text(f); z = []
     ampel = lambda ok, t, warn=False: z.append(("✅ " if ok else "⚠️ " if warn else "❌ ") + t)
-    ampel(D < 58.05, f"Länge {D:.1f} s" + (" (Richtwert 40–50 s)" if D > 50 else ""), False)
+    lang = "--lang" in sys.argv; ampel(120 <= D <= 172 if lang else D < 58.05, f"Länge {D:.1f} s" + (" (lange Folge, §00b: 2:00 bis 2:50)" if lang else " (Richtwert 40–50 s)" if D > 50 else ""), False)
     r = start_wucht(f); z.append(f"   Bewegung in der ersten halben Sekunde: {r:.0f} % (nur zur Info, keine Pflicht mehr, §00)")
     erst = " ".join(s[2] for s in S if s[0] < 3.2) or (S[0][2] if S else "")
     ampel(bool(DU.search(erst)), f"Zuschauer im ersten Satz: „{erst}“", True)
@@ -76,4 +76,4 @@ def pruefe(f, aus):
 if __name__ == "__main__":
     if len(sys.argv) < 3: sys.exit(__doc__)
     Path(sys.argv[1]).mkdir(parents=True, exist_ok=True)
-    for f in sys.argv[2:]: pruefe(f, sys.argv[1])
+    for f in [a for a in sys.argv[2:] if a != '--lang']: pruefe(f, sys.argv[1])

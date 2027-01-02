@@ -7,7 +7,8 @@ export const ease = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
 export const lerp = (a, b, k) => a + (b - a) * k;
 export const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 export const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-export const M = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.42, metalness: 0, envMapIntensity: 0.55, ...o });
+// LOOK2 (plan.look = 2): weicher Samtrand wie echte Knete, matter; ohne den Schalter bleibt der freigegebene Look unverändert
+export const M = (color, o = {}) => globalThis.LOOK2 ? new THREE.MeshPhysicalMaterial({ color, roughness: 0.55, metalness: 0, sheen: .45, sheenRoughness: .5, sheenColor: new THREE.Color(color).lerp(new THREE.Color(0xffffff), .35), ...o }) : new THREE.MeshStandardMaterial({ color, roughness: 0.42, metalness: 0, envMapIntensity: 0.55, ...o });
 export const glow = (color, k = 1.6) => new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(k), toneMapped: false });
 const sh = (m) => { m.castShadow = true; m.receiveShadow = true; return m; };
 export const box = (w, h, d, c, r = 0.06, o) => sh(new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 5, Math.min(r, w / 2.01, h / 2.01, d / 2.01)), c.isMaterial ? c : M(c, o)));
