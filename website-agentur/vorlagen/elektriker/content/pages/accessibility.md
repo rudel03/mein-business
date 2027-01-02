@@ -7,12 +7,12 @@ Everybody needs an electrician sometimes, so this site should work for everybody
 
 ## What we have done
 
-- Text is set in Atkinson Hyperlegible, a typeface drawn for readers with low vision by the Braille Institute
+- Text is large and set in a plain typeface drawn after carved trail signs
 - Every function works with a keyboard, and you can see where you are
 - Text and background have strong contrast
 - Pages still work at 200 percent zoom
-- Animations stop if your device asks for less motion
-- Photos have descriptions and forms have visible labels
+- The fuse box on the home page follows your scrolling. If your device asks for less motion, you see the finished board straight away
+- Photos and drawings have descriptions and forms have visible labels
 
 ## What might not work yet
 

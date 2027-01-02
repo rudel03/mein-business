@@ -1,88 +1,118 @@
 # Demo-Website Elektriker (Leeds, UK): Recherche und Plan
 
-Stand 01.01.2027. Erfundener Betrieb „Ginnel Electrical“ (ginnel = Leeds-Wort für die Gasse zwischen Reihenhäusern; im Companies House gab es am 01.01.2027 keinen Betrieb dieses Namens).
+Stand 02.01.2027, zweite Fassung. Erfundener Betrieb „Ginnel Electrical“ (ginnel = Leeds-Wort für die Gasse zwischen Reihenhäusern). Im Companies House gab es am 02.01.2027 keinen Betrieb dieses Namens, nur andere Firmen mit dem Wort „Ginnel“. Die erste Fassung (Lichtschalter im Einstieg) steht im Git-Verlauf, Commit `bf4fb36`.
 
-## 1. Was die Recherche ergeben hat
+## 1. Der Gedanke
+Wenn schon die Website nicht nach Mühe aussieht, glaubt niemand, dass die Arbeit mit Mühe gemacht wird. Die Website ist also selbst der Beweis: Sie zeigt schlampige neben sorgfältiger Arbeit, und sie ist in jedem Detail sorgfältig gebaut.
 
-**Konkurrenz in Leeds (selbst angesehen):** Martin Day, GD Electrical, Scott Electrical, BBElectrical, dazu Pimlico Plumbers und eine andere Agentur-Demo („Cooper Electrical“).
-- 3 von 6 sind schwarz mit Orange/Blau, Überschriften in Großbuchstaben, dunkle Stockfotos. → Wir sind hell, mit Grün, das dort niemand nutzt.
-- Cookie-Fenster verdecken bei dreien einen Teil des Einstiegs. → Wir setzen keine Cookies und brauchen kein Fenster.
-- Preise zeigt fast niemand (Scott: EICR ab 240 £). → Preise werden unser Hauptargument, mit Preisfinder auf der Startseite.
-- Stärkster Gegner ist Martin Day: echte Person, große Telefonnummer, Einstieg über das Problem. Das sind die richtigen Grundlagen.
+## 2. Recherche
 
-**Kunden:** Nur 26 % prüfen Qualifikationen, 57 % lesen Bewertungen; gewünscht sind vor allem echte Bewertungen (40 %) und verständliche Erklärung der Zulassungen (38 %) (Umfrage unter 2.000 Hausbesitzern, BritBrief). Warnzeichen für Kunden: Angebot ohne Leistungsumfang, hohe Anzahlung, keine Adresse. → „So prüfst du uns“, schriftlicher Festpreis, keine Anzahlung bei kleinen Jobs, Firmenangaben im Fuß.
+### Was Elektriker-Websites gemeinsam haben
+Angesehen: Martin Day, GD Electrical, Scott Electrical, BBElectrical, Pimlico Plumbers, AMP Pro, JT Electrical, Keetons, Ray’s Electrics, RC Electrical & Security und ein Verzeichnis. (Namen nur hier, nie auf der Website.)
 
-**Google:** Lokales Ranking = Relevanz, Entfernung, Bekanntheit. Stadtteilseiten nur mit echtem eigenem Inhalt (sonst „doorway abuse“). Eigene Bewertungen nicht als Sterne-Markup (self-serving). FAQ-Darstellung seit Mai 2026 abgeschafft, FAQ bleiben für Leser sinnvoll. Kein Platz-1-Versprechen.
+| Kommt immer wieder vor | Bei uns |
+|---|---|
+| dunkler Kopf mit Gelb oder Orange, Blitz im Logo | Dunkelgrün und helles Emaille, Haus-Logo mit Tür, in der das Licht angeht |
+| Überschriften in Großbuchstaben, Montserrat oder ähnlich | National Park, eine Schrift nach dem Vorbild gefräster Schilder |
+| „Trusted electricians“, „Quality work“ | eine prüfbare Aussage je Satz |
+| Reihe von Siegeln | Platzhalter für die Registriernummer, mit Erklärung, wie man sie prüft |
+| Cookie-Fenster über dem Einstieg | keine Cookies, kein Fenster |
+| kaum Preise | alle Preise, Preisfinder auf der Startseite |
+| niemand zeigt die Arbeit selbst | die Arbeit ist der Einstieg |
 
-**Regeln, die der Inhalt beachtet**
-- Part P England: neuer Stromkreis, neuer Sicherungskasten und Änderungen im Badbereich sind meldepflichtig (Approved Document P).
-- Vermieter: Prüfung alle 5 Jahre, Kopie an Mieter binnen 28 Tagen, Mängel C1/C2 binnen 28 Tagen beheben, Strafe bis 40.000 £; **FI ist seit der Änderung 2026 nur noch Empfehlung** (gov.uk).
-- Leeds: selektive Lizenz seit 09.02.2026 in Teilen von 6 Bezirken, 1.100 £ online (leeds.gov.uk).
-- E-Auto-Zuschuss bis 500 £ für Mieter und Wohnungseigentümer, bis 31.03.2027 (gov.uk). **Danach Seite anpassen.**
-- BS 7671 Amendment 4, alte Fassung seit 15.10.2026 zurückgezogen (IET).
-- Website-Pflichten: Firmenname, Registernummer, Sitz, USt-Nummer, E-Mail; Datenschutz; 14 Tage Widerruf bei Fernabsatz; Regeln gegen falsche Bewertungen (CMA208).
-- Telefonnummern: nur von Ofcom für Film und Demo reservierte (0113 496 0xxx, 07700 900xxx).
+### Was bei der Arbeit vernachlässigt wird
+Ausgewählt nach zwei Fragen: Ist es gefährlich oder ärgerlich? Kann der Kunde es selbst erkennen?
 
-## 2. Seiten und Suchbegriffe
+| Problem | Beleg | Woran der Kunde es merkt |
+|---|---|---|
+| Kabel lose und durcheinander | IET: Kabel müssen gestützt sein, Verteiler muss zugänglich und sicher sein | über dem Kasten nachsehen |
+| Adern locker oder nicht in der Klemme | Electrical Safety First / BEAMA: lockere Verbindungen überhitzen | warme Stecker, Schmorgeruch, Flackern |
+| Kabel schräg in der Wand | Electrical Safety First: Kabel laufen in festen Zonen | Loch neben dem Schalter, Ortungsgerät |
+| Kasten nicht beschriftet | IET: Stromkreise müssen gekennzeichnet sein | Beschriftung laut vorlesen |
+| Dreck und fehlende Unterlagen | Approved Document P: Bescheinigung gehört dazu | Ordner suchen |
+
+Dazu sechs weitere auf `/our-standard/`: Abdeckung, Steckdose, Rauchmelder, Außensteckdose, Ladestation, Verbindung zweier Kabel. Kein Satz behauptet, dass „die meisten“ Betriebe so arbeiten. Jede Seite sagt „so finden wir es manchmal“.
+
+### Kunden, Google, Regeln (aus Fassung 1, weiter gültig)
+- Kunden wollen echte Bewertungen und verständliche Erklärung der Zulassungen. Warnzeichen: Angebot ohne Umfang, hohe Anzahlung, keine Adresse.
+- Lokales Ranking: Relevanz, Entfernung, Bekanntheit. Stadtteilseiten nur mit eigenem Inhalt. Eigene Bewertungen nicht als Sterne auszeichnen.
+- Part P England; Vermieter: Prüfung alle 5 Jahre, Kopie und Reparatur binnen 28 Tagen, Strafe bis 40.000 £; Leeds: selektive Lizenz seit 09.02.2026; E-Auto-Zuschuss bis 500 £ bis 31.03.2027 (**danach Seite anpassen**); BS 7671 Amendment 4; Websites: Firmenangaben, Datenschutz, Widerruf, Regeln gegen falsche Bewertungen (CMA208); Telefonnummern nur aus dem Ofcom-Bereich für Filme.
+
+## 3. Drei Richtungen, eine gewählt
+
+| Richtung | Stärke | Schwäche | Urteil |
+|---|---|---|---|
+| **A. Der Kasten in der Kammer** – dunkelgrüne Kammer, Lampenlicht, lose Kabel; beim Scrollen ordnen sie sich, das Licht geht an, und die Website wird hell | in drei Sekunden verständlich, zeigt echtes Handwerk, niemand hat es | aufwendig zu zeichnen | **gebaut** |
+| B. Hausschnitt – Leitungen in den Wänden eines Reihenhauses | schön für Leeds | Kabel winzig, am Handy nicht erkennbar; wirkt wie ein Erklärbild | verworfen |
+| C. Die schiefe Website – alles sitzt schief und wird beim Scrollen gerade | witzig | sieht in den ersten Sekunden kaputt aus, genau dann entscheidet der Kunde | verworfen |
+
+**Der Gedanke auf den anderen Seiten, leise:** Firmenschild mit vier geraden Schrauben als Preisschild und Seitenabschluss; Zeichnungspaar „Rushed / How we leave it“ auf jeder Leistungsseite; Zehn-Minuten-Check zum Abhaken; Häkchen und ein Übergabeblatt im Formular; Prüfprotokoll der Website im Fuß (die Zahlen kommen aus der echten Link-Prüfung beim Bauen); 404-Seite „Nobody labelled this switch“.
+
+## 4. Die Szene Schritt für Schritt
+Gezeichnet wird in `src/board.js` auf eine Zeichenfläche. Ein Wert von 0 bis 5 bestimmt das ganze Bild. Er hängt nur an der Scrollposition, deshalb läuft alles rückwärts genauso.
+
+| Wert | Was passiert | Text daneben |
+|---|---|---|
+| 0 | Kabel hängen lose, Adern kreuz und quer, totes Kabel, Zettel „lights ?“, Staub | Überschrift, Anrufen, Preis |
+| 1 | Kabel laufen nebeneinander, gleiche Bögen, Schellen in gleichem Abstand | Abstützung und Abstände |
+| 2 | Adern sitzen ganz in den Klemmen, kein blankes Kupfer | feste Klemmen |
+| 3 | Totes Kabel weg, Leitung senkrecht zur Steckdose, Loch zu | Kabelzonen |
+| 4 | Gedruckte Beschriftung in Alltagswörtern, Abdeckung drauf | Beschriftung |
+| 5 | Staub weg, Messwerte da, Hauptschalter an, Licht an, Seite wird hell | Unterlagen |
+
+**Fachlich:** braun, blau, grün-gelb; PE- und N-Schiene; B6 für Licht und Rauchmelder, B20 und B32 für Steckdosen, Herd; RCBO mit Prüftaste je Stromkreis; Überspannungsschutz; Schellen nach dem Bogen, nicht im Bogen. Die Kabel sind bewusst **ordentlich, aber nicht straff**: gespannte Kabel wären ein Fehler.
+
+**Regeln:** hält das Scrollen nie an; verdeckt keinen Text; am Handy klebt die Szene oben und der Text läuft darunter; bei langsamen Geräten sinkt nur während der Bewegung die Auflösung; wer Animationen ausgeschaltet hat oder ohne JavaScript surft, sieht sofort den fertigen Kasten.
+
+## 5. Seiten und Suchbegriffe
 
 | Seite | Hauptsuche |
 |---|---|
 | `/` | electrician leeds |
+| `/our-standard/` **(neu)** | signs of bad electrical work |
 | `/services/` | electrical services leeds |
-| `/services/fuse-box-replacement/` | fuse box / consumer unit replacement (cost) |
-| `/services/eicr/` | eicr leeds, eicr testing leeds |
-| `/services/landlord-electrical-certificates/` | landlord electrical certificate |
+| `/services/fuse-box-replacement/` | fuse box replacement leeds |
+| `/services/eicr/` | eicr leeds |
+| `/services/landlord-electrical-certificates/` | landlord electrical certificate leeds |
 | `/services/house-rewiring/` | house rewire leeds |
-| `/services/fault-finding/` | electrical fault finding, electrics keep tripping |
+| `/services/fault-finding/` | electrical fault finding leeds |
 | `/services/emergency-electrician/` | emergency electrician leeds |
 | `/services/ev-charger-installation/` | ev charger installation leeds |
-| `/services/sockets-and-lighting/` | electrician for small jobs, add a socket |
-| `/services/outdoor-electrics/` | outdoor socket installation (cost) |
+| `/services/sockets-and-lighting/` | small electrical jobs leeds |
+| `/services/outdoor-electrics/` | outdoor socket installation |
 | `/services/smoke-alarms/` | mains smoke alarm installation |
-| `/prices/` | electrician prices, how much does an electrician cost |
+| `/prices/` | electrician prices leeds |
 | `/areas/` + 5 Stadtteile | electrician headingley / roundhay / horsforth / chapel allerton / harehills |
-| `/advice/` + 6 Ratgeber | rcd keeps tripping, eicr codes c1 c2 c3, house rewire cost, do I need a new fuse box, ev charger grant, old wiring colours |
+| `/advice/` + 6 Ratgeber | rcd keeps tripping, eicr codes, house rewire cost, do I need a new fuse box, ev charger grant, old wiring colours |
 | `/our-work/`, `/reviews/`, `/about/`, `/faq/`, `/contact/` | Vertrauen und Abschluss |
 | `/privacy/`, `/cookies/`, `/terms/`, `/accessibility/`, `404` | Pflicht |
 
-**Menü:** Services (aufklappbar, nach Anlass geordnet), Landlords, Prices, Our work, Reviews, Areas, About · rechts Telefonnummer und „Get a price“. Handy: feste Leiste unten mit Anrufen und Preis.
+**Menü:** Services (nach Anlass: etwas ist kaputt, muss geprüft werden, ist alt, etwas Neues), Prices, Our standard, Our work, Reviews, Areas, About; rechts Telefonnummer und „Get a price“. Am Handy Hörer im Kopf und eine Leiste unten mit Anrufen und Preis, sobald die Knöpfe oben weggescrollt sind.
 
-## 3. Gestaltung
+**Funktionen:** Kabel-Szene, Preisfinder (Job × Hausgröße), Postleitzahl-Prüfung mit Karte, Zehn-Minuten-Check, Formular mit Prüfung und Zusammenfassung. Alles ohne fremde Dienste.
 
-**Idee:** Grün-Gelb ist weltweit die Farbe des Schutzleiters, also der Ader, die Menschen schützt. Daraus entsteht die Marke.
+## 6. Gestaltung
 
 | Farbe | Wert | Einsatz |
 |---|---|---|
-| Flaschengrün | `#0F3D33` | Flächen, Marke |
-| Tinte | `#0B2721` | Text |
-| Schutzleiter-Gelb | `#F4D51F` | nur Hauptaktionen und Schalter |
-| Mantelgrau | `#E8ECEA` | ruhige Flächen |
-| Braun / Blau | `#7A4A2B` / `#1E6FB0` | Phase und Neutralleiter, nur in der Kabellinie und im Ratgeber |
+| Kammer | `#12352D` | Szene, solange das Licht aus ist |
+| Flaschengrün | `#0F3D33` | Marke, Knöpfe, Abschluss |
+| Tinte | `#13241F` | Text |
+| Emaille | `#EEF2EF` | ruhige Flächen, alles nach dem Licht |
+| Lampenlicht | `#FFD36B` | nur, wo Licht brennt: Glühlampe, Tür im Logo |
+| Braun, Blau, Grün-Gelb | Aderfarben | nur in Zeichnungen, nie als Schmuck |
 
-**Schrift:** Archivo, leicht breit und kräftig (wirkt wie Beschriftung auf einem Lieferwagen) für Überschriften; Atkinson Hyperlegible Next (vom Braille Institute für beste Lesbarkeit entwickelt) für Text. Passt zu einem Sicherheitsgewerbe mit auch älteren Kunden.
+**Schrift:** National Park (variabel), für Überschriften und Text. Sie geht auf gefräste Holzschilder zurück und passt zu Firmenschild und Beschriftung. Eine Datei, lokal geladen.
 
-**Das eine Besondere:** ein britischer Lichtschalter im Einstieg. Man drückt ihn, und im Reihenhaus gehen die Lichter aus oder an. Aus: „Power off at yours?“ mit Notruf-Nummer. Alles andere bleibt ruhig.
+**Bilder:** 23 eigene Zeichnungen aus demselben Zeichencode wie die Szene, dazu Fotos im Abendlicht, mit Higgsfield erzeugt (Backstein, Leeds-Reihenhäuser). Keine fremden Fotos, keine Logos.
 
-```
-┌ Logo   Services Landlords Prices Work …   0113 … [Get a price] ┐
-├──────────────────────────────┬─────────────────────────────────┤
-│ Grün: H1 links               │  Foto: Backstein-Reihenhaus     │
-│ Satz, [Anrufen] [Preis]     [▯ Schalter]  Dämmerung, Licht an   │
-├──────────────────────────────┴─────────────────────────────────┤
-│ Preisfinder: Job + Hausgröße → Preis, Dauer, Zertifikat         │
-│ Anlass: kaputt / prüfen / ersetzen → Leistungen                 │
-│ Ablauf entlang eines Kabels · Vermieter · Arbeiten · Team       │
-│ Karte der Stadtteile + Postleitzahl-Prüfung · FAQ · Formular    │
-└─────────────────────────────────────────────────────────────────┘
-```
+## 7. Ehrlichkeit
+Oben steht dauerhaft „Example website for a made-up business“. Bewertungen, Personen, Aufträge und Preise sind als Muster gekennzeichnet. Keine echten Siegel. `noindex`, solange `demo` an ist. Beispielpreise orientieren sich an Kostenratgebern für Yorkshire (Dezember 2026).
 
-**Gegen das Übliche geprüft und geändert**
-- Vollbild-Foto mit dunklem Schleier (machen fast alle) → geteilter Einstieg mit Schalter.
-- Gleichförmige Leistungskarten mit Symbolen → Liste nach Anlass.
-- Erfundene Statistik-Zahlen → veröffentlichte Preise und prüfbare Angaben.
-
-## 4. Ehrlichkeit
-Oben steht dauerhaft, dass es eine Muster-Website ist. Bewertungen, Personen, Arbeiten, Nummern und Preise sind als Beispiele gekennzeichnet. Keine echten Logos (NICEIC, NAPIT, TrustMark), sondern Platzhalter für die Registriernummer. Demo steht auf `noindex`. Beispielpreise orientieren sich an Kostenratgebern für Yorkshire (Dezember 2026).
+## 8. Kritikrunden
+1. **Runde 1:** Preisschild zu breit, Kontaktseite zu schlicht, Ratgeber mit austauschbaren Fotos, Abschluss aus zwei Knöpfen → Firmenschild, eigene Zeichnungen, Kontakt als Schild.
+2. **Runde 2:** Kabel über den vier Schritten am Rand abgeschnitten, einzelne Wörter in letzter Zeile, Stadtteile ohne eigenes Bild → behoben, fünf neue Straßenbilder.
+3. **Runde 3:** Ruckeln auf langsamen Handys (50 → 17 ms je Bild, Mitte), Kabel auf kleinen Handys nicht im ersten Bild, Preisschild der kleinen Arbeiten ohne Bezug → behoben.
 
 ## Quellen
-gov.uk (Electrical safety standards, EV chargepoint grants, Approved Document P, CMA208), leeds.gov.uk (Selective licensing, HMO), Google Search Central (Local business, Review snippet, Spam policies), IET (BS 7671 A4), Electrical Safety First, bestbuilders.co.uk (Preise 12/2026), Wikipedia (Stadtteile).
+IET Consumer Units, Electrical Safety First (Kabel in Wänden; Verteiler-Broschüre mit BEAMA), Approved Document P, gov.uk (Vermieterregeln, E-Auto-Zuschuss, CMA208), leeds.gov.uk (Selective licensing), Derbyshire Fire and Rescue (Rauchmelder 10 Jahre), Google Search Central, bestbuilders.co.uk (Preise 12/2026). Belege zu Fachaussagen sind auf `/our-standard/` und in den Ratgebern verlinkt.

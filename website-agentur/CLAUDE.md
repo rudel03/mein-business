@@ -1,6 +1,6 @@
 # Website-Agentur (Arbeitstitel) – Websites per Cold E-Mail an neue Firmen im Ausland
 
-Stand: 01.01.2027 · Phase: Demo fertig, erster Kunde gesucht
+Stand: 02.01.2027 · Phase: Demo fertig, erster Kunde gesucht
 
 ## Idee
 Neue Firmen ohne Website finden, eine personalisierte Demo-Seite bauen (Higgsfield `create_website`) und sie per Cold E-Mail (oder per Postkarte) anbieten. Festpreis plus optional eine Monatsgebühr für Hosting und Pflege.
@@ -11,13 +11,14 @@ Neue Firmen ohne Website finden, eine personalisierte Demo-Seite bauen (Higgsfie
 - **Kein Google-Scraping** (verstößt gegen die Google-Nutzungsbedingungen). Quelle ist Companies House (offene Daten, Open Government Licence).
 - **Die DSGVO gilt für uns**, weil wir aus Deutschland handeln: berechtigtes Interesse dokumentieren, Art.-14-Hinweis in der ersten Mail, Abmeldung und Sperrliste, Rohdaten nicht committen (`daten_roh/` steht in `.gitignore`), Nichtantworter nach 90 Tagen löschen.
 
-## Demo-Website Elektriker (fertig 01.01.2027)
-- Ordner `vorlagen/elektriker/`, Anleitung in der `README.md` dort, Recherche und Gestaltung in `PLAN.md`. Erfundener Betrieb „Ginnel Electrical“ in Leeds, 36 Seiten, rund 19.000 Wörter Englisch (en-GB).
-- Eigener Generator statt Higgsfield `create_website`: `python3 build.py` macht aus `betrieb.json` + `content/` die fertige Website. So lässt sich dieselbe Vorlage für weitere Betriebe nutzen. `dist/` wird nicht committet.
-- **Blickfang:** Lichtschalter auf der Startseite. Schalter aus → das mittlere Haus wird dunkel, die Nachbarn bleiben hell → Notfall-Hinweis. Dazu Preisfinder, Postleitzahl-Check, echte Festpreise auf jeder Leistungsseite.
+## Demo-Website Elektriker (zweite Fassung, fertig 02.01.2027)
+- Ordner `vorlagen/elektriker/`, Anleitung in der `README.md` dort, Recherche, drei Entwürfe und Gestaltung in `PLAN.md`. Erfundener Betrieb „Ginnel Electrical“ in Leeds, 36 Seiten, rund 23.000 Wörter Englisch (en-GB).
+- Eigener Generator statt Higgsfield `create_website`: `python3 build.py` macht aus `betrieb.json` + `content/` die fertige Website. So lässt sich dieselbe Vorlage für weitere Betriebe nutzen. `dist/` und `dist-vorschau.html` werden nicht committet.
+- **Leitgedanke (Inhaber): Mühe bis ins kleinste Detail.** Wenn die Website nicht nach Mühe aussieht, glaubt niemand, dass die Arbeit mit Mühe gemacht wird. Blickfang: Auf der Startseite ordnen sich beim Scrollen lose Kabel zu einem beschrifteten Sicherungskasten, dann geht das Licht an. Dazu `/our-standard/` mit elf Vergleichen „Rushed / How we leave it“ und einem Zehn-Minuten-Check. Leiser Widerhall auf allen Seiten (Firmenschild, Prüfprotokoll im Fuß, Formular).
+- Die erste Fassung mit dem Lichtschalter steht im Git-Verlauf (`bf4fb36`).
 - **Nicht online.** Demo hat Hinweisstreifen und `noindex`, das Formular sendet nichts. Personen, Bewertungen, Aufträge und Preise sind erfunden und als Muster markiert. Telefonnummern sind von Ofcom für Filme reserviert.
-- **Vor einem echten Kunden:** erfundene Teile ersetzen, Terms und Privacy rechtlich prüfen lassen, Formularziel eintragen (README, Abschnitt „anpassen“).
-- Fallstrick: Fehlermeldungen in Formularen nie beim Verlassen des Feldes entfernen. Der Absende-Knopf rutscht dann unter der Maus weg und der Klick geht verloren.
+- **Vor einem echten Kunden:** erfundene Teile ersetzen, Terms und Privacy rechtlich prüfen lassen, Formularziel eintragen. Der Betrieb muss die beschriebene Arbeitsweise wirklich einhalten (README, Abschnitt „anpassen“). Noch nicht auf echten Handys und in Safari getestet.
+- Fallstricke: Fehlermeldungen in Formularen nie beim Verlassen des Feldes entfernen, sonst rutscht der Absende-Knopf unter der Maus weg. Zeichenflächen nie Bildpunkt für Bildpunkt auf Gleichheit prüfen, der Browser rundet um 1 bis 2 von 255 Stufen; Toleranz 4 plus Gegenprobe (so in `pruefung/funktionen.js`).
 
 ## Testergebnis 1: neue UK-Firmen vom 16. bis 22.11.2026 (eine Woche)
 Quelle: kostenlose CSV-Suche auf find-and-update.company-information.service.gov.uk (ohne API-Schlüssel, bis zu 5.000 Treffer pro Download).

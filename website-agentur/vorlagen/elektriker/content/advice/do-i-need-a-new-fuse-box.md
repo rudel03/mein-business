@@ -5,8 +5,8 @@ blurb: Six checks you can do with the cover on
 title: Do I Need a New Fuse Box? Six Checks to Do Yourself
 desc: Six checks you can do without tools to see whether your fuse box needs replacing now, can wait or is fine. What plastic boxes and missing RCDs really mean.
 h1: Do I need a new fuse box?
-image: new-consumer-unit
-alt: New metal consumer unit being wired
+image: old-fuse-box
+alt: Old brown fuse board with pull-out fuses in an under-stairs cupboard
 service: fuse-box-replacement
 author: Rob Ackerley
 ---
@@ -22,6 +22,8 @@ You need a new fuse box soon if it is damaged, runs hot, or has no RCD and feeds
 6. **Count the spare slots.** If you are planning a car charger or a shower, you will need at least one.
 
 Never take the cover off. The cables behind it stay live even with the main switch off.
+
+[[pair:cover]]
 
 ## Replace now, plan for it, or leave it
 

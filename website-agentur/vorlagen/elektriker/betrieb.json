@@ -20,9 +20,11 @@
   "owner": "Rob Ackerley",
   "owner_first": "Rob",
   "hours": [["Monday to Friday", "8am to 6pm"], ["Saturday", "9am to 1pm"], ["Urgent faults", "7am to 10pm, every day"]],
+  "sign_hours": "An electrician answers. Weekdays 8am to 6pm, urgent faults 7am to 10pm every day.",
   "hours_schema": ["Mo-Fr 08:00-18:00", "Sa 09:00-13:00"],
   "updated": "2027-01-01",
   "updated_text": "1 January 2027",
+  "tested_text": "2 January 2027",
   "sizes": ["1-bed flat", "2-bed home", "3-bed home", "4-bed home", "5 beds or more"],
   "jobs": {
     "fuse-box": {

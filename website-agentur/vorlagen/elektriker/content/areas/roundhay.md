@@ -5,8 +5,8 @@ postcodes: LS8
 title: Electrician Roundhay & Oakwood (LS8) | Certified Work
 desc: Electricians for Roundhay and Oakwood. Larger houses, flats in converted villas, garden offices, lighting and EV chargers. Fixed prices and full certificates.
 h1: Electrician in Roundhay and Oakwood
-image: garden-lighting
-alt: Back garden at dusk with wall lights and a lit garden office
+image: area-roundhay
+alt: Large Edwardian house with bay windows behind a long front garden
 services: outdoor-electrics, ev-charger-installation, house-rewiring
 near: chapel-allerton, harehills
 ---

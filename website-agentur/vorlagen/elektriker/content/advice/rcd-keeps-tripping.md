@@ -5,8 +5,8 @@ blurb: A ten-minute routine that finds most faults, and when to stop
 title: RCD Keeps Tripping? Find the Cause in 10 Minutes
 desc: Your RCD keeps tripping? Follow this ten-minute routine to find the appliance or circuit behind it, learn what rain has to do with it and when to stop.
 h1: Why does my RCD keep tripping?
-image: old-fuse-box
-alt: Old fuse board in an under-stairs cupboard
+image: d-cover-ours
+alt: Drawing of a modern fuse box with a labelled switch and a small T button for every circuit
 service: fault-finding
 author: Beth Sugden
 ---

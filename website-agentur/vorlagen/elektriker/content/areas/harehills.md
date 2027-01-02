@@ -5,8 +5,8 @@ postcodes: LS8, LS9
 title: Electrician Harehills & Gipton (LS8, LS9) | EICR £150
 desc: Electricians for Harehills and Gipton. Landlord EICRs from £150, selective licensing paperwork, repairs in back-to-back terraces and fair prices for tenants.
 h1: Electrician in Harehills and Gipton
-image: socket-testing
-alt: Electrician testing a wall socket in a living room
+image: area-harehills
+alt: Steep street of red-brick back-to-back terraces with a washing line across it
 services: landlord-electrical-certificates, fault-finding, smoke-alarms
 near: roundhay, chapel-allerton
 ---

@@ -6,8 +6,8 @@ blurb: Tripping switches, dead sockets and lights that flicker
 title: Electrical Fault Finding Leeds | £75 First Hour
 desc: Electrics keep tripping or a socket gone dead? Leeds electricians for fault finding. £75 for the first hour including VAT, with repairs priced before we start.
 h1: Electrical fault finding in Leeds
-image: old-fuse-box
-alt: Old brown fuse board with pull-out fuses in an under-stairs cupboard
+image: leeds-terrace-power-off
+alt: Row of terraced houses at dusk, one house dark while the neighbours have light
 job: fault
 related: emergency-electrician, fuse-box-replacement, eicr
 advice: rcd-keeps-tripping

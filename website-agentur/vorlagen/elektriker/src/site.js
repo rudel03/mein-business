@@ -30,17 +30,83 @@ function header(){
   top.addEventListener('focusout',function(e){if(e.relatedTarget&&!nav.contains(e.relatedTarget)&&!mega.hidden&&!nav.classList.contains('open'))setMega(false)});
 }
 
-/* hero light switch */
-function lights(root){
-  var hero=$('.hero',root);if(!hero)return;
-  var b=$('.plate',hero),on=$('.say-on',hero),off=$('.say-off',hero),tip=$('.switch-tip',hero);
-  var img=$('.pic-off',hero);if(img&&img.dataset.src){img.src=img.dataset.src;img.removeAttribute('data-src')}
-  b.addEventListener('click',function(){
-    var isOn=b.getAttribute('aria-checked')==='true';
-    b.setAttribute('aria-checked',!isOn);
-    hero.classList.toggle('off',isOn);on.hidden=isOn;off.hidden=!isOn;
-    tip.textContent=isOn?'Put the lights back on':'Turn the lights off';
-  });
+/* the arch in the logo is lit when the board is */
+function lamp(on){document.documentElement.classList.toggle('lamp-off',!on)}
+
+/* the fuse board: reads the scroll position, never changes it */
+var board;
+function scene(root){
+  if(board){board();board=null}
+  var sc=$('.scene',root);if(!sc)return;
+  var stage=$('.stage',sc),cv=$('canvas',sc),steps=$$('[data-step]',sc);
+  if(!cv||!window.Board||!cv.getContext)return;
+  var c=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wide=matchMedia('(min-width:68.01rem)');
+  var W=0,H=0,dpr=1,anchors=[],T=calm?5:0,light=calm?1:0,lit=calm,sway=calm?0:1,last=0,lastY=scrollY,raf=0,dirty=true,seen=true,fine=1,slow=0,quick=1,rest=0,mark=0,lag=0;
+  var home=wide.matches?.58:.5,px=home,py=.5,tx=home,ty=.5,on=true;
+  sc.classList.remove('still');sc.classList.toggle('lit',calm);sc.classList.toggle('calm',calm);lamp(calm);
+  /* slow phones: draw with fewer pixels while the page moves, sharp again as soon as it rests */
+  function size(q){fine=q;cv.width=Math.round(W*dpr*q);cv.height=Math.round(H*dpr*q);dirty=true}
+  function still(){if(fine<1){size(1);tick()}}
+  function later(){clearTimeout(rest);rest=setTimeout(still,140)}
+  function moving(){later();if(quick<fine)size(quick);tick()}
+  function measure(){
+    var r=stage.getBoundingClientRect();W=r.width;H=r.height;dpr=Math.min(2,window.devicePixelRatio||1);
+    if(W*H*dpr*dpr>4.2e6)dpr=Math.sqrt(4.2e6/(W*H));
+    size(1);
+    var head=$('.top').offsetHeight,vh=innerHeight,top=wide.matches?head:head+H,focus=top+(vh-top-(wide.matches?0:60))/2,y=scrollY;
+    anchors=[wide.matches?0:Math.max(0,cv.offsetParent.offsetTop+sc.getBoundingClientRect().top+y-head)];
+    steps.forEach(function(s){ /* centre of the step, or its heading if the text is taller than the free space */
+      var q=s.getBoundingClientRect(),h=s.firstElementChild.getBoundingClientRect();
+      anchors.push(Math.min(q.top+y+q.height/2-focus,h.top+y-top-20))});
+    dirty=true;tick();
+  }
+  function position(){
+    if(calm)return 5;
+    var y=scrollY,i=0;if(y<=anchors[0])return 0;
+    while(i<anchors.length-1&&y>=anchors[i+1])i++;
+    if(i>=anchors.length-1)return 5;
+    var f=(y-anchors[i])/(anchors[i+1]-anchors[i]);
+    return i+Math.max(0,Math.min(1,(f-.08)/.76));
+  }
+  function frame(now){
+    raf=0;if(!on)return;
+    var gap=now-mark,dt=Math.min(50,now-(last||now));mark=last=now;
+    var t=position(),d=Math.abs(scrollY-lastY);lastY=scrollY;
+    if(t!==T){T=t;dirty=true}
+    if(d&&gap<300){slow=slow*.7+gap*.3;if(slow>26&&quick>.5){quick=quick>.7?.7:.5;slow=0;size(quick);later()}}
+    if(sway&&gap>42&&gap<300&&++lag>6)sway=0;
+    if(!calm)sway=Math.min(1,sway*Math.pow(.9985,dt)+(T<1&&lag<7?d*.0035:0));
+    if(sway<.012)sway=0;
+    var want=T>=4.9;
+    if(want!==lit){lit=want;sc.classList.toggle('lit',lit);lamp(lit)}
+    var goal=lit?1:0;if(light!==goal){light+=(goal-light)*Math.min(1,dt/130);if(Math.abs(goal-light)<.01)light=goal;dirty=true}
+    if(Math.abs(tx-px)+Math.abs(ty-py)>.002){px+=(tx-px)*Math.min(1,dt/120);py+=(ty-py)*Math.min(1,dt/120);dirty=true}
+    sc.classList.toggle('moved',T>.02);
+    if(seen&&(dirty||(sway&&T<1))){
+      dirty=false;
+      Board.paint(c,cv.width,cv.height,T,{quick:fine<1,light:light,time:now/1000,sway:sway*sway,brand:D.name,phone:D.phone,pad:wide.matches?.17:0,tx:cv.width*px,ty:cv.height*py});
+      if(wide.matches){c.setTransform(1,0,0,1,0,0);var g=c.createLinearGradient(0,0,cv.width*.24,0);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(.35,'rgba(0,0,0,.72)');g.addColorStop(1,'rgba(0,0,0,0)');c.globalCompositeOperation='destination-out';c.fillStyle=g;c.fillRect(0,0,cv.width*.24,cv.height);c.globalCompositeOperation='source-over'}
+      stage.dataset.t=T.toFixed(2);stage.dataset.sharp=fine===1;
+      if(!sc.classList.contains('ready'))setTimeout(function(){sc.classList.add('ready')},60);
+    }
+    if(seen&&((sway&&T<1)||light!==goal||Math.abs(tx-px)+Math.abs(ty-py)>.002))tick();else last=0;
+  }
+  function tick(){if(!raf)raf=requestAnimationFrame(frame)}
+  function move(e){if(e.pointerType!=='mouse'||lit)return;var r=stage.getBoundingClientRect();tx=(e.clientX-r.left)/r.width;ty=(e.clientY-r.top)/r.height;tick()}
+  function leave(){tx=home;ty=.5;tick()}
+  addEventListener('scroll',moving,{passive:true});addEventListener('resize',measure);
+  stage.addEventListener('pointermove',move);stage.addEventListener('pointerleave',leave);
+  var eyes=window.IntersectionObserver?new IntersectionObserver(function(x){seen=x[0].isIntersecting;if(seen){dirty=true;tick()}}):null;if(eyes)eyes.observe(stage);
+  var ro=window.ResizeObserver?new ResizeObserver(measure):null;if(ro)ro.observe($('.scene-text',sc));
+  measure();if(document.fonts&&document.fonts.load)document.fonts.load('600 20px "National Park"').then(function(){dirty=true;measure()});
+  board=function(){on=false;lamp(true);clearTimeout(rest);removeEventListener('scroll',moving);removeEventListener('resize',measure);if(eyes)eyes.disconnect();if(ro)ro.disconnect()};
+}
+
+/* the ten-minute check on /our-standard/ */
+function sheet(root){
+  var f=$('.sheet',root);if(!f)return;var out=$('.sheet-out',root),all=$$('input',f);
+  f.addEventListener('change',function(){var n=all.filter(function(x){return x.checked}).length;
+    out.textContent=n===0?'Nothing ticked yet.':n===all.length?'All '+n+' look fine. Nothing to ring us about. Do the T button again in six months.':n+' of '+all.length+' look fine. Take a photo of any that don’t.'});
 }
 
 /* the bottom bar waits until the hero buttons have scrolled away */
@@ -48,7 +114,7 @@ var eye;
 function dock(root){
   var d=$('.dock'),h=$('.hero .btns',root);if(eye)eye.disconnect();
   if(!d)return;d.classList.toggle('away',!!h);
-  if(h&&window.IntersectionObserver){eye=new IntersectionObserver(function(x){d.classList.toggle('away',x[0].isIntersecting||x[0].boundingClientRect.top>0)});eye.observe(h.closest('.hero-text'))}
+  if(h&&window.IntersectionObserver){eye=new IntersectionObserver(function(x){d.classList.toggle('away',x[0].isIntersecting||x[0].boundingClientRect.top>0)});eye.observe(h.closest('.hero'))}
   else if(h)d.classList.remove('away');
 }
 
@@ -105,6 +171,11 @@ function quote(root){
     else if(e){e.remove();f[n].removeAttribute('aria-invalid');f[n].removeAttribute('aria-describedby')}
     return !msg;
   }
+  function pass(n){
+    var w=f[n].closest('.field'),k=$('.ok',w),good=f[n].value.trim()&&!rules[n](f[n].value);
+    if(good&&!k){k=document.createElement('span');k.className='ok';k.setAttribute('aria-hidden','true');k.innerHTML='<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5l4.5 4.5L17 5"/></svg>';w.appendChild(k)}
+    else if(!good&&k)k.remove();
+  }
   var rules={
     job:function(v){return v?'':'Choose the job that comes closest.'},
     postcode:function(v){return /^[a-z]{1,2}\d[a-z\d]?\s*(\d[a-z]{2})?$/i.test(v.trim())?'':'Enter your postcode, for example LS6 3HN.'},
@@ -113,7 +184,8 @@ function quote(root){
   };
   /* errors clear while typing and only appear when moving to another field, so the button never shifts under a click */
   Object.keys(rules).forEach(function(n){
-    f[n].addEventListener('input',function(){if(f[n].getAttribute('aria-invalid')&&!rules[n](f[n].value))bad(n,'')});
+    f[n].addEventListener('input',function(){pass(n);if(f[n].getAttribute('aria-invalid')&&!rules[n](f[n].value))bad(n,'')});
+    f[n].addEventListener('change',function(){pass(n)});pass(n);
     f[n].addEventListener('blur',function(e){var t=e.relatedTarget;if(f[n].value&&t&&/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName))bad(n,rules[n](f[n].value))});
   });
   f.addEventListener('submit',function(e){
@@ -122,13 +194,14 @@ function quote(root){
     if(first){e.preventDefault();first.focus();return}
     if(!D.demo)return;
     e.preventDefault();
-    var d=document.createElement('div');d.className='done';d.tabIndex=-1;
-    d.innerHTML='<h2>That’s everything we need</h2><p></p><p style="margin-top:.8rem">This is an example website, so nothing was sent. On a live site this message goes straight to the electrician’s inbox and phone.</p>';
-    $('p',d).textContent='Thanks, '+f.name.value.trim()+'. We would reply to '+f.contact.value.trim()+' by 6pm on the next working day with a price, or with one or two questions.';
+    var d=document.createElement('div'),job=f.job.options[f.job.selectedIndex].text,n=f.photos.files.length;d.className='done plate';d.tabIndex=-1;
+    d.innerHTML='<h2>That’s everything we need</h2><p class="hi"></p><dl><div><dt>Job</dt><dd></dd></div><div><dt>Postcode</dt><dd></dd></div><div><dt>Photos</dt><dd></dd></div><div><dt>Reply to</dt><dd></dd></div><div><dt>By</dt><dd>6pm on the next working day</dd></div></dl><p><strong>This is an example website, so nothing was sent.</strong> On a live site this goes straight to the electrician’s inbox and phone.</p>';
+    $('.hi',d).textContent='Thanks, '+f.name.value.trim()+'. You would get a price in writing, or one or two questions.';
+    $$('dd',d).slice(0,4).forEach(function(x,i){x.textContent=[job,f.postcode.value.trim().toUpperCase(),n?n+' attached':'None. We may ask for one',f.contact.value.trim()][i]});
     f.replaceWith(d);d.focus();
   });
 }
 
-window.siteInit=function(root){header();lights(root);dock(root);finder(root);areas(root);quote(root)};
+window.siteInit=function(root){header();scene(root);sheet(root);dock(root);finder(root);areas(root);quote(root)};
 if(!window.SITE_PREVIEW)window.siteInit(document);
 })();

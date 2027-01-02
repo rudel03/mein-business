@@ -5,14 +5,18 @@ blurb: Red and black, brown and blue, and what they say about your house
 title: Old Wiring Colours UK: Red and Black vs Brown and Blue
 desc: UK wiring colours changed from red and black to brown and blue between 2004 and 2006. See both side by side and what the colours say about your home's age.
 h1: Old and new wiring colours in UK homes
-image: brass-double-socket
-alt: Electrician fitting a double socket
+image: d-colours
+alt: Drawing of two stripped cables: red, black and green-and-yellow before 2004, brown, blue and green-and-yellow since 2006
 service: eicr
 author: Callum Doyle
 ---
 In UK homes wired since 2006, live is brown, neutral is blue and earth is green and yellow. Before 2004, live was red and neutral was black. Both were allowed between March 2004 and March 2006. Red and black wires are not unsafe by themselves, but they tell you the wiring is at least twenty years old.
 
-[[colours]]
+| Wire | Before 2004 | Since 2006 |
+|---|---|---|
+| Live | Red | Brown |
+| Neutral | Black | Blue |
+| Earth | Green and yellow | Green and yellow |
 
 ## What the colours tell you about your house
 

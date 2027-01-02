@@ -36,7 +36,7 @@ for f in files:
     for h in re.findall(r'href="#([^"]+)"',s):
         if h not in ids[f]:e(n,'Anker fehlt #',h)
     for ld in re.findall(r'ld\+json">(.*?)</script>',s,re.S):json.loads(ld)
-    txt=html.unescape(re.sub('<[^>]+>',' ',m))
+    txt=html.unescape(re.sub('<[^>]+>',' ',re.sub('<script.*?</script>','',m,flags=re.S)))
     for pat in ['—','{{',r'\[\[',r'\*\*',"'",'"',r'\bseamless|robust|unlock|hassle|peace of mind|look no further|state-of-the-art|one-stop']:
         for x in re.finditer(pat,txt):e(n,'Text:',txt[max(0,x.start()-30):x.end()+30].replace('\n',' '))
 for f in files:

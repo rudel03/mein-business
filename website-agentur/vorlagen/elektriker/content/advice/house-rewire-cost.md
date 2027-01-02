@@ -5,8 +5,8 @@ blurb: Prices by size, the extras people forget and how to save
 title: House Rewire Cost in Leeds (2027 Prices)
 desc: What a house rewire costs in Leeds in 2027, from a one-bed flat to a five-bed house. What quotes leave out, how long it takes and five ways to pay less.
 h1: What does a house rewire cost in Leeds?
-image: first-fix-rewire
-alt: Bedroom during a rewire with cable channels in the walls
+image: d-zones-ours
+alt: Drawing of a cable running straight up from a socket, along the ceiling line and down to a light switch
 service: house-rewiring
 author: Rob Ackerley
 ---
@@ -51,6 +51,10 @@ Ask each electrician these questions, and get the answers in writing:
 - What are the payment stages? Be careful with anyone who wants half before they start
 
 A one-line quote that says "rewire house £3,500" will cost more than it says.
+
+Ask both of them how the cables will be fixed under the floor. Once the boards are down you'd never see the difference.
+
+[[pair:clips]]
 
 ## Can you spread the work?
 

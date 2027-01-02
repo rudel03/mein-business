@@ -5,8 +5,8 @@ postcodes: LS18
 title: Electrician Horsforth (LS18) | EV Chargers & Fuse Boxes
 desc: Electricians for Horsforth and Rawdon. Tidy work on sandstone houses, EV chargers, fuse boxes, extensions and safety checks. Fixed prices including VAT.
 h1: Electrician in Horsforth
-image: ev-charger-stone-wall
-alt: EV charger on the sandstone wall of a house with a car on the drive
+image: area-horsforth
+alt: Sandstone cottages with stone slate roofs on a quiet lane
 services: ev-charger-installation, fuse-box-replacement, eicr
 near: headingley, chapel-allerton
 ---

@@ -5,8 +5,8 @@ postcodes: LS6, LS4
 title: Electrician Headingley & Hyde Park (LS6) | Fixed Prices
 desc: Electricians for Headingley, Hyde Park and Burley. EICRs and HMO work for student lets, fuse boxes and attic circuits in red-brick terraces. Prices up front.
 h1: Electrician in Headingley and Hyde Park
-image: leeds-terrace-lights-on
-alt: Red-brick terrace houses at dusk with lit windows
+image: area-headingley
+alt: Victorian red-brick terraced houses with attic dormers on a wet autumn street
 services: landlord-electrical-certificates, fuse-box-replacement, smoke-alarms
 near: chapel-allerton, horsforth
 ---

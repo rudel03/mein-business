@@ -5,8 +5,8 @@ blurb: What each code means, with examples and what to do next
 title: EICR Codes Explained: What C1, C2, C3 and FI Mean
 desc: What C1, C2, C3 and FI mean on an EICR, with everyday examples. Which codes fail a report, what landlords must fix within 28 days and what can wait.
 h1: EICR codes C1, C2, C3 and FI explained
-image: eicr-report-explained
-alt: Electrician explaining a report at a kitchen table
+image: d-report-ours
+alt: Drawing of a sample electrical certificate with a test result for every circuit
 service: eicr
 author: Beth Sugden
 ---

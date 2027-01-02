@@ -5,8 +5,8 @@ postcodes: LS7
 title: Electrician Chapel Allerton (LS7) | Rewires & Lighting
 desc: Electricians for Chapel Allerton and Meanwood. Rewires before you renovate, period houses in the conservation area and thirties semis. See prices up front.
 h1: Electrician in Chapel Allerton
-image: kitchen-lighting
-alt: Dark green kitchen with three pendant lights and lit worktops
+image: area-chapel-allerton
+alt: Row of stone-built Victorian terraced houses with painted front doors
 services: house-rewiring, sockets-and-lighting, fuse-box-replacement
 near: roundhay, headingley
 ---
