@@ -1,0 +1,125 @@
+{
+  "groups": [
+    ["At the fuse box", ["cover", "board", "terminal"]],
+    ["Behind the plaster and above the ceiling", ["clips", "joint", "zones"]],
+    ["Where you can see it", ["socket", "smoke", "outdoor", "ev"]],
+    ["When we've gone", ["report"]]
+  ],
+  "items": {
+    "cover": {
+      "h": "The cover of your fuse box",
+      "bad": "A black gap at the end of the row, one screw short, and labels that end in a question mark.",
+      "good": "Every opening filled, four screws, and a printed name under every switch.",
+      "why": "If a finger fits into a gap, it can reach something live. And when a switch drops at eleven at night, you want to read which one it is.",
+      "yours": "Stand in front of it with the lid up. Look for holes, missing screws and switches without a name. Leave the cover on.",
+      "src": ["IET guide to consumer units", "https://electrical.theiet.org/courses-resources-career/free-resources/consumer-guidance/consumer-units/"],
+      "alt_bad": "Drawing of a fuse box cover with an open gap beside the switches, a missing screw and tape reading lights with a question mark",
+      "alt_good": "Drawing of the same cover with the gap closed, printed labels under each switch and a small sign with the electrician's number"
+    },
+    "board": {
+      "h": "The wiring behind the cover",
+      "bad": "Wires pushed in from every side. Some show bare copper.",
+      "good": "Each circuit drops straight into its own switch: brown, blue, and green-and-yellow to the brass bar.",
+      "why": "In a tidy board a burnt or loose wire stands out, and the next electrician can test it without moving the others.",
+      "yours": "This one you can't check, so please don't open it. Ask for a photo of the inside before the cover goes on. It takes whoever fits it ten seconds.",
+      "alt_bad": "Drawing of brown, blue and green-and-yellow wires tangled above a row of circuit breakers",
+      "alt_good": "Drawing of the same breakers with the wires running straight down in matching groups"
+    },
+    "terminal": {
+      "h": "The screw that holds the wire",
+      "bad": "The screw stops short of the copper, and two strands missed the hole.",
+      "good": "Copper fully in, screw down to the maker's setting, yellow paint across both parts.",
+      "why": "A loose connection gets hot whenever current runs through it. It is one of the known causes of fires in fuse boxes. We use a torque screwdriver, and the painted line shows if a screw has moved since.",
+      "yours": "Feel for warm plugs and sockets. A burning or fishy smell, brown marks or flickering lights mean switch off and ring.",
+      "src": ["Electrical Safety First and BEAMA guidance on connections (PDF)", "https://www.beama.org.uk/static/uploaded/29ba57ac-a1d9-4712-9de9f172283f4d02.pdf"],
+      "alt_bad": "Cutaway drawing of a brass terminal with a clamp screw that doesn't touch the copper wire",
+      "alt_good": "Cutaway drawing of a brass terminal with the screw pressing on the wire and a yellow line painted across screw and housing"
+    },
+    "clips": {
+      "h": "Cables under the floor",
+      "bad": "Cables lie where they fell, next to a nail. One ends in mid-air.",
+      "good": "Three cables side by side, clipped to the joist at even distances.",
+      "why": "A cable that hangs pulls on the connections at both ends. One that lies loose is where the next nail goes.",
+      "yours": "Look in the loft, the cellar and around the fuse box. Cables should be fixed to something and sit still. Look, don't pull.",
+      "src": ["IET guide to consumer units", "https://electrical.theiet.org/courses-resources-career/free-resources/consumer-guidance/consumer-units/"],
+      "alt_bad": "Drawing of grey cables sagging across a timber joist with one loose cut end",
+      "alt_good": "Drawing of three grey cables running parallel along a joist, held by evenly spaced metal clips"
+    },
+    "joint": {
+      "h": "Where two cables meet",
+      "bad": "Twisted together, wrapped in tape and left to hang.",
+      "good": "A closed box, screwed to the joist, cable held on both sides and a label that says what it feeds.",
+      "why": "Tape dries out and lets go. In a box nothing can be touched or pulled, and the joint can still be found in twenty years.",
+      "yours": "With a torch, look along the loft beams. Tape, coloured wires or a plastic block hanging in the air should be looked at by an electrician.",
+      "alt_bad": "Drawing of two cables joined with black tape, coloured wires showing on both sides",
+      "alt_good": "Drawing of a white junction box fixed to a beam, labelled Joint: landing light"
+    },
+    "zones": {
+      "h": "Cables in the wall",
+      "bad": "The short way, straight across. The picture nail found it.",
+      "good": "Straight up from the socket, along the top of the wall, straight down to the switch.",
+      "why": "Cables in walls should run straight up, down or sideways from a socket or switch, or within 15 cm of the ceiling or a corner. Then everyone who drills later knows where to expect them.",
+      "yours": "Before you drill, find the sockets and switches and keep off the lines above, below and beside them. A cable detector helps. On a rewire we photograph every wall before the plasterer comes and send you the pictures.",
+      "src": ["Electrical Safety First on cables in walls", "https://www.electricalsafetyfirst.org.uk/press-and-media/electrical-safety-in-the-home-and-garden/"],
+      "alt_bad": "Drawing of a cable running diagonally through a wall with a picture nail driven into it",
+      "alt_good": "Drawing of a cable running straight up, along the ceiling line and down to a light switch, well away from the picture"
+    },
+    "socket": {
+      "h": "The socket on the wall",
+      "bad": "Crooked, broken plaster above it, screws in two directions, scorch marks on the right.",
+      "good": "Level, flat to the wall, both screw slots upright, no gap to paint around.",
+      "why": "A crooked socket is ugly. One that moves when you pull a plug out is a fault, because the wires behind it move too. Scorch marks mean it has been too hot already.",
+      "yours": "Pull a plug out with one hand and watch the plate. It shouldn't shift. If it does, or if you see brown marks, stop using it.",
+      "alt_bad": "Drawing of a tilted double socket with cracked plaster behind it and brown marks around one outlet",
+      "alt_good": "Drawing of a double socket sitting level on a clean wall with a spirit level resting on top"
+    },
+    "smoke": {
+      "h": "The smoke alarm",
+      "bad": "Yellow with age, battery gone, and nobody knows when it went up.",
+      "good": "On the mains, linked to the others, and the date to replace it is written on a label.",
+      "why": "Smoke alarms wear out. Fire services advise replacing them after about ten years, including the ones wired to the mains.",
+      "yours": "Press the test button tonight. Then look on the side for a date. If you can't find one, treat it as old.",
+      "src": ["Derbyshire Fire and Rescue on replacing alarms", "https://www.derbys-fire.gov.uk/news/our-blog/does-your-smoke-alarm-need-replacing"],
+      "alt_bad": "Drawing of a yellowed smoke alarm with an open, empty battery compartment and a cobweb",
+      "alt_good": "Drawing of a white mains smoke alarm with a green light and a label: fitted January 2027, replace by January 2037"
+    },
+    "outdoor": {
+      "h": "The socket outside",
+      "bad": "Cable in from the top, so rain runs along it into the box. The lid came off years ago.",
+      "good": "Cable in from below with a sealed collar, and a dip so that drops fall off before they reach it.",
+      "why": "Water follows a cable downhill. One bend in the right place keeps it out.",
+      "yours": "See where the cable goes in, and whether the lid closes with a plug in it.",
+      "alt_bad": "Drawing of an outdoor socket on a brick wall with a broken lid and a cable entering from above in the rain",
+      "alt_good": "Drawing of a closed weatherproof socket on a brick wall with a black cable curving up into it from below"
+    },
+    "ev": {
+      "h": "The charger on the drive",
+      "bad": "A hole you could put a fist through, cable ties for clips, and a crack in the stone.",
+      "good": "One straight cable, clipped at even distances, and a charger that hangs level.",
+      "why": "A charger pulls more current for more hours than anything else in most homes. It gets its own circuit, and the cable has to stay where we put it for years.",
+      "yours": "Ask where the cable will run before anyone drills. You should get a photo or a sketch with the quote.",
+      "alt_bad": "Drawing of an EV charger hanging crooked on a stone wall with a loose cable running to a ragged hole",
+      "alt_good": "Drawing of a level EV charger on a stone wall with a straight, clipped cable and a small label"
+    },
+    "report": {
+      "h": "The paperwork",
+      "bad": "A till roll with a price on it.",
+      "good": "A certificate with the test results for every circuit, and a photo of the inside of your fuse box.",
+      "why": "Without a certificate you can't show a buyer, an insurer or your next electrician that anything was tested.",
+      "yours": "Look for your last one. After a new fuse box or a new circuit you should have two papers: an installation certificate and a Building Regulations certificate.",
+      "src": ["Approved Document P on GOV.UK", "https://www.gov.uk/government/publications/electrical-safety-approved-document-p"],
+      "alt_bad": "Drawing of a crumpled receipt with a handwritten cash amount",
+      "alt_good": "Drawing of a sample electrical certificate listing eight circuits with their test results"
+    }
+  },
+  "check": [
+    "The switches in the fuse box all have a name I can read.",
+    "There is no gap where a finger would fit, and no cover screw is missing.",
+    "I pressed the T button. The power on that circuit went off, and came back when I pushed the switch up.",
+    "No plug or socket feels warm after an hour of use.",
+    "No socket moves when I pull the plug out.",
+    "No scorch marks, no burning or fishy smell, no flickering.",
+    "The smoke alarm went off when I pressed test, and it is less than ten years old.",
+    "I know where my last electrical certificate is."
+  ]
+}

@@ -1,6 +1,6 @@
 # Website-Agentur (Arbeitstitel) – Websites per Cold E-Mail an neue Firmen im Ausland
 
-Stand: 26.11.2026 · Phase: Machbarkeitstest
+Stand: 02.01.2027 · Phase: Demo fertig, erster Kunde gesucht
 
 ## Idee
 Neue Firmen ohne Website finden, eine personalisierte Demo-Seite bauen (Higgsfield `create_website`) und sie per Cold E-Mail (oder per Postkarte) anbieten. Festpreis plus optional eine Monatsgebühr für Hosting und Pflege.
@@ -10,6 +10,15 @@ Neue Firmen ohne Website finden, eine personalisierte Demo-Seite bauen (Higgsfie
 - **Nicht anschreiben:** DE, AT, CH, EU, Kanada, Australien (Einwilligung nötig).
 - **Kein Google-Scraping** (verstößt gegen die Google-Nutzungsbedingungen). Quelle ist Companies House (offene Daten, Open Government Licence).
 - **Die DSGVO gilt für uns**, weil wir aus Deutschland handeln: berechtigtes Interesse dokumentieren, Art.-14-Hinweis in der ersten Mail, Abmeldung und Sperrliste, Rohdaten nicht committen (`daten_roh/` steht in `.gitignore`), Nichtantworter nach 90 Tagen löschen.
+
+## Demo-Website Elektriker (zweite Fassung, fertig 02.01.2027)
+- Ordner `vorlagen/elektriker/`, Anleitung in der `README.md` dort, Recherche, drei Entwürfe und Gestaltung in `PLAN.md`. Erfundener Betrieb „Ginnel Electrical“ in Leeds, 36 Seiten, rund 23.000 Wörter Englisch (en-GB).
+- Eigener Generator statt Higgsfield `create_website`: `python3 build.py` macht aus `betrieb.json` + `content/` die fertige Website. So lässt sich dieselbe Vorlage für weitere Betriebe nutzen. `dist/` und `dist-vorschau.html` werden nicht committet.
+- **Leitgedanke (Inhaber): Mühe bis ins kleinste Detail.** Wenn die Website nicht nach Mühe aussieht, glaubt niemand, dass die Arbeit mit Mühe gemacht wird. Blickfang: Auf der Startseite ordnen sich beim Scrollen lose Kabel zu einem beschrifteten Sicherungskasten, dann geht das Licht an. Dazu `/our-standard/` mit elf Vergleichen „Rushed / How we leave it“ und einem Zehn-Minuten-Check. Leiser Widerhall auf allen Seiten (Firmenschild, Prüfprotokoll im Fuß, Formular).
+- Die erste Fassung mit dem Lichtschalter steht im Git-Verlauf (`bf4fb36`).
+- **Nicht online.** Demo hat Hinweisstreifen und `noindex`, das Formular sendet nichts. Personen, Bewertungen, Aufträge und Preise sind erfunden und als Muster markiert. Telefonnummern sind von Ofcom für Filme reserviert.
+- **Vor einem echten Kunden:** erfundene Teile ersetzen, Terms und Privacy rechtlich prüfen lassen, Formularziel eintragen. Der Betrieb muss die beschriebene Arbeitsweise wirklich einhalten (README, Abschnitt „anpassen“). Noch nicht auf echten Handys und in Safari getestet.
+- Fallstricke: Fehlermeldungen in Formularen nie beim Verlassen des Feldes entfernen, sonst rutscht der Absende-Knopf unter der Maus weg. Zeichenflächen nie Bildpunkt für Bildpunkt auf Gleichheit prüfen, der Browser rundet um 1 bis 2 von 255 Stufen; Toleranz 4 plus Gegenprobe (so in `pruefung/funktionen.js`).
 
 ## Testergebnis 1: neue UK-Firmen vom 16. bis 22.11.2026 (eine Woche)
 Quelle: kostenlose CSV-Suche auf find-and-update.company-information.service.gov.uk (ohne API-Schlüssel, bis zu 5.000 Treffer pro Download).
@@ -40,6 +49,9 @@ Quelle: kostenlose CSV-Suche auf find-and-update.company-information.service.gov
 - Wer keine E-Mail-Adresse hat, kann **per Post** angeschrieben werden. Das ist in UK erlaubt, aber nicht an Steuerberater-Adressen.
 - Die API (`api.company-information.service.gov.uk`) braucht einen kostenlosen Schlüssel. Für den Anfang reicht die CSV-Suche.
 
+## Recherche
+- `recherche/laendervergleich-2027-01-01.md`: Firmen ohne Website, KI-Nutzung und B2B-Mail-Regeln je Land. Vorschlag (noch nicht entschieden): Irland zusätzlich zu UK testen.
+
 ## Werkzeuge
 - `tools/neue_firmen.sh VON BIS SIC...` lädt die CSVs nach `daten_roh/`.
 - `tools/webcheck.py datei.csv N` prüft für die ersten N Firmen, ob eine passende Domain existiert.
@@ -47,5 +59,5 @@ Quelle: kostenlose CSV-Suche auf find-and-update.company-information.service.gov
 ## Nächste Schritte
 1. Eine Nische wählen (Vorschlag: Elektriker + Sanitär, 270 pro Woche, hoher Auftragswert, Kunden suchen sie über Google).
 2. Für 30 Firmen ohne Domain von Hand prüfen, ob eine E-Mail-Adresse oder eine Social-Media-Seite auffindbar ist (Trefferquote messen).
-3. Eine Demo-Vorlage für die Nische bauen (Higgsfield), dazu Preisangebot und Mailtext (Skill cold-email/copywriting).
+3. ~~Demo-Vorlage für die Nische bauen~~ erledigt (Elektriker). Offen: Demo unter einer eigenen Adresse zeigen (Entscheidung Inhaber), Preisangebot (Vorschlag: 600–900 £ einmalig + ab 50 £/Monat) und Mailtext (Skill copywriting).
 4. Versanddomain, SPF/DKIM/DMARC, Aufwärmen. Gewerbe anmelden, Impressum, Datenschutzerklärung, Steuerberater (Leistungsort § 3a Abs. 2 UStG).
