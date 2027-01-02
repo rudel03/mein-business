@@ -45,8 +45,8 @@ Inhaber: „es soll nicht darum gehen wie man geld macht sondern allgemein motiv
 - ⏳ Vollgas gegen fünf Minuten am Tag, 100 Tage in einem Bild: me033 „The Boring One“ (EN, 24 s, Probefolge neues Format, wartet auf Freigabe)
 - Gute Laune ist Milch mit Ablaufdatum, die du für später aufhebst ✅ me034 „Good Mood“ (EN, 27 s, 01.01. 12:00)
 - Die letzte Stunde Tageslicht im Einmachglas wird mit jeder Ausrede dunkler ✅ me035 „Sun Jar“ (EN, 26 s, 01.01. 17:00)
-- Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig; abends kommt ein letzter kleiner Wagen ⏳ me036 „Saturday Train“ (EN, 24 s, vorgesehen 02.01. 12:00)
-- Der aufgeschobene Anruf ist ein Klavier, das du überallhin schleppst ⏳ me037 „Piano“ (EN, 22 s, vorgesehen 02.01. 17:00)
+- Der Samstag ist ein Zug, du stehst in Socken am Bahnsteig; abends kommt ein letzter kleiner Wagen ✅ me036 „Saturday Train“ (EN, 24 s, geplant 02.01. 12:00)
+- Der aufgeschobene Anruf ist ein Klavier, das du überallhin schleppst ✅ me037 „Piano“ (EN, 22 s, geplant 02.01. 17:00)
 
 ### Ideen für Einstiege mit FOMO oder Zeitdruck (Inhaber 27.12.2026, Regeln in PRODUKTIONSSTANDARD.md)
 - ✅ (me025) **Direkt, nur 28.–31.12.:** „This is the last week you can do this. This year.“ Das Jahr ist ein Laden, der schließt, im Regal steht noch das, was du dir vorgenommen hattest.
