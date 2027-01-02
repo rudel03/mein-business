@@ -25,13 +25,13 @@ Ausgewählt nach zwei Fragen: Ist es gefährlich oder ärgerlich? Kann der Kunde
 
 | Problem | Beleg | Woran der Kunde es merkt |
 |---|---|---|
-| Kabel lose und durcheinander | IET: Kabel müssen gestützt sein, Verteiler muss zugänglich und sicher sein | über dem Kasten nachsehen |
+| Kabel lose und durcheinander | IET: Kabel müssen gestützt sein, damit kein Zug auf den Verbindungen liegt | über dem Kasten nachsehen |
 | Adern locker oder nicht in der Klemme | Electrical Safety First / BEAMA: lockere Verbindungen überhitzen | warme Stecker, Schmorgeruch, Flackern |
-| Kabel schräg in der Wand | Electrical Safety First: Kabel laufen in festen Zonen | Loch neben dem Schalter, Ortungsgerät |
-| Kasten nicht beschriftet | IET: Stromkreise müssen gekennzeichnet sein | Beschriftung laut vorlesen |
-| Dreck und fehlende Unterlagen | Approved Document P: Bescheinigung gehört dazu | Ordner suchen |
+| Lücken in der Abdeckung, Dreck | IET: Passt ein Finger in eine Lücke, ist der Kasten wahrscheinlich nicht sicher | Loch neben den Schaltern, fehlende Schraube |
+| Kasten nicht beschriftet | IET nennt die Kennzeichnung der Stromkreise als festen Teil des Kastens | Beschriftung laut vorlesen |
+| Fehlende Unterlagen | Approved Document P: Bescheinigung gehört dazu | Ordner suchen |
 
-Dazu sechs weitere auf `/our-standard/`: Abdeckung, Steckdose, Rauchmelder, Außensteckdose, Ladestation, Verbindung zweier Kabel. Kein Satz behauptet, dass „die meisten“ Betriebe so arbeiten. Jede Seite sagt „so finden wir es manchmal“.
+Dazu weitere auf `/our-standard/`: Kabelzonen in der Wand (Electrical Safety First), Verbindung zweier Kabel, Steckdose, Rauchmelder, Außensteckdose, Ladestation. Kein Satz behauptet, dass „die meisten“ Betriebe so arbeiten. Jede Seite sagt „so finden wir es manchmal“.
 
 ### Kunden, Google, Regeln (aus Fassung 1, weiter gültig)
 - Kunden wollen echte Bewertungen und verständliche Erklärung der Zulassungen. Warnzeichen: Angebot ohne Umfang, hohe Anzahlung, keine Adresse.
@@ -54,11 +54,11 @@ Gezeichnet wird in `src/board.js` auf eine Zeichenfläche. Ein Wert von 0 bis 5 
 | Wert | Was passiert | Text daneben |
 |---|---|---|
 | 0 | Kabel hängen lose, Adern kreuz und quer, totes Kabel, Zettel „lights ?“, Staub | Überschrift, Anrufen, Preis |
-| 1 | Kabel laufen nebeneinander, gleiche Bögen, Schellen in gleichem Abstand | Abstützung und Abstände |
-| 2 | Adern sitzen ganz in den Klemmen, kein blankes Kupfer | feste Klemmen |
-| 3 | Totes Kabel weg, Leitung senkrecht zur Steckdose, Loch zu | Kabelzonen |
-| 4 | Gedruckte Beschriftung in Alltagswörtern, Abdeckung drauf | Beschriftung |
-| 5 | Staub weg, Messwerte da, Hauptschalter an, Licht an, Seite wird hell | Unterlagen |
+| 1 | „Every cable gets its place“: totes Kabel weg, Kabel laufen nebeneinander, gleiche Bögen, Schellen in gleichem Abstand, Gummitülle am Kasten | Hängende Kabel ziehen an den Anschlüssen |
+| 2 | „Every screw gets the right turn“: Adern gerade und ganz in den Klemmen, gelber Strich über jeder Schraube | Drehmoment; lockere Schrauben werden heiß |
+| 3 | „Closed up, swept up“: Abdeckung mit vier Schrauben, Lücke verschlossen, Reste weg | Wo ein Finger hineinpasst, ist es gefährlich |
+| 4 | „Every switch gets a name“: gedruckte Beschriftung in Alltagswörtern, Telefonnummer auf dem Kasten | Nachts um elf muss man es lesen können |
+| 5 | „Then it goes live“: Hauptschalter an, Licht an, Seite wird hell, Tür im Logo leuchtet | Messwerte, Bescheinigung, Foto vom Inneren |
 
 **Fachlich:** braun, blau, grün-gelb; PE- und N-Schiene; B6 für Licht und Rauchmelder, B20 und B32 für Steckdosen, Herd; RCBO mit Prüftaste je Stromkreis; Überspannungsschutz; Schellen nach dem Bogen, nicht im Bogen. Die Kabel sind bewusst **ordentlich, aber nicht straff**: gespannte Kabel wären ein Fehler.
 
